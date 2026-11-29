@@ -1,0 +1,20 @@
+{
+	"github": "aidp2/tssm-ports",
+	"title": "TSSM Dehydrated",
+	"description": "An unofficial New 3DS port of The SpongeBob SquarePants Movie Videogame, built on its matching decompilation. Bring your own game files.",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_icon.png",
+	"image": "https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_banner_dehydrated.png",
+	"unique_ids": [
+		1013075
+	],
+	"long_description": "Plankton has stolen King Neptune’s crown and framed Mr. Krabs! Join SpongeBob and Patrick on a road trip to Shell City to get the crown, save the town, and Mr. Krabs!\n\nTSSM Dehydrated is an unofficial New 3DS port of the 2004 game based on The SpongeBob SquarePants Movie.\n\nCheck the releases page for more information at https://github.com/aidp2/tssm-ports/releases/",
+	"autogen_scripts": false,
+	"preinstall_message": "Requires a New 3DS, New 3DS XL, or New 2DS XL running Luma3DS.\n\n1. Extract the files from your legally owned Xbox or GameCube copy of The SpongeBob SquarePants Movie.\n2. Copy everything from the dump's root folder containing boot.HIP directly into /3ds/tssm/files/ on your SD card, including font.HIP, plat.HIP, all level folders, and FMV.\n3. For sound, open Rosalina (L + Down + SELECT), choose Miscellaneous options > Dump DSP firmware, then restart the game if it’s already running."
+}
