@@ -10,9 +10,9 @@ description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
 downloads:
   PictoRelay.cia:
-    size: 7301568
+    size: 7309760
     size_str: 6 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.2/PictoRelay.cia
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.3/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -32,12 +32,14 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>UI tweaks</li>
+  <li>Auto Translate</li>
+
+  <li>Keyboard fixes</li>
 
   </ul>'
-updated: '2026-11-28T22:14:34Z'
-version: v1.5.2
-version_title: v1.5.2
+updated: '2026-11-29T04:39:22Z'
+version: v1.5.3
+version_title: v1.5.3
 website: https://pictorelay.com/3ds
 ---
 **Features:**
