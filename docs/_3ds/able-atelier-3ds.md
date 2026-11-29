@@ -22,7 +22,7 @@ image_length: 3603
 layout: app
 llm_generation: unknown
 source: https://github.com/Ghaztly97/Able-Atelier-3DS
-stars: 1
+stars: 2
 systems:
 - 3DS
 title: Able Atelier 3DS
