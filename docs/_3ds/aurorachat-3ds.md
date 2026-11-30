@@ -26,7 +26,7 @@ llm_generation: unknown
 qr:
   aurorachat.cia: https://db.universal-team.net/assets/images/qr/aurorachat-cia.png
 source: https://github.com/googtendo/aurorachat-3ds
-stars: 6
+stars: 1
 systems:
 - 3DS
 title: aurorachat-3ds
