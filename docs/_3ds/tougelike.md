@@ -11,13 +11,13 @@ download_filter: ^tougelike\.(cia|3dsx)$
 download_page: https://github.com/njlent/tougelike-3ds-pub/releases
 downloads:
   tougelike.3dsx:
-    size: 52621268
+    size: 52628516
     size_str: 50 MiB
-    url: https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.72/tougelike.3dsx
+    url: https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.3dsx
   tougelike.cia:
-    size: 52769728
+    size: 52777920
     size_str: 50 MiB
-    url: https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.72/tougelike.cia
+    url: https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.cia
 github: njlent/tougelike-3ds-pub
 icon: https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/icon.png
 image: https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/banner.png
@@ -56,56 +56,46 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <h2 dir="auto">What''s new</h2>
 
-  <h3 dir="auto">Summary since 3DS 00.01.69</h3>
+  <h3 dir="auto">Summary since 3DS 00.01.72</h3>
 
   <ul dir="auto">
 
-  <li>New: when a new version is out, the title screen says so. UPDATE in its menu
-  installs it over the CIA or the 3DSX, then restarts the game, and your saves stay
-  where they are. It needs Wi-Fi, and OPTIONS, GAME, CHECK FOR UPDATES turns it off.</li>
+  <li>New: SETS in the pause menu shows what each of your tag sets does at 2, 4 and
+  6, which modules and parts count toward it, and how many more the next bonus needs.
+  ALL SETS, to its right, lists every set in the game.</li>
 
-  <li>New: the HOME Menu banner is an animated 3D scene of the HACHI 86 driving under
-  the Tougelike logo.</li>
+  <li>Fixed: the Retro achievement can be earned now. It needs CRT SCANLINES and VERTEX
+  SNAP on for a whole run.</li>
 
-  <li>Fixed: a long race in heavy traffic could run out of memory and stop with "null"
-  on the bottom screen. It happened on a n3DS started from the HOME Menu right after
-  FBI, where the game got only an o3DS''s memory; after a restart it had all of it.
-  The game now keeps fewer car models when memory runs low.</li>
+  <li>The pause screen keeps every set name and part on screen, even with a full rack.</li>
 
   </ul>
 
-  <h3 dir="auto">3DS 00.01.72</h3>
+  <h3 dir="auto">3DS 00.01.74</h3>
 
   <ul dir="auto">
 
-  <li>A long race in heavy traffic could run the game out of memory and stop it with
-  "null" on the bottom screen. The game now keeps fewer car models loaded when memory
-  runs low, so more of the cars around you look alike.</li>
+  <li>The pause menu has a new SETS row. Its THIS RUN tab lists your run''s tag sets,
+  and the top screen shows what each set does at 2, 4 and 6, which of your modules
+  and parts count toward it, and how many more its next bonus needs, as the pause
+  screen of the web version does.</li>
+
+  <li>The ALL SETS tab, to the right, lists every set in the game with your count
+  this run, its bonuses and the modules that carry its tag.</li>
+
+  <li>The set names on the pause screen no longer run off its right edge, and sets
+  without a bonus yet are grey. With a full rack and every set running, the parts
+  list splits into two columns so everything stays on screen.</li>
 
   </ul>
 
-  <h3 dir="auto">3DS 00.01.71</h3>
+  <h3 dir="auto">3DS 00.01.73</h3>
 
   <ul dir="auto">
 
-  <li>The HOME Menu banner is now a 3D scene of the HACHI 86 driving under the Tougelike
-  logo, seen from all round. It boosts away with a blue exhaust flame, and its exhaust
-  pops.</li>
-
-  </ul>
-
-  <h3 dir="auto">3DS 00.01.70</h3>
-
-  <ul dir="auto">
-
-  <li>When a new version is out, the title screen says so and an orange UPDATE row
-  appears in its menu. The game asks once after it starts, only in the menus and never
-  during a race. OPTIONS, GAME, CHECK FOR UPDATES turns it off.</li>
-
-  <li>UPDATE downloads the new version and installs it over the HOME Menu version
-  or over tougelike.3dsx from the Homebrew Launcher, then starts the game again. The
-  download is checked against the release''s checksum before anything changes, and
-  your saves stay where they are.</li>
+  <li>The Retro achievement could never unlock on the 3DS, because it asked for display
+  settings the console doesn''t have. It now unlocks after a run with CRT SCANLINES
+  and VERTEX SNAP on from start to end, and the ACHIEVEMENTS page says so.</li>
 
   </ul>
 
@@ -139,7 +129,7 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <td>50.3 MB</td>
 
-  <td><code class="notranslate">93df63d40ed5bc1b036da2ab8bd67da76e8f4af362fbd425f666f0e37b97649e</code></td>
+  <td><code class="notranslate">f66d9a09da48df6a2ab30ab9fafa2d497d8aadc516bfbf0e6f96dc45d3a8798c</code></td>
 
   </tr>
 
@@ -151,7 +141,7 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <td>50.2 MB</td>
 
-  <td><code class="notranslate">298ed8e5a1fd07cd6a4ad57c0b733ab5457e9063789808ead287deed4f925c1c</code></td>
+  <td><code class="notranslate">432b1715c82a5c708d760fbcf8d3e0ca92201a98ac50255b34bc9c2d1b8db873</code></td>
 
   </tr>
 
@@ -163,7 +153,7 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <td>50.3 MB</td>
 
-  <td><code class="notranslate">7853d5a8f0d76d466ccbfda643e660819546146d42640d744b4387ef48be3b7a</code></td>
+  <td><code class="notranslate">e3c9be6ff98517255aab8c08044f2b1fd24c1b1d9acd59a5417cd5a51ee00735</code></td>
 
   </tr>
 
@@ -228,16 +218,16 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <h2 dir="auto">Version</h2>
 
-  <p dir="auto">3DS 00.01.72, built on Tougelike 00.22.41 (upstream commit <code class="notranslate">16b4edf</code>).
-  Full history: <a href="https://github.com/njlent/tougelike-3ds-pub/blob/v0.1.72/CHANGELOG.md">CHANGELOG.md</a>.</p>
+  <p dir="auto">3DS 00.01.74, built on Tougelike 00.22.41 (upstream commit <code class="notranslate">16b4edf</code>).
+  Full history: <a href="https://github.com/njlent/tougelike-3ds-pub/blob/v0.1.74/CHANGELOG.md">CHANGELOG.md</a>.</p>
 
   <p dir="auto">Tougelike by Noel Justin Lent (njlent). Copying or sharing this build
   needs the author''s permission, so link to this page instead. The licence is in
-  <a href="https://github.com/njlent/tougelike-3ds-pub/blob/v0.1.72/LICENSE">LICENSE</a>
+  <a href="https://github.com/njlent/tougelike-3ds-pub/blob/v0.1.74/LICENSE">LICENSE</a>
   and in the game under LICENCE.</p>'
-updated: '2026-11-25T23:19:09Z'
-version: v0.1.72
-version_title: Tougelike for Nintendo 3DS 00.01.72
+updated: '2026-11-30T20:58:27Z'
+version: v0.1.74
+version_title: Tougelike for Nintendo 3DS 00.01.74
 ---
 Tougelike is a night racing roguelike set on Japanese mountain roads. Navigate through challenging terrain, avoid obstacles, and survive the night in this fast-paced adventure.
 

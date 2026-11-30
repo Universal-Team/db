@@ -24,8 +24,8 @@ downloads:
     size_str: 704 Bytes
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/SHA256SUMS
   THIRD-PARTY-NOTICES.txt:
-    size: 222207
-    size_str: 216 KiB
+    size: 222430
+    size_str: 217 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/THIRD-PARTY-NOTICES.txt
   TSSM-Dehydrated-0.9.5-3DS-cia-QR.png:
     size: 615
@@ -121,8 +121,8 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <hr>
 
-  <p dir="auto"><strong>Windows 0.9.6 is out.</strong> The New 3DS files on this page
-  are 0.9.7. Android and Nintendo Switch are on 0.9.5.</p>
+  <p dir="auto"><strong>Android 0.9.7 is out.</strong> Windows is on 0.9.6, the New
+  3DS on 0.9.7 and Nintendo Switch on 0.9.5.</p>
 
   <p dir="auto"><strong>New 3DS players on 0.9.2:</strong> install 0.9.7 by hand once
   (see <em>New 3DS</em> below). The 0.9.2 updater can''t reach GitHub on a real 3DS.</p>
@@ -134,11 +134,70 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto"><strong>No game data is included.</strong> These files hold the program
   only. To play, you need your own copy of the game and must copy its files from your
-  disc yourself: on Windows the <strong>Xbox</strong>, <strong>GameCube</strong> or
-  <strong>PlayStation 2</strong> version, and on the other platforms the <strong>Xbox</strong>
-  or <strong>GameCube</strong> version. Do not ask for game files here.</p>
+  disc yourself: on Windows and Android the <strong>Xbox</strong>, <strong>GameCube</strong>
+  or <strong>PlayStation 2</strong> version, and on the New 3DS and the Switch the
+  <strong>Xbox</strong> or <strong>GameCube</strong> version. Do not ask for game
+  files here.</p>
 
   <p dir="auto">The ports are still in progress: read <em>Known gaps</em> below.</p>
+
+  <h2 dir="auto">What is new in 0.9.7 (Android)</h2>
+
+  <p dir="auto"><strong>New</strong></p>
+
+  <ul dir="auto">
+
+  <li><strong>PlayStation 2 files work</strong> (the US disc): copy the disc''s files
+  to the phone and import the folder that holds <code class="notranslate">BOOT.HIP</code>
+  and <code class="notranslate">SYSTEM.CNF</code>.</li>
+
+  <li><strong>PlayStation 2 water</strong> (<em>Enhancements</em>, with Xbox or PlayStation
+  2 files).</li>
+
+  <li><strong>The Sonic Wave Guitar''s screen swirl</strong>, the Xbox extra, with
+  the Xbox files. It is on by default.</li>
+
+  <li><strong>Enemy health</strong> (<em>Cheats</em> tab).</li>
+
+  <li><strong>Import mod ZIP</strong> (<em>Mods</em> tab) through the phone''s file
+  picker, and <strong>Disable all</strong> mods.</li>
+
+  <li><strong>Startup options</strong> to skip the copyright screen and logo movies,
+  <strong>HUD when paused</strong>, and an <em>Enhancements</em> tab that gathers
+  the port''s extra settings. The <em>Game files</em> tab explains how the three discs
+  differ.</li>
+
+  <li>A new app icon: a dried sponge and a sea star.</li>
+
+  </ul>
+
+  <p dir="auto"><strong>Fixed</strong></p>
+
+  <ul dir="auto">
+
+  <li>With <strong>PlayStation 2 files</strong>, Mr. Krabs no longer speaks over the
+  start-up logos.</li>
+
+  <li>A mod with partial level packages (a Heavy Mod Manager download) now says how
+  to prepare it and is skipped until then.</li>
+
+  <li>Turning mods off also turns off the single mod folder setting.</li>
+
+  <li><strong>Changing the game files:</strong> the <em>Browse</em> buttons did nothing
+  on a phone. <em>Settings</em> and the <em>Game files</em> tab now show the folder
+  in use and which disc it is from, with <strong>Change game files</strong>, which
+  closes the game and opens the import screen. <em>Keep these files</em> leaves things
+  as they are.</li>
+
+  </ul>
+
+  <p dir="auto"><strong>Updating:</strong> from 0.9.5 or 0.9.2, open the settings
+  window (three fingers on the screen), <em>Settings</em> tab, <em>Updates</em>, <em>Check
+  for updates</em>. Your settings and saves stay.</p>
+
+  <p dir="auto">The new items were built from the same code as Windows 0.9.6 and spot-checked
+  in an Android emulator (the 64-bit app); the 64-bit app was then played on one phone;
+  the 32-bit app has not run on a device.</p>
 
   <h2 dir="auto">What is new in 0.9.6 (Windows)</h2>
 
@@ -227,7 +286,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   </ul>
 
-  <h2 dir="auto">What is new in 0.9.5 (Android, since 0.9.2)</h2>
+  <h2 dir="auto">What was new in 0.9.5 (Android, since 0.9.2)</h2>
 
   <ul dir="auto">
 
@@ -508,21 +567,21 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.5-Android.apk</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.7-Android.apk</code></td>
 
   <td>Android phones, 64-bit (most phones)</td>
 
-  <td>4,937,598</td>
+  <td>5,294,510</td>
 
   </tr>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.5-Android-32bit.apk</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.7-Android-32bit.apk</code></td>
 
   <td>Android phones, older 32-bit only</td>
 
-  <td>4,395,776</td>
+  <td>4,747,716</td>
 
   </tr>
 
@@ -774,27 +833,31 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto"><strong>You need:</strong> Android 7.0 or newer with OpenGL ES 3.</p>
 
-  <p dir="auto"><strong>Install:</strong> most phones need <code class="notranslate">TSSM-Dehydrated-0.9.5-Android.apk</code>
-  (64-bit). <code class="notranslate">TSSM-Dehydrated-0.9.5-Android-32bit.apk</code>
+  <p dir="auto"><strong>Install:</strong> most phones need <code class="notranslate">TSSM-Dehydrated-0.9.7-Android.apk</code>
+  (64-bit). <code class="notranslate">TSSM-Dehydrated-0.9.7-Android-32bit.apk</code>
   is only for older phones that run 32-bit apps only. Open the APK on the phone and
-  allow installing apps from that source. It installs over 0.9.2 or 0.9; saves stay.</p>
+  allow installing apps from that source. It installs over 0.9.5, 0.9.2 or 0.9; saves
+  stay.</p>
 
   <p dir="auto"><strong>Game files:</strong> copy the files of your Xbox game disc
   to the phone (about 1 GB: <code class="notranslate">boot.HIP</code>, <code class="notranslate">font.HIP</code>,
-  the level folders and <code class="notranslate">FMV</code>), or the <code class="notranslate">files</code>
-  folder of your GameCube disc extracted with Dolphin (<em>Extract Entire Disc</em>).
-  On the first start the app opens its import screen: choose the folder that holds
-  <code class="notranslate">boot.HIP</code> and <code class="notranslate">font.HIP</code>,
-  then either <em>Copy into the app</em> (no permission needed, needs the space twice
-  until you delete your copy) or <em>Use the folder where it is</em> (needs All files
-  access). Long-press the app icon for <em>Import game files</em> to do it again.</p>
+  the level folders and <code class="notranslate">FMV</code>), the <code class="notranslate">files</code>
+  folder of your GameCube disc extracted with Dolphin (<em>Extract Entire Disc</em>),
+  or the files of your US PlayStation 2 disc (the folder with <code class="notranslate">BOOT.HIP</code>
+  and <code class="notranslate">SYSTEM.CNF</code>). On the first start the app opens
+  its import screen: choose the folder that holds <code class="notranslate">boot.HIP</code>
+  and <code class="notranslate">font.HIP</code>, then either <em>Copy into the app</em>
+  (no permission needed, needs the space twice until you delete your copy) or <em>Use
+  the folder where it is</em> (needs All files access). Long-press the app icon for
+  <em>Import game files</em> to do it again, or use <em>Change game files</em> in
+  the settings window, <em>Game files</em> tab.</p>
 
   <p dir="auto"><strong>Updates:</strong> the settings window (three fingers on the
   screen), Settings tab, <em>Updates</em>: <em>Check for updates</em>, then <em>Download
   and install</em>. The first time, Android must let the app install apps: the game
   offers <em>Open settings</em>, where you turn on <em>Allow from this source</em>.
   The game then asks before it closes, and Android asks in its own window and installs
-  the update. It takes the APK that matches your app (64-bit or 32-bit). With 0.9.5
+  the update. It takes the APK that matches your app (64-bit or 32-bit). With 0.9.7
   installed, the check says you have the newest version.</p>
 
   <p dir="auto"><strong>Signing:</strong> the app is <code class="notranslate">io.github.tssmport.game</code>,
@@ -1039,14 +1102,13 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   no on-screen keyboard. There is no shader warm-up yet: Mesa compiles each shader
   the first time it is drawn, every launch.</li>
 
-  <li><strong>Android:</strong> the 64-bit app has been played on one phone; the 32-bit
-  app has not run on a device yet. The overlay''s folder choosers do nothing on Android
-  (file pickers work). If the graphics driver loses its context, the game says so
-  and closes.</li>
+  <li><strong>Android:</strong> 0.9.5''s 64-bit app was played on one phone; what
+  0.9.7 adds has run in an emulator only, and the 32-bit app has not run on a device
+  yet. If the graphics driver loses its context, the game says so and closes.</li>
 
   <li><strong>Xbox extras:</strong> the Sonic Wave Guitar''s swirl is not on the Switch
-  and Android yet (its row says so). The New 3DS keeps the GameCube look only (none
-  of the Xbox extras), with the Xbox or the GameCube files.</li>
+  yet (its row says so). The New 3DS keeps the GameCube look only (none of the Xbox
+  extras), with the Xbox or the GameCube files.</li>
 
   </ul>
 
@@ -1106,11 +1168,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td>Android <code class="notranslate">.apk</code> (both), 0.9.5</td>
+  <td>Android <code class="notranslate">.apk</code> (both), 0.9.7</td>
 
   <td><code class="notranslate">android</code></td>
 
-  <td><code class="notranslate">18a083fc662e012baf1213d6f9247e34120981a7</code></td>
+  <td><code class="notranslate">527408798e9075e833f23d248f390e540ef39252</code></td>
 
   </tr>
 
@@ -1141,11 +1203,8 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <li><strong>Android:</strong> <code class="notranslate">docs/ANDROID.md</code>,
   <em>Release APKs</em>, with <code class="notranslate">-Ptssm.releaseDebugKey=true
   "-Ptssm.label=TSSM Dehydrated" -Ptssm.update=true</code>, FFmpeg n9.0.2 from <code
-  class="notranslate">tools/android/build_ffmpeg.sh</code> (<code class="notranslate">-Ptssm.ffmpeg</code>)
-  and the icon made by <code class="notranslate">tools/make_icons.ps1 -Background
-  ''#1E6FB0''</code> from the <code class="notranslate">switch</code> branch''s <code
-  class="notranslate">dist/switch/default_icon.jpg</code> (<code class="notranslate">-Ptssm.icon</code>).
-  NDK r28c, Gradle 8.14.3, JDK 21.</li>
+  class="notranslate">tools/android/build_ffmpeg.sh</code> (<code class="notranslate">-Ptssm.ffmpeg</code>);
+  the icon is the repository''s own. NDK r28c, Gradle 8.14.3, JDK 21.</li>
 
   </ul>
 
@@ -1177,9 +1236,9 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   19b1d49a455676f4b00029b328af9fd2bbdea6a1d5b47c96b390e5c1972147cc  TSSM-Dehydrated-0.9.5-Switch.nro
 
-  e65bb2d0338dd39f5dd8b85df9b43e43e918e61d5e82322d82e30b215f335b6e  TSSM-Dehydrated-0.9.5-Android.apk
+  59c2de9a837d5b5b6986549955000a2a6c123c680c00dbe4f31de9e17d3fc7c3  TSSM-Dehydrated-0.9.7-Android.apk
 
-  c9c7c8b54953c799694232354a2a79c05884f29c0fdba50a5a5f46efae7acabf  TSSM-Dehydrated-0.9.5-Android-32bit.apk
+  15e23ccbbfa26a061059589b0fa24032ccdd967a0ec7e802ba8e554a78106cb3  TSSM-Dehydrated-0.9.7-Android-32bit.apk
 
   70cbc8c6b517cf8dc0248963eee9fa0cab4b8d38fae9c4768ba4d7028350b5f1  TSSM-Dehydrated-0.9.6-Windows.zip
 
