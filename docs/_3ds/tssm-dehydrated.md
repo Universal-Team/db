@@ -24,21 +24,21 @@ downloads:
     size_str: 704 Bytes
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/SHA256SUMS
   THIRD-PARTY-NOTICES.txt:
-    size: 222960
-    size_str: 217 KiB
+    size: 222207
+    size_str: 216 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/THIRD-PARTY-NOTICES.txt
   TSSM-Dehydrated-0.9.5-3DS-cia-QR.png:
     size: 615
     size_str: 615 Bytes
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.5-3DS-cia-QR.png
-  TSSM-Dehydrated-0.9.5-Windows-32bit.zip:
-    size: 4987086
+  TSSM-Dehydrated-0.9.6-Windows-32bit.zip:
+    size: 5133413
     size_str: 4 MiB
-    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.5-Windows-32bit.zip
-  TSSM-Dehydrated-0.9.5-Windows.zip:
-    size: 5415293
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-Windows-32bit.zip
+  TSSM-Dehydrated-0.9.6-Windows.zip:
+    size: 5564583
     size_str: 5 MiB
-    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.5-Windows.zip
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-Windows.zip
   TSSM-Dehydrated-0.9.7-3DS.3dsx:
     size: 7235980
     size_str: 6 MiB
@@ -121,10 +121,8 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <hr>
 
-  <p dir="auto"><strong>0.9.5 is out for Windows, Android, the Nintendo Switch and
-  the New 3DS.</strong> Every file on this page is 0.9.5, except the New 3DS files:
-  they are 0.9.7, which plays from GameCube files too and adds <em>HUD position</em>
-  to the 3DS settings menu (0.9.6). What is new on each system is below.</p>
+  <p dir="auto"><strong>Windows 0.9.6 is out.</strong> The New 3DS files on this page
+  are 0.9.7. Android and Nintendo Switch are on 0.9.5.</p>
 
   <p dir="auto"><strong>New 3DS players on 0.9.2:</strong> install 0.9.7 by hand once
   (see <em>New 3DS</em> below). The 0.9.2 updater can''t reach GitHub on a real 3DS.</p>
@@ -136,12 +134,48 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto"><strong>No game data is included.</strong> These files hold the program
   only. To play, you need your own copy of the game and must copy its files from your
-  disc yourself: on Windows, the Switch, Android and the New 3DS the <strong>Xbox</strong>
-  or the <strong>GameCube</strong> version. Do not ask for game files here.</p>
+  disc yourself: on Windows the <strong>Xbox</strong>, <strong>GameCube</strong> or
+  <strong>PlayStation 2</strong> version, and on the other platforms the <strong>Xbox</strong>
+  or <strong>GameCube</strong> version. Do not ask for game files here.</p>
 
   <p dir="auto">The ports are still in progress: read <em>Known gaps</em> below.</p>
 
-  <h2 dir="auto">What is new in 0.9.5 (Windows)</h2>
+  <h2 dir="auto">What is new in 0.9.6 (Windows)</h2>
+
+  <p dir="auto"><strong>New</strong></p>
+
+  <ul dir="auto">
+
+  <li>Play from extracted US PlayStation 2 disc files. The Game files tab explains
+  how the Xbox, GameCube and PlayStation 2 versions differ.</li>
+
+  <li>PlayStation 2 water is available in Enhancements with Xbox or PlayStation 2
+  files on supported renderers.</li>
+
+  <li>Enhancements brings together the startup skip options, the paused HUD setting,
+  the Xbox effects and the custom window icon. The app has a new dried sponge and
+  sea star icon.</li>
+
+  <li>Show enemy health from the Cheats tab. The Mods tab can turn all mods off at
+  once.</li>
+
+  </ul>
+
+  <p dir="auto"><strong>Fixed</strong></p>
+
+  <ul dir="auto">
+
+  <li>The HUD treasure chest now draws its front on Direct3D 9 and 11.</li>
+
+  <li>Improved OpenGL frame pacing with VSync at 120 Hz.</li>
+
+  <li>A mod with partial level packages now shows how to prepare them and is skipped
+  until ready. This prevents the startup crash reproduced with Sandwich Driving...
+  At Night.</li>
+
+  </ul>
+
+  <h2 dir="auto">What was new in 0.9.5 (Windows)</h2>
 
   <ul dir="auto">
 
@@ -413,21 +447,21 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.5-Windows.zip</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-Windows.zip</code></td>
 
   <td>Windows 10 and 11, 64-bit (most PCs)</td>
 
-  <td>5,415,293</td>
+  <td>5,564,583</td>
 
   </tr>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.5-Windows-32bit.zip</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-Windows-32bit.zip</code></td>
 
   <td>Windows 10, 32-bit</td>
 
-  <td>4,987,086</td>
+  <td>5,133,413</td>
 
   </tr>
 
@@ -543,8 +577,8 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <h2 dir="auto">Windows</h2>
 
   <p dir="auto"><strong>You need:</strong> Windows 10 or 11, and the files of your
-  own Xbox or GameCube disc. Most PCs need <code class="notranslate">TSSM-Dehydrated-0.9.5-Windows.zip</code>
-  (64-bit); <code class="notranslate">TSSM-Dehydrated-0.9.5-Windows-32bit.zip</code>
+  own Xbox, GameCube or PlayStation 2 disc. Most PCs need <code class="notranslate">TSSM-Dehydrated-0.9.6-Windows.zip</code>
+  (64-bit); <code class="notranslate">TSSM-Dehydrated-0.9.6-Windows-32bit.zip</code>
   is for 32-bit Windows 10.</p>
 
   <p dir="auto"><strong>Install:</strong> unzip it into a folder of its own (not under
@@ -559,15 +593,31 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <ul dir="auto">
 
-  <li><strong>Xbox:</strong> extract the files from your Xbox disc image (XISO) with
-  an XISO extractor, and choose the folder that holds <code class="notranslate">boot.HIP</code>
-  (with <code class="notranslate">font.HIP</code> and the <code class="notranslate">FMV</code>
-  folder beside it).</li>
+  <li>
 
-  <li><strong>GameCube:</strong> in Dolphin, right-click the game and choose <em>Extract
-  Entire Disc</em>. It writes a <code class="notranslate">files</code> and a <code
-  class="notranslate">sys</code> folder: choose <code class="notranslate">files</code>,
-  or the folder that holds both. Only the USA disc (GGVE78) has been tested.</li>
+  <p dir="auto"><strong>Xbox:</strong> extract the files from your Xbox disc image
+  (XISO) with an XISO extractor, and choose the folder that holds <code class="notranslate">boot.HIP</code>
+  (with <code class="notranslate">font.HIP</code> and the <code class="notranslate">FMV</code>
+  folder beside it).</p>
+
+  </li>
+
+  <li>
+
+  <p dir="auto"><strong>GameCube:</strong> in Dolphin, right-click the game and choose
+  <em>Extract Entire Disc</em>. It writes a <code class="notranslate">files</code>
+  and a <code class="notranslate">sys</code> folder: choose <code class="notranslate">files</code>,
+  or the folder that holds both. Only the USA disc (GGVE78) has been tested.</p>
+
+  </li>
+
+  <li>
+
+  <p dir="auto"><strong>PlayStation 2:</strong> extract the files from a US disc image
+  and choose the folder containing <code class="notranslate">SYSTEM.CNF</code> and
+  <code class="notranslate">BOOT.HIP</code>.</p>
+
+  </li>
 
   </ul>
 
@@ -585,12 +635,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   input and smoothing: settings window, Controls tab.</p>
 
   <p dir="auto"><strong>Xbox extras:</strong> the water, glow, spotlights, fish crowds
-  and 30 fps levels are the Xbox''s at first. The <em>Xbox extras</em> rows, in the
-  launcher and in the settings window''s Settings tab, set each one to the Xbox or
-  the GameCube look; <em>All Xbox</em> and <em>All GameCube</em> set them all. The
-  GameCube files do not hold the water, Sandwich Driving 101''s crowd or Bubble Blowing
-  Baby Hunt''s disco lights, so with them those keep the GameCube look, and their
-  row says so.</p>
+  and 30 fps levels are the Xbox''s at first. The <em>Xbox extras</em> rows in Enhancements
+  choose the effect versions. The water row also has a PlayStation 2 option; <em>All
+  Xbox</em> and <em>All GameCube</em> set them all. The GameCube files do not hold
+  the water, Sandwich Driving 101''s crowd or Bubble Blowing Baby Hunt''s disco lights,
+  so with them those keep the GameCube look, and their row says so.</p>
 
   <p dir="auto"><strong>Settings and saves:</strong> F1, or Back + Start on a controller,
   opens the settings window. The launcher has the same tabs. <code class="notranslate">config.ini</code>
@@ -954,12 +1003,12 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   against the real release on GitHub. If an update does not work for you, install
   the new version by hand from its release page, as before.</li>
 
-  <li><strong>Windows:</strong> the main port, which the others are built from. These
-  two zips have had only a short start-up check, on one PC. Of the GameCube discs,
-  only the USA disc (GGVE78) has been tested. The mouse''s default speed has not been
-  tried by hand yet: if the camera turns too fast, lower <em>Mouse speed</em> in the
-  Controls tab. A PlayStation 3 <code class="notranslate">.psv</code> sent out with
-  the PS3''s own signature has not been tried on a PS3 yet.</li>
+  <li><strong>Windows:</strong> the main port, which the others are built from. The
+  Windows build was checked locally with Xbox, GameCube and PlayStation 2 files. Of
+  the GameCube discs, only the USA disc (GGVE78) has been tested. The mouse''s default
+  speed has not been tried by hand yet: if the camera turns too fast, lower <em>Mouse
+  speed</em> in the Controls tab. A PlayStation 3 <code class="notranslate">.psv</code>
+  sent out with the PS3''s own signature has not been tried on a PS3 yet.</li>
 
   <li><strong>New 3DS:</strong> 0.9.5 has been checked in an emulator only so far:
   the title, a level, the settings menu''s six tabs, and the updater of the <code
@@ -1026,11 +1075,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td>Windows <code class="notranslate">.zip</code> (both), 0.9.5</td>
+  <td>Windows <code class="notranslate">.zip</code> (both), 0.9.6</td>
 
   <td><code class="notranslate">pc</code></td>
 
-  <td><code class="notranslate">15218325246693518d8f75f36902bd50fa77dea3</code></td>
+  <td><code class="notranslate">7a42520752ada2689b09bfd002b8d9ae2a3782f6</code></td>
 
   </tr>
 
@@ -1041,7 +1090,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <td><code class="notranslate">3ds</code></td>
 
-  <td><code class="notranslate">29c1be2f44708f16560632c3e0169cdc6d7b6b57</code></td>
+  <td><code class="notranslate">381b3ab9b2fc931529a8507adcfb813aefb10594</code></td>
 
   </tr>
 
@@ -1132,9 +1181,9 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   c9c7c8b54953c799694232354a2a79c05884f29c0fdba50a5a5f46efae7acabf  TSSM-Dehydrated-0.9.5-Android-32bit.apk
 
-  769b4e242c00dc50b5ea923622b99228a02af20422dc20b1a2b9fa89b9f66681  TSSM-Dehydrated-0.9.5-Windows.zip
+  70cbc8c6b517cf8dc0248963eee9fa0cab4b8d38fae9c4768ba4d7028350b5f1  TSSM-Dehydrated-0.9.6-Windows.zip
 
-  eca19c82c32a291c3453c5cba8523454ce33c1e4886b715655149b792b96b1d1  TSSM-Dehydrated-0.9.5-Windows-32bit.zip
+  cae35c319345260783db4e49b67fa0485071b8504ee0b15fb718417eecd1fc77  TSSM-Dehydrated-0.9.6-Windows-32bit.zip
 
   </code></pre>
 
