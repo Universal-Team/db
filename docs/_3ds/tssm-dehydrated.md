@@ -4,8 +4,8 @@ autogen_scripts: false
 avatar: https://avatars.githubusercontent.com/u/353899193?v=4
 categories:
 - game
-color: '#8ba076'
-color_bg: '#6f805e'
+color: '#563d20'
+color_bg: '#563d20'
 created: '2026-11-14T05:32:44Z'
 description: An unofficial New 3DS port of The SpongeBob SquarePants Movie Videogame,
   built on its matching decompilation. Bring your own game files.
@@ -40,7 +40,7 @@ downloads:
     size_str: 5 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.5-Windows.zip
   TSSM-Dehydrated-0.9.7-3DS.3dsx:
-    size: 7238476
+    size: 7235980
     size_str: 6 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.7-3DS.3dsx
   TSSM-Dehydrated-0.9.7-3DS.cia:
@@ -295,6 +295,8 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <ul dir="auto">
 
+  <li>Updated the New 3DS app icon.</li>
+
   <li><strong>GameCube files work on the 3DS.</strong> In Dolphin, right-click the
   game, choose <em>Extract Entire Disc</em>, and copy what is in the <code class="notranslate">files</code>
   folder it makes into the SD card''s <code class="notranslate">3ds/tssm/files</code>
@@ -445,7 +447,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <td>New 3DS, started from the Homebrew Launcher</td>
 
-  <td>7,238,476</td>
+  <td>7,235,980</td>
 
   </tr>
 
@@ -1120,9 +1122,9 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <h2 dir="auto">SHA-256</h2>
 
-  <pre class="notranslate"><code class="notranslate">0a70497d034f4429a9e1a5d24de30463e330d50f840991b573236cd7e81a6f6e  TSSM-Dehydrated-0.9.7-3DS.cia
+  <pre class="notranslate"><code class="notranslate">7b26e735d69825f2fe9844d34886eeb5b4c97ac05921c6fe49adbf0e824c466f  TSSM-Dehydrated-0.9.7-3DS.cia
 
-  f0f1e0c02e66078bcd5924a049f3920e1bd39464fb6448a29a3cd26b39d48437  TSSM-Dehydrated-0.9.7-3DS.3dsx
+  3c7b2f88449945456b5d9aceb34f8059b7429d236fde826874f6f2d66afeed92  TSSM-Dehydrated-0.9.7-3DS.3dsx
 
   19b1d49a455676f4b00029b328af9fd2bbdea6a1d5b47c96b390e5c1972147cc  TSSM-Dehydrated-0.9.5-Switch.nro
 
