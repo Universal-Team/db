@@ -225,7 +225,7 @@ prerelease:
   version: 4.2.6-297-gc14fa18b0
   version_title: 4.2.6-297-gc14fa18b0
 source: https://github.com/angband/angband
-stars: 1591
+stars: 1592
 systems:
 - 3DS
 - DS
