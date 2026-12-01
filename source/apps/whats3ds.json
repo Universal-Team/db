@@ -1,0 +1,15 @@
+{
+	"github": "KaykCaputo/Whats3DS",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"app"
+	],
+	"llm_generation": "minor",
+	"icon": "https://raw.githubusercontent.com/KaykCaputo/Whats3DS/master/assets/icon.png",
+	"image": "https://raw.githubusercontent.com/KaykCaputo/Whats3DS/master/assets/home-menu-banner.png",
+	"unique_ids": [
+		997330
+	]
+}
