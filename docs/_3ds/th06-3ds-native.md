@@ -11,13 +11,13 @@ description: A port of GensokyouClub's 東方紅魔郷　～ the Embodiment of S
 download_page: https://github.com/Faveing2/th06-3ds-native/releases
 downloads:
   th06-3ds-native.3dsx:
-    size: 2896492
+    size: 2980016
     size_str: 2 MiB
-    url: https://github.com/Faveing2/th06-3ds-native/releases/download/v1.1.0/th06-3ds-native.3dsx
+    url: https://github.com/Faveing2/th06-3ds-native/releases/download/v1.2.0/th06-3ds-native.3dsx
   th06-3ds-native.cia:
-    size: 2415104
+    size: 2461184
     size_str: 2 MiB
-    url: https://github.com/Faveing2/th06-3ds-native/releases/download/v1.1.0/th06-3ds-native.cia
+    url: https://github.com/Faveing2/th06-3ds-native/releases/download/v1.2.0/th06-3ds-native.cia
 github: Faveing2/th06-3ds-native
 icon: https://raw.githubusercontent.com/Faveing2/th06-3ds-native/main/icon.png
 image: https://raw.githubusercontent.com/Faveing2/th06-3ds-native/main/graphics/banner.png
@@ -37,37 +37,29 @@ systems:
 title: th06-3ds-native
 unique_ids:
 - '0xAFFF'
-update_notes: '<h1 dir="auto">1.1 Release</h1>
-
-  <p dir="auto">Audio playback has been greatly improved!</p>
+update_notes: '<h1 dir="auto">1.2 Release</h1>
 
   <h1 dir="auto">Improvements</h1>
 
   <ul dir="auto">
 
-  <li>Audio mixing and playback now utilizes the DSP</li>
+  <li>Texture mipmapping and linear filtering</li>
 
-  <li>Performance is improved especially on old3ds models (Although it still struggles
-  sometimes)</li>
+  <li>Fatal errors will now be displayed to the user</li>
 
-  <li><a href="https://github.com/Cellenseres/OpenDSP">Opendsp</a> support, so no
-  need to dump the dspfirm.cdc</li>
-
-  <li>No more crunchy audio</li>
+  <li>Rebalanced BGM and SFX volume to better match the PC version</li>
 
   </ul>
 
-  <p dir="auto">Plug in some headphones and enjoy!</p>
-
   <h3 dir="auto">FBI Install QR code</h3>
 
-  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="assets/v1.1.0.png"><img
-  src="assets/v1.1.0.png" alt="FBI install QR code" style="max-width: 100%;"></a><br>
+  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="assets/v1.2.0.png"><img
+  src="assets/v1.2.0.png" alt="FBI install QR code" style="max-width: 100%;"></a><br>
 
   <em>No assets are distributed in this binary, you must follow the instructions in
   the README to install the game</em></p>'
-updated: '2026-11-20T07:54:30Z'
-version: v1.1.0
-version_title: v1.1.0
+updated: '2026-12-01T01:42:40Z'
+version: v1.2.0
+version_title: v1.2.0
 ---
 This project is a port of [GensokyoClub's Th06 Decomplilation](https://github.com/GensokyoClub/th06) to the 3ds using the Citro3d graphics library.

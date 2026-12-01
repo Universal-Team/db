@@ -21,7 +21,6 @@ forgejo: sorunome/bosstool
 forgejo_host: codeberg.org
 icon: https://codeberg.org/Sorunome/bosstool/raw/branch/main/meta/icon.png
 image: https://codeberg.org/Sorunome/bosstool/raw/branch/main/meta/banner.png
-image_length: 2164
 layout: app
 llm_generation: 'no'
 qr:

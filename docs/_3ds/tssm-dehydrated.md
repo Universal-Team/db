@@ -20,11 +20,19 @@ downloads:
     size_str: 2 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/LEGAL-NOTICE.md
   SHA256SUMS:
-    size: 704
-    size_str: 704 Bytes
+    size: 1008
+    size_str: 1008 Bytes
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/SHA256SUMS
+  THIRD-PARTY-NOTICES-Linux.txt:
+    size: 7394
+    size_str: 7 KiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/THIRD-PARTY-NOTICES-Linux.txt
+  THIRD-PARTY-NOTICES-macOS.txt:
+    size: 7114
+    size_str: 6 KiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/THIRD-PARTY-NOTICES-macOS.txt
   THIRD-PARTY-NOTICES.txt:
-    size: 222430
+    size: 222613
     size_str: 217 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/THIRD-PARTY-NOTICES.txt
   TSSM-Dehydrated-0.9.5-3DS-cia-QR.png:
@@ -39,6 +47,10 @@ downloads:
     size: 5564583
     size_str: 5 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-Windows.zip
+  TSSM-Dehydrated-0.9.6-macOS.zip:
+    size: 12488285
+    size_str: 11 MiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-macOS.zip
   TSSM-Dehydrated-0.9.7-3DS.3dsx:
     size: 7235980
     size_str: 6 MiB
@@ -80,7 +92,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto"><strong>TSSM Dehydrated is an unofficial, non-commercial fan project.</strong>
   It is not affiliated with, endorsed by, or sponsored by THQ Nordic, Nickelodeon,
-  Paramount, Heavy Iron Studios, Nintendo, Google, Microsoft or Sony.</p>
+  Paramount, Heavy Iron Studios, Nintendo, Google, Microsoft, Sony, Apple or Valve.</p>
 
   <ul dir="auto">
 
@@ -102,7 +114,9 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   are used only to describe what this software works with. Nintendo GameCube, Nintendo
   3DS and Nintendo Switch are trademarks of Nintendo. Android is a trademark of Google
   LLC. Windows and Xbox are trademarks of Microsoft. PlayStation is a trademark of
-  Sony Interactive Entertainment Inc.</li>
+  Sony Interactive Entertainment Inc. macOS is a trademark of Apple Inc. Linux is
+  a registered trademark of Linus Torvalds. Steam and Steam Deck are trademarks of
+  Valve Corporation.</li>
 
   <li><strong>No warranty.</strong> The files are provided "as is", without warranty
   of any kind. Running homebrew on a console needs custom firmware and is at your
@@ -114,32 +128,163 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <li><strong>Third-party software</strong> inside these files is listed, with its
   licence and source, in <code class="notranslate">THIRD-PARTY-NOTICES.txt</code>
-  (attached to this release). The source of the FFmpeg they are built with is attached
-  as well (<code class="notranslate">FFmpeg-n9.0.2.tar.gz</code>).</li>
+  (attached to this release), and for Linux and macOS in <code class="notranslate">THIRD-PARTY-NOTICES-Linux.txt</code>
+  and <code class="notranslate">THIRD-PARTY-NOTICES-macOS.txt</code>. The source of
+  the FFmpeg they are built with is attached as well (<code class="notranslate">FFmpeg-n9.0.2.tar.gz</code>).</li>
 
   </ul>
 
   <hr>
 
-  <p dir="auto"><strong>Android 0.9.7 is out.</strong> Windows is on 0.9.6, the New
-  3DS on 0.9.7 and Nintendo Switch on 0.9.5.</p>
+  <p dir="auto"><strong>New: Nintendo Switch 0.9.7, and Linux (with the Steam Deck)
+  and macOS 0.9.6.</strong> Android is on 0.9.7, Windows on 0.9.6 and the New 3DS
+  on 0.9.7.</p>
 
   <p dir="auto"><strong>New 3DS players on 0.9.2:</strong> install 0.9.7 by hand once
   (see <em>New 3DS</em> below). The 0.9.2 updater can''t reach GitHub on a real 3DS.</p>
 
   <p dir="auto">TSSM Dehydrated is an unofficial port of <em>The SpongeBob SquarePants
-  Movie</em> game to Windows, the New 3DS, the Nintendo Switch (homebrew) and Android.
-  It is a fan project. It is not affiliated with or endorsed by THQ Nordic, Nickelodeon,
-  Paramount or Microsoft.</p>
+  Movie</em> game to Windows, Linux (and the Steam Deck), macOS, the New 3DS, the
+  Nintendo Switch (homebrew) and Android. It is a fan project. It is not affiliated
+  with or endorsed by THQ Nordic, Nickelodeon, Paramount or Microsoft.</p>
 
   <p dir="auto"><strong>No game data is included.</strong> These files hold the program
   only. To play, you need your own copy of the game and must copy its files from your
-  disc yourself: on Windows and Android the <strong>Xbox</strong>, <strong>GameCube</strong>
-  or <strong>PlayStation 2</strong> version, and on the New 3DS and the Switch the
-  <strong>Xbox</strong> or <strong>GameCube</strong> version. Do not ask for game
-  files here.</p>
+  disc yourself: on Windows, Linux, macOS, Android and the Switch the <strong>Xbox</strong>,
+  <strong>GameCube</strong> or <strong>PlayStation 2</strong> version, and on the
+  New 3DS the <strong>Xbox</strong> or <strong>GameCube</strong> version. Do not ask
+  for game files here.</p>
 
   <p dir="auto">The ports are still in progress: read <em>Known gaps</em> below.</p>
+
+  <h2 dir="auto">What is new in 0.9.7 (Switch)</h2>
+
+  <p dir="auto"><strong>New</strong></p>
+
+  <ul dir="auto">
+
+  <li><strong>PlayStation 2 files work</strong> (the US disc): put the folder that
+  holds <code class="notranslate">BOOT.HIP</code> and <code class="notranslate">SYSTEM.CNF</code>
+  in <code class="notranslate">/switch/tssm/assets/</code>.</li>
+
+  <li><strong>PlayStation 2 water</strong> (<em>Enhancements</em>, with Xbox or PlayStation
+  2 files).</li>
+
+  <li><strong>The Sonic Wave Guitar''s screen swirl</strong>, the Xbox extra, with
+  the Xbox files. It is on by default.</li>
+
+  <li><strong>Enemy health</strong> (<em>Cheats</em> tab).</li>
+
+  <li><strong>Disable all</strong> mods (<em>Mods</em> tab).</li>
+
+  <li><strong>Startup options</strong> to skip the copyright screen and logo movies,
+  <strong>HUD when paused</strong>, and an <em>Enhancements</em> tab that gathers
+  the port''s extra settings. The <em>Game files</em> tab explains how the three discs
+  differ.</li>
+
+  <li>A new icon in the Homebrew Menu: a dried sponge and a sea star.</li>
+
+  </ul>
+
+  <p dir="auto"><strong>Fixed</strong></p>
+
+  <ul dir="auto">
+
+  <li>A mod with partial level packages (a Heavy Mod Manager download) now says how
+  to prepare it and is skipped until then.</li>
+
+  <li>Turning mods off also turns off the single mod folder setting.</li>
+
+  <li><strong>Switching game files:</strong> the <em>Game files</em> tab now has the
+  folder in use with <em>Browse...</em> (the built-in file browser), to move between
+  Xbox, GameCube and PlayStation 2 files kept in different folders on the SD card,
+  and <em>Use /switch/tssm/assets</em> to go back. In the launcher the choice applies
+  at once; in the game, from the next start.</li>
+
+  <li>With PlayStation 2 files, Mr. Krabs no longer says his menu line during the
+  startup movies.</li>
+
+  </ul>
+
+  <p dir="auto"><strong>Updating:</strong> from 0.9.5, open the settings window (hold
+  -, press +), <em>Settings</em> tab, <em>Updates</em>, <em>Check for updates</em>.
+  Your settings and saves stay. If 0.9.2''s check cannot connect, copy the new <code
+  class="notranslate">.nro</code> over your old <code class="notranslate">tssm.nro</code>
+  once.</p>
+
+  <p dir="auto">The new items were built from the same code as Windows 0.9.6, and
+  the Switch program was built and its updater checked on a PC. 0.9.7 was then played
+  on one Switch with PlayStation 2 files.</p>
+
+  <h2 dir="auto">macOS (0.9.6)</h2>
+
+  <p dir="auto"><code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.dmg</code> (or
+  <code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.zip</code>, the same app)
+  runs on macOS 11 or newer, on Apple Silicon (M1 and later) and on Intel Macs. It
+  is one universal app: no Rosetta needed. Open the disk image and drag <strong>TSSM
+  Dehydrated</strong> to Applications (from the zip, double-click it and move the
+  app it makes). Then point the launcher at your own game files (Xbox, GameCube or
+  US PlayStation 2, extracted from a disc you own): Settings, Game files, Browse.
+  The README next to the app has the steps. <code class="notranslate">THIRD-PARTY-NOTICES-macOS.txt</code>
+  lists its libraries. There is no updater on macOS: download the new version and
+  replace the app. Your settings and saves are in <code class="notranslate">~/Library/Application
+  Support/TSSM Dehydrated/</code> and stay.</p>
+
+  <p dir="auto"><strong>The first time you open it, macOS will not start it.</strong>
+  The app is not signed with a paid Apple developer certificate, so macOS says it
+  cannot check it. This happens once:</p>
+
+  <ol dir="auto">
+
+  <li>Try to open the app. When macOS says it was not opened, choose <strong>Done</strong>
+  (not Move to Trash).</li>
+
+  <li>Open <strong>System Settings</strong>, then <strong>Privacy &amp; Security</strong>.
+  Scroll down to Security: it names TSSM Dehydrated. Choose <strong>Open Anyway</strong>
+  and enter your Mac''s password.</li>
+
+  <li>Open the app again and choose <strong>Open</strong>.</li>
+
+  </ol>
+
+  <p dir="auto">On macOS 14 (Sonoma) and older you can instead right-click (or Control-click)
+  the app, choose <strong>Open</strong>, then <strong>Open</strong> again.</p>
+
+  <p dir="auto">The first start on a Mac takes about a second longer: the game prepares
+  its graphics so that play does not stutter later.</p>
+
+  <p dir="auto"><strong>Tested</strong> on one Apple M2 Mac (macOS 27): the Xbox,
+  GameCube and PlayStation 2 files from the title screen through the movies, the first
+  cutscene and gameplay, natively on Apple Silicon and the Intel half under Rosetta
+  2; Retina and full screen; saves, settings and quitting with Cmd+Q; and the project''s
+  regression run (all rows passed). <strong>Not tested:</strong> a real Intel Mac
+  (and Intel or AMD graphics), older macOS versions, a controller, a long play session,
+  and the first-open steps above on a downloaded copy.</p>
+
+  <h2 dir="auto">Linux and the Steam Deck (0.9.6)</h2>
+
+  <p dir="auto"><code class="notranslate">TSSM-Dehydrated-0.9.6-Linux-x86_64.tar.gz</code>
+  runs on x86-64 Linux with glibc 2.39 or newer (Ubuntu 24.04 and later, Fedora, Arch,
+  SteamOS 3), OpenGL 3.3, and an X11 or Wayland session. Extract it and run <code
+  class="notranslate">./run.sh</code>. Its README has the steps to point it at your
+  own game files (Xbox, GameCube or US PlayStation 2, extracted from a disc you own)
+  and to add it to Steam on a Steam Deck. <code class="notranslate">THIRD-PARTY-NOTICES-Linux.txt</code>
+  lists its libraries. There is no updater on Linux: download a new archive and extract
+  it to a new folder.</p>
+
+  <p dir="auto">On a Steam Deck it starts fullscreen at the 1280x800 screen by default;
+  anything you save in <code class="notranslate">config.ini</code> is kept. The Vulkan
+  renderer is not in the Linux archive.</p>
+
+  <p dir="auto"><strong>Fixed:</strong> with PlayStation 2 files, Mr. Krabs no longer
+  says his menu line during the startup movies.</p>
+
+  <p dir="auto"><strong>Tested</strong> on Ubuntu under WSL with software OpenGL (X11
+  and Wayland): the Xbox, GameCube and PlayStation 2 files, levels and a cutscene,
+  settings, saves, mods, the controller input path with a virtual controller, and
+  the 19 unit tests. <strong>Not tested:</strong> a real Steam Deck, Game Mode and
+  Steam Input, real GPUs, sound by ear, a physical controller, and the Steam Linux
+  Runtime container.</p>
 
   <h2 dir="auto">What is new in 0.9.7 (Android)</h2>
 
@@ -334,7 +479,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   </ul>
 
-  <h2 dir="auto">What is new in 0.9.5 (Switch, since 0.9.2)</h2>
+  <h2 dir="auto">What was new in 0.9.5 (Switch, since 0.9.2)</h2>
 
   <ul dir="auto">
 
@@ -372,7 +517,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   (the secure connection is given the server''s name correctly).</li>
 
   <li><strong>Coming from 0.9.2:</strong> if 0.9.2''s <em>Check for updates</em> cannot
-  connect, copy <code class="notranslate">TSSM-Dehydrated-0.9.5-Switch.nro</code>
+  connect, copy <code class="notranslate">TSSM-Dehydrated-0.9.7-Switch.nro</code>
   over your old <code class="notranslate">tssm.nro</code> on the SD card once. Your
   settings and saves stay.</li>
 
@@ -526,6 +671,36 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-Linux-x86_64.tar.gz</code></td>
+
+  <td>Linux and the Steam Deck (x86-64)</td>
+
+  <td>7,201,194</td>
+
+  </tr>
+
+  <tr>
+
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.dmg</code></td>
+
+  <td>macOS 11 or newer, Apple Silicon and Intel (disk image)</td>
+
+  <td>14,421,280</td>
+
+  </tr>
+
+  <tr>
+
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.zip</code></td>
+
+  <td>the same Mac app, as a zip</td>
+
+  <td>12,488,285</td>
+
+  </tr>
+
+  <tr>
+
   <td><code class="notranslate">TSSM-Dehydrated-0.9.7-3DS.cia</code></td>
 
   <td>New 3DS, installed to the HOME Menu</td>
@@ -557,11 +732,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.5-Switch.nro</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.7-Switch.nro</code></td>
 
   <td>Nintendo Switch, started from the Homebrew Menu</td>
 
-  <td>13,754,031</td>
+  <td>13,849,292</td>
 
   </tr>
 
@@ -601,6 +776,26 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <td><code class="notranslate">THIRD-PARTY-NOTICES.txt</code></td>
 
   <td>the licences of the libraries inside these files</td>
+
+  <td></td>
+
+  </tr>
+
+  <tr>
+
+  <td><code class="notranslate">THIRD-PARTY-NOTICES-Linux.txt</code></td>
+
+  <td>the licences of the libraries in the Linux archive</td>
+
+  <td></td>
+
+  </tr>
+
+  <tr>
+
+  <td><code class="notranslate">THIRD-PARTY-NOTICES-macOS.txt</code></td>
+
+  <td>the licences of the libraries in the Mac app</td>
 
   <td></td>
 
@@ -802,7 +997,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto"><strong>You need:</strong> a Switch running Atmosphere.</p>
 
-  <p dir="auto"><strong>Install:</strong> copy <code class="notranslate">TSSM-Dehydrated-0.9.5-Switch.nro</code>
+  <p dir="auto"><strong>Install:</strong> copy <code class="notranslate">TSSM-Dehydrated-0.9.7-Switch.nro</code>
   to <code class="notranslate">/switch/tssm/tssm.nro</code> on the SD card (replace
   the old one).</p>
 
@@ -812,7 +1007,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   and the level folders). <code class="notranslate">/switch/tssm/assets/</code> can
   also be the <code class="notranslate">files</code> folder of a GameCube disc extracted
   with Dolphin (<em>Extract Entire Disc</em>), or the folder that holds its <code
-  class="notranslate">files</code> and <code class="notranslate">sys</code>.</p>
+  class="notranslate">files</code> and <code class="notranslate">sys</code>. For a
+  US PlayStation 2 disc, copy the folder with <code class="notranslate">BOOT.HIP</code>
+  and <code class="notranslate">SYSTEM.CNF</code>. To switch between them, keep each
+  in its own folder and choose it in the settings window''s <em>Game files</em> tab
+  with <em>Browse...</em>.</p>
 
   <p dir="auto"><strong>Start it with full memory:</strong> hold R while you start
   any game from the HOME Menu; the Homebrew Menu opens instead; pick TSSM Dehydrated.
@@ -822,7 +1021,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   tab, <em>Updates</em>: <em>Check for updates</em>, then <em>Download and install</em>.
   It replaces the <code class="notranslate">.nro</code> you started, and <em>Restart
   now</em> starts the new one. It needs Wi-Fi and system version 10.1.0 or newer,
-  and connects only when you ask. With 0.9.5 installed, the check says you have the
+  and connects only when you ask. With 0.9.7 installed, the check says you have the
   newest version. If 0.9.2''s check cannot connect, copy the new <code class="notranslate">.nro</code>
   over your old <code class="notranslate">tssm.nro</code> once.</p>
 
@@ -1096,19 +1295,19 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   have been checked only in an emulator. An imported memory-card save keeps today''s
   date.</li>
 
-  <li><strong>Switch:</strong> run on one console so far. The quit (it froze on an
-  earlier build and was changed since), touch, the exception handler, the built-in
-  file browser and docking mid-game are untested on a console. The file browser has
-  no on-screen keyboard. There is no shader warm-up yet: Mesa compiles each shader
-  the first time it is drawn, every launch.</li>
+  <li><strong>Switch:</strong> 0.9.5 and 0.9.7 were each played on one console (0.9.7
+  with PlayStation 2 files). The quit (it froze on an earlier build and was changed
+  since), touch, the exception handler, the built-in file browser and docking mid-game
+  are untested on a console. The file browser has no on-screen keyboard. There is
+  no shader warm-up yet: Mesa compiles each shader the first time it is drawn, every
+  launch.</li>
 
   <li><strong>Android:</strong> 0.9.5''s 64-bit app was played on one phone; what
   0.9.7 adds has run in an emulator only, and the 32-bit app has not run on a device
   yet. If the graphics driver loses its context, the game says so and closes.</li>
 
-  <li><strong>Xbox extras:</strong> the Sonic Wave Guitar''s swirl is not on the Switch
-  yet (its row says so). The New 3DS keeps the GameCube look only (none of the Xbox
-  extras), with the Xbox or the GameCube files.</li>
+  <li><strong>Xbox extras:</strong> the New 3DS keeps the GameCube look only (none
+  of the Xbox extras), with the Xbox or the GameCube files.</li>
 
   </ul>
 
@@ -1158,11 +1357,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td>Switch <code class="notranslate">.nro</code>, 0.9.5</td>
+  <td>Switch <code class="notranslate">.nro</code>, 0.9.7</td>
 
   <td><code class="notranslate">switch</code></td>
 
-  <td><code class="notranslate">a732a8e34c24fb22d617cac4bad486fa96aa6d29</code></td>
+  <td><code class="notranslate">b7715a941fb681181b4cec0390b6c6edce24b161</code></td>
 
   </tr>
 
@@ -1234,7 +1433,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   3c7b2f88449945456b5d9aceb34f8059b7429d236fde826874f6f2d66afeed92  TSSM-Dehydrated-0.9.7-3DS.3dsx
 
-  19b1d49a455676f4b00029b328af9fd2bbdea6a1d5b47c96b390e5c1972147cc  TSSM-Dehydrated-0.9.5-Switch.nro
+  8543c375d96ddbb0508285784bb5a796aa037c3f0dbb91afb738575f3ec6afaa  TSSM-Dehydrated-0.9.7-Switch.nro
 
   59c2de9a837d5b5b6986549955000a2a6c123c680c00dbe4f31de9e17d3fc7c3  TSSM-Dehydrated-0.9.7-Android.apk
 
@@ -1246,7 +1445,12 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   </code></pre>
 
-  <p dir="auto">The same lines are in <code class="notranslate">SHA256SUMS</code>.</p>'
+  <p dir="auto">The same lines are in <code class="notranslate">SHA256SUMS</code>.</p>
+
+  <h2 dir="auto">Credits</h2>
+
+  <p dir="auto">TSSM Dehydrated is made by aidp2, with Claude (Anthropic) and GPT
+  (OpenAI) helping to write and test the port.</p>'
 updated: '2026-11-21T16:07:24Z'
 version: dehydrated-0.9.5
 version_title: TSSM Dehydrated 0.9.5

@@ -17,7 +17,6 @@ forgejo: igor360/talk-with-okelote
 forgejo_host: codeberg.org
 icon: https://codeberg.org/igor360/talk-with-okelote/raw/branch/main/icon.png
 image: https://codeberg.org/igor360/talk-with-okelote/raw/branch/main/icon.png
-image_length: 770
 layout: app
 license: wtfpl
 license_name: DO WHAT THE SEAL YOU WANT TO PUBLIC LICENSE
