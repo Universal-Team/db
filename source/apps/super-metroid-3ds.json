@@ -1,0 +1,20 @@
+{
+	"github": "tinaut1986/sm-3ds",
+	"title": "Super Metroid 3DS",
+	"author": "tinaut1986",
+	"description": "Native 3DS port of Super Metroid: 60 fps, stereoscopic 3D and widescreen",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/tinaut1986/sm-3ds/main/resources/icon.png",
+	"image": "https://raw.githubusercontent.com/tinaut1986/sm-3ds/main/resources/banner.png",
+	"unique_ids": [
+		518373
+	],
+	"preinstall_message": "Requires your own Super Metroid SNES ROM (Japan/USA; PAL and patched ROMs are rejected) in sdmc:/3ds/Super Metroid 3DS/.",
+	"download_filter": "^sm-3ds\\.(cia|3dsx)$"
+}
