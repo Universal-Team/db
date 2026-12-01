@@ -12,6 +12,6 @@
 	"unique_ids": [
 		723723
 	],
-	"long_description": "BreadBox is a multi-system emulator with its own front end. It currently supports PS1 and GBA, with more systems planned.\n",
+	"long_description": "A cozy home for your favorite games on the 3DS. BreadBox is a multi-system emulator for the 3DS, new and old, plays many systems.\n",
 	"download_filter": "BreadBox\\.(cia|3dsx)$"
 }
