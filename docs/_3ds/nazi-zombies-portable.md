@@ -12,7 +12,7 @@ download_filter: 3ds
 download_page: https://github.com/nzp-team/nzportable/releases
 downloads:
   nzportable-3ds.zip:
-    size: 73082001
+    size: 73133240
     size_str: 69 MiB
     url: https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-3ds.zip
 github: nzp-team/nzportable
@@ -35,7 +35,7 @@ screenshots:
 - description: Map selection
   url: https://db.universal-team.net/assets/images/screenshots/nazi-zombies-portable/map-selection.png
 source: https://github.com/nzp-team/nzportable
-stars: 895
+stars: 896
 systems:
 - 3DS
 title: 'Nazi Zombies: Portable'
@@ -49,8 +49,6 @@ update_notes: '<p dir="auto">This is a nightly generated automagically. Nightlie
   <ul dir="auto">
 
   <li>Game Assets</li>
-
-  <li>QuakeC (Game Code)</li>
 
   <li>Vril (Engine)</li>
 
@@ -98,9 +96,9 @@ update_notes: '<p dir="auto">This is a nightly generated automagically. Nightlie
 
   <p dir="auto">You can also play the WebGL version at <a href="https://nzp.gay/"
   rel="nofollow">https://nzp.gay/</a></p>'
-updated: '2026-11-30T20:08:56Z'
+updated: '2026-12-02T04:16:35Z'
 version: nightly
-version_title: 2.0.0-indev+20261130200700
+version_title: 2.0.0-indev+20261202041433
 website: https://github.com/nzp-team/nzportable
 ---
 A Quake-based "demake" of the 'Nazi Zombies' mode from Call of Duty: World at War.

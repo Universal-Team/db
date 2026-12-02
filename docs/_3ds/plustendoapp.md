@@ -22,8 +22,6 @@ icon: https://raw.githubusercontent.com/Plustendo/PlustendoApp/refs/heads/main/i
 image: https://raw.githubusercontent.com/Plustendo/PlustendoApp/refs/heads/main/banner.png
 image_length: 6416
 layout: app
-license: agpl-3.0
-license_name: GNU Affero General Public License v3.0
 llm_generation: minor
 qr:
   PlustendoApp.cia: https://db.universal-team.net/assets/images/qr/plustendoapp-cia.png

@@ -51,7 +51,7 @@ screenshots:
 - description: Transferring
   url: https://db.universal-team.net/assets/images/screenshots/ftpd/transferring.png
 source: https://github.com/mtheall/ftpd
-stars: 1752
+stars: 1753
 systems:
 - 3DS
 - DS

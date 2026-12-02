@@ -34,7 +34,7 @@ qr:
   NDSForwarder.dsi: https://db.universal-team.net/assets/images/qr/ndsforwarder-dsi.png
   NDSForwarder.nds: https://db.universal-team.net/assets/images/qr/ndsforwarder-nds.png
 source: https://github.com/lifehackerhansol/NDSForwarder-DSi
-stars: 24
+stars: 25
 systems:
 - DS
 title: NDSForwarder-DSi
