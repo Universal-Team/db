@@ -32,33 +32,33 @@ downloads:
     size_str: 6 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/THIRD-PARTY-NOTICES-macOS.txt
   THIRD-PARTY-NOTICES.txt:
-    size: 222613
+    size: 222860
     size_str: 217 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/THIRD-PARTY-NOTICES.txt
   TSSM-Dehydrated-0.9.5-3DS-cia-QR.png:
-    size: 615
-    size_str: 615 Bytes
+    size: 619
+    size_str: 619 Bytes
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.5-3DS-cia-QR.png
-  TSSM-Dehydrated-0.9.6-Windows-32bit.zip:
-    size: 5133413
-    size_str: 4 MiB
-    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-Windows-32bit.zip
-  TSSM-Dehydrated-0.9.6-Windows.zip:
-    size: 5564583
-    size_str: 5 MiB
-    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-Windows.zip
   TSSM-Dehydrated-0.9.6-macOS.zip:
     size: 12488285
     size_str: 11 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-macOS.zip
-  TSSM-Dehydrated-0.9.7-3DS.3dsx:
-    size: 7235980
-    size_str: 6 MiB
-    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.7-3DS.3dsx
-  TSSM-Dehydrated-0.9.7-3DS.cia:
-    size: 4715456
+  TSSM-Dehydrated-0.9.8-3DS.3dsx:
+    size: 8097464
+    size_str: 7 MiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.8-3DS.3dsx
+  TSSM-Dehydrated-0.9.8-3DS.cia:
+    size: 5215168
     size_str: 4 MiB
-    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.7-3DS.cia
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.8-3DS.cia
+  TSSM-Dehydrated-0.9.8-Windows-32bit.zip:
+    size: 5140131
+    size_str: 4 MiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.8-Windows-32bit.zip
+  TSSM-Dehydrated-0.9.8-Windows.zip:
+    size: 5572466
+    size_str: 5 MiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.8-Windows.zip
 github: aidp2/tssm-ports
 icon: https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_icon.png
 image: https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_banner_dehydrated.png
@@ -80,9 +80,9 @@ preinstall_message: 'Requires a New 3DS, New 3DS XL, or New 2DS XL running Luma3
   3. For sound, open Rosalina (L + Down + SELECT), choose Miscellaneous options >
   Dump DSP firmware, then restart the game if it’s already running.'
 qr:
-  TSSM-Dehydrated-0.9.7-3DS.cia: https://db.universal-team.net/assets/images/qr/tssm-dehydrated-0-9-7-3ds-cia.png
+  TSSM-Dehydrated-0.9.8-3DS.cia: https://db.universal-team.net/assets/images/qr/tssm-dehydrated-0-9-8-3ds-cia.png
 source: https://github.com/aidp2/tssm-ports
-stars: 12
+stars: 13
 systems:
 - 3DS
 title: TSSM Dehydrated
@@ -136,28 +136,524 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <hr>
 
-  <p dir="auto"><strong>New: Nintendo Switch 0.9.7, and Linux (with the Steam Deck)
-  and macOS 0.9.6.</strong> Android is on 0.9.7, Windows on 0.9.6 and the New 3DS
-  on 0.9.7.</p>
+  <p dir="auto"><strong>New: version 0.9.8 for Windows, Linux (with the Steam Deck),
+  Android, Nintendo Switch and the New 3DS.</strong> macOS stays on 0.9.6 for now;
+  its 0.9.8 follows.</p>
 
-  <p dir="auto"><strong>New 3DS players on 0.9.2:</strong> install 0.9.7 by hand once
-  (see <em>New 3DS</em> below). The 0.9.2 updater can''t reach GitHub on a real 3DS.</p>
+  <p dir="auto"><strong>New 3DS players on 0.9.2, or on 0.9.7 with the new sponge-and-star
+  icon:</strong> install 0.9.8 by hand once (see <em>New 3DS</em> below; FBI and the
+  QR code make it quick). That 0.9.7''s updater says 0.9.8 is out but won''t install
+  it, and 0.9.2''s can''t reach GitHub on a real 3DS. 0.9.4, 0.9.5, 0.9.6 and 0.9.7
+  with the old icon update themselves.</p>
 
-  <p dir="auto">TSSM Dehydrated is an unofficial port of <em>The SpongeBob SquarePants
-  Movie</em> game to Windows, Linux (and the Steam Deck), macOS, the New 3DS, the
-  Nintendo Switch (homebrew) and Android. It is a fan project. It is not affiliated
-  with or endorsed by THQ Nordic, Nickelodeon, Paramount or Microsoft.</p>
+  <p dir="auto">TSSM Dehydrated is the best way to play <em>The SpongeBob SquarePants
+  Movie</em> game: an unofficial port to Windows, Linux (and the Steam Deck), macOS,
+  the New 3DS, the Nintendo Switch (homebrew) and Android. It is a fan project. It
+  is not affiliated with or endorsed by THQ Nordic, Nickelodeon, Paramount or Microsoft.</p>
 
   <p dir="auto"><strong>No game data is included.</strong> These files hold the program
   only. To play, you need your own copy of the game and must copy its files from your
   disc yourself: on Windows, Linux, macOS, Android and the Switch the <strong>Xbox</strong>,
   <strong>GameCube</strong> or <strong>PlayStation 2</strong> version, and on the
-  New 3DS the <strong>Xbox</strong> or <strong>GameCube</strong> version. Do not ask
-  for game files here.</p>
+  New 3DS the same three. Do not ask for game files here. <strong>Xbox files are recommended
+  for the best experience</strong> (<em>Which game files should I use?</em>, below).</p>
 
   <p dir="auto">The ports are still in progress: read <em>Known gaps</em> below.</p>
 
-  <h2 dir="auto">What is new in 0.9.7 (Switch)</h2>
+  <h2 dir="auto">Which game files should I use?</h2>
+
+  <p dir="auto"><strong>Xbox files are recommended for the best experience.</strong>
+  They loaded fastest in every timing test so far, have the sharpest textures, movies
+  and sound, and are the only files with every Xbox extra. GameCube and PlayStation
+  2 files work too: the game, its controls and your saves are the same with all three.</p>
+
+  <markdown-accessiblity-table><table role="table">
+
+  <thead>
+
+  <tr>
+
+  <th></th>
+
+  <th>Xbox</th>
+
+  <th>GameCube</th>
+
+  <th>PlayStation 2</th>
+
+  </tr>
+
+  </thead>
+
+  <tbody>
+
+  <tr>
+
+  <td>Loading a level, PC (SSD)</td>
+
+  <td>34-70 ms</td>
+
+  <td>67-126 ms</td>
+
+  <td>67-128 ms</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Loading No Cheese!, New 3DS (emulator)</td>
+
+  <td>11.5 s</td>
+
+  <td>20.1 s</td>
+
+  <td>15.4 s</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Memory a level uses, New 3DS</td>
+
+  <td>41 MB</td>
+
+  <td>55-56 MB</td>
+
+  <td>48-49 MB</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Textures</td>
+
+  <td>the sharpest</td>
+
+  <td>21% of them smaller</td>
+
+  <td>13% of them smaller, fewer detail levels; halved on the New 3DS</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Distant objects switch to simpler models</td>
+
+  <td>at the Xbox distance</td>
+
+  <td>at the GameCube''s own</td>
+
+  <td>at about half the Xbox distance</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Xbox water (1)</td>
+
+  <td>yes</td>
+
+  <td>no</td>
+
+  <td>no</td>
+
+  </tr>
+
+  <tr>
+
+  <td>PS2 water (1)</td>
+
+  <td>yes</td>
+
+  <td>no</td>
+
+  <td>yes</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Sonic Wave Guitar swirl (3)</td>
+
+  <td>yes</td>
+
+  <td>no</td>
+
+  <td>no</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Moving fish crowds (2)</td>
+
+  <td>both levels</td>
+
+  <td>No Cheese! only</td>
+
+  <td>both levels (No Cheese!''s not yet checked)</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Disco lights in Bubble Blowing Baby Hunt (2)</td>
+
+  <td>yes</td>
+
+  <td>no</td>
+
+  <td>in the files, not yet seen on</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Glow, 60 fps in the six 30 fps levels (2)</td>
+
+  <td>yes</td>
+
+  <td>yes</td>
+
+  <td>yes</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Movies</td>
+
+  <td>640x480</td>
+
+  <td>512x480</td>
+
+  <td>512x448, thin black bands</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Two extra promo trailers</td>
+
+  <td>no</td>
+
+  <td>yes</td>
+
+  <td>yes</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Music</td>
+
+  <td>stereo</td>
+
+  <td>stereo</td>
+
+  <td>mono</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Sound effects</td>
+
+  <td>16 to 44.1 kHz</td>
+
+  <td>32 kHz mono</td>
+
+  <td>11 to 22 kHz</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Cutscene sound</td>
+
+  <td>44.1 or 48 kHz</td>
+
+  <td>22 kHz mono</td>
+
+  <td>44.1 or 48 kHz</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Size once extracted</td>
+
+  <td>989 MB</td>
+
+  <td>792 MB</td>
+
+  <td>840 MB</td>
+
+  </tr>
+
+  <tr>
+
+  <td>Getting the files</td>
+
+  <td>an XISO extractor</td>
+
+  <td>Dolphin</td>
+
+  <td>7-Zip</td>
+
+  </tr>
+
+  </tbody>
+
+  </table></markdown-accessiblity-table>
+
+  <p dir="auto">(1) On Direct3D 11, Direct3D 9 in shader mode, OpenGL 3, Android and
+  the Switch (the PS2 water not yet checked on a phone or a Switch); not on Vulkan,
+  Direct3D 9''s fixed mode or the New 3DS. (2) Not on the New 3DS, which leaves the
+  Xbox extras out whatever the files. (3) On a PC with Direct3D 11, Direct3D 9 in
+  shader mode or OpenGL 3; not on Vulkan, Direct3D 9''s fixed mode, Android, the Switch
+  or the New 3DS.</p>
+
+  <ul dir="auto">
+
+  <li><strong>Loading:</strong> the port reads Xbox files as they are. GameCube files
+  are converted as each level loads (the GameCube stores its data in the opposite
+  byte order), and PlayStation 2 files partly so (every texture is unpacked to full
+  colour and every world model rebuilt). On a PC with the files on an SSD that adds
+  about a twentieth of a second, which you will not notice (from a hard disk, reading
+  the bigger Xbox files may take about as long); on the New 3DS, whose processor is
+  much slower, PlayStation 2 levels take about a third to a half longer and GameCube
+  levels about three quarters longer. Converted files are not saved to disk on purpose:
+  that would take up to 478 MB to save a few thousandths of a second on a PC. Android,
+  the Switch, Linux and macOS convert the same way and have not been timed.</li>
+
+  <li><strong>Memory:</strong> converted files take more room. It only matters on
+  the New 3DS, where a level visited again with GameCube files also decodes its sounds
+  again (1.3 to 3.5 s more).</li>
+
+  <li><strong>Looks:</strong> the GameCube and PlayStation 2 discs store some textures
+  smaller, and the PlayStation 2 files switch objects to simpler models nearer the
+  camera, as on a PS2. Only the Xbox disc has the Xbox water''s data and the swirl
+  picture. The GameCube files have no moving crowd for Sandwich Driving 101 and no
+  disco lights. The PlayStation 2 files have the crowds and disco lights, not all
+  seen in play yet. With PlayStation 2 files, pick the PS2 water (<em>Enhancements</em>,
+  <em>Water</em>): with the GameCube water the sea in Dennis Strikes Back is a flat
+  lavender-grey surface. Glow and 60 fps come from the program, so they are the same
+  with all three (only Mindy''s talk window in Bubble Blowing Baby Hunt glows with
+  Xbox files alone).</li>
+
+  <li><strong>Movies and sound:</strong> each disc stores them at its own size and
+  quality. The PS2''s music is the Xbox''s mixed down to mono, and its mix makes centred
+  sounds about 3 dB quieter and fades world sounds with distance. The GameCube''s
+  cutscene tracks are its own, often a second or two longer, and GameCube files keep
+  the GameCube''s title screen and credits.</li>
+
+  <li><strong>Buttons and wording</strong> differ by disc but make no difference:
+  every controller shows its own buttons by default, and the save screen text can
+  use any disc''s wording.</li>
+
+  <li><strong>New 3DS banner maker:</strong> works with all three; with PlayStation
+  2 files the icon stays the standard one.</li>
+
+  <li>Xbox files have had the most testing. The full guide is <code class="notranslate">docs/GAME-FILES.md</code>
+  in the repository.</li>
+
+  </ul>
+
+  <h2 dir="auto">What is new in 0.9.8</h2>
+
+  <p dir="auto">Windows, Linux, Android, the Switch and the New 3DS (macOS follows)
+  get the same new settings. Each one is off at first, so the game plays as the original
+  until you turn it on.</p>
+
+  <p dir="auto"><strong>New</strong></p>
+
+  <ul dir="auto">
+
+  <li><strong>Race timer in 60ths of a second</strong> (<em>Enhancements</em>, HUD):
+  the race and timed-challenge timers show minutes:seconds:60ths, such as 1:05:30.</li>
+
+  <li><strong>Keep your own camera in boss fights</strong> (<em>Enhancements</em>,
+  Camera): a box each for the Frogfish, the two Dennis fights and King Neptune. That
+  fight then keeps your camera instead of the boss camera, also after you retry.</li>
+
+  <li><strong>Turn off D-pad movement</strong> (<em>Controls</em> tab): the D-pad
+  no longer moves you; the stick and the menus work as before.</li>
+
+  <li><strong>Gameplay changes</strong>, a new group at the end of <em>Enhancements</em>:
+
+  <ul dir="auto">
+
+  <li><strong>Raise Manliness Point cap to max:</strong> the cap goes from 99,999
+  to 4,294,967,295. Up to 99,999 the HUD counts up as in the original; past it, it
+  jumps straight to the new total. A save keeps the bigger number; with the setting
+  off it goes back to 99,999.</li>
+
+  <li><strong>Mute Manliness Point sound:</strong> the Manliness Points counter on
+  the screen makes no sound as it counts. The points and every other sound stay the
+  same. Either of the two Manliness settings can be on alone. (The New 3DS shows them
+  as <em>Manliness cap: Raise to max</em> and <em>Manliness sound: Mute</em>.)</li>
+
+  <li><strong>Full health on sliding and driving levels:</strong> the sliding levels
+  and the Patty Wagon get as much health as SpongeBob or Patrick has on foot (up to
+  6) instead of 3.</li>
+
+  <li><strong>Patrick spins in midair:</strong> in a jump, the first attack press
+  spins once; the next press belly flops.</li>
+
+  <li><strong>Belly flop button</strong> (with Patrick''s spin on): the belly flop
+  stays on the attack button, after the spin, or moves to R as in the mod kit: RT
+  on a controller (ZR on the Switch and the New 3DS, R on Android''s touch controls).
+  With R, the attack button spins at every press in the air.</li>
+
+  <li><strong>Springboard bounce:</strong> press or hold jump when you hit a springboard
+  that sends you straight up, or at any time after that until you can jump again (at
+  least a fifth of a second), and it bounces you 5% to 50% higher (a slider).</li>
+
+  </ul>
+
+  </li>
+
+  <li><strong>Sonic Wave Guitar</strong> (<em>Enhancements</em>, Xbox extras; not
+  on the New 3DS): with PlayStation 2 files the setting now says those files have
+  no swirl, and none is drawn, as with GameCube files.</li>
+
+  </ul>
+
+  <p dir="auto"><strong>Each system</strong></p>
+
+  <ul dir="auto">
+
+  <li><strong>Every system:</strong> each boss intro''s cutscene file is now closed
+  when the intro ends instead of staying open until you quit (the New 3DS memory fix
+  below, on every system).</li>
+
+  <li><strong>Windows:</strong> with PlayStation 2 files, Mr. Krabs no longer talks
+  over the startup movies (Linux, macOS, Android and the Switch already had this fix).
+  Checked on a PC: the tests, every new setting on with Xbox, GameCube and PlayStation
+  2 files in the 64-bit and the 32-bit build, scripted runs of the Manliness Points
+  and sliding/driving health settings in both, a scripted belly flop on RT in the
+  64-bit build, scripted springboard presses inside and after the longer window in
+  the 64-bit and the 32-bit build, and scripted runs of each new setting on a 64-bit
+  test build.</li>
+
+  <li><strong>Linux and the Steam Deck:</strong> the new settings. Checked as 0.9.6
+  was, on Ubuntu under WSL with software OpenGL: this archive with Xbox files (X11
+  and Wayland), GameCube files (X11) and PlayStation 2 files (Wayland), every new
+  setting on in the Xbox runs, the unit tests, and scripted runs of the Manliness
+  Points and sliding/driving health settings. Not on a Steam Deck yet.</li>
+
+  <li><strong>Android:</strong> the new settings. Checked in an Android emulator (the
+  64-bit app, on the build before the last small changes to the Manliness and springboard
+  settings): a level with every new setting on, and the About tab. The final files
+  were checked on a PC (signature, version, the host tests). Played on a phone with
+  the final 64-bit app: works well. The 32-bit app has not run.</li>
+
+  <li><strong>Nintendo Switch:</strong> the new settings. Built and its updater checked
+  on a PC; the new settings were checked in a PC build of the same code. 0.9.8 has
+  not run on a Switch yet.</li>
+
+  <li><strong>New 3DS:</strong> the new settings, with the <em>Belly flop button</em>
+  on ZR; the 3D settings moved to the <em>Enhancements</em> tab. New: <strong>PlayStation
+  2 files work</strong> (the US disc; levels load a third to a half longer than with
+  Xbox files), and the <strong>HOME Menu banner</strong> maker (the <code class="notranslate">.cia</code>
+  only) makes a 3D Patty Wagon banner for the HOME Menu from your own Xbox, GameCube
+  or PlayStation 2 files, on the 3DS itself (<em>New 3DS</em>, below); with PlayStation
+  2 files the icon stays the standard one. Long sessions with GameCube files no longer
+  run out of memory at boss intros (this was in earlier versions too). <strong>0.9.7
+  with the new icon cannot update itself to 0.9.8:</strong> the 0.9.7 with the sponge-and-star
+  icon took that icon for one you had made, so its updater says 0.9.8 is out but calls
+  itself a copy built with an icon or banner of its own and won''t install it. If
+  your HOME Menu shows that icon, install 0.9.8 by hand once (a 0.9.7 with the old
+  icon updates itself); the quickest way is FBI''s <em>Remote Install</em> with the
+  QR code in <em>New 3DS</em> below. Your settings and saves stay. 0.9.8 has the fix.
+  Checked in an emulator (Azahar) with GameCube files: the title screen, the settings
+  pages, a level where ZR belly flops with the new setting on (the attack button does
+  not), and 40 level loads in a row with no memory failure; the title screen, settings
+  and the opening movies with Xbox and PlayStation 2 files too. The banner maker made
+  a banner from PlayStation 2 and from Xbox files in the emulator, and from all three
+  on a PC, where putting the standard look back worked too. Those emulator runs were
+  on the build before the last small changes to the Manliness and springboard settings;
+  the final files were checked on a PC. Played on a New 3DS with the final .cia: works
+  well.</li>
+
+  </ul>
+
+  <p dir="auto"><strong>Updating:</strong> on Android, the Switch and the New 3DS
+  (0.9.4 to 0.9.6), use <em>Check for updates</em> in the settings (each system''s
+  <em>Updates</em> line below). New 3DS 0.9.7 with the old icon updates the same way;
+  0.9.7 with the new icon and 0.9.2: install by hand once, as above. Windows and Linux
+  have no updater: download the new zip or archive. macOS stays on 0.9.6 for now.
+  Settings and saves stay.</p>
+
+  <h2 dir="auto">macOS (0.9.6)</h2>
+
+  <p dir="auto"><code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.dmg</code> (or
+  <code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.zip</code>, the same app)
+  runs on macOS 11 or newer, on Apple Silicon (M1 and later) and on Intel Macs. It
+  is one universal app: no Rosetta needed. Open the disk image and drag <strong>TSSM
+  Dehydrated</strong> to Applications (from the zip, double-click it and move the
+  app it makes). Then point the launcher at your own game files (Xbox, GameCube or
+  US PlayStation 2, extracted from a disc you own): Settings, Game files, Browse.
+  The README next to the app has the steps. <code class="notranslate">THIRD-PARTY-NOTICES-macOS.txt</code>
+  lists its libraries. There is no updater on macOS: download the new version and
+  replace the app. Your settings and saves are in <code class="notranslate">~/Library/Application
+  Support/TSSM Dehydrated/</code> and stay.</p>
+
+  <p dir="auto"><strong>The first time you open it, macOS will not start it.</strong>
+  The app is not signed with a paid Apple developer certificate, so macOS says it
+  cannot check it. This happens once:</p>
+
+  <ol dir="auto">
+
+  <li>Try to open the app. When macOS says it was not opened, choose <strong>Done</strong>
+  (not Move to Trash).</li>
+
+  <li>Open <strong>System Settings</strong>, then <strong>Privacy &amp; Security</strong>.
+  Scroll down to Security: it names TSSM Dehydrated. Choose <strong>Open Anyway</strong>
+  and enter your Mac''s password.</li>
+
+  <li>Open the app again and choose <strong>Open</strong>.</li>
+
+  </ol>
+
+  <p dir="auto">On macOS 14 (Sonoma) and older you can instead right-click (or Control-click)
+  the app, choose <strong>Open</strong>, then <strong>Open</strong> again.</p>
+
+  <p dir="auto">The first start on a Mac takes about a second longer: the game prepares
+  its graphics so that play does not stutter later.</p>
+
+  <p dir="auto"><strong>Tested</strong> on one Apple M2 Mac (macOS 27): the Xbox,
+  GameCube and PlayStation 2 files from the title screen through the movies, the first
+  cutscene and gameplay, natively on Apple Silicon and the Intel half under Rosetta
+  2; Retina and full screen; saves, settings and quitting with Cmd+Q; and the project''s
+  regression run (all rows passed). <strong>Not tested:</strong> a real Intel Mac
+  (and Intel or AMD graphics), older macOS versions, a controller, a long play session,
+  and the first-open steps above on a downloaded copy.</p>
+
+  <h2 dir="auto">Linux and the Steam Deck (0.9.8)</h2>
+
+  <p dir="auto"><code class="notranslate">TSSM-Dehydrated-0.9.8-Linux-x86_64.tar.gz</code>
+  runs on x86-64 Linux with glibc 2.39 or newer (Ubuntu 24.04 and later, Fedora, Arch,
+  SteamOS 3), OpenGL 3.3, and an X11 or Wayland session. Extract it and run <code
+  class="notranslate">./run.sh</code>. Its README has the steps to point it at your
+  own game files (Xbox, GameCube or US PlayStation 2, extracted from a disc you own)
+  and to add it to Steam on a Steam Deck. <code class="notranslate">THIRD-PARTY-NOTICES-Linux.txt</code>
+  lists its libraries. There is no updater on Linux: download a new archive and extract
+  it to a new folder.</p>
+
+  <p dir="auto">On a Steam Deck it starts fullscreen at the 1280x800 screen by default;
+  anything you save in <code class="notranslate">config.ini</code> is kept. The Vulkan
+  renderer is not in the Linux archive.</p>
+
+  <p dir="auto"><strong>Tested</strong> (0.9.6; for 0.9.8 see <em>What is new in 0.9.8</em>)
+  on Ubuntu under WSL with software OpenGL (X11 and Wayland): the Xbox, GameCube and
+  PlayStation 2 files, levels and a cutscene, settings, saves, mods, the controller
+  input path with a virtual controller, and the 19 unit tests. <strong>Not tested:</strong>
+  a real Steam Deck, Game Mode and Steam Input, real GPUs, sound by ear, a physical
+  controller, and the Steam Linux Runtime container.</p>
+
+  <h2 dir="auto">What was new in 0.9.7 (Switch)</h2>
 
   <p dir="auto"><strong>New</strong></p>
 
@@ -206,87 +702,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   </ul>
 
-  <p dir="auto"><strong>Updating:</strong> from 0.9.5, open the settings window (hold
-  -, press +), <em>Settings</em> tab, <em>Updates</em>, <em>Check for updates</em>.
-  Your settings and saves stay. If 0.9.2''s check cannot connect, copy the new <code
-  class="notranslate">.nro</code> over your old <code class="notranslate">tssm.nro</code>
-  once.</p>
-
   <p dir="auto">The new items were built from the same code as Windows 0.9.6, and
   the Switch program was built and its updater checked on a PC. 0.9.7 was then played
   on one Switch with PlayStation 2 files.</p>
 
-  <h2 dir="auto">macOS (0.9.6)</h2>
-
-  <p dir="auto"><code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.dmg</code> (or
-  <code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.zip</code>, the same app)
-  runs on macOS 11 or newer, on Apple Silicon (M1 and later) and on Intel Macs. It
-  is one universal app: no Rosetta needed. Open the disk image and drag <strong>TSSM
-  Dehydrated</strong> to Applications (from the zip, double-click it and move the
-  app it makes). Then point the launcher at your own game files (Xbox, GameCube or
-  US PlayStation 2, extracted from a disc you own): Settings, Game files, Browse.
-  The README next to the app has the steps. <code class="notranslate">THIRD-PARTY-NOTICES-macOS.txt</code>
-  lists its libraries. There is no updater on macOS: download the new version and
-  replace the app. Your settings and saves are in <code class="notranslate">~/Library/Application
-  Support/TSSM Dehydrated/</code> and stay.</p>
-
-  <p dir="auto"><strong>The first time you open it, macOS will not start it.</strong>
-  The app is not signed with a paid Apple developer certificate, so macOS says it
-  cannot check it. This happens once:</p>
-
-  <ol dir="auto">
-
-  <li>Try to open the app. When macOS says it was not opened, choose <strong>Done</strong>
-  (not Move to Trash).</li>
-
-  <li>Open <strong>System Settings</strong>, then <strong>Privacy &amp; Security</strong>.
-  Scroll down to Security: it names TSSM Dehydrated. Choose <strong>Open Anyway</strong>
-  and enter your Mac''s password.</li>
-
-  <li>Open the app again and choose <strong>Open</strong>.</li>
-
-  </ol>
-
-  <p dir="auto">On macOS 14 (Sonoma) and older you can instead right-click (or Control-click)
-  the app, choose <strong>Open</strong>, then <strong>Open</strong> again.</p>
-
-  <p dir="auto">The first start on a Mac takes about a second longer: the game prepares
-  its graphics so that play does not stutter later.</p>
-
-  <p dir="auto"><strong>Tested</strong> on one Apple M2 Mac (macOS 27): the Xbox,
-  GameCube and PlayStation 2 files from the title screen through the movies, the first
-  cutscene and gameplay, natively on Apple Silicon and the Intel half under Rosetta
-  2; Retina and full screen; saves, settings and quitting with Cmd+Q; and the project''s
-  regression run (all rows passed). <strong>Not tested:</strong> a real Intel Mac
-  (and Intel or AMD graphics), older macOS versions, a controller, a long play session,
-  and the first-open steps above on a downloaded copy.</p>
-
-  <h2 dir="auto">Linux and the Steam Deck (0.9.6)</h2>
-
-  <p dir="auto"><code class="notranslate">TSSM-Dehydrated-0.9.6-Linux-x86_64.tar.gz</code>
-  runs on x86-64 Linux with glibc 2.39 or newer (Ubuntu 24.04 and later, Fedora, Arch,
-  SteamOS 3), OpenGL 3.3, and an X11 or Wayland session. Extract it and run <code
-  class="notranslate">./run.sh</code>. Its README has the steps to point it at your
-  own game files (Xbox, GameCube or US PlayStation 2, extracted from a disc you own)
-  and to add it to Steam on a Steam Deck. <code class="notranslate">THIRD-PARTY-NOTICES-Linux.txt</code>
-  lists its libraries. There is no updater on Linux: download a new archive and extract
-  it to a new folder.</p>
-
-  <p dir="auto">On a Steam Deck it starts fullscreen at the 1280x800 screen by default;
-  anything you save in <code class="notranslate">config.ini</code> is kept. The Vulkan
-  renderer is not in the Linux archive.</p>
-
-  <p dir="auto"><strong>Fixed:</strong> with PlayStation 2 files, Mr. Krabs no longer
-  says his menu line during the startup movies.</p>
-
-  <p dir="auto"><strong>Tested</strong> on Ubuntu under WSL with software OpenGL (X11
-  and Wayland): the Xbox, GameCube and PlayStation 2 files, levels and a cutscene,
-  settings, saves, mods, the controller input path with a virtual controller, and
-  the 19 unit tests. <strong>Not tested:</strong> a real Steam Deck, Game Mode and
-  Steam Input, real GPUs, sound by ear, a physical controller, and the Steam Linux
-  Runtime container.</p>
-
-  <h2 dir="auto">What is new in 0.9.7 (Android)</h2>
+  <h2 dir="auto">What was new in 0.9.7 (Android)</h2>
 
   <p dir="auto"><strong>New</strong></p>
 
@@ -336,15 +756,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   </ul>
 
-  <p dir="auto"><strong>Updating:</strong> from 0.9.5 or 0.9.2, open the settings
-  window (three fingers on the screen), <em>Settings</em> tab, <em>Updates</em>, <em>Check
-  for updates</em>. Your settings and saves stay.</p>
-
   <p dir="auto">The new items were built from the same code as Windows 0.9.6 and spot-checked
   in an Android emulator (the 64-bit app); the 64-bit app was then played on one phone;
   the 32-bit app has not run on a device.</p>
 
-  <h2 dir="auto">What is new in 0.9.6 (Windows)</h2>
+  <h2 dir="auto">What was new in 0.9.6 (Windows)</h2>
 
   <p dir="auto"><strong>New</strong></p>
 
@@ -517,7 +933,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   (the secure connection is given the server''s name correctly).</li>
 
   <li><strong>Coming from 0.9.2:</strong> if 0.9.2''s <em>Check for updates</em> cannot
-  connect, copy <code class="notranslate">TSSM-Dehydrated-0.9.7-Switch.nro</code>
+  connect, copy <code class="notranslate">TSSM-Dehydrated-0.9.8-Switch.nro</code>
   over your old <code class="notranslate">tssm.nro</code> on the SD card once. Your
   settings and saves stay.</li>
 
@@ -525,7 +941,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   </ul>
 
-  <h2 dir="auto">What is new in 0.9.5 (New 3DS, since 0.9.4)</h2>
+  <h2 dir="auto">What was new in 0.9.5 (New 3DS, since 0.9.4)</h2>
 
   <ul dir="auto">
 
@@ -541,7 +957,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   folder. The About tab says which disc''s files the game found, and what differs:
   GameCube files are converted as each level loads, so loading takes longer and uses
   more memory than with Xbox files; the title screen keeps the GameCube disc''s own
-  wording and background. PlayStation 2 files do not work on the 3DS.</li>
+  wording and background. PlayStation 2 files work on the 3DS from 0.9.8.</li>
 
   <li>With GameCube files: the menu text is no longer spread too wide ("PROMOTIONAL
   MATERIALS" broke mid-word, and the save screen''s line ran into <em>No</em>), Mindy''s
@@ -595,10 +1011,10 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <li><strong>Updating:</strong> 0.9.4 updates itself (settings menu, START + SELECT,
   Settings tab, <em>Updates</em> at the bottom, <em>Check for updates</em>). <strong>Coming
-  from 0.9.2:</strong> install 0.9.7 by hand once (the <code class="notranslate">.cia</code>
-  with FBI or the QR code, or the <code class="notranslate">.3dsx</code> copied over
-  your old one); 0.9.2''s updater cannot reach GitHub on a real 3DS. Your settings
-  and saves stay.</li>
+  from 0.9.2 (or 0.9.7 with the new icon):</strong> install 0.9.8 by hand once (the
+  <code class="notranslate">.cia</code> with FBI or the QR code, or the <code class="notranslate">.3dsx</code>
+  copied over your old one); 0.9.2''s updater cannot reach GitHub on a real 3DS. Your
+  settings and saves stay.</li>
 
   <li><strong>Built your own <code class="notranslate">.cia</code> with the Patty
   Wagon banner?</strong> Installing this <code class="notranslate">.cia</code> replaces
@@ -651,31 +1067,31 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-Windows.zip</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-Windows.zip</code></td>
 
   <td>Windows 10 and 11, 64-bit (most PCs)</td>
 
-  <td>5,564,583</td>
+  <td>5,572,466</td>
 
   </tr>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-Windows-32bit.zip</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-Windows-32bit.zip</code></td>
 
   <td>Windows 10, 32-bit</td>
 
-  <td>5,133,413</td>
+  <td>5,140,131</td>
 
   </tr>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-Linux-x86_64.tar.gz</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-Linux-x86_64.tar.gz</code></td>
 
   <td>Linux and the Steam Deck (x86-64)</td>
 
-  <td>7,201,194</td>
+  <td>7,214,479</td>
 
   </tr>
 
@@ -701,21 +1117,21 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.7-3DS.cia</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-3DS.cia</code></td>
 
   <td>New 3DS, installed to the HOME Menu</td>
 
-  <td>4,715,456</td>
+  <td>5,215,168</td>
 
   </tr>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.7-3DS.3dsx</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-3DS.3dsx</code></td>
 
   <td>New 3DS, started from the Homebrew Launcher</td>
 
-  <td>7,235,980</td>
+  <td>8,097,464</td>
 
   </tr>
 
@@ -726,37 +1142,37 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <td>the QR code below, for installing the <code class="notranslate">.cia</code>
   with FBI</td>
 
-  <td>615</td>
+  <td>619</td>
 
   </tr>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.7-Switch.nro</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-Switch.nro</code></td>
 
   <td>Nintendo Switch, started from the Homebrew Menu</td>
 
-  <td>13,849,292</td>
+  <td>13,873,868</td>
 
   </tr>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.7-Android.apk</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-Android.apk</code></td>
 
   <td>Android phones, 64-bit (most phones)</td>
 
-  <td>5,294,510</td>
+  <td>5,299,922</td>
 
   </tr>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.7-Android-32bit.apk</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-Android-32bit.apk</code></td>
 
   <td>Android phones, older 32-bit only</td>
 
-  <td>4,747,716</td>
+  <td>4,754,044</td>
 
   </tr>
 
@@ -831,8 +1247,8 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <h2 dir="auto">Windows</h2>
 
   <p dir="auto"><strong>You need:</strong> Windows 10 or 11, and the files of your
-  own Xbox, GameCube or PlayStation 2 disc. Most PCs need <code class="notranslate">TSSM-Dehydrated-0.9.6-Windows.zip</code>
-  (64-bit); <code class="notranslate">TSSM-Dehydrated-0.9.6-Windows-32bit.zip</code>
+  own Xbox, GameCube or PlayStation 2 disc. Most PCs need <code class="notranslate">TSSM-Dehydrated-0.9.8-Windows.zip</code>
+  (64-bit); <code class="notranslate">TSSM-Dehydrated-0.9.8-Windows-32bit.zip</code>
   is for 32-bit Windows 10.</p>
 
   <p dir="auto"><strong>Install:</strong> unzip it into a folder of its own (not under
@@ -908,12 +1324,14 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <h2 dir="auto">New 3DS</h2>
 
-  <p dir="auto"><strong>Coming from 0.9.2:</strong> the 0.9.2 updater can''t reach
-  GitHub on a real 3DS (it says "Could not connect to the update server"), so install
-  0.9.7 by hand once: install the new <code class="notranslate">.cia</code> over the
-  old one with FBI (or scan the QR code below), or copy the new <code class="notranslate">.3dsx</code>
-  over your old one. Your settings and saves stay. From 0.9.4 on, the settings menu''s
-  updater works.</p>
+  <p dir="auto"><strong>Coming from 0.9.2, or 0.9.7 with the new sponge-and-star icon:</strong>
+  install 0.9.8 by hand once: install the new <code class="notranslate">.cia</code>
+  over the old one with FBI (or scan the QR code below), or copy the new <code class="notranslate">.3dsx</code>
+  over your old one. Your settings and saves stay. That 0.9.7''s updater says 0.9.8
+  is out but won''t install it (it took its own new icon for one you had made; a 0.9.7
+  with the old icon updates itself), and 0.9.2''s can''t reach GitHub on a real 3DS
+  (it says "Could not connect to the update server"). 0.9.4, 0.9.5 and 0.9.6 update
+  themselves from the settings menu.</p>
 
   <p dir="auto"><strong>You need:</strong> a New 3DS, New 3DS XL or New 2DS XL running
   Luma3DS. An original 3DS, 3DS XL or 2DS is not supported (too slow, too little memory);
@@ -927,15 +1345,17 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto"><code class="notranslate">.cia</code>: copy it anywhere on the SD
   card, open a CIA installer such as FBI and choose <em>Install CIA</em>. The HOME
-  Menu then shows "TSSM Dehydrated". The 0.9.7 <code class="notranslate">.cia</code>
-  installs over 0.9.6''s, 0.9.5''s, 0.9.4''s, 0.9.2''s, 0.9.1''s or 0.9''s; settings
-  and saves stay.</p>
+  Menu then shows "TSSM Dehydrated". The 0.9.8 <code class="notranslate">.cia</code>
+  installs over 0.9.7''s, 0.9.6''s, 0.9.5''s, 0.9.4''s, 0.9.2''s, 0.9.1''s or 0.9''s;
+  settings and saves stay.</p>
 
   <p dir="auto"><strong>Built your own <code class="notranslate">.cia</code> with
   the Patty Wagon banner?</strong> Don''t install this <code class="notranslate">.cia</code>
   (or scan the code below) on that 3DS. Both use the same title, so this one replaces
   yours, along with its banner, icon and full name. Your settings and saves stay.
-  To get yours back, install your own <code class="notranslate">.cia</code> again.</p>
+  To get yours back, install your own <code class="notranslate">.cia</code> again.
+  From 0.9.8 the game can make that banner itself, on the 3DS: see <em>HOME Menu banner</em>
+  below.</p>
 
   <p dir="auto"><strong>Or install the <code class="notranslate">.cia</code> straight
   from this page with FBI:</strong> on the 3DS, open FBI, choose <em>Remote Install</em>,
@@ -945,7 +1365,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.5-3DS-cia-QR.png"><img
   src="https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.5-3DS-cia-QR.png"
-  width="250" alt="QR code for TSSM-Dehydrated-0.9.7-3DS.cia" style="max-width: 100%;"></a>
+  width="250" alt="QR code for TSSM-Dehydrated-0.9.8-3DS.cia" style="max-width: 100%;"></a>
 
   </li>
 
@@ -959,10 +1379,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   </ul>
 
-  <p dir="auto"><strong>Game files:</strong> copy the files of your Xbox game disc
-  into the SD card''s <code class="notranslate">/3ds/tssm/files</code> folder, as
-  they are at the top of the disc: <code class="notranslate">boot.HIP</code>, <code
-  class="notranslate">font.HIP</code>, <code class="notranslate">plat.HIP</code>,
+  <p dir="auto"><strong>Game files:</strong> copy the files of your Xbox, GameCube
+  or US PlayStation 2 game disc into the SD card''s <code class="notranslate">/3ds/tssm/files</code>
+  folder, as they are at the top of the disc (GameCube: Dolphin''s <em>Extract Entire
+  Disc</em>, the <code class="notranslate">files</code> folder): <code class="notranslate">boot.HIP</code>,
+  <code class="notranslate">font.HIP</code>, <code class="notranslate">plat.HIP</code>,
   the level folders (<code class="notranslate">B1</code>, <code class="notranslate">BB</code>,
   <code class="notranslate">JK</code>, <code class="notranslate">MN</code>, ...) and
   <code class="notranslate">FMV</code>. Copy all of them. If the game cannot find
@@ -980,13 +1401,28 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   The game tells the two cases apart and shows the right message.</p>
 
   <p dir="auto"><strong>Updates:</strong> the settings menu (START + SELECT), Settings
-  tab, <em>Updates</em> at the bottom: <em>Check for updates</em>, then <em>Download
+  tab, <em>Updates</em> near the bottom: <em>Check for updates</em>, then <em>Download
   and install</em>. The <code class="notranslate">.cia</code> updates through the
   system''s own installer and offers <em>Restart now</em>; the <code class="notranslate">.3dsx</code>
   replaces itself where it is, so quit and start it again. A <code class="notranslate">.cia</code>
   or <code class="notranslate">.3dsx</code> with an icon or banner of your own is
-  never replaced. With 0.9.7 installed, the check says you have the newest version.
-  0.9.2''s check cannot connect on a real 3DS: install 0.9.7 by hand once, as above.</p>
+  never replaced. With 0.9.8 installed, the check says you have the newest version.
+  0.9.7 with the new icon says 0.9.8 is out but won''t install it, and 0.9.2''s cannot
+  connect on a real 3DS: install 0.9.8 by hand once, as above.</p>
+
+  <p dir="auto"><strong>HOME Menu banner</strong> (new in 0.9.8, the <code class="notranslate">.cia</code>
+  only): settings menu, Settings tab, <em>HOME Menu banner</em> at the bottom. <strong>Make
+  my banner</strong> gives the HOME Menu a 3D Patty Wagon banner (with the Macho Sound
+  Pack''s first clip) and an icon, made on the 3DS from your own Xbox, GameCube or
+  PlayStation 2 files; you choose the name it shows and the icon picture (with PlayStation
+  2 files the icon stays the standard one). <strong>Put back the standard look</strong>
+  brings back the usual icon, banner and name. Nothing of the game is in the download:
+  the banner is made on your 3DS, for your 3DS only, so do not share it. The first
+  run downloads this page''s <code class="notranslate">.cia</code> (about 5 MB, checked
+  against <code class="notranslate">SHA256SUMS</code>) if it is not on the SD card,
+  so it needs Wi-Fi once; <em>Delete the install file</em> frees that space again.
+  The game installs itself again with the new look and the 3DS restarts by itself.
+  Your settings and saves stay.</p>
 
   <p dir="auto"><strong>Settings and saves</strong> are written to <code class="notranslate">/3ds/tssm/</code>
   (<code class="notranslate">config.ini</code>, <code class="notranslate">saves/</code>,
@@ -997,7 +1433,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto"><strong>You need:</strong> a Switch running Atmosphere.</p>
 
-  <p dir="auto"><strong>Install:</strong> copy <code class="notranslate">TSSM-Dehydrated-0.9.7-Switch.nro</code>
+  <p dir="auto"><strong>Install:</strong> copy <code class="notranslate">TSSM-Dehydrated-0.9.8-Switch.nro</code>
   to <code class="notranslate">/switch/tssm/tssm.nro</code> on the SD card (replace
   the old one).</p>
 
@@ -1021,7 +1457,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   tab, <em>Updates</em>: <em>Check for updates</em>, then <em>Download and install</em>.
   It replaces the <code class="notranslate">.nro</code> you started, and <em>Restart
   now</em> starts the new one. It needs Wi-Fi and system version 10.1.0 or newer,
-  and connects only when you ask. With 0.9.7 installed, the check says you have the
+  and connects only when you ask. With 0.9.8 installed, the check says you have the
   newest version. If 0.9.2''s check cannot connect, copy the new <code class="notranslate">.nro</code>
   over your old <code class="notranslate">tssm.nro</code> once.</p>
 
@@ -1032,11 +1468,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto"><strong>You need:</strong> Android 7.0 or newer with OpenGL ES 3.</p>
 
-  <p dir="auto"><strong>Install:</strong> most phones need <code class="notranslate">TSSM-Dehydrated-0.9.7-Android.apk</code>
-  (64-bit). <code class="notranslate">TSSM-Dehydrated-0.9.7-Android-32bit.apk</code>
+  <p dir="auto"><strong>Install:</strong> most phones need <code class="notranslate">TSSM-Dehydrated-0.9.8-Android.apk</code>
+  (64-bit). <code class="notranslate">TSSM-Dehydrated-0.9.8-Android-32bit.apk</code>
   is only for older phones that run 32-bit apps only. Open the APK on the phone and
-  allow installing apps from that source. It installs over 0.9.5, 0.9.2 or 0.9; saves
-  stay.</p>
+  allow installing apps from that source. It installs over 0.9.7, 0.9.5, 0.9.2 or
+  0.9; saves stay.</p>
 
   <p dir="auto"><strong>Game files:</strong> copy the files of your Xbox game disc
   to the phone (about 1 GB: <code class="notranslate">boot.HIP</code>, <code class="notranslate">font.HIP</code>,
@@ -1056,7 +1492,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   and install</em>. The first time, Android must let the app install apps: the game
   offers <em>Open settings</em>, where you turn on <em>Allow from this source</em>.
   The game then asks before it closes, and Android asks in its own window and installs
-  the update. It takes the APK that matches your app (64-bit or 32-bit). With 0.9.7
+  the update. It takes the APK that matches your app (64-bit or 32-bit). With 0.9.8
   installed, the check says you have the newest version.</p>
 
   <p dir="auto"><strong>Signing:</strong> the app is <code class="notranslate">io.github.tssmport.game</code>,
@@ -1251,19 +1687,19 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <ul dir="auto">
 
   <li><strong>The updater</strong> (New 3DS, Switch, Android, since 0.9.2): on the
-  New 3DS, 0.9.2''s cannot connect on a console (install 0.9.7 by hand once). 0.9.4''s
-  fix has run on a New 3DS: a <code class="notranslate">.3dsx</code> that updated
-  itself, a <code class="notranslate">.cia</code> that the system''s installer updated
-  while the game ran, and 0.9.4 updating itself to 0.9.5 with <em>Restart now</em>.
-  The check at start-up (<em>Check for updates when the game starts</em>, off at first)
-  ended with "The connection to the update server broke off" in 0.9.4 to 0.9.6; 0.9.7
-  fixes that. On the Switch, 0.9.2''s updater may not connect (0.9.5 fixes how it
-  gives the server''s name): copy the 0.9.5 <code class="notranslate">.nro</code>
-  over the old one once. The Switch and Android updaters have not yet run on a console
-  or a phone. The updater has been checked on a PC against copies of the real releases
-  (this one''s file list and checksums included) and, for the 3DS, in an emulator
-  against the real release on GitHub. If an update does not work for you, install
-  the new version by hand from its release page, as before.</li>
+  New 3DS, 0.9.2''s cannot connect on a console and 0.9.7 with the new icon does not
+  install 0.9.8 (install 0.9.8 by hand once). 0.9.4''s fix has run on a New 3DS: a
+  <code class="notranslate">.3dsx</code> that updated itself, a <code class="notranslate">.cia</code>
+  that the system''s installer updated while the game ran, and 0.9.4 updating itself
+  to 0.9.5 with <em>Restart now</em>. The check at start-up (<em>Check for updates
+  when the game starts</em>, off at first) ended with "The connection to the update
+  server broke off" in 0.9.4 to 0.9.6; 0.9.7 fixes that. On the Switch, 0.9.2''s updater
+  may not connect (0.9.5 fixes how it gives the server''s name): copy the 0.9.5 <code
+  class="notranslate">.nro</code> over the old one once. The Switch and Android updaters
+  have not yet run on a console or a phone. The updater has been checked on a PC against
+  copies of the real releases (this one''s file list and checksums included) and,
+  for the 3DS, in an emulator against the real release on GitHub. If an update does
+  not work for you, install the new version by hand from its release page, as before.</li>
 
   <li><strong>Windows:</strong> the main port, which the others are built from. The
   Windows build was checked locally with Xbox, GameCube and PlayStation 2 files. Of
@@ -1293,21 +1729,23 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   not shown it in 39 launches, and the game asks for a restart when it finds two or
   more held programs at start. The Circle Pad''s and C-Stick''s reach and dead zone
   have been checked only in an emulator. An imported memory-card save keeps today''s
-  date.</li>
+  date. 0.9.8 (the new settings, the belly flop button and the banner maker) has run
+  in an emulator and on a PC only so far.</li>
 
   <li><strong>Switch:</strong> 0.9.5 and 0.9.7 were each played on one console (0.9.7
   with PlayStation 2 files). The quit (it froze on an earlier build and was changed
   since), touch, the exception handler, the built-in file browser and docking mid-game
   are untested on a console. The file browser has no on-screen keyboard. There is
   no shader warm-up yet: Mesa compiles each shader the first time it is drawn, every
-  launch.</li>
+  launch. 0.9.8 has not run on a Switch yet.</li>
 
   <li><strong>Android:</strong> 0.9.5''s 64-bit app was played on one phone; what
   0.9.7 adds has run in an emulator only, and the 32-bit app has not run on a device
-  yet. If the graphics driver loses its context, the game says so and closes.</li>
+  yet. If the graphics driver loses its context, the game says so and closes. 0.9.8
+  has run in an emulator only.</li>
 
   <li><strong>Xbox extras:</strong> the New 3DS keeps the GameCube look only (none
-  of the Xbox extras), with the Xbox or the GameCube files.</li>
+  of the Xbox extras), with any of the three game files.</li>
 
   </ul>
 
@@ -1336,42 +1774,63 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td>Windows <code class="notranslate">.zip</code> (both), 0.9.6</td>
+  <td>Windows <code class="notranslate">.zip</code> (both), 0.9.8</td>
 
   <td><code class="notranslate">pc</code></td>
 
-  <td><code class="notranslate">7a42520752ada2689b09bfd002b8d9ae2a3782f6</code></td>
+  <td><code class="notranslate">bf4120c6645a4e1be06cc6272a42d8c5141e4c74</code></td>
+
+  </tr>
+
+  <tr>
+
+  <td>Linux <code class="notranslate">.tar.gz</code>, 0.9.8</td>
+
+  <td><code class="notranslate">linux</code></td>
+
+  <td><code class="notranslate">b1f6930e63b3717c4199b579ae2cfccea7b39b1e</code></td>
+
+  </tr>
+
+  <tr>
+
+  <td>macOS <code class="notranslate">.dmg</code> and <code class="notranslate">.zip</code>,
+  0.9.6</td>
+
+  <td><code class="notranslate">mac</code></td>
+
+  <td><code class="notranslate">0c792971771aebf5b2a54c322f79f1de35117594</code></td>
 
   </tr>
 
   <tr>
 
   <td>3DS <code class="notranslate">.cia</code> and <code class="notranslate">.3dsx</code>,
-  0.9.7</td>
+  0.9.8</td>
 
   <td><code class="notranslate">3ds</code></td>
 
-  <td><code class="notranslate">381b3ab9b2fc931529a8507adcfb813aefb10594</code></td>
+  <td><code class="notranslate">e8c1b072f3b77cb2a59fd50f239aaad55afa4572</code></td>
 
   </tr>
 
   <tr>
 
-  <td>Switch <code class="notranslate">.nro</code>, 0.9.7</td>
+  <td>Switch <code class="notranslate">.nro</code>, 0.9.8</td>
 
   <td><code class="notranslate">switch</code></td>
 
-  <td><code class="notranslate">b7715a941fb681181b4cec0390b6c6edce24b161</code></td>
+  <td><code class="notranslate">94686793d343c1d9f24f71a42dee991aeecbda03</code></td>
 
   </tr>
 
   <tr>
 
-  <td>Android <code class="notranslate">.apk</code> (both), 0.9.7</td>
+  <td>Android <code class="notranslate">.apk</code> (both), 0.9.8</td>
 
   <td><code class="notranslate">android</code></td>
 
-  <td><code class="notranslate">527408798e9075e833f23d248f390e540ef39252</code></td>
+  <td><code class="notranslate">dac013b3b805b36320bebcd1f90d479cd7a4a98b</code></td>
 
   </tr>
 
@@ -1398,6 +1857,9 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <li><strong>Switch:</strong> <code class="notranslate">docs/SWITCH.md</code>, <em>Building
   the TSSM Dehydrated release</em> (devkitA64 r30, devkitPro''s SDL fork at <code
   class="notranslate">c329016c</code>, FFmpeg n9.0.2; <code class="notranslate">-DTSSM_UPDATE=ON</code>).</li>
+
+  <li><strong>Linux:</strong> <code class="notranslate">docs/LINUX.md</code>, <em>Build
+  it yourself</em>. <strong>macOS:</strong> <code class="notranslate">docs/MAC.md</code>.</li>
 
   <li><strong>Android:</strong> <code class="notranslate">docs/ANDROID.md</code>,
   <em>Release APKs</em>, with <code class="notranslate">-Ptssm.releaseDebugKey=true
@@ -1429,19 +1891,25 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <h2 dir="auto">SHA-256</h2>
 
-  <pre class="notranslate"><code class="notranslate">7b26e735d69825f2fe9844d34886eeb5b4c97ac05921c6fe49adbf0e824c466f  TSSM-Dehydrated-0.9.7-3DS.cia
+  <pre class="notranslate"><code class="notranslate">42360fa628fe128b993342c799340d2701919b7298dfc3be36d9e50e897869fb  TSSM-Dehydrated-0.9.8-3DS.cia
 
-  3c7b2f88449945456b5d9aceb34f8059b7429d236fde826874f6f2d66afeed92  TSSM-Dehydrated-0.9.7-3DS.3dsx
+  d7d5effc5095ba18d29fced848e6538204e729ff754828e3ac739dc472feebaa  TSSM-Dehydrated-0.9.8-3DS.3dsx
 
-  8543c375d96ddbb0508285784bb5a796aa037c3f0dbb91afb738575f3ec6afaa  TSSM-Dehydrated-0.9.7-Switch.nro
+  22b2a8071457ac62294f51ba62bcfa4ada75b1ed16d1b3f1dcdacabceb0de852  TSSM-Dehydrated-0.9.8-Switch.nro
 
-  59c2de9a837d5b5b6986549955000a2a6c123c680c00dbe4f31de9e17d3fc7c3  TSSM-Dehydrated-0.9.7-Android.apk
+  db3473b54622e922783ea8b2a60b8b08e8bbe9df570dff747cbcfe9a944e165f  TSSM-Dehydrated-0.9.8-Android.apk
 
-  15e23ccbbfa26a061059589b0fa24032ccdd967a0ec7e802ba8e554a78106cb3  TSSM-Dehydrated-0.9.7-Android-32bit.apk
+  9346a4e58305bb4ff7385b93d20bd5a49a0395cfd953d76a102190a0bc3683cc  TSSM-Dehydrated-0.9.8-Android-32bit.apk
 
-  70cbc8c6b517cf8dc0248963eee9fa0cab4b8d38fae9c4768ba4d7028350b5f1  TSSM-Dehydrated-0.9.6-Windows.zip
+  e0682e7ab00b6f2dae12fde73e2d8b8119076a14377f8cd8940ea5b8baf43c04  TSSM-Dehydrated-0.9.8-Windows.zip
 
-  cae35c319345260783db4e49b67fa0485071b8504ee0b15fb718417eecd1fc77  TSSM-Dehydrated-0.9.6-Windows-32bit.zip
+  b786173f2598f2c199c85abf89bf218c3701f20bbdcde83742fbbd931da69c79  TSSM-Dehydrated-0.9.8-Windows-32bit.zip
+
+  ea56a919c1da68a4f50a91c2d0828aaacbc9398c681f59ed59202bea090a452f  TSSM-Dehydrated-0.9.8-Linux-x86_64.tar.gz
+
+  495ff25cac935aeb375994a6f5cfc6d2a32b68230f5328296019a4c4e044bfc9  TSSM-Dehydrated-0.9.6-macOS.zip
+
+  05e1409cd24c88c889e2085eeef3a11223ffc70fe9c084ee636827dbbf04ae32  TSSM-Dehydrated-0.9.6-macOS.dmg
 
   </code></pre>
 
@@ -1453,7 +1921,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   (OpenAI) helping to write and test the port.</p>'
 updated: '2026-11-21T16:07:24Z'
 version: dehydrated-0.9.5
-version_title: TSSM Dehydrated 0.9.5
+version_title: TSSM Dehydrated 0.9.8
 ---
 Plankton has stolen King Neptune’s crown and framed Mr. Krabs! Join SpongeBob and Patrick on a road trip to Shell City to get the crown, save the town, and Mr. Krabs!
 

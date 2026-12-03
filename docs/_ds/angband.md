@@ -241,7 +241,7 @@ prerelease:
   version: 4.2.6-317-g57ec343de
   version_title: 4.2.6-317-g57ec343de
 source: https://github.com/angband/angband
-stars: 1594
+stars: 1595
 systems:
 - 3DS
 - DS

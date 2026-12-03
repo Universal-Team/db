@@ -32,7 +32,6 @@ downloads:
 github: BolgarMaxym97/3ds-recorder
 icon: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/icon.png
 image: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/banner.png
-image_length: 6289
 layout: app
 license: mit
 license_name: MIT License
@@ -49,7 +48,7 @@ screenshots:
 - description: Settings
   url: https://db.universal-team.net/assets/images/screenshots/3ds-recorder/settings.png
 source: https://github.com/BolgarMaxym97/3ds-recorder
-stars: 142
+stars: 143
 systems:
 - 3DS
 title: 3DS Recorder

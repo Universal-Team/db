@@ -27,11 +27,11 @@ prerelease:
   download_page: https://github.com/LuMariGames/TJAP_3DS/releases/tag/v2.4.5
   downloads:
     TJAP_3DS.3dsx:
-      size: 10264556
+      size: 10275468
       size_str: 9 MiB
       url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5/TJAP_3DS.3dsx
     TJAP_3DS.cia:
-      size: 10433472
+      size: 10441664
       size_str: 9 MiB
       url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5/TJAP_3DS.cia
   qr:
@@ -44,6 +44,8 @@ prerelease:
 
     <li><code class="notranslate">#LEVELHOLD</code>が正しく機能していなかった不具合の修正</li>
 
+    <li>実験的にサブジャンルの実装</li>
+
     </ul>
 
     <h2 dir="auto">Changelog</h2>
@@ -53,7 +55,9 @@ prerelease:
     <li>Some of the conditions for sheet music branching have been added.</li>
 
     <li>Fixed a bug that <code class="notranslate">#LEVELHOLD</code> did not work
-    properly</li>
+    properly.</li>
+
+    <li>Experimental implementation of subgenres.</li>
 
     </ul>'
   update_notes_md: '## チェンジログ
@@ -62,12 +66,16 @@ prerelease:
 
     - `#LEVELHOLD`が正しく機能していなかった不具合の修正
 
+    - 実験的にサブジャンルの実装
+
 
     ## Changelog
 
     - Some of the conditions for sheet music branching have been added.
 
-    - Fixed a bug that `#LEVELHOLD` did not work properly'
+    - Fixed a bug that `#LEVELHOLD` did not work properly.
+
+    - Experimental implementation of subgenres.'
   updated: '2026-11-30T03:19:49Z'
   version: v2.4.5
   version_title: TJAPlayer for 3DS v2.4.5
