@@ -3,8 +3,6 @@ author: effL
 avatar: https://avatars.githubusercontent.com/u/305070949?v=4
 categories:
 - game
-color: '#4a3222'
-color_bg: '#4a3222'
 created: '2026-07-14T20:34:55Z'
 description: A fork of the Scratch Version of Nate Pong, built on the Scratch Everywhere!
   runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.
@@ -13,15 +11,14 @@ downloads:
   tuxpong.3dsx:
     size: 35610312
     size_str: 33 MiB
-    url: https://github.com/git-effl/Tux-Ping-Pong/releases/download/v1.2/tuxpong.3dsx
+    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.2/tuxpong.3dsx
   tuxpong.cia:
     size: 34005952
     size_str: 32 MiB
-    url: https://github.com/git-effl/Tux-Ping-Pong/releases/download/v1.2/tuxpong.cia
+    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.2/tuxpong.cia
 github: git-effl/Tux-Pong
 icon: https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/icon.png
 image: https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/3ds/banner.png
-image_length: 23827
 layout: app
 license: 'Main App: lgpl-3.0 / mit /fonts: cc by-sa 3.0 / sil ofl '
 license_name: 'Main App: GNU Lesser General Public License v3.0 / MIT License / Fonts:
@@ -29,7 +26,7 @@ license_name: 'Main App: GNU Lesser General Public License v3.0 / MIT License / 
 llm_generation: 'no'
 qr:
   tuxpong.cia: https://db.universal-team.net/assets/images/qr/tuxpong-cia.png
-source: https://github.com/git-effl/Tux-Ping-Pong
+source: https://github.com/git-effl/Tux-Paddle
 stars: 0
 systems:
 - 3DS
