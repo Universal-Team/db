@@ -39,10 +39,6 @@ downloads:
     size: 619
     size_str: 619 Bytes
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.5-3DS-cia-QR.png
-  TSSM-Dehydrated-0.9.6-macOS.zip:
-    size: 12488285
-    size_str: 11 MiB
-    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.6-macOS.zip
   TSSM-Dehydrated-0.9.8-3DS.3dsx:
     size: 8097464
     size_str: 7 MiB
@@ -59,6 +55,10 @@ downloads:
     size: 5572466
     size_str: 5 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.8-Windows.zip
+  TSSM-Dehydrated-0.9.8-macOS.zip:
+    size: 12505089
+    size_str: 11 MiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/dehydrated-0.9.5/TSSM-Dehydrated-0.9.8-macOS.zip
 github: aidp2/tssm-ports
 icon: https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_icon.png
 image: https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_banner_dehydrated.png
@@ -137,8 +137,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <hr>
 
   <p dir="auto"><strong>New: version 0.9.8 for Windows, Linux (with the Steam Deck),
-  Android, Nintendo Switch and the New 3DS.</strong> macOS stays on 0.9.6 for now;
-  its 0.9.8 follows.</p>
+  macOS, Android, Nintendo Switch and the New 3DS.</strong></p>
 
   <p dir="auto"><strong>New 3DS players on 0.9.2, or on 0.9.7 with the new sponge-and-star
   icon:</strong> install 0.9.8 by hand once (see <em>New 3DS</em> below; FBI and the
@@ -462,9 +461,8 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <h2 dir="auto">What is new in 0.9.8</h2>
 
-  <p dir="auto">Windows, Linux, Android, the Switch and the New 3DS (macOS follows)
-  get the same new settings. Each one is off at first, so the game plays as the original
-  until you turn it on.</p>
+  <p dir="auto">All six systems get the same new settings. Each one is off at first,
+  so the game plays as the original until you turn it on.</p>
 
   <p dir="auto"><strong>New</strong></p>
 
@@ -543,6 +541,13 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   setting on in the Xbox runs, the unit tests, and scripted runs of the Manliness
   Points and sliding/driving health settings. Not on a Steam Deck yet.</li>
 
+  <li><strong>macOS:</strong> the new settings. Built on an Apple M2 Mac as one universal
+  app (Apple Silicon and Intel). Checked there: the app starts to the title screen,
+  the new settings load and BB02 plays, and the Enhancements tab shows them. Played
+  on the Mac with Xbox files: the Manliness checkboxes, the belly flop on RT and on
+  Attack, Patrick''s midair spin and the springboard bounce all work. Not on a real
+  Intel Mac yet.</li>
+
   <li><strong>Android:</strong> the new settings. Checked in an Android emulator (the
   64-bit app, on the build before the last small changes to the Manliness and springboard
   settings): a level with every new setting on, and the About tab. The final files
@@ -583,13 +588,13 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   (0.9.4 to 0.9.6), use <em>Check for updates</em> in the settings (each system''s
   <em>Updates</em> line below). New 3DS 0.9.7 with the old icon updates the same way;
   0.9.7 with the new icon and 0.9.2: install by hand once, as above. Windows and Linux
-  have no updater: download the new zip or archive. macOS stays on 0.9.6 for now.
-  Settings and saves stay.</p>
+  have no updater: download the new zip or archive. macOS has none either: replace
+  the app. Settings and saves stay.</p>
 
-  <h2 dir="auto">macOS (0.9.6)</h2>
+  <h2 dir="auto">macOS (0.9.8)</h2>
 
-  <p dir="auto"><code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.dmg</code> (or
-  <code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.zip</code>, the same app)
+  <p dir="auto"><code class="notranslate">TSSM-Dehydrated-0.9.8-macOS.dmg</code> (or
+  <code class="notranslate">TSSM-Dehydrated-0.9.8-macOS.zip</code>, the same app)
   runs on macOS 11 or newer, on Apple Silicon (M1 and later) and on Intel Macs. It
   is one universal app: no Rosetta needed. Open the disk image and drag <strong>TSSM
   Dehydrated</strong> to Applications (from the zip, double-click it and move the
@@ -623,13 +628,13 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <p dir="auto">The first start on a Mac takes about a second longer: the game prepares
   its graphics so that play does not stutter later.</p>
 
-  <p dir="auto"><strong>Tested</strong> on one Apple M2 Mac (macOS 27): the Xbox,
-  GameCube and PlayStation 2 files from the title screen through the movies, the first
-  cutscene and gameplay, natively on Apple Silicon and the Intel half under Rosetta
-  2; Retina and full screen; saves, settings and quitting with Cmd+Q; and the project''s
-  regression run (all rows passed). <strong>Not tested:</strong> a real Intel Mac
-  (and Intel or AMD graphics), older macOS versions, a controller, a long play session,
-  and the first-open steps above on a downloaded copy.</p>
+  <p dir="auto"><strong>Tested</strong> (0.9.6) on one Apple M2 Mac (macOS 27): the
+  Xbox, GameCube and PlayStation 2 files from the title screen through the movies,
+  the first cutscene and gameplay, natively on Apple Silicon and the Intel half under
+  Rosetta 2; Retina and full screen; saves, settings and quitting with Cmd+Q; and
+  the project''s regression run (all rows passed). <strong>Not tested:</strong> a
+  real Intel Mac (and Intel or AMD graphics), older macOS versions, a controller,
+  a long play session, and the first-open steps above on a downloaded copy.</p>
 
   <h2 dir="auto">Linux and the Steam Deck (0.9.8)</h2>
 
@@ -1097,21 +1102,21 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.dmg</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-macOS.dmg</code></td>
 
   <td>macOS 11 or newer, Apple Silicon and Intel (disk image)</td>
 
-  <td>14,421,280</td>
+  <td>14,447,195</td>
 
   </tr>
 
   <tr>
 
-  <td><code class="notranslate">TSSM-Dehydrated-0.9.6-macOS.zip</code></td>
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.8-macOS.zip</code></td>
 
   <td>the same Mac app, as a zip</td>
 
-  <td>12,488,285</td>
+  <td>12,505,089</td>
 
   </tr>
 
@@ -1795,11 +1800,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <tr>
 
   <td>macOS <code class="notranslate">.dmg</code> and <code class="notranslate">.zip</code>,
-  0.9.6</td>
+  0.9.8</td>
 
   <td><code class="notranslate">mac</code></td>
 
-  <td><code class="notranslate">0c792971771aebf5b2a54c322f79f1de35117594</code></td>
+  <td><code class="notranslate">c9c0b74f257d4ed340fc1d25bcbd0a6d13d8181c</code></td>
 
   </tr>
 
@@ -1907,9 +1912,9 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   ea56a919c1da68a4f50a91c2d0828aaacbc9398c681f59ed59202bea090a452f  TSSM-Dehydrated-0.9.8-Linux-x86_64.tar.gz
 
-  495ff25cac935aeb375994a6f5cfc6d2a32b68230f5328296019a4c4e044bfc9  TSSM-Dehydrated-0.9.6-macOS.zip
+  bca9c3b79ec5e8ef214464df96a23a75368af8cadb2ee0e26eff9d2e8935d0cb  TSSM-Dehydrated-0.9.8-macOS.zip
 
-  05e1409cd24c88c889e2085eeef3a11223ffc70fe9c084ee636827dbbf04ae32  TSSM-Dehydrated-0.9.6-macOS.dmg
+  13691e500277627fdb1326e4d28779ffc74384bd3e31b0edf8753f385ffc606a  TSSM-Dehydrated-0.9.8-macOS.dmg
 
   </code></pre>
 

@@ -13,11 +13,11 @@ downloads:
   tuxpong.3dsx:
     size: 35610312
     size_str: 33 MiB
-    url: https://github.com/git-effl/Tux-Pong/releases/download/v1.2/tuxpong.3dsx
+    url: https://github.com/git-effl/Tux-Ping-Pong/releases/download/v1.2/tuxpong.3dsx
   tuxpong.cia:
     size: 34005952
     size_str: 32 MiB
-    url: https://github.com/git-effl/Tux-Pong/releases/download/v1.2/tuxpong.cia
+    url: https://github.com/git-effl/Tux-Ping-Pong/releases/download/v1.2/tuxpong.cia
 github: git-effl/Tux-Pong
 icon: https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/icon.png
 image: https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/3ds/banner.png
@@ -29,14 +29,14 @@ license_name: 'Main App: GNU Lesser General Public License v3.0 / MIT License / 
 llm_generation: 'no'
 qr:
   tuxpong.cia: https://db.universal-team.net/assets/images/qr/tuxpong-cia.png
-source: https://github.com/git-effl/Tux-Pong
+source: https://github.com/git-effl/Tux-Ping-Pong
 stars: 0
 systems:
 - 3DS
 title: Tux Pong!
 unique_ids:
 - '0x3258'
-update_notes: '<p dir="auto">THAT ONE TITLE IS BACK.<br>
+update_notes: '<p>THAT ONE TITLE IS BACK.<br>
 
   BACK TO 1.0RC3.<br>
 
