@@ -22,7 +22,7 @@ license: mit
 license_name: MIT License
 llm_generation: unknown
 source: https://github.com/asiekierka/uxnds
-stars: 179
+stars: 180
 systems:
 - 3DS
 - DS
