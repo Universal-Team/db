@@ -1,0 +1,18 @@
+{
+	"github": "affemitwaffe091/ani3ds",
+	"description": "a web scraper app for the new 3ds and new 2ds that allows you to stream anime directly on the console",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"media",
+		"app"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/affemitwaffe091/ani3ds/main/3ds/icon.png",
+	"image": "https://raw.githubusercontent.com/affemitwaffe091/ani3ds/main/3ds/banner.png",
+	"unique_ids": [
+		671057
+	],
+	"long_description": "a web scraper app for the new 3ds and new 2ds that allows you to stream anime directly on the console by fetching it from a website based of ani-cli, o3ds and o2ds not supported as they dont have a mvd"
+}
