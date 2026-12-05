@@ -1,0 +1,17 @@
+{
+	"github": "ItsPoofy/th06-3ds",
+	"description": "Port of Touhou 6 for the 3DS with additional features. You will need to convert your original game files.",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/ItsPoofy/th06-3ds/main/assets/icon.png",
+	"image": "https://raw.githubusercontent.com/ItsPoofy/th06-3ds/main/assets/udb-banner.png",
+	"unique_ids": [
+		1011808
+	],
+	"preinstall_message": "Before launching, please put your converted game files in sd:/3ds/th06/assets/. You can find the converter at https://github.com/ItsPoofy/th06-3ds."
+}
