@@ -10,13 +10,13 @@ description: A fanmade Balatro clone for the 3DS
 download_page: https://github.com/idkhan/Balatro3DS/releases
 downloads:
   Balatro.cia:
-    size: 27919296
-    size_str: 26 MiB
-    url: https://github.com/idkhan/Balatro3DS/releases/download/v2.0.7-base/Balatro.cia
+    size: 31765440
+    size_str: 30 MiB
+    url: https://github.com/idkhan/Balatro3DS/releases/download/v2.0.8-base/Balatro.cia
   Balatro3DS.3dsx:
-    size: 17503349
-    size_str: 16 MiB
-    url: https://github.com/idkhan/Balatro3DS/releases/download/v2.0.7-base/Balatro3DS.3dsx
+    size: 17980726
+    size_str: 17 MiB
+    url: https://github.com/idkhan/Balatro3DS/releases/download/v2.0.8-base/Balatro3DS.3dsx
 github: idkhan/Balatro3DS
 icon: https://raw.githubusercontent.com/idkhan/Balatro3DS/refs/heads/main/resources/textures/1x/icon.png
 image: https://raw.githubusercontent.com/idkhan/Balatro3DS/refs/heads/main/banner.png
@@ -41,13 +41,9 @@ update_notes: '<a target="_blank" rel="noopener noreferrer" href="https://github
 
   <ul dir="auto">
 
-  <li>Added an Italian translation <a class="user-mention notranslate" data-hovercard-type="user"
-  data-hovercard-url="/users/cliccato/hovercard" data-octo-click="hovercard-link-click"
-  data-octo-dimensions="link_type:self" href="https://github.com/cliccato">@cliccato</a></li>
+  <li>Added Circle pad support</li>
 
-  <li>UI text now snaps to a grid</li>
-
-  <li>UI improvements</li>
+  <li>Added L/R button indicators on the top screen</li>
 
   </ul>
 
@@ -55,25 +51,21 @@ update_notes: '<a target="_blank" rel="noopener noreferrer" href="https://github
 
   <ul dir="auto">
 
-  <li>A lot of fixes.</li>
+  <li>Brainstorm can now be unlocked, Royal Flush gets recognized properly</li>
 
-  <li>Updated card tooltips</li>
+  <li>Fixed Activity tracking, I didn''t see <a class="user-mention notranslate" data-hovercard-type="user"
+  data-hovercard-url="/users/Boxofbiscuits97/hovercard" data-octo-click="hovercard-link-click"
+  data-octo-dimensions="link_type:self" href="https://github.com/Boxofbiscuits97">@Boxofbiscuits97</a>
+  pull request, its basically the same thing</li>
 
-  <li>Fixed the Tooth boss</li>
+  <li>Fixed the random crashing (i think, I have trouble replicating it)</li>
 
-  <li>Fixed the lag on scene exit and load</li>
-
-  <li>All the issues highlighted in <a class="issue-link js-issue-link" data-error-text="Failed
-  to load title" data-id="5894134400" data-permission-text="Title is private" data-url="https://github.com/idkhan/Balatro3DS/issues/80"
-  data-hovercard-type="issue" data-hovercard-url="/idkhan/Balatro3DS/issues/80/hovercard"
-  href="https://github.com/idkhan/Balatro3DS/issues/80">#80</a></li>
-
-  <li>A bunch of parity checks and tests</li>
+  <li>Canio Pareidolia combo now works</li>
 
   </ul>'
-updated: '2026-11-20T21:43:28Z'
-version: v2.0.7-base
-version_title: Version 2.0.7
+updated: '2026-12-06T00:15:10Z'
+version: v2.0.8-base
+version_title: Version 2.0.8
 ---
 The poker roguelike. Balatro is a hypnotically satisfying deckbuilder where you play illegal poker hands, discover game-changing jokers, and trigger adrenaline-pumping, outrageous combos, now on the 3DS.
 
