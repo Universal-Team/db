@@ -3,10 +3,12 @@ author: effL
 avatar: https://avatars.githubusercontent.com/u/305070949?v=4
 categories:
 - game
+color: '#4a3222'
+color_bg: '#4a3222'
 created: '2026-07-14T20:34:55Z'
 description: A fork of the Scratch Version of Nate Pong, built on the Scratch Everywhere!
   runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.
-download_page: https://github.com/git-effl/Tux-Pong/releases
+download_page: https://github.com/git-effl/Tux-Paddle/releases
 downloads:
   tuxpaddle.3dsx:
     size: 35744124
@@ -16,9 +18,10 @@ downloads:
     size: 34141120
     size_str: 32 MiB
     url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.cia
-github: git-effl/Tux-Pong
-icon: https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/icon.png
-image: https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/3ds/banner.png
+github: git-effl/Tux-Paddle
+icon: https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/icon.png
+image: https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/3ds/banner.png
+image_length: 19775
 layout: app
 license: 'Main App: lgpl-3.0 / mit /fonts: cc by-sa 3.0 / sil ofl '
 license_name: 'Main App: GNU Lesser General Public License v3.0 / MIT License / Fonts:
@@ -30,10 +33,10 @@ source: https://github.com/git-effl/Tux-Paddle
 stars: 0
 systems:
 - 3DS
-title: Tux Pong!
+title: Tux Paddle!
 unique_ids:
 - '0x3258'
-update_notes: <p>Now on PSVita!</p>
+update_notes: <p dir="auto">Now on PSVita!</p>
 updated: '2026-12-06T09:10:25Z'
 version: v1.3
 version_title: Tux Paddle!
