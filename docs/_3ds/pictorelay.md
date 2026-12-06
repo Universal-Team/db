@@ -12,7 +12,7 @@ downloads:
   PictoRelay.cia:
     size: 7387072
     size_str: 7 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.10/PictoRelay.cia
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.5.11/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -32,18 +32,16 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>PictoRelay Info: DS games online</li>
+  <li>Larger pen size</li>
 
-  <li>Pictograms saves your progress</li>
+  <li>Original unused Gray color</li>
 
-  <li>Pictograms layout options</li>
-
-  <li>Message scrolling fixes</li>
+  <li>Performance fixes</li>
 
   </ul>'
-updated: '2026-12-05T02:38:41Z'
-version: v1.5.10
-version_title: v1.5.10
+updated: '2026-12-06T17:20:46Z'
+version: v1.5.11
+version_title: v1.5.11
 website: https://pictorelay.com/3ds
 ---
 **Features:**
