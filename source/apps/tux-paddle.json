@@ -1,6 +1,6 @@
 {
-	"github": "git-effl/Tux-Pong",
-	"title": "Tux Pong!",
+	"github": "git-effl/Tux-Paddle",
+	"title": "Tux Paddle!",
 	"description": "A fork of the Scratch Version of Nate Pong, built on the Scratch Everywhere! runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.",
 	"author": "effL",
 	"systems": [
@@ -10,8 +10,8 @@
 		"game"
 	],
 	"llm_generation": "no",
-	"icon": "https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/icon.png",
-	"image": "https://raw.githubusercontent.com/git-effl/Tux-Pong/refs/heads/main/gfx/3ds/banner.png",
+	"icon": "https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/icon.png",
+	"image": "https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/3ds/banner.png",
 	"unique_ids": [
 		12888
 	],
