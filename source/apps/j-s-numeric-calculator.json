@@ -1,0 +1,18 @@
+{
+	"github": "Jaludex/3ds-Jnumcalc",
+	"title": "J's Numeric Calculator",
+	"author": "Jaludex",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"app"
+	],
+	"llm_generation": "minor",
+	"icon": "https://raw.githubusercontent.com/Jaludex/3ds-Jnumcalc/main/assets/icon.png",
+	"image": "https://raw.githubusercontent.com/Jaludex/3ds-Jnumcalc/main/assets/banner.png",
+	"unique_ids": [
+		1002012
+	],
+	"long_description": "Nintendo 3DS homebrew application written in C++20 and `citro2d` for scientific calculation, interactive graphing, and numerical methods on dual-screen hardware:\n\n- **Scientific Calculator (`CALC`):** 7x5 touch keypad with `2nd` layer, `logb(base, x)`, `Ans`, `RAD/DEG` angle modes, scrollable history, and one-tap `S<=>D` exact fraction/decimal toggle.\n- **Interactive Grapher (`GRAPH`):** Desmos-inspired 2D plotting on the top screen (`400x240`) with up to 4 simultaneous functions (`f1..f4`), live `a`/`b`/`c` sliders, touch/Circle Pad pan & zoom, discontinuity detection, and `Trace` cursor.\n- **Numerical Methods Suite (`NUM`):**\n  - **Roots:** Bisection, Fixed-Point, Newton-Raphson, Secant (iteration table + graph overlay).\n  - **Interpolation & Curve Fitting:** Lagrange, Newton divided differences, natural cubic splines, and polynomial least squares (`R^2`, `RMSE`).\n  - **Differentiation & Integration:** Trapezoidal, Simpson 1/3 & 3/8, Romberg, and Gauss-Legendre quadrature (shaded area + tangent overlay).\n  - **Linear Systems (`2x2..5x5`):** Gaussian elimination with partial pivoting, LU (`PA = LU`), Jacobi, and Gauss-Seidel.\n  - **ODEs (`y' = f(x, y)`):** Euler, Heun (RK2), and Runge-Kutta 4 (RK4) with trajectory plot and step table.\n- **Help & Credits (`?`):** 6-page built-in reference covering controls, syntax, method parameters, and credits."
+}
