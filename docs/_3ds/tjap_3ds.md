@@ -27,7 +27,7 @@ prerelease:
   download_page: https://github.com/LuMariGames/TJAP_3DS/releases/tag/v2.4.5
   downloads:
     TJAP_3DS.3dsx:
-      size: 10275744
+      size: 10275760
       size_str: 9 MiB
       url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5/TJAP_3DS.3dsx
     TJAP_3DS.cia:
@@ -48,6 +48,8 @@ prerelease:
 
     genre.jsonが置かれたフォルダのサブフォルダに別のgenre.jsonを置くとサブジャンルが出来ます。</li>
 
+    <li><code class="notranslate">SCOREMODE:</code>が正しく機能してなかった不具合の修正</li>
+
     </ul>
 
     <h2 dir="auto">Changelog</h2>
@@ -64,6 +66,9 @@ prerelease:
     You can create subgenres by placing another genre.json file in a subfolder of
     the folder where the genre.json file is located.</li>
 
+    <li>Fixed a bug where <code class="notranslate">SCOREMODE:</code> was not functioning
+    correctly.</li>
+
     </ul>'
   update_notes_md: '## チェンジログ
 
@@ -75,6 +80,8 @@ prerelease:
 
     genre.jsonが置かれたフォルダのサブフォルダに別のgenre.jsonを置くとサブジャンルが出来ます。
 
+    - `SCOREMODE:`が正しく機能してなかった不具合の修正
+
 
     ## Changelog
 
@@ -85,7 +92,9 @@ prerelease:
     - Implementing Subgenres.
 
     You can create subgenres by placing another genre.json file in a subfolder of
-    the folder where the genre.json file is located.'
+    the folder where the genre.json file is located.
+
+    - Fixed a bug where `SCOREMODE:` was not functioning correctly.'
   updated: '2026-11-30T03:19:49Z'
   version: v2.4.5
   version_title: TJAPlayer for 3DS v2.4.5
