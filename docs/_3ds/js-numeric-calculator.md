@@ -33,7 +33,7 @@ llm_generation: minor
 qr:
   3ds-Jnumcalc-1.0.0-3ds.cia: https://db.universal-team.net/assets/images/qr/3ds-jnumcalc-1-0-0-3ds-cia.png
 source: https://github.com/Jaludex/3ds-Jnumcalc
-stars: 0
+stars: 1
 systems:
 - 3DS
 title: J's Numeric Calculator

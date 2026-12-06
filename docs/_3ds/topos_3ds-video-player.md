@@ -31,7 +31,7 @@ stars: 23
 systems:
 - 3DS
 title: topos_3ds-video-player
-update_notes: '<h1 dir="auto">1.12.3.4</h1>
+update_notes: '<p dir="auto">#0.12.3.4</p>
 
   <h2 dir="auto">Direct decoded-frame input for Y2R x2</h2>
 
@@ -102,5 +102,5 @@ update_notes: '<h1 dir="auto">1.12.3.4</h1>
   </ul>'
 updated: '2026-11-02T19:43:17Z'
 version: 1.12.3.4
-version_title: 1.12.3.4
+version_title: 0.12.3.4
 ---
