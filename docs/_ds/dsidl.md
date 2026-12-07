@@ -50,7 +50,7 @@ screenshots:
 - description: Main menu
   url: https://db.universal-team.net/assets/images/screenshots/dsidl/main-menu.png
 source: https://github.com/Epicpkmn11/dsidl
-stars: 30
+stars: 31
 systems:
 - DS
 title: dsidl

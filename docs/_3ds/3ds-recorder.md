@@ -10,25 +10,17 @@ description: Record games, the HOME Menu and apps on your 3DS
 download_page: https://github.com/BolgarMaxym97/3ds-recorder/releases
 downloads:
   3ds-recorder.3dsx:
-    size: 8619624
+    size: 8847056
     size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/3ds-recorder.3dsx
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/3ds-recorder.3dsx
   3ds-recorder.cia:
-    size: 8397760
+    size: 8848320
     size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/3ds-recorder.cia
-  help-support-1.7.0.png:
-    size: 42156
-    size_str: 41 KiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/help-support-1.7.0.png
-  qr-v1.7.0.png:
-    size: 954
-    size_str: 954 Bytes
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/qr-v1.7.0.png
-  update-1.7.0.png:
-    size: 34996
-    size_str: 34 KiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/update-1.7.0.png
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/3ds-recorder.cia
+  qr-v2.0.1.png:
+    size: 943
+    size_str: 943 Bytes
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/qr-v2.0.1.png
 github: BolgarMaxym97/3ds-recorder
 icon: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/icon.png
 image: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/banner.png
@@ -48,331 +40,257 @@ screenshots:
 - description: Settings
   url: https://db.universal-team.net/assets/images/screenshots/3ds-recorder/settings.png
 source: https://github.com/BolgarMaxym97/3ds-recorder
-stars: 147
+stars: 148
 systems:
 - 3DS
 title: 3DS Recorder
 unique_ids:
 - '0xB3DA3'
-update_notes: '<p dir="auto"><strong>3DS Recorder 1.7.0 updates itself: from now on
-  a new version installs from Settings, no PC and no FBI needed. It also fixes a crash
-  when the console is turned off during a recording, and New 3DS games restarting
-  the console after the app.</strong></p>
-
-  <p dir="auto">Tested on an Old 3DS with Luma3DS 13.5: the update from inside the
-  app (CIA, the module swapped and restarted, a dropped Wi-Fi connection, Cancel),
-  power-off during a recording, Mario Kart 7 with a CTRPF plugin. The New 3DS fixes
-  come from the statistics and your reports. If something goes wrong, please <a href="https://github.com/BolgarMaxym97/3ds-recorder/issues/new">open
-  an issue</a> and attach the log (phone page → <strong>Log for the developer</strong>,
-  or <code class="notranslate">/3ds/recorder/app.log</code> and <code class="notranslate">recorder.log</code>
-  from the SD card).</p>
-
-  <h2 dir="auto">What''s new since 1.6.0</h2>
-
-  <ul dir="auto">
-
-  <li>
-
-  <p dir="auto"><strong>Updates from the app</strong> (Settings → App → <strong>Updates</strong>).
-  When the app opens with Wi-Fi it checks for a newer version; a dot on <strong>Settings</strong>
-  shows one, with what is new in your language. <strong>Update</strong> downloads
-  and installs it, <strong>Restart</strong> opens the new version, and the recorder
-  restarts with it (the <code class="notranslate">.3dsx</code>: close it and open
-  it again). A dropped connection goes on from where it stopped. Every update is signed
-  by the developer and each file is checked before anything is installed. The check
-  sends nothing about you or the console; switch <strong>Check Automatically</strong>
-  off to check only when you press <strong>Check Now</strong>. Not while a recording
-  runs.</p>
-
-  <p dir="auto"><strong>This one last time, install 1.7.0 by hand</strong> (FBI, or
-  the QR code below). Every version after it comes through the app.</p>
-
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/update-1.7.0.png"><img
-  src="https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/update-1.7.0.png"
-  width="600" alt="The Updates screen: a new version with what is new, downloading,
-  updated and Restart" style="max-width: 100%;"></a>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Fixed: the console crashed when turned off during a recording
-  with Record Buttons on.</strong> The recording is kept, nothing is written to the
-  card after the power button, and the next start recovers the file.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>New 3DS: Smash Bros and CTGP-7 no longer restart the console
-  when started after 3DS Recorder.</strong> In 1.6.0 the app sometimes still left
-  the next game with the smaller memory.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Fixed: Mario Kart 7 crashing with a CTRPF plugin menu while
-  recording.</strong> Which picture the menu shows is now read from the screen itself.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Fixed: a rare console crash right after the app was updated</strong>
-  (the new recorder started before the old one had quite gone).</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>A recording started from Replay keeps full quality:</strong>
-  it waits up to 1 s for HOME Menu to give memory back instead of starting in the
-  light profile.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Help → Support the project:</strong> QR codes for Ko-fi and
-  the Monobank jar. The links come from the project''s page, so they stay current
-  without an app update; without Wi-Fi the topic is not shown. The Help list now scrolls,
-  and the half-shown last row says there is more below.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Downloading to a phone is private:</strong> the QR address
-  now has a random key, so someone else on the same Wi-Fi cannot fetch your recordings
-  by guessing it. Just scan the code as before.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Luma''s "external FIRMs and modules" option off:</strong>
-  the app opens a screen that says how to turn it on, instead of the error "(luma,
-  FFFFFFFD)" (<a class="issue-link js-issue-link" data-error-text="Failed to load
-  title" data-id="6434347233" data-permission-text="Title is private" data-url="https://github.com/BolgarMaxym97/3ds-recorder/issues/4"
-  data-hovercard-type="issue" data-hovercard-url="/BolgarMaxym97/3ds-recorder/issues/4/hovercard"
-  href="https://github.com/BolgarMaxym97/3ds-recorder/issues/4">#4</a>).</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>The Replay tile says which keys save a clip</strong> while
-  Replay is off.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Deleting a recording while its MP4 is being made</strong>
-  waits for the converter (up to 30 s) instead of "could not delete".</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>The <a href="https://bolgarmaxym97.github.io/3ds-recorder/"
-  rel="nofollow">converter page</a> makes MP4s over 2 GB</strong> in Firefox (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6550256178" data-permission-text="Title
-  is private" data-url="https://github.com/BolgarMaxym97/3ds-recorder/issues/35" data-hovercard-type="issue"
-  data-hovercard-url="/BolgarMaxym97/3ds-recorder/issues/35/hovercard" href="https://github.com/BolgarMaxym97/3ds-recorder/issues/35">#35</a>).</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto">More useful logs: HOME presses, applets, system events and a stuck
-  screen are in <code class="notranslate">app.log</code>.</p>
-
-  </li>
-
-  </ul>
-
-  <p dir="auto">Recordings, settings and the PC converters from 1.6.0 all keep working.</p>
-
-  <p dir="auto"><strong>Install:</strong> <code class="notranslate">3ds-recorder.cia</code>
-  with FBI (or <code class="notranslate">3ds-recorder.3dsx</code> in <code class="notranslate">/3ds/</code>
-  for the Homebrew Launcher). In the Luma menu (hold SELECT at power-on), turn on
-  <strong>Enable loading external FIRMs and modules</strong> (and <strong>Enable game
-  patching</strong> for Launch On Startup). Open 3DS Recorder; <strong>R + SELECT</strong>
-  starts and stops a recording. To update from 1.6.0 or older, install over the old
-  version and open the app once. Details: <a href="https://github.com/BolgarMaxym97/3ds-recorder#readme">README</a>.</p>
-
-  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/qr-v1.7.0.png"><img
-  src="https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/qr-v1.7.0.png"
-  width="160" alt="QR code: 3ds-recorder.cia 1.7.0" style="max-width: 100%;"></a></p>
-
-  <p dir="auto"><strong>Support:</strong> 3DS Recorder is free and stays free. If
-  it is useful to you, there is <a href="https://ko-fi.com/maksymbolhar" rel="nofollow">Ko-fi</a>
-  and a <a href="https://send.monobank.ua/jar/9jJDGho7H8" rel="nofollow">Monobank
-  jar</a>, now in the app too (Help → Support the project). A star, a bug report or
-  a video made with it helps just as much.</p>
-
-  <hr>
-
-  <p dir="auto"><strong>3DS Recorder 1.7.0 оновлюється сам: відтепер нова версія встановлюється
-  з Налаштувань, без комп''ютера і без FBI. А ще виправлено збій, коли консоль вимикали
-  під час запису, і перезапуск New 3DS в іграх після додатка.</strong></p>
-
-  <p dir="auto">Перевірено на Old 3DS з Luma3DS 13.5: оновлення з додатка (CIA, заміна
-  й перезапуск модуля, обрив Wi-Fi, «Скасувати»), вимкнення консолі під час запису,
-  Mario Kart 7 з плагіном CTRPF. Виправлення для New 3DS зроблено за статистикою і
-  вашими звітами. Якщо щось пішло не так, будь ласка, <a href="https://github.com/BolgarMaxym97/3ds-recorder/issues/new">створіть
-  issue</a> і додайте журнал (сторінка в телефоні → <strong>Журнал для розробника</strong>,
-  або <code class="notranslate">/3ds/recorder/app.log</code> і <code class="notranslate">recorder.log</code>
-  з SD-картки).</p>
-
-  <h2 dir="auto">Що нового після 1.6.0</h2>
-
-  <ul dir="auto">
-
-  <li>
-
-  <p dir="auto"><strong>Оновлення з додатка</strong> (Налаштування → Додаток → <strong>Оновлення</strong>).
-  Коли додаток відкривається з Wi-Fi, він перевіряє, чи є новіша версія; крапка на
-  <strong>Налаштуваннях</strong> показує її разом зі списком змін вашою мовою. <strong>Оновити</strong>
-  завантажує і встановлює її, <strong>Перезапустити</strong> відкриває нову версію,
-  і рекордер перезапускається разом із нею (<code class="notranslate">.3dsx</code>:
-  закрийте і відкрийте його знову). Обірване з''єднання продовжується з того самого
-  місця. Кожне оновлення підписане розробником, і кожен файл перевіряється до встановлення.
-  Перевірка не передає нічого про вас чи консоль; вимкніть <strong>Перевіряти самостійно</strong>,
-  щоб перевіряти лише кнопкою <strong>Перевірити</strong>. Не під час запису.</p>
-
-  <p dir="auto"><strong>Востаннє встановіть 1.7.0 вручну</strong> (FBI або QR-код
-  нижче). Усі наступні версії прийдуть через додаток.</p>
-
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/update-1.7.0.png"><img
-  src="https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/update-1.7.0.png"
-  width="600" alt="Екран оновлень: нова версія зі списком змін, завантаження, оновлено
-  і Перезапустити" style="max-width: 100%;"></a>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Виправлено: консоль падала, якщо її вимкнути під час запису
-  з увімкненим «Записувати кнопки».</strong> Запис зберігається, після кнопки живлення
-  на картку нічого не пишеться, а наступний запуск відновлює файл.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>New 3DS: Smash Bros і CTGP-7 більше не перезапускають консоль,
-  якщо їх запустити після 3DS Recorder.</strong> У 1.6.0 додаток іноді все ще лишав
-  наступній грі меншу пам''ять.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Виправлено: Mario Kart 7 падала з меню плагіна CTRPF під час
-  запису.</strong> Яку картинку показує меню, тепер видно з самого екрана.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Виправлено рідкісний збій консолі одразу після оновлення додатка</strong>
-  (новий рекордер стартував, поки старий ще не зовсім завершився).</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Запис, розпочатий із Повтору, зберігає повну якість:</strong>
-  він чекає до 1 с, поки меню HOME віддасть пам''ять, а не стартує в легкому профілі.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Допомога → Підтримати проєкт:</strong> QR-коди для Ko-fi і
-  банки Monobank. Посилання беруться зі сторінки проєкту, тож лишаються актуальними
-  без оновлення додатка; без Wi-Fi розділ не показується. Список Допомоги тепер гортається,
-  а напівпоказаний останній рядок підказує, що нижче є ще.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Завантаження на телефон приватне:</strong> в адресі з QR-коду
-  тепер випадковий ключ, тож хтось інший у тій самій Wi-Fi мережі не забере ваші записи,
-  вгадавши адресу. Просто скануйте код, як і раніше.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Опцію Luma «external FIRMs and modules» вимкнено:</strong>
-  додаток відкриває екран, де сказано, як її увімкнути, замість помилки «(luma, FFFFFFFD)»
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6434347233"
-  data-permission-text="Title is private" data-url="https://github.com/BolgarMaxym97/3ds-recorder/issues/4"
-  data-hovercard-type="issue" data-hovercard-url="/BolgarMaxym97/3ds-recorder/issues/4/hovercard"
-  href="https://github.com/BolgarMaxym97/3ds-recorder/issues/4">#4</a>).</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Плитка Повтору підказує, якими кнопками зберегти кліп,</strong>
-  коли Повтор вимкнено.</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong>Видалення запису, поки з нього робиться MP4,</strong> чекає
-  на конвертер (до 30 с), а не каже «не вдалося видалити».</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto"><strong><a href="https://bolgarmaxym97.github.io/3ds-recorder/" rel="nofollow">Сторінка
-  конвертера</a> робить MP4 понад 2 ГБ</strong> у Firefox (<a class="issue-link js-issue-link"
-  data-error-text="Failed to load title" data-id="6550256178" data-permission-text="Title
-  is private" data-url="https://github.com/BolgarMaxym97/3ds-recorder/issues/35" data-hovercard-type="issue"
-  data-hovercard-url="/BolgarMaxym97/3ds-recorder/issues/35/hovercard" href="https://github.com/BolgarMaxym97/3ds-recorder/issues/35">#35</a>).</p>
-
-  </li>
-
-  <li>
-
-  <p dir="auto">Корисніші журнали: натискання HOME, аплети, системні події і завислий
-  екран тепер є в <code class="notranslate">app.log</code>.</p>
-
-  </li>
-
-  </ul>
-
-  <p dir="auto">Записи, налаштування і конвертери для ПК з 1.6.0 і далі працюють.</p>
-
-  <p dir="auto"><strong>Встановлення:</strong> <code class="notranslate">3ds-recorder.cia</code>
-  через FBI (або <code class="notranslate">3ds-recorder.3dsx</code> у <code class="notranslate">/3ds/</code>
-  для Homebrew Launcher). У меню Luma (затисніть SELECT під час увімкнення) увімкніть
-  <strong>Enable loading external FIRMs and modules</strong> (і <strong>Enable game
-  patching</strong> для «Запуску з консоллю»). Відкрийте 3DS Recorder; <strong>R +
-  SELECT</strong> починає і зупиняє запис. Щоб оновитися з 1.6.0 чи старішої, встановіть
-  поверх старої версії і відкрийте додаток один раз. Подробиці: <a href="https://github.com/BolgarMaxym97/3ds-recorder/blob/main/README.uk.md">README</a>.</p>
-
-  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/qr-v1.7.0.png"><img
-  src="https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v1.7.0/qr-v1.7.0.png"
-  width="160" alt="QR-код: 3ds-recorder.cia 1.7.0" style="max-width: 100%;"></a></p>
-
-  <p dir="auto"><strong>Підтримка:</strong> 3DS Recorder безкоштовний і таким лишиться.
-  Якщо він вам знадобився, є <a href="https://ko-fi.com/maksymbolhar" rel="nofollow">Ko-fi</a>
-  і <a href="https://send.monobank.ua/jar/9jJDGho7H8" rel="nofollow">банка Monobank</a>,
-  тепер і в самому додатку (Допомога → Підтримати проєкт). Зірка, звіт про помилку
-  чи відео, записане ним, допомагають не менше.</p>'
-updated: '2026-11-23T20:23:14Z'
-version: v1.7.0
-version_title: 3DS Recorder 1.7.0
+update_notes: "<p dir=\"auto\"><strong>2.0.1 fixes Replay after the console is turned\
+  \ on.</strong> In 2.0.0, with the recorder started with the console (Launch On Startup),\
+  \ Replay did not start in a game until you made a recording: the recorder waited\
+  \ for the next recording's file, which itself waits until no game has started for\
+  \ 45 s. Replay now starts about 15 s into the game as before, and the LED glows\
+  \ faint blue again. Tested on an Old 3DS. Everything below is 2.0, for those coming\
+  \ from 1.7.0.</p>\n<hr>\n<p dir=\"auto\"><strong>3DS Recorder 2.0 is the big update:\
+  \ a new look, screenshots on a hotkey, your voice in recordings, an LED that is\
+  \ yours, 45 and 60 fps on New 3DS, Smooth 60 on the phone page and Record From Replay.</strong></p>\n\
+  <details open=\"\" class=\"details-reset border rounded-2\">\n  <summary class=\"\
+  tmp-px-3 py-2\">\n    <svg aria-hidden=\"true\" data-component=\"Octicon\" height=\"\
+  16\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" data-view-component=\"true\"\
+  \ class=\"octicon octicon-device-camera-video\">\n    <path d=\"M16 3.75v8.5a.75.75\
+  \ 0 0 1-1.136.643L11 10.575v.675A1.75 1.75 0 0 1 9.25 13h-7.5A1.75 1.75 0 0 1 0\
+  \ 11.25v-6.5C0 3.784.784 3 1.75 3h7.5c.966 0 1.75.784 1.75 1.75v.675l3.864-2.318A.75.75\
+  \ 0 0 1 16 3.75Zm-6.5 1a.25.25 0 0 0-.25-.25h-7.5a.25.25 0 0 0-.25.25v6.5c0 .138.112.25.25.25h7.5a.25.25\
+  \ 0 0 0 .25-.25v-6.5ZM11 8.825l3.5 2.1v-5.85l-3.5 2.1Z\"></path>\n</svg>\n    <span\
+  \ class=\"m-1\">promo-2.0.0-readme.mp4</span>\n    <span class=\"dropdown-caret\"\
+  ></span>\n  </summary>\n\n  <video src=\"https://github.com/user-attachments/assets/69220bbb-92ee-4c12-b530-d71d68ec25d0\"\
+  \ data-canonical-src=\"https://github.com/user-attachments/assets/69220bbb-92ee-4c12-b530-d71d68ec25d0\"\
+  \ controls=\"controls\" muted=\"muted\" class=\"d-block rounded-bottom-2 border-top\
+  \ width-fit\" style=\"max-height:640px; min-height: 200px\">\n\n  </video>\n</details>\n\
+  \n<p dir=\"auto\">Tested on an Old 3DS with Luma3DS 13.5. We have no New 3DS to\
+  \ test on: everything New 3DS does by default runs the same code as 1.7.0, and the\
+  \ new 45 / 60 fps are opt-in. If something goes wrong, please <a href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/new\"\
+  >open an issue</a> and attach the log (phone page → <strong>Log for the developer</strong>,\
+  \ or <code class=\"notranslate\">/3ds/recorder/app.log</code> and <code class=\"\
+  notranslate\">recorder.log</code> from the SD card).</p>\n<p dir=\"auto\"><a target=\"\
+  _blank\" rel=\"noopener noreferrer\" href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.0/new-in-2.0.png\"\
+  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.0/new-in-2.0.png\"\
+  \ width=\"800\" alt=\"3DS Recorder 2.0 on an Old 3DS: the panel, LED Studio, Screenshots,\
+  \ Microphone, Record From Replay, the Gallery by day\" style=\"max-width: 100%;\"\
+  ></a></p>\n<h2 dir=\"auto\">What's new in 2.0 (since 1.7.0)</h2>\n<ul dir=\"auto\"\
+  >\n<li><strong>A new look</strong> (<a class=\"issue-link js-issue-link\" data-error-text=\"\
+  Failed to load title\" data-id=\"6611465478\" data-permission-text=\"Title is private\"\
+  \ data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/40\" data-hovercard-type=\"\
+  issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/40/hovercard\" href=\"\
+  https://github.com/BolgarMaxym97/3ds-recorder/issues/40\">#40</a>, <a class=\"issue-link\
+  \ js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6610675835\"\
+  \ data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/39\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/39/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/39\">#39</a>). The\
+  \ panel has a card for Recorder, Replay and Screenshots, each with its hotkey, a\
+  \ switch and a gear for its settings. Settings are grouped the same way: Recorder,\
+  \ Replay, Screenshots, LED, App, Language. Every hotkey is changed on one screen\
+  \ that says which buttons are not allowed and why.</li>\n<li><strong>Screenshots:\
+  \ Y + SELECT</strong> in a game or HOME. Both screens (or one) in one picture, taken\
+  \ from the recording's own frame while you record, so nothing slows down. The LED\
+  \ glows violet. In the Gallery a camera filter shows them, Rosalina's screenshots\
+  \ too; <strong>Y</strong> sends one to a phone as PNG. Files: <code class=\"notranslate\"\
+  >/3ds/recorder/screenshots/</code>.</li>\n<li><strong>The Gallery groups everything\
+  \ by day</strong> (Today, Yesterday, dates) and shows on each recording what is\
+  \ being done to it: queued, converting, compacting a clip, joining. Filters for\
+  \ recordings, clips and screenshots. One list again: Settings → App → <strong>Gallery\
+  \ By Day</strong>.</li>\n<li><strong>Record Voice</strong> (<a class=\"issue-link\
+  \ js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6455562506\"\
+  \ data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/11\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/11/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/11\">#11</a>): Settings\
+  \ → Recorder → Microphone. Your voice from the console's microphone in normal recordings,\
+  \ mixed with the game in the player and the MP4s (voice and game volume, noise filter).\
+  \ The recording keeps both sounds apart, so the converter page can mix them again.\
+  \ Off at first.</li>\n<li><strong>LED Studio</strong> (<a class=\"issue-link js-issue-link\"\
+  \ data-error-text=\"Failed to load title\" data-id=\"6622819762\" data-permission-text=\"\
+  Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/41\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/41/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/41\">#41</a>): Settings\
+  \ → LED. For each event (ready, recording, Replay, saved, error, screenshot) its\
+  \ colour, pattern, brightness and speed, or no light. Presets: Default, Subtle,\
+  \ Off. <strong>A</strong> shows it on the console.</li>\n<li><strong>Record From\
+  \ Replay</strong> (Settings → Replay, off at first): pressed late? R + SELECT while\
+  \ Replay runs starts the recording with Replay's last seconds, and the app joins\
+  \ them into one recording.</li>\n<li><strong>Replay clips are there at once:</strong>\
+  \ a clip is in the Gallery the moment you press X + SELECT, ready to watch and download.\
+  \ The app makes its file smaller later (<em>Compacting clip</em>), before the MP4s.</li>\n\
+  <li><strong>New 3DS: 45 and 60 fps</strong> (Settings → Recorder → Frame rate):\
+  \ every frame of a 60 fps game. When the card cannot keep up, the recording steps\
+  \ down to 45, then 30 by itself. Frame times now follow the screen's own refresh,\
+  \ so recordings move as evenly as the game.</li>\n<li><strong>New 3DS: ZL and ZR\
+  \ in hotkeys</strong> (<a class=\"issue-link js-issue-link\" data-error-text=\"\
+  Failed to load title\" data-id=\"6595442716\" data-permission-text=\"Title is private\"\
+  \ data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/37\" data-hovercard-type=\"\
+  issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/37/hovercard\" href=\"\
+  https://github.com/BolgarMaxym97/3ds-recorder/issues/37\">#37</a>, <a class=\"issue-link\
+  \ js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6609738844\"\
+  \ data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/38\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/38/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/38\">#38</a>).</li>\n\
+  <li><strong>Smooth 60 on the phone and converter page:</strong> a small neural network\
+  \ in your browser makes the frames between the recorded ones, so a 60 fps game recorded\
+  \ at 30 plays as smoothly as on the console. Nothing is uploaded.</li>\n<li><strong>A\
+  \ 3D HOME Menu banner</strong> with its own sound.</li>\n<li><strong>Faster MP4s:</strong>\
+  \ the converter's steps are faster, and on an Old 3DS writing the MP4 no longer\
+  \ stalls the card (a 36 s recording: 123 s of card time down to 3 s).</li>\n<li><strong>Fixed:\
+  \ CTGP-7 never loaded on an Old 3DS while the recorder ran</strong> (<a class=\"\
+  issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6478030625\"\
+  \ data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/25\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/25/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/25\">#25</a>). It\
+  \ now restarts as without the recorder; Launch On Startup records it.</li>\n<li><strong>Fixed:\
+  \ the console rebooted when a recording started right as a game launched</strong>\
+  \ (a diagnostic DSP scan from 1.6.0, now removed).</li>\n<li><strong>Fixed: the\
+  \ phone page stopped after the lid was closed and opened;</strong> it now goes on\
+  \ by itself.</li>\n<li>Smaller fixes: the SD card stays quiet while a game loads;\
+  \ saving LED Studio no longer risks a half-written <code class=\"notranslate\">config.ini</code>;\
+  \ a recording being deleted cannot be opened; a Replay clip downloaded as <code\
+  \ class=\"notranslate\">.r3d</code> right after it was saved now waits until it\
+  \ is ready.</li>\n</ul>\n<p dir=\"auto\"><strong>Update:</strong> from 1.7.0 the\
+  \ app updates itself (Settings → App → <strong>Updates</strong> → <strong>Update</strong>,\
+  \ then <strong>Restart</strong>). Or use <a href=\"https://github.com/Universal-Team/Universal-Updater\"\
+  >Universal Updater</a>, or install <code class=\"notranslate\">3ds-recorder.cia</code>\
+  \ over the old version with FBI (QR code below). Recordings and settings stay; your\
+  \ hotkeys and defaults do not change.</p>\n<p dir=\"auto\"><strong>Install:</strong>\
+  \ <code class=\"notranslate\">3ds-recorder.cia</code> with FBI (or <code class=\"\
+  notranslate\">3ds-recorder.3dsx</code> in <code class=\"notranslate\">/3ds/</code>\
+  \ for the Homebrew Launcher). In the Luma menu (hold SELECT at power-on), turn on\
+  \ <strong>Enable loading external FIRMs and modules</strong> (and <strong>Enable\
+  \ game patching</strong> for Launch On Startup). Open 3DS Recorder; <strong>R +\
+  \ SELECT</strong> starts and stops a recording, <strong>Y + SELECT</strong> takes\
+  \ a screenshot. Details: <a href=\"https://github.com/BolgarMaxym97/3ds-recorder#readme\"\
+  >README</a>.</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/qr-v2.0.1.png\"\
+  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/qr-v2.0.1.png\"\
+  \ width=\"160\" alt=\"QR code: 3ds-recorder.cia 2.0.1\" style=\"max-width: 100%;\"\
+  ></a></p>\n<p dir=\"auto\">The promo video (<code class=\"notranslate\">promo-2.0.0.mp4</code>,\
+  \ 1080p60) and screenshots of the new screens from a real Old 3DS are in the <a\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.0.0\">2.0.0\
+  \ release</a>.</p>\n<p dir=\"auto\"><strong>Support:</strong> 3DS Recorder is free\
+  \ and stays free. If it is useful to you, there is <a href=\"https://ko-fi.com/maksymbolhar\"\
+  \ rel=\"nofollow\">Ko-fi</a> and a <a href=\"https://send.monobank.ua/jar/9jJDGho7H8\"\
+  \ rel=\"nofollow\">Monobank jar</a> (also in the app: Help → Support the project).\
+  \ A star, a bug report or a video made with it helps just as much.</p>\n<hr>\n<p\
+  \ dir=\"auto\"><strong>2.0.1 виправляє Повтор після ввімкнення консолі.</strong>\
+  \ У 2.0.0, коли рекордер стартував разом з консоллю (Запуск з консоллю), Повтор\
+  \ у грі не запускався, доки ви не зробите запис: рекордер чекав файл для наступного\
+  \ запису, а той сам чекає, доки 45 с не запускалось жодної гри. Тепер Повтор, як\
+  \ і раніше, стартує приблизно через 15 с гри, і LED знову слабко світиться синім.\
+  \ Перевірено на Old 3DS. Усе нижче — це 2.0, для тих, хто оновлюється з 1.7.0.</p>\n\
+  <hr>\n<p dir=\"auto\"><strong>3DS Recorder 2.0 — велике оновлення: новий вигляд,\
+  \ скріншоти на хоткей, ваш голос у записах, LED на ваш смак, 45 і 60 fps на New\
+  \ 3DS, «Плавно 60» на сторінці для телефона і «Запис із Повтору».</strong></p>\n\
+  <p dir=\"auto\">Перевірено на Old 3DS з Luma3DS 13.5. New 3DS для тестів у нас немає:\
+  \ усе, що New 3DS робить за замовчуванням, працює на тому самому коді, що й у 1.7.0,\
+  \ а нові 45 / 60 fps вмикаються лише вручну. Якщо щось пішло не так, будь ласка,\
+  \ <a href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/new\">створіть\
+  \ issue</a> і додайте журнал (сторінка в телефоні → <strong>Журнал для розробника</strong>,\
+  \ або <code class=\"notranslate\">/3ds/recorder/app.log</code> і <code class=\"\
+  notranslate\">recorder.log</code> з SD-картки).</p>\n<h2 dir=\"auto\">Що нового\
+  \ у 2.0 (після 1.7.0)</h2>\n<ul dir=\"auto\">\n<li><strong>Новий вигляд</strong>\
+  \ (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\"\
+  \ data-id=\"6611465478\" data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/40\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/40/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/40\">#40</a>, <a class=\"\
+  issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6610675835\"\
+  \ data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/39\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/39/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/39\">#39</a>). На\
+  \ пульті — картки «Рекордер», «Повтор» і «Скріншоти», кожна зі своїм хоткеєм, перемикачем\
+  \ і шестірнею для налаштувань. Налаштування згруповано так само: Рекордер, Повтор,\
+  \ Скріншоти, LED, Додаток, Мова. Кожен хоткей змінюється на одному екрані, який\
+  \ пояснює, які кнопки не можна і чому.</li>\n<li><strong>Скріншоти: Y + SELECT</strong>\
+  \ у грі чи HOME. Обидва екрани (або один) на одній картинці; під час запису кадр\
+  \ береться із самого запису, тож нічого не гальмує. LED світиться фіолетовим. У\
+  \ Галереї їх показує фільтр із камерою, і скріншоти Rosalina теж; <strong>Y</strong>\
+  \ надсилає скріншот на телефон у PNG. Файли: <code class=\"notranslate\">/3ds/recorder/screenshots/</code>.</li>\n\
+  <li><strong>Галерея групує все за днями</strong> (сьогодні, вчора, дати) і показує\
+  \ на самому записі, що з ним відбувається: у черзі, конвертується, кліп стискається,\
+  \ записи склеюються. Фільтри для записів, кліпів і скріншотів. Знову один список:\
+  \ Налаштування → Додаток → <strong>Галерея за днями</strong>.</li>\n<li><strong>Записувати\
+  \ голос</strong> (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed\
+  \ to load title\" data-id=\"6455562506\" data-permission-text=\"Title is private\"\
+  \ data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/11\" data-hovercard-type=\"\
+  issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/11/hovercard\" href=\"\
+  https://github.com/BolgarMaxym97/3ds-recorder/issues/11\">#11</a>): Налаштування\
+  \ → Рекордер → Мікрофон. Ваш голос із мікрофона консолі у звичайних записах; програвач\
+  \ і MP4 змішують його з грою (гучність голосу й гри, фільтр шуму). Запис зберігає\
+  \ обидва звуки окремо, тож сторінка конвертера може змішати їх по-своєму. Спершу\
+  \ вимкнено.</li>\n<li><strong>LED-студія</strong> (<a class=\"issue-link js-issue-link\"\
+  \ data-error-text=\"Failed to load title\" data-id=\"6622819762\" data-permission-text=\"\
+  Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/41\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/41/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/41\">#41</a>): Налаштування\
+  \ → LED. Для кожної події (готовий, запис, Повтор, збережено, помилка, скріншот)\
+  \ — свій колір, візерунок, яскравість і швидкість, або без світла. Готові набори:\
+  \ «Звичайний», «Тихий», «Вимк.». <strong>A</strong> показує подію на консолі.</li>\n\
+  <li><strong>Запис із Повтору</strong> (Налаштування → Повтор, спершу вимкнено):\
+  \ натиснули запізно? R + SELECT, поки працює Повтор, починає запис з останніх секунд\
+  \ Повтору, а додаток склеює їх в один запис.</li>\n<li><strong>Кліпи Повтору — одразу:</strong>\
+  \ кліп у Галереї в ту ж мить, коли натиснуто X + SELECT, його можна дивитися й завантажувати.\
+  \ Файл додаток зменшить пізніше («Стискаю кліп»), перед MP4.</li>\n<li><strong>New\
+  \ 3DS: 45 і 60 fps</strong> (Налаштування → Рекордер → Частота кадрів): кожен кадр\
+  \ гри на 60 fps. Якщо картка не встигає, запис сам знижує частоту до 45, потім до\
+  \ 30. Час кадрів тепер іде за оновленням самого екрана, тож записи рухаються так\
+  \ само рівно, як гра.</li>\n<li><strong>New 3DS: ZL і ZR у хоткеях</strong> (<a\
+  \ class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"\
+  6595442716\" data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/37\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/37/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/37\">#37</a>, <a class=\"\
+  issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6609738844\"\
+  \ data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/38\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/38/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/38\">#38</a>).</li>\n\
+  <li><strong>«Плавно 60» на телефоні й сторінці конвертера:</strong> невелика нейромережа\
+  \ у браузері домальовує кадри між записаними, тож гра на 60 fps, записана з 30,\
+  \ грає так само плавно, як на консолі. Нічого не вивантажується.</li>\n<li><strong>3D-банер\
+  \ у меню HOME</strong> з власним звуком.</li>\n<li><strong>Швидші MP4:</strong>\
+  \ кроки конвертера швидші, а на Old 3DS запис MP4 більше не гальмує картку (запис\
+  \ на 36 с: зі 123 с роботи картки до 3 с).</li>\n<li><strong>Виправлено: CTGP-7\
+  \ не запускалась на Old 3DS, поки працював рекордер</strong> (<a class=\"issue-link\
+  \ js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6478030625\"\
+  \ data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/25\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/25/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/25\">#25</a>). Тепер\
+  \ вона перезапускається як без рекордера; із запуском з консоллю записується.</li>\n\
+  <li><strong>Виправлено: консоль перезавантажувалась, коли запис починався саме під\
+  \ час запуску гри</strong> (діагностичне сканування DSP з 1.6.0, тепер прибране).</li>\n\
+  <li><strong>Виправлено: сторінка в телефоні зупинялась після закриття й відкриття\
+  \ кришки;</strong> тепер продовжує сама.</li>\n<li>Дрібніше: SD-картка мовчить,\
+  \ поки гра завантажується; збереження LED-студії більше не ризикує наполовину записаним\
+  \ <code class=\"notranslate\">config.ini</code>; запис, який видаляється, не відкривається;\
+  \ кліп Повтору, завантажений як <code class=\"notranslate\">.r3d</code> одразу після\
+  \ збереження, тепер чекає, доки буде готовий.</li>\n</ul>\n<p dir=\"auto\"><strong>Оновлення:</strong>\
+  \ з 1.7.0 додаток оновлюється сам (Налаштування → Додаток → <strong>Оновлення</strong>\
+  \ → <strong>Оновити</strong>, потім <strong>Перезапустити</strong>). Або через <a\
+  \ href=\"https://github.com/Universal-Team/Universal-Updater\">Universal Updater</a>,\
+  \ або встановіть <code class=\"notranslate\">3ds-recorder.cia</code> поверх старої\
+  \ версії через FBI (QR-код вище). Записи й налаштування лишаються; ваші хоткеї й\
+  \ типові значення не змінюються.</p>\n<p dir=\"auto\"><strong>Встановлення:</strong>\
+  \ <code class=\"notranslate\">3ds-recorder.cia</code> через FBI (або <code class=\"\
+  notranslate\">3ds-recorder.3dsx</code> у <code class=\"notranslate\">/3ds/</code>\
+  \ для Homebrew Launcher). У меню Luma (тримайте SELECT під час увімкнення) увімкніть\
+  \ <strong>Enable loading external FIRMs and modules</strong> (і <strong>Enable game\
+  \ patching</strong> для запуску з консоллю). Відкрийте 3DS Recorder; <strong>R +\
+  \ SELECT</strong> починає і зупиняє запис, <strong>Y + SELECT</strong> робить скріншот.\
+  \ Подробиці: <a href=\"https://github.com/BolgarMaxym97/3ds-recorder/blob/main/README.uk.md\"\
+  >README</a>.</p>\n<p dir=\"auto\">Промо-відео (<code class=\"notranslate\">promo-2.0.0.mp4</code>,\
+  \ 1080p60) і скріни нових екранів зі справжньої Old 3DS — у <a href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.0.0\"\
+  >релізі 2.0.0</a>.</p>\n<p dir=\"auto\"><strong>Підтримка:</strong> 3DS Recorder\
+  \ безкоштовний і таким лишиться. Якщо він вам корисний, є <a href=\"https://ko-fi.com/maksymbolhar\"\
+  \ rel=\"nofollow\">Ko-fi</a> і <a href=\"https://send.monobank.ua/jar/9jJDGho7H8\"\
+  \ rel=\"nofollow\">банка Monobank</a> (і в додатку: Допомога → Підтримати проєкт).\
+  \ Зірка, звіт про помилку чи відео, зроблене з ним, допомагають не менше.</p>"
+updated: '2026-12-07T16:50:19Z'
+version: v2.0.1
+version_title: 3DS Recorder 2.0.1
 website: https://github.com/BolgarMaxym97/3ds-recorder
 ---
 Records the whole console: both screens with game sound, in any game, the HOME Menu or a system app. Press a button combination to start and again to stop, and the video is saved to the SD card. No PC or capture card needed.
