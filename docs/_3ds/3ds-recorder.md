@@ -10,17 +10,17 @@ description: Record games, the HOME Menu and apps on your 3DS
 download_page: https://github.com/BolgarMaxym97/3ds-recorder/releases
 downloads:
   3ds-recorder.3dsx:
-    size: 8847056
+    size: 8851516
     size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/3ds-recorder.3dsx
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/3ds-recorder.3dsx
   3ds-recorder.cia:
-    size: 8848320
+    size: 8852416
     size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/3ds-recorder.cia
-  qr-v2.0.1.png:
-    size: 943
-    size_str: 943 Bytes
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/qr-v2.0.1.png
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/3ds-recorder.cia
+  qr-v2.0.2.png:
+    size: 1491
+    size_str: 1 KiB
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/qr-v2.0.2.png
 github: BolgarMaxym97/3ds-recorder
 icon: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/icon.png
 image: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/banner.png
@@ -46,22 +46,31 @@ systems:
 title: 3DS Recorder
 unique_ids:
 - '0xB3DA3'
-update_notes: "<p dir=\"auto\"><strong>2.0.1 fixes Replay after the console is turned\
-  \ on.</strong> In 2.0.0, with the recorder started with the console (Launch On Startup),\
-  \ Replay did not start in a game until you made a recording: the recorder waited\
-  \ for the next recording's file, which itself waits until no game has started for\
-  \ 45 s. Replay now starts about 15 s into the game as before, and the LED glows\
-  \ faint blue again. Tested on an Old 3DS. Everything below is 2.0, for those coming\
-  \ from 1.7.0.</p>\n<hr>\n<p dir=\"auto\"><strong>3DS Recorder 2.0 is the big update:\
-  \ a new look, screenshots on a hotkey, your voice in recordings, an LED that is\
-  \ yours, 45 and 60 fps on New 3DS, Smooth 60 on the phone page and Record From Replay.</strong></p>\n\
-  <details open=\"\" class=\"details-reset border rounded-2\">\n  <summary class=\"\
-  tmp-px-3 py-2\">\n    <svg aria-hidden=\"true\" data-component=\"Octicon\" height=\"\
-  16\" viewBox=\"0 0 16 16\" version=\"1.1\" width=\"16\" data-view-component=\"true\"\
-  \ class=\"octicon octicon-device-camera-video\">\n    <path d=\"M16 3.75v8.5a.75.75\
-  \ 0 0 1-1.136.643L11 10.575v.675A1.75 1.75 0 0 1 9.25 13h-7.5A1.75 1.75 0 0 1 0\
-  \ 11.25v-6.5C0 3.784.784 3 1.75 3h7.5c.966 0 1.75.784 1.75 1.75v.675l3.864-2.318A.75.75\
-  \ 0 0 1 16 3.75Zm-6.5 1a.25.25 0 0 0-.25-.25h-7.5a.25.25 0 0 0-.25.25v6.5c0 .138.112.25.25.25h7.5a.25.25\
+update_notes: "<p dir=\"auto\"><strong>2.0.2 fixes HOME freezing the console on New\
+  \ 3DS when a hotkey has ZL or ZR.</strong> The recorder kept one of the two connections\
+  \ the system allows to the service that reads ZL / ZR, and HOME Menu then waited\
+  \ for one forever. It now takes one only for a moment. If you changed your hotkeys\
+  \ to get around it, ZL / ZR are safe again. Also: updating the <code class=\"notranslate\"\
+  >.3dsx</code> from the app (Homebrew Launcher) works now, and the phone page no\
+  \ longer shows an error when it is hidden right after saving. Tested on an Old 3DS\
+  \ (the update, recording, Replay, Download). We have no New 3DS: the ZL / ZR fix\
+  \ was checked on an Old 3DS, which has the same service.</p>\n<p dir=\"auto\"><strong>2.0.1\
+  \ fixed Replay after the console is turned on.</strong> In 2.0.0, with the recorder\
+  \ started with the console (Launch On Startup), Replay did not start in a game until\
+  \ you made a recording: the recorder waited for the next recording's file, which\
+  \ itself waits until no game has started for 45 s. Replay now starts about 15 s\
+  \ into the game as before, and the LED glows faint blue again. Tested on an Old\
+  \ 3DS. Everything below is 2.0, for those coming from 1.7.0.</p>\n<hr>\n<p dir=\"\
+  auto\"><strong>3DS Recorder 2.0 is the big update: a new look, screenshots on a\
+  \ hotkey, your voice in recordings, an LED that is yours, 45 and 60 fps on New 3DS,\
+  \ Smooth 60 on the phone page and Record From Replay.</strong></p>\n<details open=\"\
+  \" class=\"details-reset border rounded-2\">\n  <summary class=\"tmp-px-3 py-2\"\
+  >\n    <svg aria-hidden=\"true\" data-component=\"Octicon\" height=\"16\" viewBox=\"\
+  0 0 16 16\" version=\"1.1\" width=\"16\" data-view-component=\"true\" class=\"octicon\
+  \ octicon-device-camera-video\">\n    <path d=\"M16 3.75v8.5a.75.75 0 0 1-1.136.643L11\
+  \ 10.575v.675A1.75 1.75 0 0 1 9.25 13h-7.5A1.75 1.75 0 0 1 0 11.25v-6.5C0 3.784.784\
+  \ 3 1.75 3h7.5c.966 0 1.75.784 1.75 1.75v.675l3.864-2.318A.75.75 0 0 1 16 3.75Zm-6.5\
+  \ 1a.25.25 0 0 0-.25-.25h-7.5a.25.25 0 0 0-.25.25v6.5c0 .138.112.25.25.25h7.5a.25.25\
   \ 0 0 0 .25-.25v-6.5ZM11 8.825l3.5 2.1v-5.85l-3.5 2.1Z\"></path>\n</svg>\n    <span\
   \ class=\"m-1\">promo-2.0.0-readme.mp4</span>\n    <span class=\"dropdown-caret\"\
   ></span>\n  </summary>\n\n  <video src=\"https://github.com/user-attachments/assets/69220bbb-92ee-4c12-b530-d71d68ec25d0\"\
@@ -167,9 +176,9 @@ update_notes: "<p dir=\"auto\"><strong>2.0.1 fixes Replay after the console is t
   \ SELECT</strong> starts and stops a recording, <strong>Y + SELECT</strong> takes\
   \ a screenshot. Details: <a href=\"https://github.com/BolgarMaxym97/3ds-recorder#readme\"\
   >README</a>.</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\"\
-  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/qr-v2.0.1.png\"\
-  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.1/qr-v2.0.1.png\"\
-  \ width=\"160\" alt=\"QR code: 3ds-recorder.cia 2.0.1\" style=\"max-width: 100%;\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/qr-v2.0.2.png\"\
+  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/qr-v2.0.2.png\"\
+  \ width=\"160\" alt=\"QR code: 3ds-recorder.cia 2.0.2\" style=\"max-width: 100%;\"\
   ></a></p>\n<p dir=\"auto\">The promo video (<code class=\"notranslate\">promo-2.0.0.mp4</code>,\
   \ 1080p60) and screenshots of the new screens from a real Old 3DS are in the <a\
   \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.0.0\">2.0.0\
@@ -178,20 +187,28 @@ update_notes: "<p dir=\"auto\"><strong>2.0.1 fixes Replay after the console is t
   \ rel=\"nofollow\">Ko-fi</a> and a <a href=\"https://send.monobank.ua/jar/9jJDGho7H8\"\
   \ rel=\"nofollow\">Monobank jar</a> (also in the app: Help → Support the project).\
   \ A star, a bug report or a video made with it helps just as much.</p>\n<hr>\n<p\
-  \ dir=\"auto\"><strong>2.0.1 виправляє Повтор після ввімкнення консолі.</strong>\
-  \ У 2.0.0, коли рекордер стартував разом з консоллю (Запуск з консоллю), Повтор\
-  \ у грі не запускався, доки ви не зробите запис: рекордер чекав файл для наступного\
-  \ запису, а той сам чекає, доки 45 с не запускалось жодної гри. Тепер Повтор, як\
-  \ і раніше, стартує приблизно через 15 с гри, і LED знову слабко світиться синім.\
-  \ Перевірено на Old 3DS. Усе нижче — це 2.0, для тих, хто оновлюється з 1.7.0.</p>\n\
-  <hr>\n<p dir=\"auto\"><strong>3DS Recorder 2.0 — велике оновлення: новий вигляд,\
-  \ скріншоти на хоткей, ваш голос у записах, LED на ваш смак, 45 і 60 fps на New\
-  \ 3DS, «Плавно 60» на сторінці для телефона і «Запис із Повтору».</strong></p>\n\
-  <p dir=\"auto\">Перевірено на Old 3DS з Luma3DS 13.5. New 3DS для тестів у нас немає:\
-  \ усе, що New 3DS робить за замовчуванням, працює на тому самому коді, що й у 1.7.0,\
-  \ а нові 45 / 60 fps вмикаються лише вручну. Якщо щось пішло не так, будь ласка,\
-  \ <a href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/new\">створіть\
-  \ issue</a> і додайте журнал (сторінка в телефоні → <strong>Журнал для розробника</strong>,\
+  \ dir=\"auto\"><strong>2.0.2 виправляє зависання консолі в HOME на New 3DS, коли\
+  \ в хоткеї є ZL чи ZR.</strong> Рекордер тримав одне з двох з'єднань, які система\
+  \ дає службі кнопок ZL / ZR, і меню HOME чекало вільного без кінця. Тепер рекордер\
+  \ бере його лише на мить. Якщо ви змінили хоткеї, щоб обійти це, ZL / ZR знову безпечні.\
+  \ Також: оновлення <code class=\"notranslate\">.3dsx</code> із додатку (Homebrew\
+  \ Launcher) тепер працює, а сторінка в телефоні більше не показує помилку, якщо\
+  \ її сховати одразу після збереження. Перевірено на Old 3DS (оновлення, запис, Повтор,\
+  \ передача на телефон). New 3DS у нас немає: виправлення ZL / ZR перевірено на Old\
+  \ 3DS, де є та сама служба.</p>\n<p dir=\"auto\"><strong>2.0.1 виправив Повтор після\
+  \ ввімкнення консолі.</strong> У 2.0.0, коли рекордер стартував разом з консоллю\
+  \ (Запуск з консоллю), Повтор у грі не запускався, доки ви не зробите запис: рекордер\
+  \ чекав файл для наступного запису, а той сам чекає, доки 45 с не запускалось жодної\
+  \ гри. Тепер Повтор, як і раніше, стартує приблизно через 15 с гри, і LED знову\
+  \ слабко світиться синім. Перевірено на Old 3DS. Усе нижче — це 2.0, для тих, хто\
+  \ оновлюється з 1.7.0.</p>\n<hr>\n<p dir=\"auto\"><strong>3DS Recorder 2.0 — велике\
+  \ оновлення: новий вигляд, скріншоти на хоткей, ваш голос у записах, LED на ваш\
+  \ смак, 45 і 60 fps на New 3DS, «Плавно 60» на сторінці для телефона і «Запис із\
+  \ Повтору».</strong></p>\n<p dir=\"auto\">Перевірено на Old 3DS з Luma3DS 13.5.\
+  \ New 3DS для тестів у нас немає: усе, що New 3DS робить за замовчуванням, працює\
+  \ на тому самому коді, що й у 1.7.0, а нові 45 / 60 fps вмикаються лише вручну.\
+  \ Якщо щось пішло не так, будь ласка, <a href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/new\"\
+  >створіть issue</a> і додайте журнал (сторінка в телефоні → <strong>Журнал для розробника</strong>,\
   \ або <code class=\"notranslate\">/3ds/recorder/app.log</code> і <code class=\"\
   notranslate\">recorder.log</code> з SD-картки).</p>\n<h2 dir=\"auto\">Що нового\
   \ у 2.0 (після 1.7.0)</h2>\n<ul dir=\"auto\">\n<li><strong>Новий вигляд</strong>\
@@ -288,9 +305,9 @@ update_notes: "<p dir=\"auto\"><strong>2.0.1 fixes Replay after the console is t
   \ rel=\"nofollow\">Ko-fi</a> і <a href=\"https://send.monobank.ua/jar/9jJDGho7H8\"\
   \ rel=\"nofollow\">банка Monobank</a> (і в додатку: Допомога → Підтримати проєкт).\
   \ Зірка, звіт про помилку чи відео, зроблене з ним, допомагають не менше.</p>"
-updated: '2026-12-07T16:50:19Z'
-version: v2.0.1
-version_title: 3DS Recorder 2.0.1
+updated: '2026-12-07T19:49:34Z'
+version: v2.0.2
+version_title: 3DS Recorder 2.0.2
 website: https://github.com/BolgarMaxym97/3ds-recorder
 ---
 Records the whole console: both screens with game sound, in any game, the HOME Menu or a system app. Press a button combination to start and again to stop, and the video is saved to the SD card. No PC or capture card needed.
