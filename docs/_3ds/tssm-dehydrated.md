@@ -1926,7 +1926,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   (OpenAI) helping to write and test the port.</p>'
 updated: '2026-11-21T16:07:24Z'
 version: dehydrated-0.9.5
-version_title: TSSM Dehydrated 0.9.8
+version_title: 'The SpongeBob SquarePants Movie Videogame: Dehydrated 0.9.8'
 ---
 Plankton has stolen King Neptune’s crown and framed Mr. Krabs! Join SpongeBob and Patrick on a road trip to Shell City to get the crown, save the town, and Mr. Krabs!
 

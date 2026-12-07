@@ -29,7 +29,7 @@ llm_generation: 'yes'
 qr:
   3dsDL.cia: https://db.universal-team.net/assets/images/qr/3dsdl-cia.png
 source: https://github.com/ankushKun/3dsDL
-stars: 296
+stars: 297
 systems:
 - 3DS
 title: 3dsDL
