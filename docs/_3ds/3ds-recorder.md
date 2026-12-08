@@ -10,17 +10,17 @@ description: Record games, the HOME Menu and apps on your 3DS
 download_page: https://github.com/BolgarMaxym97/3ds-recorder/releases
 downloads:
   3ds-recorder.3dsx:
-    size: 8851516
+    size: 8857204
     size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/3ds-recorder.3dsx
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.3/3ds-recorder.3dsx
   3ds-recorder.cia:
     size: 8852416
     size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/3ds-recorder.cia
-  qr-v2.0.2.png:
-    size: 1491
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.3/3ds-recorder.cia
+  qr-v2.0.3.png:
+    size: 1516
     size_str: 1 KiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.2/qr-v2.0.2.png
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.0.3/qr-v2.0.3.png
 github: BolgarMaxym97/3ds-recorder
 icon: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/icon.png
 image: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/banner.png
@@ -40,13 +40,29 @@ screenshots:
 - description: Settings
   url: https://db.universal-team.net/assets/images/screenshots/3ds-recorder/settings.png
 source: https://github.com/BolgarMaxym97/3ds-recorder
-stars: 148
+stars: 152
 systems:
 - 3DS
 title: 3DS Recorder
 unique_ids:
 - '0xB3DA3'
-update_notes: "<p dir=\"auto\"><strong>2.0.2 fixes HOME freezing the console on New\
+update_notes: "<p dir=\"auto\"><strong>2.0.3: Replay no longer starts over the app,\
+  \ Download comes back by itself after sleep, and the app tells you why a clip was\
+  \ not saved.</strong></p>\n<ul dir=\"auto\">\n<li><strong>Replay over the app.</strong>\
+  \ The recorder takes the app for \"on the screen\" while the app keeps telling it\
+  \ so; when the app was busy for more than 4 s (starting Wi-Fi, saving settings,\
+  \ converting on an Old 2DS), that signal stopped and Replay started recording the\
+  \ app itself. The signal now comes from a thread of its own, so a busy app stays\
+  \ an app.</li>\n<li><strong>Download after sleep.</strong> Right after the lid opens\
+  \ the Wi-Fi is still reconnecting, and the first start of the phone server failed\
+  \ with an error screen for 5 s. It now waits for the Wi-Fi and tries every second;\
+  \ the QR code is back as soon as the Wi-Fi is.</li>\n<li><strong>\"Why no clip?\"\
+  </strong> The clip hotkey blinks red three times when Replay is not running there.\
+  \ The app now says why, once, right away or the next time you open it: Replay is\
+  \ off, or it does not run there (HOME Menu alone, this app, a game's first ~15 s).\
+  \ Help and the guide say so too.</li>\n</ul>\n<p dir=\"auto\">Tested on an Old 3DS\
+  \ (the update from 2.0.2, Replay, clips, Download after the lid). We have no New\
+  \ 3DS.</p>\n<p dir=\"auto\"><strong>2.0.2 fixes HOME freezing the console on New\
   \ 3DS when a hotkey has ZL or ZR.</strong> The recorder kept one of the two connections\
   \ the system allows to the service that reads ZL / ZR, and HOME Menu then waited\
   \ for one forever. It now takes one only for a moment. If you changed your hotkeys\
@@ -305,9 +321,9 @@ update_notes: "<p dir=\"auto\"><strong>2.0.2 fixes HOME freezing the console on 
   \ rel=\"nofollow\">Ko-fi</a> і <a href=\"https://send.monobank.ua/jar/9jJDGho7H8\"\
   \ rel=\"nofollow\">банка Monobank</a> (і в додатку: Допомога → Підтримати проєкт).\
   \ Зірка, звіт про помилку чи відео, зроблене з ним, допомагають не менше.</p>"
-updated: '2026-12-07T19:49:34Z'
-version: v2.0.2
-version_title: 3DS Recorder 2.0.2
+updated: '2026-12-08T16:19:13Z'
+version: v2.0.3
+version_title: 3DS Recorder 2.0.3
 website: https://github.com/BolgarMaxym97/3ds-recorder
 ---
 Records the whole console: both screens with game sound, in any game, the HOME Menu or a system app. Press a button combination to start and again to stop, and the video is saved to the SD card. No PC or capture card needed.

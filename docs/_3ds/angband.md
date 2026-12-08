@@ -19,227 +19,188 @@ license: gpl-2.0
 license_name: GNU General Public License v2.0
 llm_generation: unknown
 prerelease:
-  download_page: https://github.com/angband/angband/releases/tag/4.2.6-317-g57ec343de
+  download_page: https://github.com/angband/angband/releases/tag/4.2.6-333-g87994255b
   downloads:
-    Angband-4.2.6-317-g57ec343de-3ds.zip:
-      size: 24697508
+    Angband-4.2.6-333-g87994255b-3ds.zip:
+      size: 24697720
       size_str: 23 MiB
-      url: https://github.com/angband/angband/releases/download/4.2.6-317-g57ec343de/Angband-4.2.6-317-g57ec343de-3ds.zip
-    Angband-4.2.6-317-g57ec343de-nds.zip:
-      size: 23332884
+      url: https://github.com/angband/angband/releases/download/4.2.6-333-g87994255b/Angband-4.2.6-333-g87994255b-3ds.zip
+    Angband-4.2.6-333-g87994255b-nds.zip:
+      size: 23333812
       size_str: 22 MiB
-      url: https://github.com/angband/angband/releases/download/4.2.6-317-g57ec343de/Angband-4.2.6-317-g57ec343de-nds.zip
+      url: https://github.com/angband/angband/releases/download/4.2.6-333-g87994255b/Angband-4.2.6-333-g87994255b-nds.zip
   update_notes: '<h2 dir="auto">What''s Changed</h2>
 
     <ul dir="auto">
 
-    <li>Borg: judge each monster on its own in borg_flow_kill() by <a class="user-mention
-    notranslate" data-hovercard-type="user" data-hovercard-url="/users/diegoami/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/diegoami">@diegoami</a>
-    in <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/angband/angband/commit/380ab30383abd8e8d184882c96d689d83f6fec86/hovercard"
-    href="https://github.com/angband/angband/commit/380ab30383abd8e8d184882c96d689d83f6fec86"><tt>380ab30</tt></a></li>
-
-    <li>win: Fix crash in Windows WM_PAINT handler caused by unsigned arithmetic by
-    <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/klaasvanaarsen/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/klaasvanaarsen">@klaasvanaarsen</a>
+    <li>borg: handle zero hp kills by <a class="user-mention notranslate" data-hovercard-type="user"
+    data-hovercard-url="/users/agoodman00/hovercard" data-octo-click="hovercard-link-click"
+    data-octo-dimensions="link_type:self" href="https://github.com/agoodman00">@agoodman00</a>
     in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6584327860" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6853"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6853/hovercard"
-    href="https://github.com/angband/angband/pull/6853">#6853</a></li>
+    data-id="6730745104" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6886"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6886/hovercard"
+    href="https://github.com/angband/angband/pull/6886">#6886</a></li>
 
-    <li>borg: handle repeated commands by <a class="user-mention notranslate" data-hovercard-type="user"
-    data-hovercard-url="/users/agoodman00/hovercard" data-octo-click="hovercard-link-click"
-    data-octo-dimensions="link_type:self" href="https://github.com/agoodman00">@agoodman00</a>
-    in <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/angband/angband/commit/9e4fdff22be2e803850bccc43e28460b743ff080/hovercard"
-    href="https://github.com/angband/angband/commit/9e4fdff22be2e803850bccc43e28460b743ff080"><tt>9e4fdff</tt></a></li>
-
-    <li>borg: estimate monster health from the health bar by <a class="user-mention
-    notranslate" data-hovercard-type="user" data-hovercard-url="/users/diegoami/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/diegoami">@diegoami</a>
-    in <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/angband/angband/commit/53a2faa393850935de35be94076f63741494f55c/hovercard"
-    href="https://github.com/angband/angband/commit/53a2faa393850935de35be94076f63741494f55c"><tt>53a2faa</tt></a></li>
-
-    <li>Borg: don''t rest for Recall into poison that kills first by <a class="user-mention
-    notranslate" data-hovercard-type="user" data-hovercard-url="/users/diegoami/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/diegoami">@diegoami</a>
+    <li>Only decrement curse timeout if positive by <a class="user-mention notranslate"
+    data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
     in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6654782661" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6864"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6864/hovercard"
-    href="https://github.com/angband/angband/pull/6864">#6864</a></li>
+    data-id="6660526206" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6866"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6866/hovercard"
+    href="https://github.com/angband/angband/pull/6866">#6866</a></li>
 
-    <li>Borg brand by <a class="user-mention notranslate" data-hovercard-type="user"
-    data-hovercard-url="/users/agoodman00/hovercard" data-octo-click="hovercard-link-click"
-    data-octo-dimensions="link_type:self" href="https://github.com/agoodman00">@agoodman00</a>
-    in <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/angband/angband/commit/d6649b9fcce5963d326c4383d57e783dcb32a604/hovercard"
-    href="https://github.com/angband/angband/commit/d6649b9fcce5963d326c4383d57e783dcb32a604"><tt>d6649b9</tt></a></li>
-
-    <li>Borg: light one grid less than the light''s strength in the light map by <a
-    class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/diegoami/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/diegoami">@diegoami</a>
-    in <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/angband/angband/commit/559d1c5d16c4a69addeeb70890cbfdccf6b651c4/hovercard"
-    href="https://github.com/angband/angband/commit/559d1c5d16c4a69addeeb70890cbfdccf6b651c4"><tt>559d1c5</tt></a></li>
-
-    <li>borg: better handling of haste by <a class="user-mention notranslate" data-hovercard-type="user"
-    data-hovercard-url="/users/agoodman00/hovercard" data-octo-click="hovercard-link-click"
-    data-octo-dimensions="link_type:self" href="https://github.com/agoodman00">@agoodman00</a>
-    in <a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/angband/angband/commit/25122558fc599061ec23787cfa28802039896b08/hovercard"
-    href="https://github.com/angband/angband/commit/25122558fc599061ec23787cfa28802039896b08"><tt>2512255</tt></a></li>
-
-    <li>doxygen: restructure comments in p*.h and r*.h to be more useful by <a class="user-mention
+    <li>Only perform idle updates when waiting for a command by <a class="user-mention
     notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
     data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
     in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6504885457" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6840"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6840/hovercard"
-    href="https://github.com/angband/angband/pull/6840">#6840</a></li>
+    data-id="6666106747" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6867"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6867/hovercard"
+    href="https://github.com/angband/angband/pull/6867">#6867</a></li>
 
-    <li>doxygen:  fix .c files missing brief descriptions in the file list by <a class="user-mention
-    notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6505202254" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6841"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6841/hovercard"
-    href="https://github.com/angband/angband/pull/6841">#6841</a></li>
-
-    <li>Refactor option page indexing slightly by <a class="user-mention notranslate"
-    data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6513733898" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6843"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6843/hovercard"
-    href="https://github.com/angband/angband/pull/6843">#6843</a></li>
-
-    <li>randarts: compute tv_freq''s elements more efficiently by <a class="user-mention
-    notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6563053267" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6847"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6847/hovercard"
-    href="https://github.com/angband/angband/pull/6847">#6847</a></li>
-
-    <li>Remove "code:" lines from chest-trap.txt and the related parsing code by <a
-    class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6574687007" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6850"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6850/hovercard"
-    href="https://github.com/angband/angband/pull/6850">#6850</a></li>
-
-    <li>tests: correct unused macro warning by <a class="user-mention notranslate"
-    data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6583771750" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6851"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6851/hovercard"
-    href="https://github.com/angband/angband/pull/6851">#6851</a></li>
-
-    <li>doxygen: use more markup in UI headers by <a class="user-mention notranslate"
-    data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6584011419" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6852"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6852/hovercard"
-    href="https://github.com/angband/angband/pull/6852">#6852</a></li>
-
-    <li>Allow learning RF_REGENERATE by observation by <a class="user-mention notranslate"
-    data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6586113847" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6855"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6855/hovercard"
-    href="https://github.com/angband/angband/pull/6855">#6855</a></li>
-
-    <li>Add text for frightened flag to monster recall by <a class="user-mention notranslate"
-    data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6586222552" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6856"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6856/hovercard"
-    href="https://github.com/angband/angband/pull/6856">#6856</a></li>
-
-    <li>SDL2: for dialogs and their controls, set position before calling resize by
-    <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
-    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6606113677" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6857"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6857/hovercard"
-    href="https://github.com/angband/angband/pull/6857">#6857</a></li>
-
-    <li>SDL2: correct some comments by <a class="user-mention notranslate" data-hovercard-type="user"
-    data-hovercard-url="/users/backwardsEric/hovercard" data-octo-click="hovercard-link-click"
-    data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
-    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6606447914" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6858"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6858/hovercard"
-    href="https://github.com/angband/angband/pull/6858">#6858</a></li>
-
-    <li>Use artifact''s activation message when the activation itself has no message
+    <li>In process_player(), drop redraw requests for the monster recall subwindow
     by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
     data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
     in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
-    data-id="6610926815" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6860"
-    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6860/hovercard"
-    href="https://github.com/angband/angband/pull/6860">#6860</a></li>
+    data-id="6672510055" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6871"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6871/hovercard"
+    href="https://github.com/angband/angband/pull/6871">#6871</a></li>
+
+    <li>Clear character_dungeon just before the current cave is cleaned up by <a class="user-mention
+    notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6679178010" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6874"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6874/hovercard"
+    href="https://github.com/angband/angband/pull/6874">#6874</a></li>
+
+    <li>lore: move more count increments to mon-lore.c by <a class="user-mention notranslate"
+    data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6683270250" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6875"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6875/hovercard"
+    href="https://github.com/angband/angband/pull/6875">#6875</a></li>
+
+    <li>Use lore_learn_flags() rather than flags_set() when learning mind flags by
+    <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6683605279" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6877"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6877/hovercard"
+    href="https://github.com/angband/angband/pull/6877">#6877</a></li>
+
+    <li>lore: include RF_STUPID in the recall of a monster''s spell casting by <a
+    class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6687760414" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6879"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6879/hovercard"
+    href="https://github.com/angband/angband/pull/6879">#6879</a></li>
+
+    <li>lore: fix regression incrementing spell cast counts by <a class="user-mention
+    notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6687976926" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6880"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6880/hovercard"
+    href="https://github.com/angband/angband/pull/6880">#6880</a></li>
+
+    <li>unit tests: tweak the testing of trap parsing by <a class="user-mention notranslate"
+    data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6706095511" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6881"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6881/hovercard"
+    href="https://github.com/angband/angband/pull/6881">#6881</a></li>
+
+    <li>chest traps: reorder initializations to better handle out-of-order lines by
+    <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6721814232" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6883"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6883/hovercard"
+    href="https://github.com/angband/angband/pull/6883">#6883</a></li>
+
+    <li>chest traps: plug memory leaks if parsing an "expr:" line returns early by
+    <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6721855951" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6884"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6884/hovercard"
+    href="https://github.com/angband/angband/pull/6884">#6884</a></li>
+
+    <li>SDL2: be more consistent about handling disabled menu/dialog controls by <a
+    class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6721959891" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6885"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6885/hovercard"
+    href="https://github.com/angband/angband/pull/6885">#6885</a></li>
+
+    <li>doxygen: use more markup in the o*.h headers by <a class="user-mention notranslate"
+    data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6755732931" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6891"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6891/hovercard"
+    href="https://github.com/angband/angband/pull/6891">#6891</a></li>
+
+    <li>Remove ui_player_module and ui_equip_cmp_module by <a class="user-mention
+    notranslate" data-hovercard-type="user" data-hovercard-url="/users/backwardsEric/hovercard"
+    data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/backwardsEric">@backwardsEric</a>
+    in <a class="issue-link js-issue-link" data-error-text="Failed to load title"
+    data-id="6756777890" data-permission-text="Title is private" data-url="https://github.com/angband/angband/issues/6892"
+    data-hovercard-type="pull_request" data-hovercard-url="/angband/angband/pull/6892/hovercard"
+    href="https://github.com/angband/angband/pull/6892">#6892</a></li>
 
     </ul>
 
-    <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/angband/angband/compare/4.2.6-297-gc14fa18b0...4.2.6-317-g57ec343de"><tt>4.2.6-297-gc14fa18b0...4.2.6-317-g57ec343de</tt></a></p>'
+    <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/angband/angband/compare/4.2.6-317-g57ec343de...4.2.6-333-g87994255b"><tt>4.2.6-317-g57ec343de...4.2.6-333-g87994255b</tt></a></p>'
   update_notes_md: '## What''s Changed
 
-    * Borg: judge each monster on its own in borg_flow_kill() by @diegoami in https://github.com/angband/angband/commit/380ab30383abd8e8d184882c96d689d83f6fec86
+    * borg: handle zero hp kills by @agoodman00 in https://github.com/angband/angband/pull/6886
 
-    * win: Fix crash in Windows WM_PAINT handler caused by unsigned arithmetic by
-    @klaasvanaarsen in https://github.com/angband/angband/pull/6853
+    * Only decrement curse timeout if positive by @backwardsEric in https://github.com/angband/angband/pull/6866
 
-    * borg: handle repeated commands by @agoodman00 in https://github.com/angband/angband/commit/9e4fdff22be2e803850bccc43e28460b743ff080
+    * Only perform idle updates when waiting for a command by @backwardsEric in https://github.com/angband/angband/pull/6867
 
-    * borg: estimate monster health from the health bar by @diegoami in https://github.com/angband/angband/commit/53a2faa393850935de35be94076f63741494f55c
+    * In process_player(), drop redraw requests for the monster recall subwindow by
+    @backwardsEric in https://github.com/angband/angband/pull/6871
 
-    * Borg: don''t rest for Recall into poison that kills first by @diegoami in https://github.com/angband/angband/pull/6864
+    * Clear character_dungeon just before the current cave is cleaned up by @backwardsEric
+    in https://github.com/angband/angband/pull/6874
 
-    * Borg brand by @agoodman00 in https://github.com/angband/angband/commit/d6649b9fcce5963d326c4383d57e783dcb32a604
+    * lore: move more count increments to mon-lore.c by @backwardsEric in https://github.com/angband/angband/pull/6875
 
-    * Borg: light one grid less than the light''s strength in the light map by @diegoami
-    in https://github.com/angband/angband/commit/559d1c5d16c4a69addeeb70890cbfdccf6b651c4
+    * Use lore_learn_flags() rather than flags_set() when learning mind flags by @backwardsEric
+    in https://github.com/angband/angband/pull/6877
 
-    * borg: better handling of haste by @agoodman00 in https://github.com/angband/angband/commit/25122558fc599061ec23787cfa28802039896b08
+    * lore: include RF_STUPID in the recall of a monster''s spell casting by @backwardsEric
+    in https://github.com/angband/angband/pull/6879
 
-    * doxygen: restructure comments in p*.h and r*.h to be more useful by @backwardsEric
-    in https://github.com/angband/angband/pull/6840
+    * lore: fix regression incrementing spell cast counts by @backwardsEric in https://github.com/angband/angband/pull/6880
 
-    * doxygen:  fix .c files missing brief descriptions in the file list by @backwardsEric
-    in https://github.com/angband/angband/pull/6841
+    * unit tests: tweak the testing of trap parsing by @backwardsEric in https://github.com/angband/angband/pull/6881
 
-    * Refactor option page indexing slightly by @backwardsEric in https://github.com/angband/angband/pull/6843
+    * chest traps: reorder initializations to better handle out-of-order lines by
+    @backwardsEric in https://github.com/angband/angband/pull/6883
 
-    * randarts: compute tv_freq''s elements more efficiently by @backwardsEric in
-    https://github.com/angband/angband/pull/6847
+    * chest traps: plug memory leaks if parsing an "expr:" line returns early by @backwardsEric
+    in https://github.com/angband/angband/pull/6884
 
-    * Remove "code:" lines from chest-trap.txt and the related parsing code by @backwardsEric
-    in https://github.com/angband/angband/pull/6850
+    * SDL2: be more consistent about handling disabled menu/dialog controls by @backwardsEric
+    in https://github.com/angband/angband/pull/6885
 
-    * tests: correct unused macro warning by @backwardsEric in https://github.com/angband/angband/pull/6851
+    * doxygen: use more markup in the o*.h headers by @backwardsEric in https://github.com/angband/angband/pull/6891
 
-    * doxygen: use more markup in UI headers by @backwardsEric in https://github.com/angband/angband/pull/6852
-
-    * Allow learning RF_REGENERATE by observation by @backwardsEric in https://github.com/angband/angband/pull/6855
-
-    * Add text for frightened flag to monster recall by @backwardsEric in https://github.com/angband/angband/pull/6856
-
-    * SDL2: for dialogs and their controls, set position before calling resize by
-    @backwardsEric in https://github.com/angband/angband/pull/6857
-
-    * SDL2: correct some comments by @backwardsEric in https://github.com/angband/angband/pull/6858
-
-    * Use artifact''s activation message when the activation itself has no message
-    by @backwardsEric in https://github.com/angband/angband/pull/6860
+    * Remove ui_player_module and ui_equip_cmp_module by @backwardsEric in https://github.com/angband/angband/pull/6892
 
 
 
-    **Full Changelog**: https://github.com/angband/angband/compare/4.2.6-297-gc14fa18b0...4.2.6-317-g57ec343de'
-  updated: '2026-12-01T12:21:21Z'
-  version: 4.2.6-317-g57ec343de
-  version_title: 4.2.6-317-g57ec343de
+    **Full Changelog**: https://github.com/angband/angband/compare/4.2.6-317-g57ec343de...4.2.6-333-g87994255b'
+  updated: '2026-12-08T12:20:28Z'
+  version: 4.2.6-333-g87994255b
+  version_title: 4.2.6-333-g87994255b
 source: https://github.com/angband/angband
 stars: 1596
 systems:
@@ -355,28 +316,28 @@ Angband is a graphical dungeon adventure game that uses textual characters to re
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>[prerelease] Angband-4.2.6-317-g57ec343de.3dsx</summary>
+<details class="alert alert-secondary"><summary>[prerelease] Angband-4.2.6-333-g87994255b.3dsx</summary>
 <ol>
-<li>Download <code>Angband-4.2.6-317-g57ec343de-3ds.zip</code></li>
-<li>Extract <code>/Angband-4.2.6-317-g57ec343de.3dsx</code> from the zip to <code>/3ds/Angband-4.2.6-317-g57ec343de.3dsx</code> on your SD card</li>
+<li>Download <code>Angband-4.2.6-333-g87994255b-3ds.zip</code></li>
+<li>Extract <code>/Angband-4.2.6-333-g87994255b.3dsx</code> from the zip to <code>/3ds/Angband-4.2.6-333-g87994255b.3dsx</code> on your SD card</li>
 <li>Extract the contents of <code>/angband/</code> from the zip to <code>/angband/</code> on your SD card</li>
 </ol>
 </details>
 
-<details class="alert alert-secondary"><summary>[prerelease] Angband-4.2.6-317-g57ec343de.cia</summary>
+<details class="alert alert-secondary"><summary>[prerelease] Angband-4.2.6-333-g87994255b.cia</summary>
 <ol>
-<li>Download <code>Angband-4.2.6-317-g57ec343de-3ds.zip</code></li>
-<li>Extract <code>/Angband-4.2.6-317-g57ec343de.cia</code> from the zip to <code>/cias/Angband-4.2.6-317-g57ec343de.cia</code> on your SD card</li>
+<li>Download <code>Angband-4.2.6-333-g87994255b-3ds.zip</code></li>
+<li>Extract <code>/Angband-4.2.6-333-g87994255b.cia</code> from the zip to <code>/cias/Angband-4.2.6-333-g87994255b.cia</code> on your SD card</li>
 <li>Extract the contents of <code>/angband/</code> from the zip to <code>/angband/</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
-<li>Install and delete <code>/cias/Angband-4.2.6-317-g57ec343de.cia</code> using FBI or GodMode9</li>
+<li>Install and delete <code>/cias/Angband-4.2.6-333-g87994255b.cia</code> using FBI or GodMode9</li>
 </ol>
 </details>
 
-<details class="alert alert-secondary"><summary>[prerelease] Angband-4.2.6-317-g57ec343de.nds</summary>
+<details class="alert alert-secondary"><summary>[prerelease] Angband-4.2.6-333-g87994255b.nds</summary>
 <ol>
-<li>Download <code>Angband-4.2.6-317-g57ec343de-nds.zip</code></li>
-<li>Extract <code>/Angband-4.2.6-317-g57ec343de.nds</code> from the zip to where you keep NDS files on your SD card</li>
+<li>Download <code>Angband-4.2.6-333-g87994255b-nds.zip</code></li>
+<li>Extract <code>/Angband-4.2.6-333-g87994255b.nds</code> from the zip to where you keep NDS files on your SD card</li>
 <li>Extract the contents of <code>/angband/</code> from the zip to <code>/angband/</code> on your SD card</li>
 </ol>
 </details>
