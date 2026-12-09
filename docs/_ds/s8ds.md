@@ -10,9 +10,9 @@ description: A Sega 8bit systems emulator for Nintendo DS(i)/3DS
 download_page: https://github.com/FluBBaOfWard/S8DS/releases
 downloads:
   S8DS.zip:
-    size: 188182
-    size_str: 183 KiB
-    url: https://github.com/FluBBaOfWard/S8DS/releases/download/v1.1.8/S8DS.zip
+    size: 197145
+    size_str: 192 KiB
+    url: https://github.com/FluBBaOfWard/S8DS/releases/download/v1.1.9/S8DS.zip
 github: FluBBaOfWard/S8DS
 icon: https://db.universal-team.net/assets/images/icons/s8ds.png
 image: https://db.universal-team.net/assets/images/icons/s8ds.png
@@ -26,24 +26,22 @@ systems:
 title: S8DS
 update_notes: '<ul dir="auto">
 
-  <li>Added sound sample support.</li>
+  <li>Added Game Gear full-screen scaling.</li>
 
-  <li>Added IPS patch functionality.</li>
+  <li>Added Fast, Smooth, Smooth2 and Flicker Game Gear scaling modes.</li>
 
-  <li>Added saving of Region/Machine.</li>
+  <li>Disabled GG Border menu item when using GG Upscaler.</li>
 
-  <li>Fixed mixing of YM2413 + PSG.</li>
+  <li>Fixed GG Border refresh when changing Display settings.</li>
 
-  <li>Optimised the SN76496 chip.</li>
+  <li>Fixed sprite collision.</li>
 
-  <li>Optimised the VDP chip.</li>
-
-  <li>Ported NDS version back to GBA.</li>
+  <li>Fixed graphics Mode0 cache (Coleco - Up ''N Down).</li>
 
   </ul>'
-updated: '2026-07-30T11:09:21Z'
-version: v1.1.8
-version_title: S8DS V1.1.8
+updated: '2026-12-09T16:05:00Z'
+version: v1.1.9
+version_title: S8DS V1.1.9
 ---
 ### Installation instructions
 

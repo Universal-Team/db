@@ -35,7 +35,7 @@ preinstall_message: This download does not include any game files. In order to p
 qr:
   ctr_native-beta-1.1.cia: https://db.universal-team.net/assets/images/qr/ctr_native-beta-1-1-cia.png
 source: https://github.com/zando95/CTR-3D
-stars: 22
+stars: 23
 systems:
 - 3DS
 title: CTR-3D
