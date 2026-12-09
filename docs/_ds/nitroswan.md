@@ -11,9 +11,9 @@ description: Bandai WonderSwan (Color/Crystal) & Benesse PocketChallenge V2 emul
 download_page: https://github.com/FluBBaOfWard/NitroSwan/releases
 downloads:
   NitroSwan.zip:
-    size: 154596
-    size_str: 150 KiB
-    url: https://github.com/FluBBaOfWard/NitroSwan/releases/download/v0.7.7/NitroSwan.zip
+    size: 156040
+    size_str: 152 KiB
+    url: https://github.com/FluBBaOfWard/NitroSwan/releases/download/v0.7.8/NitroSwan.zip
 github: FluBBaOfWard/NitroSwan
 icon: https://db.universal-team.net/assets/images/icons/nitroswan.png
 image: https://raw.githubusercontent.com/FluBBaOfWard/NitroSwan/main/logo.png
@@ -25,19 +25,20 @@ stars: 77
 systems:
 - DS
 title: NitroSwan
-update_notes: '<p dir="auto">Not much new in this release, changed from devkitARM
-  to BlocksDS and found a couple of small bugs.</p>
+update_notes: '<ul dir="auto">
 
-  <ul dir="auto">
+  <li>Fixed Zero flag on exception for division opcodes.</li>
 
-  <li>Fixed sound button behaviour on HW.</li>
+  <li>Fixed Carry+Overflow on more division opcodes.</li>
 
-  <li>Ported from devkitARM to BlocksDS, smaller binary.</li>
+  <li>Fixed hidden Carry+Overflow on CVTDB/AAD.</li>
+
+  <li>Fixed RTC.</li>
 
   </ul>'
-updated: '2026-08-12T15:02:55Z'
-version: v0.7.7
-version_title: NitroSwan V0.7.7
+updated: '2026-12-08T18:41:29Z'
+version: v0.7.8
+version_title: NitroSwan V0.7.8
 ---
 ### Installation instructions
 

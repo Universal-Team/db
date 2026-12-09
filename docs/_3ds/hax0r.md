@@ -20,7 +20,7 @@ image_length: 1812
 layout: app
 llm_generation: 'no'
 source: https://github.com/TurtleP/Hax0r
-stars: 10
+stars: 11
 systems:
 - 3DS
 title: Hax0r
