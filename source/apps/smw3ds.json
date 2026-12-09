@@ -1,0 +1,18 @@
+{
+	"github": "VibeMonkey999/smw3ds",
+	"title": "smw3ds",
+	"long_description": "A native port of Super Mario World to the Nintendo 3DS, built on [snesrev/smw](https://github.com/snesrev/smw), a C reimplementation of the SNES game. It is not an emulator: the game runs as native ARM code and the 3DS GPU draws the picture.\n\n**Nothing from the game is included.** You need your own Super Mario World (USA) ROM anywhere on the SD card (.sfc or .smc); on the first start the ROM picker finds it and the console builds the game data from it.\n\n- Full speed on Old and New 3DS / 2DS\n- Original, Stretched and Widescreen display modes\n- Stereoscopic 3D for all gameplay\n- Play as Mario or Luigi\n- Bottom-screen menu: options, button remapping, save states, cheats\n- Many Lunar Magic ROM hacks can be picked and played\n",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"unique_ids": [
+		1004496
+	],
+	"icon": "https://raw.githubusercontent.com/VibeMonkey999/smw3ds/main/docs/images/icon.png",
+	"image": "https://raw.githubusercontent.com/VibeMonkey999/smw3ds/main/docs/images/banner.png",
+	"download_filter": "^smw3ds\\.(3dsx|cia)$",
+	"llm_generation": "yes"
+}
