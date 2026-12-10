@@ -20,11 +20,11 @@ downloads:
     size_str: 17 KiB
     url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.5/LICENSE
   README.md:
-    size: 49555
+    size: 49610
     size_str: 48 KiB
     url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.5/README.md
   StellaDS.nds:
-    size: 1700352
+    size: 1702912
     size_str: 1 MiB
     url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.5/StellaDS.nds
 github: wavemotion-dave/StellaDS
@@ -42,7 +42,7 @@ stars: 54
 systems:
 - DS
 title: StellaDS
-update_notes: '<p dir="auto">8.5 : 09-Dec-2026 by wavemotion-dave</p>
+update_notes: '<p dir="auto">8.5 : 10-Dec-2026 by wavemotion-dave</p>
 
   <ul dir="auto">
 
@@ -52,10 +52,12 @@ update_notes: '<p dir="auto">8.5 : 09-Dec-2026 by wavemotion-dave</p>
   <li>Improved TIA memory fills (ARM9 pipeline optimization) for another frame of
   improved performance.</li>
 
+  <li>Fix for Thumbulator add3/sub3, ror and add2 flags.</li>
+
   <li>Minor cleanup and refactor as time permitted.</li>
 
   </ul>'
-updated: '2026-12-09T22:36:42Z'
+updated: '2026-12-10T13:40:44Z'
 version: '8.5'
 version_title: Version 8.5
 ---
