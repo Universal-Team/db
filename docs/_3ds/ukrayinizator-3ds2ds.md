@@ -56,7 +56,7 @@ preinstall_message: 'Потрібна Luma3DS з увімкненим Enable gam
 qr:
   3ds-ua-installer-2.5.0.cia: https://db.universal-team.net/assets/images/qr/3ds-ua-installer-2-5-0-cia.png
 source: https://github.com/BolgarMaxym97/3ds-ua
-stars: 11
+stars: 12
 systems:
 - 3DS
 title: Українізатор 3DS/2DS
@@ -408,13 +408,6 @@ website: https://github.com/BolgarMaxym97/3ds-ua
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>New 3DS / New 2DS XL - замість англійської</summary>
-<ol>
-<li>Download <code>3ds-ua-from-en-*-new3ds.zip</code></li>
-<li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>New 3DS / New 2DS XL - замість російської</summary>
 <ol>
 <li>Download <code>3ds-ua-from-ru-*-new3ds.zip</code></li>
@@ -422,9 +415,9 @@ website: https://github.com/BolgarMaxym97/3ds-ua
 </ol>
 </details>
 
-<details class="alert alert-secondary"><summary>Old 3DS / Old 2DS - замість англійської</summary>
+<details class="alert alert-secondary"><summary>New 3DS / New 2DS XL - замість англійської</summary>
 <ol>
-<li>Download <code>3ds-ua-from-en-*-old3ds.zip</code></li>
+<li>Download <code>3ds-ua-from-en-*-new3ds.zip</code></li>
 <li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
 </ol>
 </details>
@@ -432,6 +425,13 @@ website: https://github.com/BolgarMaxym97/3ds-ua
 <details class="alert alert-secondary"><summary>Old 3DS / Old 2DS - замість російської</summary>
 <ol>
 <li>Download <code>3ds-ua-from-ru-*-old3ds.zip</code></li>
+<li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>Old 3DS / Old 2DS - замість англійської</summary>
+<ol>
+<li>Download <code>3ds-ua-from-en-*-old3ds.zip</code></li>
 <li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
 </ol>
 </details>

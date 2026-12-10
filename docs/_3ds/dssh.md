@@ -31,7 +31,7 @@ llm_generation: 'yes'
 qr:
   DSSH.cia: https://db.universal-team.net/assets/images/qr/dssh-cia.png
 source: https://github.com/Fishason/DSSH
-stars: 110
+stars: 111
 systems:
 - 3DS
 title: DSSH
@@ -94,10 +94,9 @@ update_notes: '<p dir="auto">DSSH 的第一个社区贡献版本 🎉 本次合�
   <p dir="auto">连接 macOS 时自动解锁登录 Keychain，Claude Code 可以直接复用已有登录凭据，不用每次重新 login。在
   <code class="notranslate">config.ini</code> 中配置：</p>
 
-  <pre lang="ini" class="notranslate"><code class="notranslate">macos_keychain_password
-  = "你的 macOS 登录密码"
-
-  </code></pre>
+  <div class="highlight highlight-source-ini" dir="auto"><pre class="notranslate"><span
+  class="pl-k">macos_keychain_password</span> = <span class="pl-s"><span class="pl-pds">"</span>你的
+  macOS 登录密码<span class="pl-pds">"</span></span></pre></div>
 
   <p dir="auto"><g-emoji class="g-emoji" alias="warning">⚠️</g-emoji> 密码以明文保存在 SD
   卡上，默认关闭，请自行评估风险。</p>
