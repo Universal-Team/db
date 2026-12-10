@@ -48,11 +48,11 @@ downloads:
     size_str: 5 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-3DS.cia
   TSSM-Dehydrated-0.9.9-Windows-x64.zip:
-    size: 6404367
+    size: 6638781
     size_str: 6 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Windows-x64.zip
   TSSM-Dehydrated-0.9.9-Windows-x86.zip:
-    size: 5948105
+    size: 6133054
     size_str: 5 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.9/TSSM-Dehydrated-0.9.9-Windows-x86.zip
   TSSM-Dehydrated-0.9.9-macOS.zip:
@@ -156,6 +156,20 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   I use?</em>, below).</p>
 
   <p dir="auto">The ports are still in progress: read <em>Known gaps</em> below.</p>
+
+  <h2 dir="auto">Windows and Linux hotfix · December 9, 2026</h2>
+
+  <p dir="auto">Fixed the German PlayStation 2 save menu. Valid saves with accented
+  titles now appear and load correctly, empty slots show their localized label, and
+  German umlauts render correctly.</p>
+
+  <p dir="auto">The version stays <strong>0.9.9</strong>. If you already installed
+  0.9.9 on Windows or Linux, download the updated archive below and replace the previous
+  installation. Keep your settings and save folders.</p>
+
+  <p dir="auto">Source builds: <a href="https://github.com/aidp2/tssm-ports/commit/c8e32a1e886707074a81b2ca9baa0ce7bbeb5f2b">Windows</a>
+  and <a href="https://github.com/aidp2/tssm-ports/commit/a87dbd1f9b85598ab10fdb96b3fea531bcc25d80">Linux</a>.
+  Hotfix work by Claude (Anthropic) and GPT (OpenAI, Codex).</p>
 
   <h2 dir="auto">What is new in 0.9.9</h2>
 

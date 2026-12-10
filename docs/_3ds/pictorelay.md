@@ -10,9 +10,9 @@ description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
 downloads:
   PictoRelay.cia:
-    size: 7439808
+    size: 7442368
     size_str: 7 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.6.1/PictoRelay.cia
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.6.2/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -32,12 +32,14 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>Pictograms songs are no longer downloaded again</li>
+  <li>Pictograms music sounds better and is smaller</li>
+
+  <li>Pictograms updates finish faster</li>
 
   </ul>'
-updated: '2026-12-09T04:30:02Z'
-version: v1.6.1
-version_title: v1.6.1
+updated: '2026-12-09T20:38:01Z'
+version: v1.6.2
+version_title: v1.6.2
 website: https://pictorelay.com/3ds
 ---
 **Features:**
