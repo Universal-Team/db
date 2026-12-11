@@ -1,0 +1,17 @@
+{
+	"github": "ronokopl/Themora-3DS",
+	"title": "Themora-3DS_Theme_Downloader",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"utility"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/ronokopl/Themora-3DS/main/assets/icon.png",
+	"image": "https://raw.githubusercontent.com/ronokopl/Themora-3DS/main/assets/banner.png",
+	"unique_ids": [
+		818747
+	],
+	"long_description": "Themora is a theme downloader for the 3Ds. It lets you browse popular 3Ds theme websites like Themezer and Theme Plaza and download themes, splash screens and badges without having to use your PC or Phone to browse them.\n\nFeatures:\n- Two sites in one app, with Themezer and Theme Plaza (If theres more I could add let me know)\n- Filters for tags, colors, BGM, custom cursors and more, with several tags at once, etc\n- Listen to a theme's background music and try its SFX before downloading\n- Fullscreen Preview (you can actually see if the Theme looks good on the 3Ds dual screens before download)\n- Download Queue, Favorites and a download history\n- In app AutoUpdater \n\nIf you enjoy it, you can support development on [Patreon](https://www.patreon.com/ronokopl) :)"
+}
