@@ -1,0 +1,40 @@
+{
+	"github": "Raihwy3/Conker3DSRecomp",
+	"title": "Conker: 3DS Recomp",
+	"description": "A Recompilation of Conker's Bad Fur Day for 3DS",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/Raihwy3/Conker3DSRecomp/main/game/platform/3ds/icon-c-logo.png",
+	"unique_ids": [
+		920767
+	],
+	"long_description": "* Stereoscopic 3D and widescreen\n* Local wireless multiplayer for 2–4 players\n* Adjustable graphics and frame interpolation\n* Custom controls, gyro aiming and alternative camera modes\n* Touchscreen HUD and settings menu\n* Achievements\n* Old and New 3DS support",
+	"download_filter": "^conker-3ds-recomp-.*\\.cia$",
+	"preinstall_message": "You must provide your own legal dump of the US retail ROM (or the Uncensored ROM) at sdmc:/3ds/ConkerRecomp/CBFD.z64",
+	"autogen_scripts": true,
+	"scripts": {
+		"ConkerRecomp.3dsx": [
+			{
+				"type": "downloadRelease",
+				"repo": "Raihwy3/Conker3DSRecomp",
+				"file": "conker3dsrecomp.zip",
+				"output": "/conker3dsrecomp.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/conker3dsrecomp.zip",
+				"input": "",
+				"output": "/"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/conker3dsrecomp.zip"
+			}
+		]
+	}
+}
