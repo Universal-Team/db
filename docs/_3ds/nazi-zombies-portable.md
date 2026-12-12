@@ -12,7 +12,7 @@ download_filter: 3ds
 download_page: https://github.com/nzp-team/nzportable/releases
 downloads:
   nzportable-3ds.zip:
-    size: 73133240
+    size: 73144520
     size_str: 69 MiB
     url: https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-3ds.zip
 github: nzp-team/nzportable
@@ -35,7 +35,7 @@ screenshots:
 - description: Map selection
   url: https://db.universal-team.net/assets/images/screenshots/nazi-zombies-portable/map-selection.png
 source: https://github.com/nzp-team/nzportable
-stars: 902
+stars: 903
 systems:
 - 3DS
 title: 'Nazi Zombies: Portable'
@@ -50,6 +50,8 @@ update_notes: '<p dir="auto">This is a nightly generated automagically. Nightlie
 
   <li>Game Assets</li>
 
+  <li>QuakeC (Game Code)</li>
+
   <li>Vril (Engine)</li>
 
   </ul>
@@ -60,45 +62,90 @@ update_notes: '<p dir="auto">This is a nightly generated automagically. Nightlie
 
   <ul dir="auto">
 
-  <li>PC: Extract .ZIP archive into a folder of your choice. Linux users may need
-  to mark as executable with <code class="notranslate">chmod</code>. Linux users may
-  also choose to use the Flatpak.</li>
+  <li>
 
-  <li>PSP: Extract the  folder inside the .ZIP archive into <code class="notranslate">PSP/GAME/</code>.</li>
+  <p dir="auto">PC: Extract .ZIP archive into a folder of your choice. Linux users
+  may need to mark as executable with <code class="notranslate">chmod</code>. Linux
+  users may also choose to use the Flatpak.</p>
 
-  <li>PS VITA: Extract <code class="notranslate">nzp.zip</code> into ux0:data/ and
-  install <code class="notranslate">nzportable.vpk</code>.</li>
+  </li>
 
-  <li>PS2: Place <code class="notranslate">nzportable.elf</code> on a USB, Memory
-  Card, HDD. Copy game data to <code class="notranslate">/APPS/NZPORTABLE/</code>
-  in the same media.</li>
+  <li>
 
-  <li>PS3: Install <code class="notranslate">nzportable.pkg</code> and copy game data
-  to <code class="notranslate">/dev_hdd0/game/NZPT00001/USRDIR/</code>.</li>
+  <p dir="auto">PSP: Extract the  folder inside the .ZIP archive into <code class="notranslate">PSP/GAME/</code>.</p>
 
-  <li>PS4: Install <code class="notranslate">nzportable.pkg</code> and copy game data
-  to <code class="notranslate">/data/nzportable/</code>.</li>
+  </li>
 
-  <li>Xbox: Extract the <code class="notranslate">nzportable</code> folder into <code
-  class="notranslate">&lt;drive&gt;/Games/</code> and launch <code class="notranslate">default.xbe</code>.</li>
+  <li>
 
-  <li>Xbox 360: Extract to root of USB drive and run with XeLL (Reloaded).* Nintendo
-  3DS: Extract the .ZIP archive into <code class="notranslate">/3ds/</code>.</li>
+  <p dir="auto">PS VITA: Extract <code class="notranslate">nzp.zip</code> into ux0:data/
+  and install <code class="notranslate">nzportable.vpk</code>.</p>
 
-  <li>Nintendo Switch: Extract the  folder inside the .ZIP archive into <code class="notranslate">/switch/</code>
-  and launch with Homebrew Launcher. Requires extra memory, so make sure to open HBLauncher
-  by holding ''R'' over an installed title!</li>
+  </li>
 
-  <li>TI NSPIRE: Extract the .ZIP archive and sync contents to <code class="notranslate">My
-  Documents</code>.</li>
+  <li>
 
-  </ul>
+  <p dir="auto">PS2: Place <code class="notranslate">nzportable.elf</code> on a USB,
+  Memory Card, HDD. Copy game data to <code class="notranslate">/APPS/NZPORTABLE/</code>
+  in the same media.</p>
 
-  <p dir="auto">You can also play the WebGL version at <a href="https://nzp.gay/"
-  rel="nofollow">https://nzp.gay/</a></p>'
-updated: '2026-12-02T04:16:35Z'
+  </li>
+
+  <li>
+
+  <p dir="auto">PS3: Install <code class="notranslate">nzportable.pkg</code> and copy
+  game data to <code class="notranslate">/dev_hdd0/game/NZPT00001/USRDIR/</code>.</p>
+
+  </li>
+
+  <li>
+
+  <p dir="auto">PS4: Install <code class="notranslate">nzportable.pkg</code> and copy
+  game data to <code class="notranslate">/data/nzportable/</code>.</p>
+
+  </li>
+
+  <li>
+
+  <p dir="auto">Xbox: Extract the <code class="notranslate">nzportable</code> folder
+  into <code class="notranslate">&lt;drive&gt;/Games/</code> and launch <code class="notranslate">default.xbe</code>.</p>
+
+  </li>
+
+  <li>
+
+  <p dir="auto">Xbox 360: Extract to root of USB drive and run with XeLL (Reloaded).*
+  Nintendo 3DS: Extract the .ZIP archive into <code class="notranslate">/3ds/</code>.</p>
+
+  </li>
+
+  <li>
+
+  <p dir="auto">Nintendo Switch: Extract the  folder inside the .ZIP archive into
+  <code class="notranslate">/switch/</code> and launch with Homebrew Launcher. Requires
+  extra memory, so make sure to open HBLauncher by holding ''R'' over an installed
+  title!</p>
+
+  </li>
+
+  <li>
+
+  <p dir="auto">TI NSPIRE: Extract the .ZIP archive and sync contents to <code class="notranslate">My
+  Documents</code>.</p>
+
+  </li>
+
+  <li>
+
+  <p dir="auto">You can also play at <a href="https://nzp.gay/" rel="nofollow">https://nzp.gay/</a>
+  or extract <code class="notranslate">nzportable-web.zip</code> to an HTTPS web server.</p>
+
+  </li>
+
+  </ul>'
+updated: '2026-12-12T19:02:05Z'
 version: nightly
-version_title: 2.0.0-indev+20261202041433
+version_title: 2.0.0-indev+20261212185952
 website: https://github.com/nzp-team/nzportable
 ---
 A Quake-based "demake" of the 'Nazi Zombies' mode from Call of Duty: World at War.
