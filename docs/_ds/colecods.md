@@ -14,15 +14,15 @@ downloads:
   ColecoDS.nds:
     size: 1480704
     size_str: 1 MiB
-    url: https://github.com/wavemotion-dave/ColecoDS/releases/download/11.1/ColecoDS.nds
+    url: https://github.com/wavemotion-dave/ColecoDS/releases/download/11.2/ColecoDS.nds
   README.md:
-    size: 59073
-    size_str: 57 KiB
-    url: https://github.com/wavemotion-dave/ColecoDS/releases/download/11.1/README.md
+    size: 60046
+    size_str: 58 KiB
+    url: https://github.com/wavemotion-dave/ColecoDS/releases/download/11.2/README.md
   cbios.txt:
     size: 2265
     size_str: 2 KiB
-    url: https://github.com/wavemotion-dave/ColecoDS/releases/download/11.1/cbios.txt
+    url: https://github.com/wavemotion-dave/ColecoDS/releases/download/11.2/cbios.txt
 github: wavemotion-dave/ColecoDS
 icon: https://db.universal-team.net/assets/images/icons/colecods.png
 image: https://raw.githubusercontent.com/wavemotion-dave/ColecoDS/main/arm9/gfx_data/pdev_tbg0.png
@@ -36,18 +36,33 @@ stars: 63
 systems:
 - DS
 title: ColecoDS
-update_notes: '<p dir="auto">V11.1: 22-Oct-2026 by wavemotion-dave</p>
+update_notes: '<p dir="auto">V11.2: 11-Dec-2026 by wavemotion-dave</p>
 
   <ul dir="auto">
 
-  <li>Hotfix for DS-Lite/Phat save of configuration and save states. Compression algorithm
-  could run out of memory!</li>
+  <li>Rewrite of Screen 1 and Screen 2 drawing in ARM9 assembly to improve speed by
+  almost 7%.</li>
 
-  <li>Built-in patch for the buggy Star Force included and should be automatically
-  applied.</li>
+  <li>Megacart banking is now faster with new optimized routines especially helpful
+  on the DS-Lite/Phat.</li>
+
+  <li>Aggressive frameskip removed. No longer needed. Lite frameskip is now only employed
+  on the most complex games and only for the DS-Lite/Phat.</li>
+
+  <li>Fix for AY save/restore state so rare crash is avoided. I had to change the
+  savestate format - so older save states won''t load.</li>
+
+  <li>Fix for AY and SN so it now has silence at 0 and avoids any pops/clicks when
+  sound starts for each game.</li>
+
+  <li>Slight AY pitch correction.</li>
+
+  <li>Volume boosted by 25% across the board.</li>
+
+  <li>Other minor improvements and updates as time permitted.</li>
 
   </ul>'
-updated: '2026-10-22T22:18:21Z'
-version: '11.1'
-version_title: Version 11.1
+updated: '2026-12-11T19:32:32Z'
+version: '11.2'
+version_title: Version 11.2
 ---
