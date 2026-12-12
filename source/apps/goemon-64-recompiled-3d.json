@@ -1,0 +1,20 @@
+{
+	"github": "oneup03/Goemon64Recomp3D",
+	"title": "Goemon 64: Recompiled 3D",
+	"description": "3DS Port of Mystical Ninja Starring Goemon made using rt64-3ds",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/oneup03/Goemon64Recomp3D/dev/platform/3ds/icon.png",
+	"unique_ids": [
+		1005134
+	],
+	"long_description": "* Real stereoscopic 3D, with auto convergence that keeps close-ups comfortable\n* Widescreen 400x240 on the top screen\n* 60 fps most of the time on a New 3DS, with an interpolated frame between each two of the game's own\n* The HUD and map on the touch screen, with floor maps in the castles\n* Smooth camera control on the C-Stick\n* Settings on the touch screen, opened with SELECT: remap any button, add up to two buttons of your own on the touch screen\n* Built-in community mods you can turn on and off: Redub (Japanese voices), Enable Boss Rush, Fast Travel, Custom Fish, Intro Lyrics and Attack While Moving\n* German translation\n* Runs on an Old 3DS / 2DS too, at 20-30 fps",
+	"website": "https://github.com/oneup03/Goemon64Recomp3D/blob/dev/platform/3ds/README.md",
+	"download_filter": "^Goemon64Recompiled3D-3ds\\.cia$|^Goemon64\\.3dsx$",
+	"preinstall_message": "You must provide your own dump of the US version of the game at: sdmc:/3ds/Goemon64/mnsg.us.z64"
+}
