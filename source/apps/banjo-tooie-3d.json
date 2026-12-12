@@ -1,0 +1,49 @@
+{
+	"github": "oneup03/Tooie3D",
+	"title": "Banjo Tooie 3D",
+	"description": "3DS Port of Banjo-Tooie made using rt64-3ds",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/oneup03/Tooie3D/main/platform/3ds/icon.png",
+	"unique_ids": [
+		1006462
+	],
+	"long_description": "* Real stereoscopic 3D, with auto convergence that keeps close-ups comfortable\n* When aiming eggs, the crosshair sits at the depth of whatever you're aiming at\n* Widescreen 400x240 on the top screen\n* Locked 30 fps on a New 3DS, or up to 60 fps with interpolated frames between the game's own\n* The HUD on the touch screen\n* Free analog camera on the C-Stick, plus gyro aiming\n* Twin-stick style controls for the Breegull Blaster sections\n* Settings on the touch screen, opened with SELECT: remap any button, add up to two buttons of your own on the touch screen\n* Built-in options and cheats: Warp to, Talon Trot toggle, faster text, infinite items, all moves learned, Stop 'n' Swop eggs, Cheato codes and more\n* French, German and Spanish text, read from your own European ROM (optional)\n* Runs on an Old 3DS / 2DS too, at 15-25 fps",
+	"website": "https://github.com/oneup03/Tooie3D/blob/main/README.md",
+	"download_filter": "^Tooie3D-3ds\\.cia$|^Tooie3D\\.3dsx$",
+	"preinstall_message": "You must provide your own dump of the US version of the game at: sdmc:/3ds/Tooie3D/BanjoTooie.z64\n\nFor French, German or Spanish text, you must also provide your own dump of the European version at: sdmc:/3ds/Tooie3D/BanjoTooie-EU.z64",
+	"installed_files": [
+		"/3ds/Tooie3D/Tooie3D.3dsx"
+	],
+	"scripts": {
+		"Tooie3D.3dsx": [
+			{
+				"type": "downloadRelease",
+				"repo": "oneup03/Tooie3D",
+				"file": "Tooie3D.3dsx",
+				"output": "/3ds/Tooie3D/Tooie3D.3dsx"
+			}
+		],
+		"Tooie3D-3ds.cia": [
+			{
+				"type": "downloadRelease",
+				"repo": "oneup03/Tooie3D",
+				"file": "Tooie3D-3ds.cia",
+				"output": "/Tooie3D-3ds.cia"
+			},
+			{
+				"type": "installCia",
+				"file": "/Tooie3D-3ds.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/Tooie3D-3ds.cia"
+			}
+		]
+	}
+}
