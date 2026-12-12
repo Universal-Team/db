@@ -1,0 +1,20 @@
+{
+	"github": "tinaut1986/legend-of-doom-3ds",
+	"title": "Legend of Doom 3DS",
+	"author": "tinaut1986",
+	"description": "Legend of Doom, the GZDoom take on the first Zelda, for every 3DS and 2DS: GPU-drawn, stereoscopic 3D, NES-style bottom screen",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/tinaut1986/legend-of-doom-3ds/main/platform/3ds/assets/icon-48.png",
+	"image": "https://raw.githubusercontent.com/tinaut1986/legend-of-doom-3ds/main/platform/3ds/assets/banner.png",
+	"unique_ids": [
+		369361
+	],
+	"download_filter": "legend-of-doom-3ds-v[0-9.]+\\.cia$",
+	"preinstall_message": "Runs on every 3DS and 2DS, New and Old. Needs your console's DSP firmware (sdmc:/3ds/dspfirm.cdc) for sound."
+}
