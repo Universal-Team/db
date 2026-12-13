@@ -11,29 +11,29 @@ description: An ebook and manga reader for Nintendo 3DS
 download_page: https://github.com/RigleGit/3dslibris/releases
 downloads:
   3dslibris-debug.3dsx:
-    size: 16248912
+    size: 16262784
     size_str: 15 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris-debug.3dsx
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris-debug.3dsx
   3dslibris-debug.cia:
-    size: 14656448
+    size: 14664640
     size_str: 13 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris-debug.cia
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris-debug.cia
   3dslibris-sdmc.zip:
     size: 5298918
     size_str: 5 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris-sdmc.zip
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris-sdmc.zip
   3dslibris-source.tar.gz:
-    size: 68939496
+    size: 68979961
     size_str: 65 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris-source.tar.gz
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris-source.tar.gz
   3dslibris.3dsx:
-    size: 16493664
+    size: 16508408
     size_str: 15 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris.3dsx
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris.3dsx
   3dslibris.cia:
-    size: 14889920
+    size: 14898112
     size_str: 14 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.0.1/3dslibris.cia
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.0/3dslibris.cia
 github: RigleGit/3dslibris
 icon: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png
 image: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/banner.png
@@ -57,59 +57,49 @@ systems:
 title: 3dslibris
 unique_ids:
 - '0x3D51B'
-update_notes: '<h2 dir="auto">3dslibris 4.0.1</h2>
+update_notes: '<h2 dir="auto">3dslibris 4.1.0</h2>
 
-  <p dir="auto">You can now keep folders inside folders in your library, and it''s
-  easier to give a folder its own icon. Both were requested in <a href="https://github.com/RigleGit/3dslibris/issues/193"
-  data-hovercard-type="issue" data-hovercard-url="/RigleGit/3dslibris/issues/193/hovercard">#193</a>.
-  It also fixes justified text and wide margins in vertical mode.</p>
-
-  <h3 dir="auto">Subfolders</h3>
-
-  <ul dir="auto">
-
-  <li>Folders inside folders show up in the library, up to 16 levels deep. A folder
-  appears only if there is at least one book somewhere inside it.</li>
-
-  <li><code class="notranslate">B</code>, <code class="notranslate">START</code> and
-  the back button go up one folder at a time, with the folder you just left selected.</li>
-
-  <li>Search covers subfolders too. From the main library it looks through everything;
-  inside a folder, it looks in that folder and the ones below it.</li>
-
-  <li>"Preload book data" prepares the books and covers in every subfolder.</li>
-
-  </ul>
-
-  <h3 dir="auto">Folder icons</h3>
-
-  <ul dir="auto">
-
-  <li>Put any <code class="notranslate">.ico</code> file in a folder and the library
-  uses it as the icon.</li>
-
-  <li>A picture named <code class="notranslate">folder</code>, <code class="notranslate">cover</code>
-  or <code class="notranslate">icon</code> works as well, for example <code class="notranslate">icon.png</code>.
-  It can be JPG, PNG, GIF or ICO.</li>
-
-  <li>Pictures named after the folder still work and come first, whether they are
-  inside the folder or next to it.</li>
-
-  </ul>
+  <p dir="auto">The screens now dim and switch off when you leave the console alone,
+  justified text has fewer wide gaps between words, and after an update the library
+  tells you what changed.</p>
 
   <h3 dir="auto">Fixes and improvements</h3>
 
   <ul dir="auto">
 
-  <li><a href="https://github.com/RigleGit/3dslibris/issues/195" data-hovercard-type="issue"
-  data-hovercard-url="/RigleGit/3dslibris/issues/195/hovercard">#195</a>: justified
-  paragraphs no longer leave ragged lines in the middle in vertical mode. Every line
-  except the last reaches the right edge.</li>
+  <li><a href="https://github.com/RigleGit/3dslibris/issues/196" data-hovercard-type="issue"
+  data-hovercard-url="/RigleGit/3dslibris/issues/196/hovercard">#196</a>: after 3
+  minutes without input both screens dim to the lowest brightness, and after 10 minutes
+  they turn off. The first press only wakes them; it does not turn a page or open
+  anything. Your brightness comes back as it was, also when you press HOME, close
+  the lid or quit.</li>
 
-  <li><a href="https://github.com/RigleGit/3dslibris/issues/195" data-hovercard-type="issue"
-  data-hovercard-url="/RigleGit/3dslibris/issues/195/hovercard">#195</a>: books converted
-  with Calibre no longer squeeze the text into a narrow column. Publisher margins
-  now take at most a tenth of the screen on each side.</li>
+  <li><code class="notranslate">dim screens</code> (off, 1, 3 or 5 minutes) and <code
+  class="notranslate">screens off</code> (off, 5, 10, 15 or 30 minutes) are on the
+  last <code class="notranslate">GENERAL</code> settings page.</li>
+
+  <li>The first time you open a new version, the library shows a short summary of
+  the changes. It appears once; the full notes stay on this page.</li>
+
+  <li>The low SD card notice uses the same window, so long messages can scroll with
+  the D-Pad, the Circle Pad or by dragging.</li>
+
+  <li><a href="https://github.com/RigleGit/3dslibris/issues/197" data-hovercard-type="issue"
+  data-hovercard-url="/RigleGit/3dslibris/issues/197/hovercard">#197</a>: justified
+  paragraphs choose where to break lines for the whole paragraph, so the extra space
+  is spread across lines instead of leaving a few lines with very wide gaps. It helps
+  with hyphenation on or off.</li>
+
+  <li><a href="https://github.com/RigleGit/3dslibris/issues/198" data-hovercard-type="issue"
+  data-hovercard-url="/RigleGit/3dslibris/issues/198/hovercard">#198</a>: a line of
+  text could go missing at the end of a page in vertical mode.</li>
+
+  <li>Some EPUBs no longer show blank pages after the cover or before each chapter.
+  Books like Project Gutenberg''s had one or two empty pages at every chapter start.</li>
+
+  <li>Some EPUBs no longer leave the first screen empty with the cover on the second
+  one, and no longer add a blank page after chapters that end with broken markup (common
+  in Calibre conversions).</li>
 
   <li>Books are repaginated the first time you open them after updating. Reading progress
   and bookmarks are kept.</li>
@@ -134,9 +124,9 @@ update_notes: '<h2 dir="auto">3dslibris 4.0.1</h2>
   <p dir="auto">Thanks to everyone trying the builds and reporting issues. You can
   support the project with a ⭐ on GitHub or <a href="https://ko-fi.com/rigle" rel="nofollow">a
   coffee</a>.</p>'
-updated: '2026-12-11T23:39:30Z'
-version: v4.0.1
-version_title: v4.0.1
+updated: '2026-12-13T21:15:36Z'
+version: v4.1.0
+version_title: v4.1.0
 ---
 ### Installation instructions
 
