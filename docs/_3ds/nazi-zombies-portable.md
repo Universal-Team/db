@@ -143,9 +143,9 @@ update_notes: '<p dir="auto">This is a nightly generated automagically. Nightlie
   </li>
 
   </ul>'
-updated: '2026-12-12T19:02:05Z'
+updated: '2026-12-12T23:01:23Z'
 version: nightly
-version_title: 2.0.0-indev+20261212185952
+version_title: 2.0.0-indev+20261212225923
 website: https://github.com/nzp-team/nzportable
 ---
 A Quake-based "demake" of the 'Nazi Zombies' mode from Call of Duty: World at War.
