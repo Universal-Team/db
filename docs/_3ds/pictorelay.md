@@ -10,9 +10,9 @@ description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
 downloads:
   PictoRelay.cia:
-    size: 7509952
+    size: 7510976
     size_str: 7 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.0/PictoRelay.cia
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.1/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -28,18 +28,18 @@ systems:
 title: PictoRelay
 unique_ids:
 - '0xF7A3E'
-update_notes: '<p dir="auto">What''s New?</p>
+update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>Link your 3DS to a PictoRelay Account</li>
+  <li>Friend requests can be hidden in Settings</li>
 
-  <li>Bugfixes</li>
+  <li>Pictograms floating puzzles are no longer cut off</li>
 
   </ul>'
-updated: '2026-12-13T22:00:49Z'
-version: v1.7.0
-version_title: v1.7.0
+updated: '2026-12-14T03:13:18Z'
+version: v1.7.1
+version_title: v1.7.1
 website: https://pictorelay.com/3ds
 ---
 **Features:**
