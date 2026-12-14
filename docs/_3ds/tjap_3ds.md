@@ -42,6 +42,8 @@ prerelease:
 
     <li>文字コード自動変換機能の強化</li>
 
+    <li>段位道場で全体のオフセットを変更出来る様にしました。</li>
+
     </ul>
 
     <h2 dir="auto">Changelog</h2>
@@ -50,15 +52,21 @@ prerelease:
 
     <li>Enhancement of the automatic character code conversion function.</li>
 
+    <li>Dan-i Dojo allows you to change the overall offset.</li>
+
     </ul>'
   update_notes_md: '## チェンジログ
 
     - 文字コード自動変換機能の強化
 
+    - 段位道場で全体のオフセットを変更出来る様にしました。
+
 
     ## Changelog
 
-    - Enhancement of the automatic character code conversion function.'
+    - Enhancement of the automatic character code conversion function.
+
+    - Dan-i Dojo allows you to change the overall offset.'
   updated: '2026-12-07T04:13:19Z'
   version: v2.4.5A
   version_title: TJAPlayer for 3DS v2.4.5(A)
