@@ -23,6 +23,45 @@ image: https://raw.githubusercontent.com/togetg/TJAPlayer_for_3DS/master/resourc
 image_length: 17026
 layout: app
 llm_generation: unknown
+prerelease:
+  download_page: https://github.com/LuMariGames/TJAP_3DS/releases/tag/v2.4.5B
+  downloads:
+    TJAP_3DS.3dsx:
+      size: 10304120
+      size_str: 9 MiB
+      url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.3dsx
+    TJAP_3DS.cia:
+      size: 10458048
+      size_str: 9 MiB
+      url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.cia
+  qr:
+    TJAP_3DS.cia: https://db.universal-team.net/assets/images/qr/prerelease/tjap_3ds-cia.png
+  update_notes: '<h2 dir="auto">チェンジログ</h2>
+
+    <ul dir="auto">
+
+    <li>演奏画面の表示順を変更しました。</li>
+
+    </ul>
+
+    <h2 dir="auto">Changelog</h2>
+
+    <ul dir="auto">
+
+    <li>The display order on the performance screen has been changed.</li>
+
+    </ul>'
+  update_notes_md: '## チェンジログ
+
+    - 演奏画面の表示順を変更しました。
+
+
+    ## Changelog
+
+    - The display order on the performance screen has been changed.'
+  updated: '2026-12-15T20:18:28Z'
+  version: v2.4.5B
+  version_title: TJAPlayer for 3DS v2.4.5(B)
 qr:
   TJAP_3DS.cia: https://db.universal-team.net/assets/images/qr/tjap_3ds-cia.png
 screenshots:

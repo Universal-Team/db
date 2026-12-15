@@ -20,8 +20,8 @@ downloads:
     size_str: 2 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/LEGAL-NOTICE.md
   SHA256SUMS:
-    size: 627
-    size_str: 627 Bytes
+    size: 825
+    size_str: 825 Bytes
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/SHA256SUMS
   SHA256SUMS.sig:
     size: 182
@@ -31,6 +31,10 @@ downloads:
     size: 7804
     size_str: 7 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/THIRD-PARTY-NOTICES-Linux.txt
+  THIRD-PARTY-NOTICES-macOS.txt:
+    size: 7438
+    size_str: 7 KiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/THIRD-PARTY-NOTICES-macOS.txt
   THIRD-PARTY-NOTICES.txt:
     size: 240696
     size_str: 235 KiB
@@ -43,6 +47,10 @@ downloads:
     size: 6261036
     size_str: 5 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-Windows-x86.zip
+  TSSM-Dehydrated-0.9.10-macOS.zip:
+    size: 13956246
+    size_str: 13 MiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-macOS.zip
 github: aidp2/tssm-ports
 icon: https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_icon.png
 image: https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_banner_dehydrated.png
@@ -110,7 +118,8 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <li><strong>Third-party software</strong> inside these files is listed, with its
   licence and source, in <code class="notranslate">THIRD-PARTY-NOTICES.txt</code>
-  (attached to this release), and for Linux in <code class="notranslate">THIRD-PARTY-NOTICES-Linux.txt</code>.
+  (attached to this release), for Linux in <code class="notranslate">THIRD-PARTY-NOTICES-Linux.txt</code>,
+  and for macOS in <code class="notranslate">THIRD-PARTY-NOTICES-macOS.txt</code>.
   The source of the FFmpeg they are built with is attached as well (<code class="notranslate">FFmpeg-n9.0.2.tar.gz</code>).</li>
 
   </ul>
@@ -118,9 +127,9 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <hr>
 
   <p dir="auto"><strong>TSSM Dehydrated 0.9.10 is out for Windows (64-bit and 32-bit),
-  Linux (and the Steam Deck), Android and the Nintendo Switch.</strong> On a Mac or
+  Linux (and the Steam Deck), macOS, Android and the Nintendo Switch.</strong> On
   a New 3DS, keep playing 0.9.9 from the <a href="https://github.com/aidp2/tssm-ports/releases/tag/v0.9.9">0.9.9
-  page</a>; macOS and 3DS come next.</p>
+  page</a>; the 3DS comes next.</p>
 
   <h2 dir="auto">What is new in 0.9.10</h2>
 
@@ -128,12 +137,12 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <ul dir="auto">
 
-  <li>Windows and Linux can update themselves: "Check for updates" in Settings (Updates,
-  at the bottom). Checking at start-up stays off until you turn it on. Your saves,
-  settings and mods stay.</li>
+  <li>Windows, Linux and macOS can update themselves: "Check for updates" in Settings
+  (Updates, at the bottom). Checking at start-up stays off until you turn it on. Your
+  saves, settings and mods stay.</li>
 
   <li>Updates are now signed, so the game only installs real TSSM Dehydrated releases.
-  [Windows, Linux, Android, Switch]</li>
+  [Windows, Linux, macOS, Android, Switch]</li>
 
   <li>"Enemy clouds" setting in Settings &gt; Display, under Frame rate cap (see Fixed).</li>
 
@@ -157,17 +166,17 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   </ul>
 
   <p dir="auto">Already on 0.9.9? On Windows or Linux, unzip 0.9.10 over 0.9.9 once
-  (0.9.9 has no self-updater); after that the game updates itself. On a phone or a
-  Switch, use "Check for updates" in the settings window. 0.9.10 still plays co-op
-  with 0.9.9. If the game says your files changed, extract them again from your disc.
-  macOS and 3DS come next.</p>
+  (0.9.9 has no self-updater); on a Mac, replace the app with the new one once. After
+  that the game updates itself. On a phone or a Switch, use "Check for updates" in
+  the settings window. 0.9.10 still plays co-op with 0.9.9. If the game says your
+  files changed, extract them again from your disc. The 3DS comes next.</p>
 
   <h2 dir="auto">Installing, game files and co-op</h2>
 
   <p dir="auto">The install steps for each system, the guide to which game files to
   use, the co-op help and the known gaps are on the <a href="https://github.com/aidp2/tssm-ports/releases/tag/v0.9.9">0.9.9
-  page</a>. They still apply to 0.9.10, except that Windows and Linux now update themselves
-  (above).</p>
+  page</a>. They still apply to 0.9.10, except that Windows, Linux and macOS now update
+  themselves (above).</p>
 
   <h2 dir="auto">Files</h2>
 
@@ -221,6 +230,26 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.10-macOS.zip</code></td>
+
+  <td>macOS 11 or later, Apple Silicon and Intel. Unzip and open the app.</td>
+
+  <td>13,956,246</td>
+
+  </tr>
+
+  <tr>
+
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.10-macOS.dmg</code></td>
+
+  <td>the same app as a disk image</td>
+
+  <td>15,987,139</td>
+
+  </tr>
+
+  <tr>
+
   <td><code class="notranslate">TSSM-Dehydrated-0.9.10-Switch.nro</code></td>
 
   <td>Nintendo Switch, started from the Homebrew Menu</td>
@@ -256,7 +285,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <td>the SHA-256 of each program file; the in-game updaters check every download
   against it</td>
 
-  <td>627</td>
+  <td>825</td>
 
   </tr>
 
@@ -288,6 +317,16 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <td>the licences of the libraries in the Linux archive</td>
 
   <td>7,804</td>
+
+  </tr>
+
+  <tr>
+
+  <td><code class="notranslate">THIRD-PARTY-NOTICES-macOS.txt</code></td>
+
+  <td>the licences of the libraries in the Mac app</td>
+
+  <td>7,438</td>
 
   </tr>
 
@@ -364,6 +403,17 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
+  <td>macOS <code class="notranslate">.zip</code> and <code class="notranslate">.dmg</code>,
+  0.9.10</td>
+
+  <td><code class="notranslate">mac</code></td>
+
+  <td><code class="notranslate">28e0415ee796f78e3840dad6e574c85b53cbdc61</code></td>
+
+  </tr>
+
+  <tr>
+
   <td>Switch <code class="notranslate">.nro</code>, 0.9.10</td>
 
   <td><code class="notranslate">switch</code></td>
@@ -404,6 +454,13 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <li><strong>Linux:</strong> <code class="notranslate">docs/LINUX.md</code>, <em>Build
   it yourself</em>, with <code class="notranslate">-DTSSM_DESKTOP_UPDATE=ON</code>
   added to <code class="notranslate">cmake -S</code> and <code class="notranslate">tssm-update</code>
+  added to the <code class="notranslate">--target</code> of <code class="notranslate">cmake
+  --build</code> (<code class="notranslate">docs/DESKTOP-UPDATES.md</code>, <em>Building
+  a release</em>).</li>
+
+  <li><strong>macOS:</strong> <code class="notranslate">docs/MAC.md</code>, <em>Build
+  it yourself</em>, with <code class="notranslate">-DTSSM_DESKTOP_UPDATE=ON</code>
+  added to each <code class="notranslate">cmake -S</code> and <code class="notranslate">tssm-update</code>
   added to the <code class="notranslate">--target</code> of <code class="notranslate">cmake
   --build</code> (<code class="notranslate">docs/DESKTOP-UPDATES.md</code>, <em>Building
   a release</em>).</li>
@@ -450,6 +507,10 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   5e6589931b5a68c1304bf3d11a58ff6a4957fdbc59d6d8004487b5c86d9f7271  TSSM-Dehydrated-0.9.10-Windows-x86.zip
 
   307db918a0dd13f62a0ab554326a2258d36d996ba1750afa27344240b5fc3f31  TSSM-Dehydrated-0.9.10-Linux-x86_64.tar.gz
+
+  54c86e338110d2cf508d64bde15ee849f79f2eded2b216374d76a8649e03d82a  TSSM-Dehydrated-0.9.10-macOS.zip
+
+  2a7c85b56653c4a86cbac4eb689e009dba4a6cebe565753eb833ee5c92761028  TSSM-Dehydrated-0.9.10-macOS.dmg
 
   </code></pre>
 
