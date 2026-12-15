@@ -1,0 +1,19 @@
+{
+	"github": "SecondaryLifer/StarHaven",
+	"title": "Star Haven",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/SecondaryLifer/StarHaven/main/port/3ds/cia/icon.png",
+	"image": "https://raw.githubusercontent.com/SecondaryLifer/StarHaven/main/port/3ds/cia/banner.png",
+	"unique_ids": [
+		600985
+	],
+	"long_description": "Native Nintendo 3DS port of Paper Mario (N64), built from the decompilation. Not an emulator.\n\n- EU and US versions in one package\n- 60 fps, fast-forward, faster text\n- Touch bottom screen: stats, map, party, items, battle menus\n- Original / Fill / Wide screen, 3D, remappable buttons\n- Optional randomizer, chosen when you start a new file\n\nContains no game data: you need your own ROM.",
+	"download_filter": "^StarHaven\\.(cia|3dsx)$",
+	"preinstall_message": "After installing, put your own Paper Mario ROM (EU or US, .z64/.n64/.v64) on the SD card as sd:/3ds/StarHaven/baserom.z64. Full speed on New 3DS / New 2DS XL; the original 3DS/2DS runs it slowly and needs the CIA."
+}
