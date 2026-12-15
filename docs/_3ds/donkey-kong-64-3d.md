@@ -68,3 +68,21 @@ website: https://github.com/oneup03/Donkey-Kong-64-3D/blob/main/platform/3ds/REA
 * Built-in community mods you can turn on and off: Tag Anywhere (switch kongs from the touch screen), No coin door, Auto bonuses, Easy beetle, Fixed beavers and two that slow parts of the K. Rool fight, plus an Infinite items option
 * French, German, Spanish and Brazilian Portuguese translations
 * Runs on an Old 3DS / 2DS too, at 15-25 fps (install the CIA there)
+
+### Installation instructions
+
+<div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
+<details class="alert alert-secondary"><summary>DK64.3dsx</summary>
+<ol>
+<li>Download <code>DK64.3dsx</code> to <code>/3ds/DK64/DK64.3dsx</code> on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>DK64Recompiled3D-3ds.cia</summary>
+<ol>
+<li>Download <code>DK64Recompiled3D-3ds.cia</code> to <code>/cias/DK64Recompiled3D-3ds.cia</code> on your SD card</li>
+<li>Insert your SD card back into your 3DS and turn it on</li>
+<li>Install and delete <code>/cias/DK64Recompiled3D-3ds.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+

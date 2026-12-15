@@ -66,3 +66,21 @@ website: https://github.com/oneup03/BanjoRecomp3D/blob/main/platform/3ds/README.
 * Spanish, French, and German translations
 * Three ROM hacks playable as game modes: BK The Jiggies of Time, BK Nostalgia 64 and Banjo Dreamie
 * Runs on an Old 3DS / 2DS too, at 20-30 fps
+
+### Installation instructions
+
+<div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
+<details class="alert alert-secondary"><summary>BanjoRecomp.3dsx</summary>
+<ol>
+<li>Download <code>BanjoRecomp.3dsx</code> to <code>/3ds/BanjoRecomp/BanjoRecomp.3dsx</code> on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>BanjoRecompiled3D-3ds.cia</summary>
+<ol>
+<li>Download <code>BanjoRecompiled3D-3ds.cia</code> to <code>/cias/BanjoRecompiled3D-3ds.cia</code> on your SD card</li>
+<li>Insert your SD card back into your 3DS and turn it on</li>
+<li>Install and delete <code>/cias/BanjoRecompiled3D-3ds.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
