@@ -11,11 +11,11 @@ download_filter: ^BanjoRecompiled3D-3ds\.cia$|^BanjoRecomp\.3dsx$
 download_page: https://github.com/oneup03/BanjoRecomp3D/releases
 downloads:
   BanjoRecomp.3dsx:
-    size: 11756856
+    size: 11843788
     size_str: 11 MiB
     url: https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecomp.3dsx
   BanjoRecompiled3D-3ds.cia:
-    size: 7482304
+    size: 7541184
     size_str: 7 MiB
     url: https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecompiled3D-3ds.cia
 github: oneup03/BanjoRecomp3D
@@ -38,8 +38,8 @@ title: 'Banjo: Recompiled 3D'
 unique_ids:
 - '0xF5B4E'
 update_notes: '<p dir="auto">Built from <a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/oneup03/BanjoRecomp3D/commit/6a67fc34597b6f965b6a2a8699b834c7977ac74a/hovercard"
-  href="https://github.com/oneup03/BanjoRecomp3D/commit/6a67fc34597b6f965b6a2a8699b834c7977ac74a"><tt>6a67fc3</tt></a></p>
+  data-hovercard-url="https://github.com/oneup03/BanjoRecomp3D/commit/eaaf4e1d442e857c91772e2a951da9e333e01fb1/hovercard"
+  href="https://github.com/oneup03/BanjoRecomp3D/commit/eaaf4e1d442e857c91772e2a951da9e333e01fb1"><tt>eaaf4e1</tt></a></p>
 
   <h3 dir="auto">Nintendo 3DS</h3>
 
@@ -51,7 +51,7 @@ update_notes: '<p dir="auto">Built from <a class="commit-link" data-hovercard-ty
 
   <p dir="auto">For the Homebrew Launcher: the zip, or BanjoRecomp.3dsx alone (in
   sdmc:/3ds/BanjoRecomp/ or sdmc:/3ds/). The README has the details.</p>'
-updated: '2026-11-25T22:05:32Z'
+updated: '2026-12-14T22:11:33Z'
 version: rolling
 version_title: Rolling Release
 website: https://github.com/oneup03/BanjoRecomp3D/blob/main/platform/3ds/README.md

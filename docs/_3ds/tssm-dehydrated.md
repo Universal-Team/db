@@ -64,7 +64,7 @@ preinstall_message: 'Requires a New 3DS, New 3DS XL, or New 2DS XL running Luma3
   3. For sound, open Rosalina (L + Down + SELECT), choose Miscellaneous options >
   Dump DSP firmware, then restart the game if it’s already running.'
 source: https://github.com/aidp2/tssm-ports
-stars: 23
+stars: 24
 systems:
 - 3DS
 title: TSSM Dehydrated
