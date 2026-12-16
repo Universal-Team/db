@@ -30,7 +30,7 @@ llm_generation: 'yes'
 qr:
   blockblast.cia: https://db.universal-team.net/assets/images/qr/blockblast-cia.png
 source: https://github.com/TheFilipcom4607/BlockBlast-3DS
-stars: 5
+stars: 6
 systems:
 - 3DS
 title: Block Blast 3DS
