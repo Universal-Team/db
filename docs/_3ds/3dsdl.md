@@ -11,13 +11,13 @@ download_filter: .(cia|3dsx)$
 download_page: https://github.com/ankushKun/3dsDL/releases
 downloads:
   3dsDL.3dsx:
-    size: 4154388
-    size_str: 3 MiB
-    url: https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.3dsx
+    size: 4208880
+    size_str: 4 MiB
+    url: https://github.com/ankushKun/3dsDL/releases/download/v0.10.1/3dsDL.3dsx
   3dsDL.cia:
-    size: 3097536
+    size: 3130304
     size_str: 2 MiB
-    url: https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.cia
+    url: https://github.com/ankushKun/3dsDL/releases/download/v0.10.1/3dsDL.cia
 github: ankushKun/3dsDL
 icon: https://raw.githubusercontent.com/ankushKun/3dsDL/main/resources/icon-3dsdl.png
 image: https://raw.githubusercontent.com/ankushKun/3dsDL/main/resources/banner-3dsdl.png
@@ -44,136 +44,23 @@ update_notes: '<p dir="auto"><strong>Updating:</strong> open <strong>Settings &g
 
   <h2 dir="auto">What''s new</h2>
 
-  <h3 dir="auto">Titles is one list</h3>
-
-  <p dir="auto">Titles used to open on seven screens, so one game''s update, DLC,
-  tickets and save were spread over five of them. Now:</p>
-
-  <ul dir="auto">
-
-  <li>Every installed game is one row, with its update and DLC counted in its size.</li>
-
-  <li><strong>A</strong> opens the game''s page: Launch, Save Data, Extra Data, Get
-  Seed and Export Ticket, then the deletes in red, last.</li>
-
-  <li>What is left of software that is gone (an update, DLC, ticket, extra data or
-  an unfinished install) sits at the end, with a badge saying what it is.</li>
-
-  <li><strong>Y</strong> has the jobs for every title: Add Seeds, Restore Deleted
-  Tickets, Remove Unfinished Installs and Delete Unused Tickets.</li>
-
-  <li>Deleting a game keeps its ticket on the page, to delete as well or keep.</li>
-
-  </ul>
-
-  <h3 dir="auto">Options in Files</h3>
-
-  <p dir="auto">Options was two menus of up to 25 text buttons that moved around with
-  the kind of file. It is now one sheet:</p>
-
-  <ul dir="auto">
-
-  <li>What the file is for comes first, in wide buttons: Install, Install and Delete,
-  Edit, Open or Extract.</li>
-
-  <li>Then icon buttons that never move: Cut, Copy, Paste, Rename, Select, Star, Info
-  and Delete. What does not apply is greyed out in place.</li>
-
-  <li><strong>R</strong>, or a tap on the folder''s name, turns to the folder: New
-  Folder, New File, Paste, Select All, Install with its CIA count, Star, Info and
-  Favourites.</li>
-
-  <li>Copy and Cut show a notification instead of a dialog, and a copy clears once
-  it pastes.</li>
-
-  <li>Show Hidden Files is in Sort now, and Info has SHA-256 and Hex View.</li>
-
-  <li>Short menus everywhere have an icon on each button.</li>
-
-  </ul>
-
-  <h3 dir="auto">Selecting in Files</h3>
-
-  <ul dir="auto">
-
-  <li>Hold an entry to select it. While anything is selected, a tap selects or deselects
-  instead of opening (<a class="issue-link js-issue-link" data-error-text="Failed
-  to load title" data-id="6134141832" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/32"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/32/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/32">#32</a>).</li>
-
-  <li>Mark is now Select, Deselect, Select All and Deselect All.</li>
-
-  <li><strong>B</strong> clears the selection first, so going back never drops one
-  out of view.</li>
-
-  <li>Options are for the row the cursor is on, or for the whole selection when that
-  row is in it.</li>
-
-  <li>After scrolling by touch, the D-pad starts from the rows on screen instead of
-  jumping back (<a class="issue-link js-issue-link" data-error-text="Failed to load
-  title" data-id="6542121458" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/50"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/50/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/50">#50</a>).</li>
-
-  </ul>
-
-  <h3 dir="auto">Notification LED</h3>
-
-  <p dir="auto">With the lid closed, the LED shows how 3dsDL is doing (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6160125713" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/34" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/34/hovercard" href="https://github.com/ankushKun/3dsDL/issues/34">#34</a>):</p>
-
-  <ul dir="auto">
-
-  <li><strong>Amber</strong>, blinking: a question is waiting on the console.</li>
-
-  <li><strong>Blue</strong>, a slow breath: a download, install, extraction or transfer
-  is running.</li>
-
-  <li><strong>Green</strong>, two pulses: everything finished.</li>
-
-  <li><strong>Red</strong>, three short blinks: something failed. It stays red until
-  the lid opens.</li>
-
-  </ul>
-
-  <h3 dir="auto">Downloads</h3>
-
-  <ul dir="auto">
-
-  <li>Google Drive links to big files (about 100 MB and up) download the file, not
-  Drive''s 2 KB "can''t scan this file for viruses" page (<a class="issue-link js-issue-link"
-  data-error-text="Failed to load title" data-id="6279052518" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/40" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/40/hovercard" href="https://github.com/ankushKun/3dsDL/issues/40">#40</a>).</li>
-
-  <li>Connecting is faster: certificates are read once instead of for every connection,
-  lookups and TLS sessions carry over to the next download, and the link starts connecting
-  while the confirm screen is up.</li>
-
-  <li>With 3dsDL open, closing the lid never sleeps the console or drops Wi-Fi, even
-  with nothing running. It only darkens the screens (<a class="issue-link js-issue-link"
-  data-error-text="Failed to load title" data-id="6321198448" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/42" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/42/hovercard" href="https://github.com/ankushKun/3dsDL/issues/42">#42</a>).
-  StreetPass waits until 3dsDL closes.</li>
-
-  </ul>
-
   <h3 dir="auto">Installs</h3>
 
   <ul dir="auto">
 
-  <li>A batch of CIAs keeps going past one that fails and names every failure at the
-  end, instead of waiting for OK (<a class="issue-link js-issue-link" data-error-text="Failed
-  to load title" data-id="6197847832" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/37"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/37/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/37">#37</a>).</li>
+  <li>Installs can be stopped again, direct installs included. Two can''t be: reinstalling
+  3dsDL itself, and an install after Replace removed the installed version, as stopping
+  either would leave no software at all.</li>
 
-  <li>Reinstalling 3dsDL, or going back a version, no longer leaves the console without
-  3dsDL, which 0.9.0 could do on a console.</li>
+  <li>Stopping something in a batch (the queue, Files'' Install All, or CIAs sent
+  from the page) asks <strong>Keep Going</strong>, <strong>Skip This One</strong>
+  or <strong>Stop All</strong>. Skip This One moves on to the next one, and a skipped
+  download stays in the queue.</li>
+
+  <li>System apps and applets, such as a replacement keyboard, can be installed from
+  Files after a red warning with <strong>Install Anyway</strong>. Only a newer version
+  goes in, and a system title is never removed. Firmware, system modules, system data
+  and the HOME Menu are still refused.</li>
 
   </ul>
 
@@ -181,184 +68,91 @@ update_notes: '<p dir="auto"><strong>Updating:</strong> open <strong>Settings &g
 
   <ul dir="auto">
 
-  <li><strong>Always Allow</strong> remembers a browser, so it is not asked about
-  every time (<a class="issue-link js-issue-link" data-error-text="Failed to load
-  title" data-id="6133841225" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/28"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/28/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/28">#28</a>). Settings &gt; Other
-  Settings forgets them.</li>
+  <li>Download a folder, or several selected files and folders, as one ZIP (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="6377950696" data-permission-text="Title
+  is private" data-url="https://github.com/ankushKun/3dsDL/issues/44" data-hovercard-type="issue"
+  data-hovercard-url="/ankushKun/3dsDL/issues/44/hovercard" href="https://github.com/ankushKun/3dsDL/issues/44">#44</a>).</li>
 
-  <li>Star folders and files from the page: a star by the folder''s name, Star and
-  Unstar in the menus, and gold stars on starred rows (<a class="issue-link js-issue-link"
-  data-error-text="Failed to load title" data-id="6565575093" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/52" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/52/hovercard" href="https://github.com/ankushKun/3dsDL/issues/52">#52</a>).</li>
+  <li>The page''s downloads go out side by side, so a big one no longer holds up the
+  page or another download (<a class="issue-link js-issue-link" data-error-text="Failed
+  to load title" data-id="6554621565" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/51"
+  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/51/hovercard"
+  href="https://github.com/ankushKun/3dsDL/issues/51">#51</a>).</li>
 
-  <li>The path bar is under the toolbar now, with an up arrow beside Back and Forward
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6133806834"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/27"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/27/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/27">#27</a>).</li>
+  <li>A folder dragged onto the page keeps its empty folders. <code class="notranslate">.DS_Store</code>,
+  <code class="notranslate">Thumbs.db</code> and <code class="notranslate">desktop.ini</code>
+  inside it stay behind. The Upload Folder button still can''t send empty folders,
+  because browsers never tell a page about them, so drag the folder instead.</li>
 
-  <li>Favourites in the sidebar show their file''s icon, their path on hover, and
-  their folder when two share a name (<a class="issue-link js-issue-link" data-error-text="Failed
-  to load title" data-id="6133871888" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/29"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/29/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/29">#29</a>).</li>
-
-  <li>Clicking a row''s checkbox no longer flips it straight back (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6488462504" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/48" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/48/hovercard" href="https://github.com/ankushKun/3dsDL/issues/48">#48</a>).</li>
-
-  <li>Receive keeps the console awake while it is open, so the page never loses it
-  when the lid closes.</li>
+  <li>Files the browser can''t read are counted in a message instead of quietly left
+  out.</li>
 
   </ul>
 
-  <h3 dir="auto">More</h3>
+  <h3 dir="auto">Titles and Files</h3>
 
   <ul dir="auto">
 
-  <li>The battery shows its percentage in HOME Menu''s battery: blue, orange while
-  charging, red at 10% or less (<a class="issue-link js-issue-link" data-error-text="Failed
-  to load title" data-id="6600585619" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/54"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/54/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/54">#54</a>).</li>
+  <li>Titles starts with a Homebrew row while there are <code class="notranslate">.3dsx</code>
+  apps, and <strong>R</strong> opens the Homebrew list: the apps in <code class="notranslate">/3ds/</code>
+  and its folders, with their names and icons. Each one has Start, Show in Files and
+  Delete (<a class="issue-link js-issue-link" data-error-text="Failed to load title"
+  data-id="6133918540" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/30"
+  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/30/hovercard"
+  href="https://github.com/ankushKun/3dsDL/issues/30">#30</a>).</li>
 
-  <li>What''s New shows bold and headings with room between items, and the D-pad scrolls
-  it smoothly (<a class="issue-link js-issue-link" data-error-text="Failed to load
-  title" data-id="6133644172" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/25"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/25/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/25">#25</a>).</li>
-
-  <li>L and R in Files'' corners use the system''s own button glyphs, filled in while
-  held (<a class="issue-link js-issue-link" data-error-text="Failed to load title"
-  data-id="6133735209" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/26"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/26/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/26">#26</a>).</li>
-
-  <li>BMP screenshots from Luma and TWiLight Menu show the right colours (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6301656535" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/41" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/41/hovercard" href="https://github.com/ankushKun/3dsDL/issues/41">#41</a>).</li>
-
-  <li>Delete Unused Tickets no longer hangs with many homebrew tickets, and <strong>B</strong>
-  stops it (<a class="issue-link js-issue-link" data-error-text="Failed to load title"
-  data-id="6209581507" data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/38"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/38/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/38">#38</a>).</li>
-
-  <li>UTC-07:00 names Yukon and Arizona as well as Mountain Time (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6615646352" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/55" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/55/hovercard" href="https://github.com/ankushKun/3dsDL/issues/55">#55</a>).</li>
-
-  <li><code class="notranslate">log.txt</code> records how long each download spent
-  looking up, connecting and waiting before its first byte.</li>
+  <li>The path above Files'' list is made of parts to tap to go up. A long path folds
+  its middle into "...", which lists the folders inside (<a class="issue-link js-issue-link"
+  data-error-text="Failed to load title" data-id="6134024664" data-permission-text="Title
+  is private" data-url="https://github.com/ankushKun/3dsDL/issues/31" data-hovercard-type="issue"
+  data-hovercard-url="/ankushKun/3dsDL/issues/31/hovercard" href="https://github.com/ankushKun/3dsDL/issues/31">#31</a>).</li>
 
   </ul>
 
-  <h2 dir="auto">Tested so far</h2>
+  <h3 dir="auto">Downloads</h3>
 
-  <p dir="auto">Tested on a New 3DS, and the page in desktop and phone browsers. Old
-  3DS reports are very welcome in Issues.</p>
+  <ul dir="auto">
+
+  <li>On start-up, 3dsDL deletes leftover part files that no History entry can resume.
+  A crash or power cut leaves them behind, hidden, taking up space.</li>
+
+  </ul>
 
   <h2 dir="auto">Thanks</h2>
 
   <ul dir="auto">
 
-  <li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/DoodleMochi/hovercard"
-  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/DoodleMochi">@DoodleMochi</a>
-  for finding and proposing the fix for batch installs stopping at a failed CIA (<a
-  class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6197847832"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/37"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/37/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/37">#37</a>).</li>
+  <li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/fuu90/hovercard"
+  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/fuu90">@fuu90</a>
+  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6133918540"
+  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/30"
+  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/30/hovercard"
+  href="https://github.com/ankushKun/3dsDL/issues/30">#30</a>, <a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="6134024664" data-permission-text="Title
+  is private" data-url="https://github.com/ankushKun/3dsDL/issues/31" data-hovercard-type="issue"
+  data-hovercard-url="/ankushKun/3dsDL/issues/31/hovercard" href="https://github.com/ankushKun/3dsDL/issues/31">#31</a>),
+  <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/SebastianNeiswanger/hovercard"
+  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/SebastianNeiswanger">@SebastianNeiswanger</a>
+  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6377950696"
+  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/44"
+  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/44/hovercard"
+  href="https://github.com/ankushKun/3dsDL/issues/44">#44</a>) and <a class="user-mention
+  notranslate" data-hovercard-type="user" data-hovercard-url="/users/RedLightningStudios/hovercard"
+  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/RedLightningStudios">@RedLightningStudios</a>
+  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6554621565"
+  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/51"
+  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/51/hovercard"
+  href="https://github.com/ankushKun/3dsDL/issues/51">#51</a>) for the requests and
+  reports.</li>
 
-  <li>Everyone who reported what was wrong or missing: <a class="user-mention notranslate"
-  data-hovercard-type="user" data-hovercard-url="/users/fuu90/hovercard" data-octo-click="hovercard-link-click"
-  data-octo-dimensions="link_type:self" href="https://github.com/fuu90">@fuu90</a>
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6133644172"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/25"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/25/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/25">#25</a>, <a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6133735209" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/26" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/26/hovercard" href="https://github.com/ankushKun/3dsDL/issues/26">#26</a>,
-  <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6133806834"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/27"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/27/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/27">#27</a>, <a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6133841225" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/28" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/28/hovercard" href="https://github.com/ankushKun/3dsDL/issues/28">#28</a>,
-  <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6133871888"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/29"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/29/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/29">#29</a>, <a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6134141832" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/32" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/32/hovercard" href="https://github.com/ankushKun/3dsDL/issues/32">#32</a>,
-  <a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6488462504"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/48"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/48/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/48">#48</a>, <a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6542121458" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/50" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/50/hovercard" href="https://github.com/ankushKun/3dsDL/issues/50">#50</a>),
-  <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/CrisPH7/hovercard"
-  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/CrisPH7">@CrisPH7</a>
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6160125713"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/34"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/34/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/34">#34</a>, <a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6301656535" data-permission-text="Title
-  is private" data-url="https://github.com/ankushKun/3dsDL/issues/41" data-hovercard-type="issue"
-  data-hovercard-url="/ankushKun/3dsDL/issues/41/hovercard" href="https://github.com/ankushKun/3dsDL/issues/41">#41</a>),
-  <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/EzequielLuppino/hovercard"
-  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/EzequielLuppino">@EzequielLuppino</a>
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6279052518"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/40"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/40/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/40">#40</a>), <a class="user-mention
-  notranslate" data-hovercard-type="user" data-hovercard-url="/users/Ann0ying/hovercard"
-  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Ann0ying">@Ann0ying</a>
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6209581507"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/38"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/38/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/38">#38</a>), <a class="user-mention
-  notranslate" data-hovercard-type="user" data-hovercard-url="/users/aslanaydulun1-ux/hovercard"
-  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/aslanaydulun1-ux">@aslanaydulun1-ux</a>
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6321198448"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/42"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/42/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/42">#42</a>), <a class="user-mention
-  notranslate" data-hovercard-type="user" data-hovercard-url="/users/iamcyberia/hovercard"
-  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/iamcyberia">@iamcyberia</a>
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6565575093"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/52"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/52/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/52">#52</a>), <a class="user-mention
-  notranslate" data-hovercard-type="user" data-hovercard-url="/users/redomCL/hovercard"
-  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/redomCL">@redomCL</a>
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6600585619"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/54"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/54/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/54">#54</a>) and <a class="user-mention
-  notranslate" data-hovercard-type="user" data-hovercard-url="/users/AnonymousUser98/hovercard"
-  data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/AnonymousUser98">@AnonymousUser98</a>
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6615646352"
-  data-permission-text="Title is private" data-url="https://github.com/ankushKun/3dsDL/issues/55"
-  data-hovercard-type="issue" data-hovercard-url="/ankushKun/3dsDL/issues/55/hovercard"
-  href="https://github.com/ankushKun/3dsDL/issues/55">#55</a>).</li>
+  <li>The tester who wrote in about empty folders going missing from uploads.</li>
 
   </ul>
 
-  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/ankushKun/3dsDL/compare/v0.9.0...v0.10.0"><tt>v0.9.0...v0.10.0</tt></a></p>'
-updated: '2026-11-29T17:50:43Z'
-version: v0.10.0
-version_title: 3dsDL v0.10.0
+  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/ankushKun/3dsDL/compare/v0.10.0...v0.10.1"><tt>v0.10.0...v0.10.1</tt></a></p>'
+updated: '2026-12-16T09:38:18Z'
+version: v0.10.1
+version_title: 3dsDL v0.10.1
 website: https://ankush.one/3dsDL
 ---
 3dsDL puts files on the SD card while the console stays on, with no card reader and no computer. Scan a QR code, type a link or send one from your phone, and it saves the file, installs it if it's a CIA, and lets you manage what's on the card. It's built to replace FBI, which is no longer maintained, and it looks and feels like the console's own system software.
