@@ -38,7 +38,7 @@ screenshots:
 - description: Yoshis island 2 luigi
   url: https://db.universal-team.net/assets/images/screenshots/smw3ds/yoshis-island-2-luigi.png
 source: https://github.com/VibeMonkey999/smw3ds
-stars: 12
+stars: 13
 systems:
 - 3DS
 title: smw3ds

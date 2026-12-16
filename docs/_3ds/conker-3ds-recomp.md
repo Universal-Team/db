@@ -28,7 +28,7 @@ preinstall_message: You must provide your own legal dump of the US retail ROM (o
 qr:
   conker-3ds-recomp-v0.3.2-r2.cia: https://db.universal-team.net/assets/images/qr/conker-3ds-recomp-v0-3-2-r2-cia.png
 source: https://github.com/Raihwy3/Conker3DSRecomp
-stars: 35
+stars: 36
 systems:
 - 3DS
 title: 'Conker: 3DS Recomp'

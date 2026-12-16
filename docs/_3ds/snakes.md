@@ -26,7 +26,7 @@ llm_generation: 'no'
 qr:
   snakes.cia: https://db.universal-team.net/assets/images/qr/snakes-cia.png
 source: https://github.com/DDews/Snakes
-stars: 12
+stars: 13
 systems:
 - 3DS
 title: Snakes
