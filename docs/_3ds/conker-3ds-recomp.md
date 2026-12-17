@@ -11,10 +11,10 @@ description: A Recompilation of Conker's Bad Fur Day for 3DS
 download_filter: ^conker-3ds-recomp-.*\.cia$
 download_page: https://github.com/Raihwy3/Conker3DSRecomp/releases
 downloads:
-  conker-3ds-recomp-v0.3.2-r2.cia:
+  conker-3ds-recomp-v0.3.2-r3.cia:
     size: 24101312
     size_str: 22 MiB
-    url: https://github.com/Raihwy3/Conker3DSRecomp/releases/download/v0.3.2-r2/conker-3ds-recomp-v0.3.2-r2.cia
+    url: https://github.com/Raihwy3/Conker3DSRecomp/releases/download/v0.3.2-r3/conker-3ds-recomp-v0.3.2-r3.cia
 github: Raihwy3/Conker3DSRecomp
 icon: https://raw.githubusercontent.com/Raihwy3/Conker3DSRecomp/main/game/platform/3ds/icon-c-logo.png
 image: https://raw.githubusercontent.com/Raihwy3/Conker3DSRecomp/main/game/platform/3ds/icon-c-logo.png
@@ -26,7 +26,7 @@ llm_generation: 'yes'
 preinstall_message: You must provide your own legal dump of the US retail ROM (or
   the Uncensored ROM) at sdmc:/3ds/ConkerRecomp/CBFD.z64
 qr:
-  conker-3ds-recomp-v0.3.2-r2.cia: https://db.universal-team.net/assets/images/qr/conker-3ds-recomp-v0-3-2-r2-cia.png
+  conker-3ds-recomp-v0.3.2-r3.cia: https://db.universal-team.net/assets/images/qr/conker-3ds-recomp-v0-3-2-r3-cia.png
 source: https://github.com/Raihwy3/Conker3DSRecomp
 stars: 36
 systems:
@@ -34,18 +34,22 @@ systems:
 title: 'Conker: 3DS Recomp'
 unique_ids:
 - '0xE0CBF'
-update_notes: '<h2 dir="auto">What''s New in v0.3.2-r2</h2>
+update_notes: '<h2 dir="auto">What''s New in v0.3.2-r3</h2>
 
   <ul dir="auto">
 
-  <li>Reduced CPU lighting work by skipping inactive lights while preserving the original
-  rendering. This targets performance in demanding scenes, including the final alien
-  fight.</li>
+  <li>Optimized texture decoding and conversion to improve performance while preserving
+  the original visuals.</li>
+
+  <li>Improved ROM streaming and read-ahead on Old and New 3DS.</li>
+
+  <li>Reduced SD card contention during saving and level transitions to help minimize
+  freezing and audio stuttering.</li>
 
   </ul>'
-updated: '2026-12-09T00:32:28Z'
-version: v0.3.2-r2
-version_title: 'Conker: 3DS Recomp v0.3.2-r2'
+updated: '2026-12-17T01:05:28Z'
+version: v0.3.2-r3
+version_title: 'Conker: 3DS Recomp v0.3.2-r3'
 ---
 * Stereoscopic 3D and widescreen
 * Local wireless multiplayer for 2–4 players

@@ -31,7 +31,7 @@ preinstall_message: After installing, put your own Paper Mario ROM (EU or US, .z
 qr:
   StarHaven.cia: https://db.universal-team.net/assets/images/qr/starhaven-cia.png
 source: https://github.com/SecondaryLifer/StarHaven
-stars: 136
+stars: 137
 systems:
 - 3DS
 title: Star Haven
