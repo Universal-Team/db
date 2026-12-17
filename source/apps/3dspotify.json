@@ -1,0 +1,19 @@
+{
+	"github": "davidabejon/3DSpotify",
+	"description": "Native Spotify client for Nintendo 3DS",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"app",
+		"media"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/icon.png",
+	"image": "https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/banner.png",
+	"unique_ids": [
+		993951
+	],
+	"long_description": "**3DSpotify** is an unofficial Spotify client for the Nintendo 3DS that plays music **on the console itself**. Download songs and playlists and listen to them on the go with headphones and the console closed. (downloaded songs are encrypted as Spotify's guidelines, no plain ogg/mp3 files are stored, we do not support piracy)\n\n**Spotify Premium** is required.\n\nNote: due to a change on Spotify's side, some newer Premium accounts can't play audio. Check the README before installing.\n\nMore details: https://github.com/davidabejon/3DSpotify/blob/main/README.md",
+	"website": "https://davidabejon.github.io/3DSpotify/"
+}
