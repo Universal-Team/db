@@ -90,8 +90,8 @@ update_notes: '<p dir="auto"><strong>Fixes</strong></p>
 
   <p dir="auto">Full instructions: <a href="port/3ds/RELEASE_README.md">port/3ds/RELEASE_README.md</a></p>
 
-  <p dir="auto"><strong>Join the Star Haven 3DS Discord:</strong> <a href="https://discord.gg/zHq9tH49Z"
-  rel="nofollow">https://discord.gg/zHq9tH49Z</a> for help, news and bug reports.</p>'
+  <p dir="auto"><strong>Join the Star Haven 3DS Discord:</strong> <a href="https://discord.gg/TN5K4PmHCT"
+  rel="nofollow">https://discord.gg/TN5K4PmHCT</a> for help, news and bug reports.</p>'
 updated: '2026-12-06T15:38:00Z'
 version: v1.4.1
 version_title: Star Haven 1.4.1
