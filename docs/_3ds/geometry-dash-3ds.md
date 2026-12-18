@@ -34,7 +34,7 @@ prerelease:
   download_page: https://github.com/AleFunky/gd3ds/releases/tag/nightly-2.1
   downloads:
     GeometryDash3DS.3dsx:
-      size: 48454916
+      size: 48455236
       size_str: 46 MiB
       url: https://github.com/AleFunky/gd3ds/releases/download/nightly-2.1/GeometryDash3DS.3dsx
     GeometryDash3DS.cia:
@@ -44,13 +44,13 @@ prerelease:
   qr:
     GeometryDash3DS.cia: https://db.universal-team.net/assets/images/qr/prerelease/geometrydash3ds-cia.png
   update_notes: '<p dir="auto">Latest 2.1 test build from commit <a class="commit-link"
-    data-hovercard-type="commit" data-hovercard-url="https://github.com/AleFunky/gd3ds/commit/044fbc32ee8784b832040979dbf7992145d24707/hovercard"
-    href="https://github.com/AleFunky/gd3ds/commit/044fbc32ee8784b832040979dbf7992145d24707"><tt>044fbc3</tt></a><br>
+    data-hovercard-type="commit" data-hovercard-url="https://github.com/AleFunky/gd3ds/commit/7cd766d3e9d9c707edff56d4eb22b89d7e846943/hovercard"
+    href="https://github.com/AleFunky/gd3ds/commit/7cd766d3e9d9c707edff56d4eb22b89d7e846943"><tt>7cd766d</tt></a><br>
 
     This is a dev build, therefore bugs and crashes are expected.<br>
 
     Enjoy!</p>'
-  update_notes_md: 'Latest 2.1 test build from commit 044fbc32ee8784b832040979dbf7992145d24707
+  update_notes_md: 'Latest 2.1 test build from commit 7cd766d3e9d9c707edff56d4eb22b89d7e846943
 
     This is a dev build, therefore bugs and crashes are expected.
 
