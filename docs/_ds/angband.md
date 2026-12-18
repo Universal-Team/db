@@ -203,7 +203,7 @@ prerelease:
   version: 4.2.6-348-gf4f059147
   version_title: 4.2.6-348-gf4f059147
 source: https://github.com/angband/angband
-stars: 1598
+stars: 1599
 systems:
 - 3DS
 - DS

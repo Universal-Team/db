@@ -1,5 +1,5 @@
 ---
-author: mtheall
+author: Michael Theall
 avatar: https://avatars.githubusercontent.com/u/896483?v=4
 categories:
 - utility
