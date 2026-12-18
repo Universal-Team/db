@@ -34,7 +34,7 @@ nightly:
     RetroArch_cia.7x:
       url: https://buildbot.libretro.com/nightly/nintendo/3ds/RetroArch_cia.7z
 source: https://github.com/libretro/RetroArch
-stars: 14869
+stars: 14870
 systems:
 - 3DS
 title: RetroArch
