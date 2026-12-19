@@ -10,9 +10,9 @@ description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
 downloads:
   PictoRelay.cia:
-    size: 7606208
+    size: 7608256
     size_str: 7 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.3/PictoRelay.cia
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.4/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -32,22 +32,12 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>PictoRelay Pass on profile cards</li>
-
-  <li>My Pass: draw your own Pass picture</li>
-
-  <li>Hide my PictoRelay Pass in Settings</li>
-
-  <li>Game timers pinned at the top of the chat</li>
-
-  <li>Updates say when your SD card is full</li>
-
   <li>Bug fixes</li>
 
   </ul>'
-updated: '2026-12-18T22:20:36Z'
-version: v1.7.3
-version_title: v1.7.3
+updated: '2026-12-19T07:53:52Z'
+version: v1.7.4
+version_title: v1.7.4
 website: https://pictorelay.com/3ds
 ---
 **Features:**

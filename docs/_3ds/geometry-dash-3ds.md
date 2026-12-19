@@ -44,13 +44,13 @@ prerelease:
   qr:
     GeometryDash3DS.cia: https://db.universal-team.net/assets/images/qr/prerelease/geometrydash3ds-cia.png
   update_notes: '<p dir="auto">Latest 2.1 test build from commit <a class="commit-link"
-    data-hovercard-type="commit" data-hovercard-url="https://github.com/AleFunky/gd3ds/commit/d2d80c3144e079df3b008baea434280918549ab1/hovercard"
-    href="https://github.com/AleFunky/gd3ds/commit/d2d80c3144e079df3b008baea434280918549ab1"><tt>d2d80c3</tt></a><br>
+    data-hovercard-type="commit" data-hovercard-url="https://github.com/AleFunky/gd3ds/commit/a1193278a074393f4eefe7521873abf0a4ab3218/hovercard"
+    href="https://github.com/AleFunky/gd3ds/commit/a1193278a074393f4eefe7521873abf0a4ab3218"><tt>a119327</tt></a><br>
 
     This is a dev build, therefore bugs and crashes are expected.<br>
 
     Enjoy!</p>'
-  update_notes_md: 'Latest 2.1 test build from commit d2d80c3144e079df3b008baea434280918549ab1
+  update_notes_md: 'Latest 2.1 test build from commit a1193278a074393f4eefe7521873abf0a4ab3218
 
     This is a dev build, therefore bugs and crashes are expected.
 
