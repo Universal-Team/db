@@ -12,7 +12,7 @@ downloads:
   PictoRelay.cia:
     size: 7617984
     size_str: 7 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.5/PictoRelay.cia
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.6/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -32,18 +32,12 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>Name styles for rainbow names</li>
-
-  <li>Sync opens on your PictoRelay Pass</li>
-
-  <li>No fun mode</li>
-
   <li>Bugfixes</li>
 
   </ul>'
-updated: '2026-12-20T02:37:52Z'
-version: v1.7.5
-version_title: v1.7.5
+updated: '2026-12-20T06:00:22Z'
+version: v1.7.6
+version_title: v1.7.6
 website: https://pictorelay.com/3ds
 ---
 **Features:**
