@@ -15,19 +15,19 @@ downloads:
   LICENSE:
     size: 1081
     size_str: 1 KiB
-    url: https://github.com/noble1911/vibe-machine/releases/download/v0.4.0/LICENSE
+    url: https://github.com/noble1911/vibe-machine/releases/download/v0.5.3/LICENSE
   LICENSE-AMY.txt:
     size: 1090
     size_str: 1 KiB
-    url: https://github.com/noble1911/vibe-machine/releases/download/v0.4.0/LICENSE-AMY.txt
+    url: https://github.com/noble1911/vibe-machine/releases/download/v0.5.3/LICENSE-AMY.txt
   vibe-machine.3dsx:
-    size: 5242800
-    size_str: 4 MiB
-    url: https://github.com/noble1911/vibe-machine/releases/download/v0.4.0/vibe-machine.3dsx
-  vibe-machine.cia:
-    size: 5321664
+    size: 5341100
     size_str: 5 MiB
-    url: https://github.com/noble1911/vibe-machine/releases/download/v0.4.0/vibe-machine.cia
+    url: https://github.com/noble1911/vibe-machine/releases/download/v0.5.3/vibe-machine.3dsx
+  vibe-machine.cia:
+    size: 5391296
+    size_str: 5 MiB
+    url: https://github.com/noble1911/vibe-machine/releases/download/v0.5.3/vibe-machine.cia
 github: noble1911/vibe-machine
 icon: https://raw.githubusercontent.com/noble1911/vibe-machine/main/cia/icon.png
 image: https://raw.githubusercontent.com/noble1911/vibe-machine/main/docs/images/banner.png
@@ -36,95 +36,6 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: 'yes'
-prerelease:
-  download_page: https://github.com/noble1911/vibe-machine/releases/tag/v0.5.2-beta
-  downloads:
-    LICENSE:
-      size: 1081
-      size_str: 1 KiB
-      url: https://github.com/noble1911/vibe-machine/releases/download/v0.5.2-beta/LICENSE
-    LICENSE-AMY.txt:
-      size: 1090
-      size_str: 1 KiB
-      url: https://github.com/noble1911/vibe-machine/releases/download/v0.5.2-beta/LICENSE-AMY.txt
-    vibe-machine.3dsx:
-      size: 5339104
-      size_str: 5 MiB
-      url: https://github.com/noble1911/vibe-machine/releases/download/v0.5.2-beta/vibe-machine.3dsx
-    vibe-machine.cia:
-      size: 5387200
-      size_str: 5 MiB
-      url: https://github.com/noble1911/vibe-machine/releases/download/v0.5.2-beta/vibe-machine.cia
-  qr:
-    vibe-machine.cia: https://db.universal-team.net/assets/images/qr/prerelease/vibe-machine-cia.png
-  update_notes: '<h2 dir="auto">Radio sampling and time stretch</h2>
-
-    <p dir="auto">Grab the last <strong>1, 2, 4 or 8 seconds</strong> of a station,
-    trim the loop and fit it to your song.</p>
-
-    <ul dir="auto">
-
-    <li><strong>Android</strong> — Open <strong>Sound → Sampler → Radio</strong>.
-    The 27 presets include <strong>Rinse FM</strong> and <strong>Kool FM</strong>
-    using Android''s AAC decoder.</li>
-
-    <li><strong>3DS</strong> — Open <strong>Synth → SMPL → Radio</strong>. The button
-    stays visible when CHOP is on. The 25 presets shared with Android include <strong>KISS
-    UK, BBC World Service, Flex FM, Subtle Radio, Capital Dance</strong> and <strong>Mi-Soul</strong>.</li>
-
-    <li><strong>Both</strong> — Tap <strong>Grab</strong> after the bit you want.
-    Save an existing take in <strong>LIB</strong> first if you want to keep it. Radio
-    stops the transport. Use the arrows to tune and <strong>Fav</strong> to save stations.</li>
-
-    </ul>
-
-    <h3 dir="auto">Fit a sample or SHOTS pad to the beat</h3>
-
-    <p dir="auto">Trim the audio, then tap <strong>FIT</strong> (<strong>STRETCH</strong>
-    in the 3DS sampler). Choose one or two beats, or one, two or four bars. <strong>Preview</strong>
-    renders offline at the original pitch. Cancel keeps the original. <strong>Apply</strong>
-    replaces it and resets trim, recalculates chops on a take, and resets tune on
-    a pad. The eight-second limit applies to the result. Large changes can blur attacks.</p>
-
-    <p dir="auto">To play a radio take once, select a <strong>SHOTS</strong> pad and
-    load the part''s sample from <strong>Samples</strong> or <strong>LIB</strong>.</p>
-
-    <h3 dir="auto">Installation and stream notes</h3>
-
-    <p dir="auto">Install the APK over the previous Android beta. On 3DS choose the
-    3DSX for Homebrew Launcher or the CIA for the HOME Menu. A custom radio.txt on
-    the SD card overrides the bundled list. Stations use direct, unencrypted HTTP
-    audio and can vary by location or go offline.</p>
-
-    <p dir="auto"><a href="https://github.com/noble1911/vibe-machine/blob/v0.5.2-beta/README.md#radio-sampling-and-time-stretch">Sampler
-    guide</a> · <a href="https://github.com/noble1911/vibe-machine/blob/v0.5.2-beta/tests/PERF.md">3DS
-    performance tests and hardware results</a> · <a href="https://github.com/noble1911/vibe-machine/compare/v0.5.1-beta...v0.5.2-beta">Full
-    changes</a></p>'
-  update_notes_md: "\uFEFF## Radio sampling and time stretch\n\nGrab the last **1,\
-    \ 2, 4 or 8 seconds** of a station, trim the loop and fit it to your song.\n\n\
-    - **Android** — Open **Sound → Sampler → Radio**. The 27 presets include **Rinse\
-    \ FM** and **Kool FM** using Android's AAC decoder.\n- **3DS** — Open **Synth\
-    \ → SMPL → Radio**. The button stays visible when CHOP is on. The 25 presets shared\
-    \ with Android include **KISS UK, BBC World Service, Flex FM, Subtle Radio, Capital\
-    \ Dance** and **Mi-Soul**.\n- **Both** — Tap **Grab** after the bit you want.\
-    \ Save an existing take in **LIB** first if you want to keep it. Radio stops the\
-    \ transport. Use the arrows to tune and **Fav** to save stations.\n\n### Fit a\
-    \ sample or SHOTS pad to the beat\n\nTrim the audio, then tap **FIT** (**STRETCH**\
-    \ in the 3DS sampler). Choose one or two beats, or one, two or four bars. **Preview**\
-    \ renders offline at the original pitch. Cancel keeps the original. **Apply**\
-    \ replaces it and resets trim, recalculates chops on a take, and resets tune on\
-    \ a pad. The eight-second limit applies to the result. Large changes can blur\
-    \ attacks.\n\nTo play a radio take once, select a **SHOTS** pad and load the part's\
-    \ sample from **Samples** or **LIB**.\n\n### Installation and stream notes\n\n\
-    Install the APK over the previous Android beta. On 3DS choose the 3DSX for Homebrew\
-    \ Launcher or the CIA for the HOME Menu. A custom radio.txt on the SD card overrides\
-    \ the bundled list. Stations use direct, unencrypted HTTP audio and can vary by\
-    \ location or go offline.\n\n[Sampler guide](https://github.com/noble1911/vibe-machine/blob/v0.5.2-beta/README.md#radio-sampling-and-time-stretch)\
-    \ · [3DS performance tests and hardware results](https://github.com/noble1911/vibe-machine/blob/v0.5.2-beta/tests/PERF.md)\
-    \ · [Full changes](https://github.com/noble1911/vibe-machine/compare/v0.5.1-beta...v0.5.2-beta)\n"
-  updated: '2026-12-14T22:16:36Z'
-  version: v0.5.2-beta
-  version_title: v0.5.2-beta — Radio sampling and time stretch
 qr:
   vibe-machine.cia: https://db.universal-team.net/assets/images/qr/vibe-machine-cia.png
 source: https://github.com/noble1911/vibe-machine
@@ -132,72 +43,72 @@ stars: 0
 systems:
 - 3DS
 title: vibe-machine
-update_notes: '<p dir="auto">The biggest update so far, for the 3DS and Android: everything
-  from the v0.3 betas, now in a stable release.</p>
+update_notes: '<p dir="auto">Vibe Machine v0.5.3 brings radio sampling and time stretch
+  to 3DS and Android. On Android you can also build a synth by wiring creatures together.</p>
 
-  <p dir="auto"><strong>Android has its own interface</strong></p>
-
-  <ul dir="auto">
-
-  <li>Made for a phone instead of copying the 3DS''s two screens, with big pads, a
-  beat strip on every page and a visualiser you can tap to fill the screen</li>
-
-  <li>The sounds are creatures, as on the 3DS. They hop to their own track''s notes,
-  watch your finger and sleep while muted</li>
-
-  </ul>
-
-  <p dir="auto"><strong>New on the 3DS and Android</strong></p>
+  <h3 dir="auto">Try it</h3>
 
   <ul dir="auto">
 
-  <li><strong>SHOTS</strong>: a fifth track for things that play once, like a line
-  of a vocal or a riser. Eight pads of up to 8 seconds each, from the microphone,
-  your WAVs or the tape</li>
+  <li><strong>Catch a loop.</strong> Open <strong>SYNTH &gt; SMPL &gt; RADIO</strong>
+  on 3DS or <strong>SOUND &gt; SAMPLER &gt; RADIO</strong> on Android. Pick 1, 2,
+  4 or 8 seconds and tap <strong>GRAB</strong> just after the bit you want. Save your
+  current take in <strong>LIB</strong> first. Tuning stops playback and uses unencrypted
+  HTTP. Station availability varies.</li>
 
-  <li><strong>SAMPLER</strong>: every part now has its own recording, start, end and
-  CHOP</li>
+  <li><strong>Fit it to your beat.</strong> Trim a sample, choose <strong>STRETCH</strong>
+  on 3DS or <strong>FIT</strong> on Android, and preview a new length at the original
+  pitch. You can fit a SHOTS pad too.</li>
 
-  <li><strong>144 ready-made patterns in 12 genres</strong>, in your song''s key</li>
+  <li><strong>Play the new grooves.</strong> Listen for triplet hats in TRAP and DRILL,
+  ghost hits in JUNGLE and FUNK, and connected notes in 808 GLIDE.</li>
 
-  <li><strong>Tape</strong>: bounce any mix of parts and drums, with the echo and
-  reverb ringing out. Loop tracks, choose which rows of a song they play in, or turn
-  a bar into a sample</li>
-
-  <li><strong>Quantize</strong> for live recording, from 1/4 to 1/32 and triplets</li>
-
-  <li><strong>Main menu and options</strong>: continue, your mixes, themes, metronome,
-  count-in, calmer backgrounds</li>
-
-  <li><strong>Clearer songs</strong>: the row, the time and how far through you are</li>
-
-  <li>A new HOME Menu jingle on the 3DS</li>
+  <li><strong>Make a sound on Android.</strong> Open <strong>MY SYNTHS</strong> and
+  try one of eleven instruments, change the wiring or build your own. The band and
+  studio react as you play.</li>
 
   </ul>
 
-  <p dir="auto"><strong>Good to know</strong></p>
+  <h3 dir="auto">Playback</h3>
 
   <ul dir="auto">
 
-  <li>Your songs from v0.2.4 and the betas open in this version. Going back afterwards
-  isn''t recommended: older versions don''t have the shots or the parts'' own samples</li>
+  <li>The 3DS mixer uses less time for DRIVE and CRUSH. In the <a href="https://github.com/noble1911/vibe-machine/tree/v0.5.3/tests/baselines/2026-12-20-3ds-v3.1">hardware
+  tests</a> the heaviest mixes still slowed the display, particularly in stereoscopic
+  3D.</li>
 
-  <li>Tested with automated checks and on the Android emulator, including an update
-  from v0.2.4. The new features haven''t been measured on an original 3DS, so if a
-  busy song starts to break up, please <a href="https://github.com/noble1911/vibe-machine/issues">say
-  so</a></li>
+  <li>Slow dotted echoes keep their timing in MY SYNTHS. Live wiring changes are smoother
+  and the factory patches have more consistent levels.</li>
 
   </ul>
 
-  <p dir="auto"><strong>Installing</strong>: <code class="notranslate">vibe-machine.apk</code>
-  for Android (it updates any earlier version and keeps your songs), <code class="notranslate">vibe-machine.cia</code>
-  or <code class="notranslate">vibe-machine.3dsx</code> for the 3DS. The <a href="https://github.com/noble1911/vibe-machine/blob/v0.4.0/docs/TUTORIAL.md">guide</a>
-  covers everything.</p>
+  <h3 dir="auto">Install or update</h3>
 
-  <p dir="auto"><strong>Full changelog</strong>: <a class="commit-link" href="https://github.com/noble1911/vibe-machine/compare/v0.2.4...v0.4.0"><tt>v0.2.4...v0.4.0</tt></a></p>'
-updated: '2026-12-13T22:42:31Z'
-version: v0.4.0
-version_title: v0.4.0
+  <ul dir="auto">
+
+  <li><strong>3DS</strong> - Back up the 3ds/vibe-machine folder on your SD card.
+  Choose <strong>vibe-machine.3dsx</strong> for Homebrew Launcher or <strong>vibe-machine.cia</strong>
+  for the HOME Menu. You can also find Vibe Machine in Universal-Updater. For sound,
+  run DSP1 once on your console.</li>
+
+  <li><strong>Android 8 or newer</strong> - Install <strong>vibe-machine.apk</strong>
+  over your existing release. Uninstalling first can erase your songs.</li>
+
+  <li>Songs from v0.4.0 still open. Keep backups if you might go back to an older
+  build. Earlier versions can lose custom synths and ghost hits when saving.</li>
+
+  <li>If you tested v0.5.3-rc1, the app code is unchanged. This release updates the
+  version and documentation.</li>
+
+  </ul>
+
+  <p dir="auto"><a href="https://noble1911.github.io/vibe-machine/manual.html" rel="nofollow">Manual</a>
+  | <a href="https://noble1911.github.io/vibe-machine/#get-it" rel="nofollow">Install
+  guide and QR code</a> | <a href="https://github.com/noble1911/vibe-machine/compare/v0.4.0...v0.5.3">Changes
+  since v0.4.0</a></p>'
+updated: '2026-12-20T19:22:13Z'
+version: v0.5.3
+version_title: v0.5.3 - Radio sampling, time stretch and custom synths
 website: https://noble1911.github.io/vibe-machine/
 wiki: https://noble1911.github.io/vibe-machine/
 ---
