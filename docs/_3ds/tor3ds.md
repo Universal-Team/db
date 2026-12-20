@@ -31,7 +31,7 @@ preinstall_message: 'INFO: I do not own the rights to Tor browser. This is only 
 qr:
   Tor3DS.cia: https://db.universal-team.net/assets/images/qr/tor3ds-cia.png
 source: https://github.com/DisLoPik/Tor3ds
-stars: 2
+stars: 3
 systems:
 - 3DS
 title: Tor3ds

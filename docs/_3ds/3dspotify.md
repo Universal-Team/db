@@ -34,7 +34,7 @@ screenshots:
 - description: Search
   url: https://db.universal-team.net/assets/images/screenshots/3dspotify/search.png
 source: https://github.com/davidabejon/3DSpotify
-stars: 9
+stars: 10
 systems:
 - 3DS
 title: 3DSpotify
