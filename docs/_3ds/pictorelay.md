@@ -22,7 +22,7 @@ llm_generation: 'yes'
 qr:
   PictoRelay.cia: https://db.universal-team.net/assets/images/qr/pictorelay-cia.png
 source: https://github.com/ShinMikite/PictoRelay-3DS
-stars: 1
+stars: 4
 systems:
 - 3DS
 title: PictoRelay
