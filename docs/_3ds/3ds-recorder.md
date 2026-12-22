@@ -10,17 +10,17 @@ description: Record games, the HOME Menu and apps on your 3DS
 download_page: https://github.com/BolgarMaxym97/3ds-recorder/releases
 downloads:
   3ds-recorder.3dsx:
-    size: 8847392
+    size: 8947124
     size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.3dsx
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.0/3ds-recorder.3dsx
   3ds-recorder.cia:
-    size: 8852416
+    size: 8938432
     size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.cia
-  qr-v2.1.0.png:
-    size: 1496
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.0/3ds-recorder.cia
+  qr-v2.2.0.png:
+    size: 1504
     size_str: 1 KiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/qr-v2.1.0.png
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.0/qr-v2.2.0.png
 github: BolgarMaxym97/3ds-recorder
 icon: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/icon.png
 image: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/banner.png
@@ -46,70 +46,103 @@ systems:
 title: 3DS Recorder
 unique_ids:
 - '0xB3DA3'
-update_notes: "<p dir=\"auto\"><strong>2.1.0: Luma3DS older than 13.2 is named, no\
-  \ more music stutter in some games on Old 3DS, fewer app freezes on slow SD cards,\
-  \ Download waits for a busy console.</strong></p>\n<ul dir=\"auto\">\n<li><strong>Luma3DS\
-  \ 13.2 or newer is needed.</strong> On older Luma the app cannot read the recorder's\
-  \ state: Replay could start over the app and Stop took 16 s. The app now says so\
-  \ on its first screen and how to update, instead of the recorder half working (19\
-  \ consoles a day ran into it).</li>\n<li><strong>Music stutter on Old 3DS</strong>\
-  \ (Taiko no Tatsujin Dokodon with Replay on). The recorder read the game's sound\
-  \ every 1 ms on the core where the game plays its own; it now reads every 2 ms while\
-  \ nothing new is there, and every 1 ms only while a sound frame is being written.\
-  \ Recordings keep their sound as before (6 frames filled in over 23 s of music,\
-  \ 4 before). New 3DS: unchanged.</li>\n<li><strong>Fewer app freezes</strong> while\
-  \ the recorder prepares its next file on a slow SD card: the app no longer waits\
-  \ for the card to write its log.</li>\n<li><strong>Download:</strong> when all of\
-  \ the console's connections are taken (a page reloaded on the phone), the page waits\
-  \ and asks again instead of \"connection lost\". Screenshots saved from the phone\
-  \ page are 3x and sharp.</li>\n<li>Updates through the app retry once when GitHub\
-  \ answers with an error.</li>\n</ul>\n<p dir=\"auto\">Tested on an Old 3DS (Replay\
-  \ in Taiko, clips, Download, the update). We have no New 3DS: what changed there\
-  \ is the app (its log, the Luma check) and log lines in the recorder.</p>\n<p dir=\"\
-  auto\"><strong>2.0.3: Replay no longer starts over the app, Download comes back\
-  \ by itself after sleep, and the app tells you why a clip was not saved.</strong></p>\n\
-  <ul dir=\"auto\">\n<li><strong>Replay over the app.</strong> The recorder takes\
-  \ the app for \"on the screen\" while the app keeps telling it so; when the app\
-  \ was busy for more than 4 s (starting Wi-Fi, saving settings, converting on an\
-  \ Old 2DS), that signal stopped and Replay started recording the app itself. The\
-  \ signal now comes from a thread of its own, so a busy app stays an app.</li>\n\
-  <li><strong>Download after sleep.</strong> Right after the lid opens the Wi-Fi is\
-  \ still reconnecting, and the first start of the phone server failed with an error\
-  \ screen for 5 s. It now waits for the Wi-Fi and tries every second; the QR code\
-  \ is back as soon as the Wi-Fi is.</li>\n<li><strong>\"Why no clip?\"</strong> The\
-  \ clip hotkey blinks red three times when Replay is not running there. The app now\
-  \ says why, once, right away or the next time you open it: Replay is off, or it\
-  \ does not run there (HOME Menu alone, this app, a game's first ~15 s). Help and\
-  \ the guide say so too.</li>\n</ul>\n<p dir=\"auto\">Tested on an Old 3DS (the update\
-  \ from 2.0.2, Replay, clips, Download after the lid). We have no New 3DS.</p>\n\
-  <p dir=\"auto\"><strong>2.0.2 fixes HOME freezing the console on New 3DS when a\
-  \ hotkey has ZL or ZR.</strong> The recorder kept one of the two connections the\
-  \ system allows to the service that reads ZL / ZR, and HOME Menu then waited for\
-  \ one forever. It now takes one only for a moment. If you changed your hotkeys to\
-  \ get around it, ZL / ZR are safe again. Also: updating the <code class=\"notranslate\"\
-  >.3dsx</code> from the app (Homebrew Launcher) works now, and the phone page no\
-  \ longer shows an error when it is hidden right after saving. Tested on an Old 3DS\
-  \ (the update, recording, Replay, Download). We have no New 3DS: the ZL / ZR fix\
-  \ was checked on an Old 3DS, which has the same service.</p>\n<p dir=\"auto\"><strong>2.0.1\
-  \ fixed Replay after the console is turned on.</strong> In 2.0.0, with the recorder\
-  \ started with the console (Launch On Startup), Replay did not start in a game until\
-  \ you made a recording: the recorder waited for the next recording's file, which\
-  \ itself waits until no game has started for 45 s. Replay now starts about 15 s\
-  \ into the game as before, and the LED glows faint blue again. Tested on an Old\
-  \ 3DS. Everything below is 2.0, for those coming from 1.7.0.</p>\n<hr>\n<p dir=\"\
-  auto\"><strong>3DS Recorder 2.0 is the big update: a new look, screenshots on a\
-  \ hotkey, your voice in recordings, an LED that is yours, 45 and 60 fps on New 3DS,\
-  \ Smooth 60 on the phone page and Record From Replay.</strong></p>\n<details open=\"\
-  \" class=\"details-reset border rounded-2\">\n  <summary class=\"tmp-px-3 py-2\"\
-  >\n    <svg aria-hidden=\"true\" data-component=\"Octicon\" height=\"16\" viewBox=\"\
-  0 0 16 16\" version=\"1.1\" width=\"16\" data-view-component=\"true\" class=\"octicon\
-  \ octicon-device-camera-video\">\n    <path d=\"M16 3.75v8.5a.75.75 0 0 1-1.136.643L11\
-  \ 10.575v.675A1.75 1.75 0 0 1 9.25 13h-7.5A1.75 1.75 0 0 1 0 11.25v-6.5C0 3.784.784\
-  \ 3 1.75 3h7.5c.966 0 1.75.784 1.75 1.75v.675l3.864-2.318A.75.75 0 0 1 16 3.75Zm-6.5\
-  \ 1a.25.25 0 0 0-.25-.25h-7.5a.25.25 0 0 0-.25.25v6.5c0 .138.112.25.25.25h7.5a.25.25\
-  \ 0 0 0 .25-.25v-6.5ZM11 8.825l3.5 2.1v-5.85l-3.5 2.1Z\"></path>\n</svg>\n    <span\
-  \ class=\"m-1\">promo-2.0.0-readme.mp4</span>\n    <span class=\"dropdown-caret\"\
-  ></span>\n  </summary>\n\n  <video src=\"https://github.com/user-attachments/assets/69220bbb-92ee-4c12-b530-d71d68ec25d0\"\
+update_notes: "<p dir=\"auto\"><strong>2.2.0: steadier recordings, game names and\
+  \ multi-delete in the Gallery, a warning before the SD card is full, and Replay\
+  \ starts sooner.</strong></p>\n<ul dir=\"auto\">\n<li><strong>Steadier recordings.</strong>\
+  \ The way the recorder captures, encodes and writes was reworked for both Old and\
+  \ New 3DS: fewer frames are lost when the SD card stalls and in heavy games (Pokémon\
+  \ Ultra Sun / Ultra Moon, Super Smash Bros., Metroid: Samus Returns). When a card\
+  \ stalls for long, some frames can still be dropped. The recorder reserves space\
+  \ on the card ahead of time while the app is open.</li>\n<li><strong>Game names\
+  \ in the Gallery.</strong> A recording shows the games played in it, also when there\
+  \ was more than one. Recordings from older versions have no names.</li>\n<li><strong>Delete\
+  \ several files at once.</strong> Gallery → <strong>SELECT</strong>, mark the files,\
+  \ delete.</li>\n<li><strong>SD card warning.</strong> The LED blinks orange three\
+  \ times when under 10 minutes of recording fit on the card.</li>\n<li><strong>Skip\
+  \ Short Recordings</strong> (Settings → Recorder, off at first): a recording you\
+  \ stop with the hotkey within 3 seconds is not kept.</li>\n<li><strong>Replay</strong>\
+  \ starts sooner after a game launch in the cases where it took up to a minute (Replay\
+  \ Length up to 30 s), and a recording goes on sooner after the lid opens.</li>\n\
+  <li><strong>ZL / ZR hotkeys in games (New 3DS).</strong> Many games switch these\
+  \ buttons off. The recorder now tries once, about 15 s into the game, to turn them\
+  \ on again, and leaves games alone that read the C-stick or Circle Pad Pro their\
+  \ own way. This part has not run on a real New 3DS yet. If a game's controls misbehave,\
+  \ put <code class=\"notranslate\">zlzr_in_games=off</code> in <code class=\"notranslate\"\
+  >/3ds/recorder/config.ini</code> or pick other buttons, and please open an issue.</li>\n\
+  <li><strong>Fixed:</strong> empty (0 KB) recordings when the card is full, a damaged\
+  \ cut-off recording blocking new ones, the app crashing when closed while it sends\
+  \ statistics.</li>\n<li><strong>Phone page:</strong> 2× / 3× and the presets this\
+  \ browser cannot make over the console's Wi-Fi are dimmed, and the reason is shown\
+  \ at the top.</li>\n</ul>\n<p dir=\"auto\"><strong>Converting on a computer:</strong>\
+  \ recordings made with 2.2.0 can use a new kind of frame. Reload the <a href=\"\
+  https://bolgarmaxym97.github.io/3ds-recorder/\" rel=\"nofollow\">converter page</a>\
+  \ if it was open, and take the new <code class=\"notranslate\">r3d2video-windows.zip</code>\
+  \ from this release: older ones do not know that frame.</p>\n<p dir=\"auto\">Tested\
+  \ on an Old 3DS. A New 3DS XL owner recorded with a test build close to this one\
+  \ at up to 60 fps with no dropped frames; the ZL / ZR change came after that.</p>\n\
+  <p dir=\"auto\"><strong>2.1.0: Luma3DS older than 13.2 is named, no more music stutter\
+  \ in some games on Old 3DS, fewer app freezes on slow SD cards, Download waits for\
+  \ a busy console.</strong></p>\n<ul dir=\"auto\">\n<li><strong>Luma3DS 13.2 or newer\
+  \ is needed.</strong> On older Luma the app cannot read the recorder's state: Replay\
+  \ could start over the app and Stop took 16 s. The app now says so on its first\
+  \ screen and how to update, instead of the recorder half working (19 consoles a\
+  \ day ran into it).</li>\n<li><strong>Music stutter on Old 3DS</strong> (Taiko no\
+  \ Tatsujin Dokodon with Replay on). The recorder read the game's sound every 1 ms\
+  \ on the core where the game plays its own; it now reads every 2 ms while nothing\
+  \ new is there, and every 1 ms only while a sound frame is being written. Recordings\
+  \ keep their sound as before (6 frames filled in over 23 s of music, 4 before).\
+  \ New 3DS: unchanged.</li>\n<li><strong>Fewer app freezes</strong> while the recorder\
+  \ prepares its next file on a slow SD card: the app no longer waits for the card\
+  \ to write its log.</li>\n<li><strong>Download:</strong> when all of the console's\
+  \ connections are taken (a page reloaded on the phone), the page waits and asks\
+  \ again instead of \"connection lost\". Screenshots saved from the phone page are\
+  \ 3x and sharp.</li>\n<li>Updates through the app retry once when GitHub answers\
+  \ with an error.</li>\n</ul>\n<p dir=\"auto\">Tested on an Old 3DS (Replay in Taiko,\
+  \ clips, Download, the update). We have no New 3DS: what changed there is the app\
+  \ (its log, the Luma check) and log lines in the recorder.</p>\n<p dir=\"auto\"\
+  ><strong>2.0.3: Replay no longer starts over the app, Download comes back by itself\
+  \ after sleep, and the app tells you why a clip was not saved.</strong></p>\n<ul\
+  \ dir=\"auto\">\n<li><strong>Replay over the app.</strong> The recorder takes the\
+  \ app for \"on the screen\" while the app keeps telling it so; when the app was\
+  \ busy for more than 4 s (starting Wi-Fi, saving settings, converting on an Old\
+  \ 2DS), that signal stopped and Replay started recording the app itself. The signal\
+  \ now comes from a thread of its own, so a busy app stays an app.</li>\n<li><strong>Download\
+  \ after sleep.</strong> Right after the lid opens the Wi-Fi is still reconnecting,\
+  \ and the first start of the phone server failed with an error screen for 5 s. It\
+  \ now waits for the Wi-Fi and tries every second; the QR code is back as soon as\
+  \ the Wi-Fi is.</li>\n<li><strong>\"Why no clip?\"</strong> The clip hotkey blinks\
+  \ red three times when Replay is not running there. The app now says why, once,\
+  \ right away or the next time you open it: Replay is off, or it does not run there\
+  \ (HOME Menu alone, this app, a game's first ~15 s). Help and the guide say so too.</li>\n\
+  </ul>\n<p dir=\"auto\">Tested on an Old 3DS (the update from 2.0.2, Replay, clips,\
+  \ Download after the lid). We have no New 3DS.</p>\n<p dir=\"auto\"><strong>2.0.2\
+  \ fixes HOME freezing the console on New 3DS when a hotkey has ZL or ZR.</strong>\
+  \ The recorder kept one of the two connections the system allows to the service\
+  \ that reads ZL / ZR, and HOME Menu then waited for one forever. It now takes one\
+  \ only for a moment. If you changed your hotkeys to get around it, ZL / ZR are safe\
+  \ again. Also: updating the <code class=\"notranslate\">.3dsx</code> from the app\
+  \ (Homebrew Launcher) works now, and the phone page no longer shows an error when\
+  \ it is hidden right after saving. Tested on an Old 3DS (the update, recording,\
+  \ Replay, Download). We have no New 3DS: the ZL / ZR fix was checked on an Old 3DS,\
+  \ which has the same service.</p>\n<p dir=\"auto\"><strong>2.0.1 fixed Replay after\
+  \ the console is turned on.</strong> In 2.0.0, with the recorder started with the\
+  \ console (Launch On Startup), Replay did not start in a game until you made a recording:\
+  \ the recorder waited for the next recording's file, which itself waits until no\
+  \ game has started for 45 s. Replay now starts about 15 s into the game as before,\
+  \ and the LED glows faint blue again. Tested on an Old 3DS. Everything below is\
+  \ 2.0, for those coming from 1.7.0.</p>\n<hr>\n<p dir=\"auto\"><strong>3DS Recorder\
+  \ 2.0 is the big update: a new look, screenshots on a hotkey, your voice in recordings,\
+  \ an LED that is yours, 45 and 60 fps on New 3DS, Smooth 60 on the phone page and\
+  \ Record From Replay.</strong></p>\n<details open=\"\" class=\"details-reset border\
+  \ rounded-2\">\n  <summary class=\"tmp-px-3 py-2\">\n    <svg aria-hidden=\"true\"\
+  \ data-component=\"Octicon\" height=\"16\" viewBox=\"0 0 16 16\" version=\"1.1\"\
+  \ width=\"16\" data-view-component=\"true\" class=\"octicon octicon-device-camera-video\"\
+  >\n    <path d=\"M16 3.75v8.5a.75.75 0 0 1-1.136.643L11 10.575v.675A1.75 1.75 0\
+  \ 0 1 9.25 13h-7.5A1.75 1.75 0 0 1 0 11.25v-6.5C0 3.784.784 3 1.75 3h7.5c.966 0\
+  \ 1.75.784 1.75 1.75v.675l3.864-2.318A.75.75 0 0 1 16 3.75Zm-6.5 1a.25.25 0 0 0-.25-.25h-7.5a.25.25\
+  \ 0 0 0-.25.25v6.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-6.5ZM11 8.825l3.5\
+  \ 2.1v-5.85l-3.5 2.1Z\"></path>\n</svg>\n    <span class=\"m-1\">promo-2.0.0-readme.mp4</span>\n\
+  \    <span class=\"dropdown-caret\"></span>\n  </summary>\n\n  <video src=\"https://github.com/user-attachments/assets/69220bbb-92ee-4c12-b530-d71d68ec25d0\"\
   \ data-canonical-src=\"https://github.com/user-attachments/assets/69220bbb-92ee-4c12-b530-d71d68ec25d0\"\
   \ controls=\"controls\" muted=\"muted\" class=\"d-block rounded-bottom-2 border-top\
   \ width-fit\" style=\"max-height:640px; min-height: 200px\">\n\n  </video>\n</details>\n\
@@ -212,9 +245,9 @@ update_notes: "<p dir=\"auto\"><strong>2.1.0: Luma3DS older than 13.2 is named, 
   \ <strong>R + SELECT</strong> starts and stops a recording, <strong>Y + SELECT</strong>\
   \ takes a screenshot. Details: <a href=\"https://github.com/BolgarMaxym97/3ds-recorder#readme\"\
   >README</a>.</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\"\
-  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/qr-v2.1.0.png\"\
-  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/qr-v2.1.0.png\"\
-  \ width=\"160\" alt=\"QR code: 3ds-recorder.cia 2.1.0\" style=\"max-width: 100%;\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.0/qr-v2.2.0.png\"\
+  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.0/qr-v2.2.0.png\"\
+  \ width=\"160\" alt=\"QR code: 3ds-recorder.cia 2.2.0\" style=\"max-width: 100%;\"\
   ></a></p>\n<p dir=\"auto\">The promo video (<code class=\"notranslate\">promo-2.0.0.mp4</code>,\
   \ 1080p60) and screenshots of the new screens from a real Old 3DS are in the <a\
   \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.0.0\">2.0.0\
@@ -223,48 +256,80 @@ update_notes: "<p dir=\"auto\"><strong>2.1.0: Luma3DS older than 13.2 is named, 
   \ rel=\"nofollow\">Ko-fi</a> and a <a href=\"https://send.monobank.ua/jar/9jJDGho7H8\"\
   \ rel=\"nofollow\">Monobank jar</a> (also in the app: Help → Support the project).\
   \ A star, a bug report or a video made with it helps just as much.</p>\n<hr>\n<p\
-  \ dir=\"auto\"><strong>2.1.0: стара Luma3DS (нижче 13.2) тепер називається прямо,\
-  \ на Old 3DS більше не заїкається музика в деяких іграх, менше зависань додатка\
-  \ на повільних SD-картах, «Завантажити» чекає зайняту консоль.</strong></p>\n<ul\
-  \ dir=\"auto\">\n<li><strong>Потрібна Luma3DS 13.2 або новіша.</strong> На старішій\
-  \ Luma додаток не бачить стану рекордера: Повтор міг стартувати поверх додатка,\
-  \ а «Стоп» тривав 16 с. Тепер перший екран додатка каже про це і як оновитись, замість\
-  \ того щоб рекордер працював наполовину (таких консолей 19 на день).</li>\n<li><strong>Заїкання\
-  \ музики на Old 3DS</strong> (Taiko no Tatsujin Dokodon з увімкненим Повтором).\
-  \ Рекордер читав звук гри кожну 1 мс на тому ядрі, де гра грає свій звук; тепер\
-  \ він читає кожні 2 мс, поки нового нема, і 1 мс лише поки кадр звуку пишеться.\
-  \ Звук у записах такий самий (6 відновлених кадрів за 23 с музики, раніше 4). New\
-  \ 3DS: без змін.</li>\n<li><strong>Менше зависань додатка</strong>, поки рекордер\
-  \ готує наступний файл на повільній SD-карті: додаток більше не чекає карту, щоб\
-  \ записати свій лог.</li>\n<li><strong>«Завантажити»:</strong> коли всі з'єднання\
-  \ консолі зайняті (сторінку в телефоні перезавантажили), сторінка чекає й питає\
-  \ знову замість «зв'язок втрачено». Скріншоти, збережені зі сторінки для телефона,\
-  \ утричі більші й чіткі.</li>\n<li>Оновлення через додаток пробує ще раз, якщо GitHub\
-  \ відповів помилкою.</li>\n</ul>\n<p dir=\"auto\">Перевірено на Old 3DS (Повтор\
-  \ у Taiko, кліпи, передача на телефон, оновлення). New 3DS у нас немає: там змінились\
-  \ лише додаток (його лог, перевірка Luma) і рядки логу рекордера.</p>\n<p dir=\"\
-  auto\"><strong>2.0.2 виправляє зависання консолі в HOME на New 3DS, коли в хоткеї\
-  \ є ZL чи ZR.</strong> Рекордер тримав одне з двох з'єднань, які система дає службі\
-  \ кнопок ZL / ZR, і меню HOME чекало вільного без кінця. Тепер рекордер бере його\
-  \ лише на мить. Якщо ви змінили хоткеї, щоб обійти це, ZL / ZR знову безпечні. Також:\
-  \ оновлення <code class=\"notranslate\">.3dsx</code> із додатку (Homebrew Launcher)\
-  \ тепер працює, а сторінка в телефоні більше не показує помилку, якщо її сховати\
-  \ одразу після збереження. Перевірено на Old 3DS (оновлення, запис, Повтор, передача\
-  \ на телефон). New 3DS у нас немає: виправлення ZL / ZR перевірено на Old 3DS, де\
-  \ є та сама служба.</p>\n<p dir=\"auto\"><strong>2.0.1 виправив Повтор після ввімкнення\
-  \ консолі.</strong> У 2.0.0, коли рекордер стартував разом з консоллю (Запуск з\
-  \ консоллю), Повтор у грі не запускався, доки ви не зробите запис: рекордер чекав\
-  \ файл для наступного запису, а той сам чекає, доки 45 с не запускалось жодної гри.\
-  \ Тепер Повтор, як і раніше, стартує приблизно через 15 с гри, і LED знову слабко\
-  \ світиться синім. Перевірено на Old 3DS. Усе нижче — це 2.0, для тих, хто оновлюється\
-  \ з 1.7.0.</p>\n<hr>\n<p dir=\"auto\"><strong>3DS Recorder 2.0 — велике оновлення:\
-  \ новий вигляд, скріншоти на хоткей, ваш голос у записах, LED на ваш смак, 45 і\
-  \ 60 fps на New 3DS, «Плавно 60» на сторінці для телефона і «Запис із Повтору».</strong></p>\n\
-  <p dir=\"auto\">Перевірено на Old 3DS з Luma3DS 13.5. New 3DS для тестів у нас немає:\
-  \ усе, що New 3DS робить за замовчуванням, працює на тому самому коді, що й у 1.7.0,\
-  \ а нові 45 / 60 fps вмикаються лише вручну. Якщо щось пішло не так, будь ласка,\
-  \ <a href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/new\">створіть\
-  \ issue</a> і додайте журнал (сторінка в телефоні → <strong>Журнал для розробника</strong>,\
+  \ dir=\"auto\"><strong>2.2.0: рівніші записи, назви ігор і видалення кількох файлів\
+  \ у Галереї, попередження, перш ніж SD-картка заповниться, і швидший старт Повтору.</strong></p>\n\
+  <ul dir=\"auto\">\n<li><strong>Рівніші записи.</strong> Захоплення, кодування і\
+  \ запис на картку перероблено для Old і New 3DS: менше кадрів губиться, коли SD-картка\
+  \ гальмує, і у важких іграх (Pokémon Ultra Sun / Ultra Moon, Super Smash Bros.,\
+  \ Metroid: Samus Returns). Якщо картка гальмує довго, частина кадрів усе ще може\
+  \ випасти. Рекордер наперед резервує місце на картці, поки додаток відкритий.</li>\n\
+  <li><strong>Назви ігор у Галереї.</strong> На записі видно, в які ігри ви грали,\
+  \ навіть якщо їх було кілька. У записах зі старіших версій назв немає.</li>\n<li><strong>Видалення\
+  \ кількох файлів.</strong> Галерея → <strong>SELECT</strong>, позначте файли, видаліть.</li>\n\
+  <li><strong>Попередження про місце.</strong> LED тричі блимає помаранчевим, коли\
+  \ на картку вміщується менш ніж 10 хвилин запису.</li>\n<li><strong>Пропускати короткі\
+  \ записи</strong> (Налаштування → Рекордер, спершу вимкнено): запис, зупинений хоткеєм\
+  \ протягом 3 секунд, не зберігається.</li>\n<li><strong>Повтор</strong> стартує\
+  \ швидше після запуску гри там, де раніше чекав до хвилини (тривалість повтору до\
+  \ 30 с), а запис швидше триває далі після відкриття кришки.</li>\n<li><strong>Хоткеї\
+  \ ZL / ZR в іграх (New 3DS).</strong> Багато ігор вимикають ці кнопки. Тепер рекордер\
+  \ один раз, приблизно через 15 с гри, пробує ввімкнути їх знову і не чіпає ігор,\
+  \ які читають C-Stick чи Circle Pad Pro по-своєму. На справжній New 3DS ця частина\
+  \ ще не працювала. Якщо керування в грі поводиться дивно, додайте <code class=\"\
+  notranslate\">zlzr_in_games=off</code> у <code class=\"notranslate\">/3ds/recorder/config.ini</code>\
+  \ або виберіть інші кнопки і, будь ласка, створіть issue.</li>\n<li><strong>Виправлено:</strong>\
+  \ порожні (0 KB) записи на повній картці; пошкоджений обірваний запис більше не\
+  \ блокує нових; збій під час закриття додатка, поки він надсилає статистику.</li>\n\
+  <li><strong>Сторінка в телефоні:</strong> 2× / 3× і набори, яких браузер не може\
+  \ зробити через Wi-Fi консолі, тепер бліді, а причина написана вгорі.</li>\n</ul>\n\
+  <p dir=\"auto\"><strong>Конвертація на комп'ютері:</strong> записи з 2.2.0 можуть\
+  \ містити новий тип кадрів. Перезавантажте <a href=\"https://bolgarmaxym97.github.io/3ds-recorder/\"\
+  \ rel=\"nofollow\">сторінку конвертера</a>, якщо вона була відкрита, і візьміть\
+  \ новий <code class=\"notranslate\">r3d2video-windows.zip</code> із цього релізу:\
+  \ старіші такого кадру не знають.</p>\n<p dir=\"auto\">Перевірено на Old 3DS. Власник\
+  \ New 3DS XL записував близькою тестовою збіркою до 60 fps без втрачених кадрів;\
+  \ зміна ZL / ZR з'явилась після того.</p>\n<p dir=\"auto\"><strong>2.1.0: стара\
+  \ Luma3DS (нижче 13.2) тепер називається прямо, на Old 3DS більше не заїкається\
+  \ музика в деяких іграх, менше зависань додатка на повільних SD-картах, «Завантажити»\
+  \ чекає зайняту консоль.</strong></p>\n<ul dir=\"auto\">\n<li><strong>Потрібна Luma3DS\
+  \ 13.2 або новіша.</strong> На старішій Luma додаток не бачить стану рекордера:\
+  \ Повтор міг стартувати поверх додатка, а «Стоп» тривав 16 с. Тепер перший екран\
+  \ додатка каже про це і як оновитись, замість того щоб рекордер працював наполовину\
+  \ (таких консолей 19 на день).</li>\n<li><strong>Заїкання музики на Old 3DS</strong>\
+  \ (Taiko no Tatsujin Dokodon з увімкненим Повтором). Рекордер читав звук гри кожну\
+  \ 1 мс на тому ядрі, де гра грає свій звук; тепер він читає кожні 2 мс, поки нового\
+  \ нема, і 1 мс лише поки кадр звуку пишеться. Звук у записах такий самий (6 відновлених\
+  \ кадрів за 23 с музики, раніше 4). New 3DS: без змін.</li>\n<li><strong>Менше зависань\
+  \ додатка</strong>, поки рекордер готує наступний файл на повільній SD-карті: додаток\
+  \ більше не чекає карту, щоб записати свій лог.</li>\n<li><strong>«Завантажити»:</strong>\
+  \ коли всі з'єднання консолі зайняті (сторінку в телефоні перезавантажили), сторінка\
+  \ чекає й питає знову замість «зв'язок втрачено». Скріншоти, збережені зі сторінки\
+  \ для телефона, утричі більші й чіткі.</li>\n<li>Оновлення через додаток пробує\
+  \ ще раз, якщо GitHub відповів помилкою.</li>\n</ul>\n<p dir=\"auto\">Перевірено\
+  \ на Old 3DS (Повтор у Taiko, кліпи, передача на телефон, оновлення). New 3DS у\
+  \ нас немає: там змінились лише додаток (його лог, перевірка Luma) і рядки логу\
+  \ рекордера.</p>\n<p dir=\"auto\"><strong>2.0.2 виправляє зависання консолі в HOME\
+  \ на New 3DS, коли в хоткеї є ZL чи ZR.</strong> Рекордер тримав одне з двох з'єднань,\
+  \ які система дає службі кнопок ZL / ZR, і меню HOME чекало вільного без кінця.\
+  \ Тепер рекордер бере його лише на мить. Якщо ви змінили хоткеї, щоб обійти це,\
+  \ ZL / ZR знову безпечні. Також: оновлення <code class=\"notranslate\">.3dsx</code>\
+  \ із додатку (Homebrew Launcher) тепер працює, а сторінка в телефоні більше не показує\
+  \ помилку, якщо її сховати одразу після збереження. Перевірено на Old 3DS (оновлення,\
+  \ запис, Повтор, передача на телефон). New 3DS у нас немає: виправлення ZL / ZR\
+  \ перевірено на Old 3DS, де є та сама служба.</p>\n<p dir=\"auto\"><strong>2.0.1\
+  \ виправив Повтор після ввімкнення консолі.</strong> У 2.0.0, коли рекордер стартував\
+  \ разом з консоллю (Запуск з консоллю), Повтор у грі не запускався, доки ви не зробите\
+  \ запис: рекордер чекав файл для наступного запису, а той сам чекає, доки 45 с не\
+  \ запускалось жодної гри. Тепер Повтор, як і раніше, стартує приблизно через 15\
+  \ с гри, і LED знову слабко світиться синім. Перевірено на Old 3DS. Усе нижче —\
+  \ це 2.0, для тих, хто оновлюється з 1.7.0.</p>\n<hr>\n<p dir=\"auto\"><strong>3DS\
+  \ Recorder 2.0 — велике оновлення: новий вигляд, скріншоти на хоткей, ваш голос\
+  \ у записах, LED на ваш смак, 45 і 60 fps на New 3DS, «Плавно 60» на сторінці для\
+  \ телефона і «Запис із Повтору».</strong></p>\n<p dir=\"auto\">Перевірено на Old\
+  \ 3DS з Luma3DS 13.5. New 3DS для тестів у нас немає: усе, що New 3DS робить за\
+  \ замовчуванням, працює на тому самому коді, що й у 1.7.0, а нові 45 / 60 fps вмикаються\
+  \ лише вручну. Якщо щось пішло не так, будь ласка, <a href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/new\"\
+  >створіть issue</a> і додайте журнал (сторінка в телефоні → <strong>Журнал для розробника</strong>,\
   \ або <code class=\"notranslate\">/3ds/recorder/app.log</code> і <code class=\"\
   notranslate\">recorder.log</code> з SD-картки).</p>\n<h2 dir=\"auto\">Що нового\
   \ у 2.0 (після 1.7.0)</h2>\n<ul dir=\"auto\">\n<li><strong>Новий вигляд</strong>\
@@ -361,9 +426,9 @@ update_notes: "<p dir=\"auto\"><strong>2.1.0: Luma3DS older than 13.2 is named, 
   \ rel=\"nofollow\">Ko-fi</a> і <a href=\"https://send.monobank.ua/jar/9jJDGho7H8\"\
   \ rel=\"nofollow\">банка Monobank</a> (і в додатку: Допомога → Підтримати проєкт).\
   \ Зірка, звіт про помилку чи відео, зроблене з ним, допомагають не менше.</p>"
-updated: '2026-12-11T10:29:23Z'
-version: v2.1.0
-version_title: 3DS Recorder 2.1.0
+updated: '2026-12-22T15:15:20Z'
+version: v2.2.0
+version_title: 3DS Recorder 2.2.0
 website: https://github.com/BolgarMaxym97/3ds-recorder
 ---
 Records the whole console: both screens with game sound, in any game, the HOME Menu or a system app. Press a button combination to start and again to stop, and the video is saved to the SD card. No PC or capture card needed.
