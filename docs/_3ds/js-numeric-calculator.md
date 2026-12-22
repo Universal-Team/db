@@ -10,18 +10,22 @@ description: Scientific calculator, interactive Desmos-style grapher, and numeri
   methods suite for Nintendo 3DS
 download_page: https://github.com/Jaludex/3ds-Jnumcalc/releases
 downloads:
-  3ds-Jnumcalc-1.0.0-3ds.3dsx:
-    size: 340224
-    size_str: 332 KiB
-    url: https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.0.0/3ds-Jnumcalc-1.0.0-3ds.3dsx
-  3ds-Jnumcalc-1.0.0-3ds.cia:
-    size: 432064
-    size_str: 421 KiB
-    url: https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.0.0/3ds-Jnumcalc-1.0.0-3ds.cia
+  3ds-Jnumcalc-1.1.0-3ds.3dsx:
+    size: 419948
+    size_str: 410 KiB
+    url: https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.1.0/3ds-Jnumcalc-1.1.0-3ds.3dsx
+  3ds-Jnumcalc-1.1.0-3ds.cia:
+    size: 456128
+    size_str: 445 KiB
+    url: https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.1.0/3ds-Jnumcalc-1.1.0-3ds.cia
+  3ds-Jnumcalc-1.1.0-fbi-qr.png:
+    size: 700
+    size_str: 700 Bytes
+    url: https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.1.0/3ds-Jnumcalc-1.1.0-fbi-qr.png
   SHA256SUMS.txt:
-    size: 187
-    size_str: 187 Bytes
-    url: https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.0.0/SHA256SUMS.txt
+    size: 283
+    size_str: 283 Bytes
+    url: https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.1.0/SHA256SUMS.txt
 github: Jaludex/3ds-Jnumcalc
 icon: https://raw.githubusercontent.com/Jaludex/3ds-Jnumcalc/main/assets/icon.png
 image: https://raw.githubusercontent.com/Jaludex/3ds-Jnumcalc/main/assets/banner.png
@@ -31,7 +35,7 @@ license: mit
 license_name: MIT License
 llm_generation: minor
 qr:
-  3ds-Jnumcalc-1.0.0-3ds.cia: https://db.universal-team.net/assets/images/qr/3ds-jnumcalc-1-0-0-3ds-cia.png
+  3ds-Jnumcalc-1.1.0-3ds.cia: https://db.universal-team.net/assets/images/qr/3ds-jnumcalc-1-1-0-3ds-cia.png
 source: https://github.com/Jaludex/3ds-Jnumcalc
 stars: 2
 systems:
@@ -43,70 +47,72 @@ update_notes: '<h3 dir="auto">Added</h3>
 
   <ul dir="auto">
 
-  <li>Portable <code class="notranslate">double</code>-precision C++20 expression
-  compiler and evaluator (<code class="notranslate">-fno-exceptions -fno-rtti</code>)
-  supporting scientific functions, <code class="notranslate">logb(base, x)</code>,
-  implicit multiplication, constants (<code class="notranslate">pi</code>, <code class="notranslate">e</code>),
-  <code class="notranslate">Ans</code>, and degree/radian angle modes.</li>
+  <li>GeoGebra-style <strong>3D Surface Grapher</strong> (<code class="notranslate">3D</code>)
+  powered by <code class="notranslate">citro3d</code> and a custom PICA200 vertex
+  shader (<code class="notranslate">shaders/surface3d.v.pica</code>), supporting up
+  to 2 simultaneous <code class="notranslate">z = f(x, y)</code> surfaces, live <code
+  class="notranslate">a</code>/<code class="notranslate">b</code>/<code class="notranslate">c</code>
+  sliders with two-tier LOD, height-gradient coloring, discontinuity triangle culling,
+  <code class="notranslate">Both</code>/<code class="notranslate">Solid</code>/<code
+  class="notranslate">Wire</code> render modes, coordinate axes, <code class="notranslate">z
+  = 0</code> reference grid, bounding box, and <code class="notranslate">(x, y, z)</code>
+  Trace probe.</li>
 
-  <li>Dual-screen <strong>Scientific Calculator</strong> mode (<code class="notranslate">CALC</code>)
-  with 7x5 touch keypad, <code class="notranslate">2nd</code> function layer, scrollable
-  history, cursor editor, and <code class="notranslate">S&lt;=&gt;D</code> exact fraction/decimal
-  toggle.</li>
+  <li>Bottom-screen 3D touch controls (<code class="notranslate">Drag: Orbit / Pan
+  XY</code>, <code class="notranslate">Origin (0,0)</code> center button, and <code
+  class="notranslate">x</code>/<code class="notranslate">y</code>/<code class="notranslate">a</code>/<code
+  class="notranslate">b</code>/<code class="notranslate">c</code> quick-bar keypad)
+  plus calibrated stereoscopic 3D depth support.</li>
 
-  <li>Desmos-inspired <strong>Interactive Grapher</strong> mode (<code class="notranslate">GRAPH</code>)
-  supporting up to 4 simultaneous functions (<code class="notranslate">f1..f4</code>),
-  live <code class="notranslate">a</code>/<code class="notranslate">b</code>/<code
-  class="notranslate">c</code> parameter sliders, touch/Circle Pad pan &amp; zoom,
-  discontinuity detection, and <code class="notranslate">Trace</code> cursor.</li>
+  <li>Host unit test suite <code class="notranslate">tests/test_grapher3d.cpp</code>
+  (<code class="notranslate">9</code> test suites total) and a 7-page built-in Help
+  &amp; Credits viewer.</li>
 
-  <li><strong>Numerical Methods Suite</strong> (<code class="notranslate">NUM</code>)
-  with 5 interactive modules:
+  <li>Self-hosted FBI QR code PNG auto-generated and embedded into GitHub Release
+  notes (<code class="notranslate">.github/workflows/release.yml</code>).</li>
+
+  </ul>
+
+  <h3 dir="auto">Changed</h3>
 
   <ul dir="auto">
 
-  <li>Root finding: Bisection, Fixed-Point, Newton-Raphson, and Secant (iteration
-  table + graph overlay).</li>
+  <li>Modularized <code class="notranslate">src/3ds/</code> frontend by screen (<code
+  class="notranslate">ui_common</code>, <code class="notranslate">renderer3d</code>,
+  <code class="notranslate">screen_*</code>), deduplicated UI helpers/scratch buffers,
+  and injected <code class="notranslate">JNUMCALC_VERSION</code> from <code class="notranslate">CMakeLists.txt</code>.</li>
 
-  <li>Interpolation &amp; curve fitting: Lagrange, Newton divided differences, natural
-  cubic splines, and polynomial least squares (<code class="notranslate">R^2</code>,
-  <code class="notranslate">RMSE</code>).</li>
-
-  <li>Numerical differentiation &amp; integration: Trapezoidal, Simpson 1/3, Simpson
-  3/8, Romberg, and Gauss-Legendre quadrature (area shading + tangent overlay).</li>
-
-  <li>Linear systems (<code class="notranslate">2x2..5x5</code>): Gaussian elimination
-  with partial pivoting, LU (<code class="notranslate">PA = LU</code>), Jacobi, and
-  Gauss-Seidel.</li>
-
-  <li>Ordinary differential equations (<code class="notranslate">y'' = f(x, y)</code>):
-  Euler, Heun (RK2), and Runge-Kutta 4 (RK4) with trajectory plotting and step table.</li>
+  <li>Extracted shared CIA toolchain installation script (<code class="notranslate">scripts/install-cia-tools.sh</code>)
+  for both CI and Release workflows.</li>
 
   </ul>
 
-  </li>
+  <h3 dir="auto">Fixed</h3>
 
-  <li>Paginated <strong>Help &amp; Credits</strong> viewer (<code class="notranslate">?</code>)
-  covering controls, syntax, root-finding parameters, and project credits.</li>
+  <ul dir="auto">
 
-  <li>Custom Nintendo 3DS icon, Home Menu banner/audio (<code class="notranslate">assets/</code>),
-  <code class="notranslate">meta/cia.rsf</code>, <code class="notranslate">.cia</code>
-  packaging alongside <code class="notranslate">.3dsx</code>, and automated CI/Release
-  GitHub workflows.</li>
+  <li>Calibrated stereoscopic 3D focal plane, IOD scaling, and backdrop contrast to
+  eliminate ghosting on physical Nintendo 3DS hardware.</li>
+
+  <li>Built <code class="notranslate">bannertool</code> and <code class="notranslate">makerom</code>
+  from source in CI containers for GLIBC compatibility and hardened the <code class="notranslate">devkitPro</code>
+  <code class="notranslate">pkg-config</code> check.</li>
 
   </ul>
 
-  <h3 dir="auto">Install with FBI (QR Code)</h3>
+  <h2 dir="auto">Install via FBI (QR Code)</h2>
 
-  <p dir="auto">Scan this QR code in <strong>FBI → Remote Install → Scan QR Code</strong>:</p>
+  <p dir="auto">Scan this QR code in <strong>FBI</strong> (<code class="notranslate">Remote
+  Install</code> -&gt; <code class="notranslate">Scan QR Code</code>) to install <code
+  class="notranslate">3ds-Jnumcalc-1.1.0-3ds.cia</code> directly on your Nintendo
+  3DS:</p>
 
-  <p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://camo.githubusercontent.com/6b4ea1aa8c3ef2e6c3cdbaad6577a5270ddb3ec269fc5785d6bd99e9d3a4b369/68747470733a2f2f6170692e71727365727665722e636f6d2f76312f6372656174652d71722d636f64652f3f73697a653d3232307832323026646174613d68747470733a2f2f6769746875622e636f6d2f4a616c756465782f3364732d4a6e756d63616c632f72656c65617365732f646f776e6c6f61642f76312e302e302f3364732d4a6e756d63616c632d312e302e302d3364732e636961"><img
-  src="https://camo.githubusercontent.com/6b4ea1aa8c3ef2e6c3cdbaad6577a5270ddb3ec269fc5785d6bd99e9d3a4b369/68747470733a2f2f6170692e71727365727665722e636f6d2f76312f6372656174652d71722d636f64652f3f73697a653d3232307832323026646174613d68747470733a2f2f6769746875622e636f6d2f4a616c756465782f3364732d4a6e756d63616c632f72656c65617365732f646f776e6c6f61642f76312e302e302f3364732d4a6e756d63616c632d312e302e302d3364732e636961"
-  alt="FBI QR Code" data-canonical-src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;data=https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.0.0/3ds-Jnumcalc-1.0.0-3ds.cia"
-  style="max-width: 100%;"></a></p>'
-updated: '2026-12-06T06:39:39Z'
-version: v1.0.0
-version_title: v1.0.0
+  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.1.0/3ds-Jnumcalc-1.1.0-fbi-qr.png"><img
+  src="https://github.com/Jaludex/3ds-Jnumcalc/releases/download/v1.1.0/3ds-Jnumcalc-1.1.0-fbi-qr.png"
+  alt="FBI QR Code" style="max-width: 100%;"></a></p>'
+updated: '2026-12-22T05:18:05Z'
+version: v1.1.0
+version_title: v1.1.0
 ---
 Nintendo 3DS homebrew application written in C++20 and `citro2d` for scientific calculation, interactive graphing, and numerical methods on dual-screen hardware:
 

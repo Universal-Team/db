@@ -44,11 +44,11 @@ downloads:
     size_str: 609 Bytes
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS-cia-QR.png
   TSSM-Dehydrated-0.9.10-3DS.3dsx:
-    size: 8700760
+    size: 8701488
     size_str: 8 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS.3dsx
   TSSM-Dehydrated-0.9.10-3DS.cia:
-    size: 5555136
+    size: 5559232
     size_str: 5 MiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS.cia
   TSSM-Dehydrated-0.9.10-Windows-x64.zip:
@@ -142,6 +142,10 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto"><strong>TSSM Dehydrated 0.9.10 is out for Windows (64-bit and 32-bit),
   Linux (and the Steam Deck), macOS, Android, the Nintendo Switch and the New 3DS.</strong></p>
+
+  <p dir="auto"><strong>Downloaded the 3DS version on December 21? Please get it again.</strong>
+  It fixes a freeze after pressing HOME and an error when making a banner. The game
+  can''t offer you this one by itself, because the version number is the same.</p>
 
   <h2 dir="auto">What is new in 0.9.10</h2>
 
@@ -266,7 +270,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <td>New 3DS, installed to the HOME Menu (install with FBI)</td>
 
-  <td>5,555,136</td>
+  <td>5,559,232</td>
 
   </tr>
 
@@ -276,7 +280,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <td>New 3DS, started from the Homebrew Launcher</td>
 
-  <td>8,700,760</td>
+  <td>8,701,488</td>
 
   </tr>
 
@@ -475,7 +479,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <td><code class="notranslate">3ds</code></td>
 
-  <td><code class="notranslate">7c70f99fbe873ba6936030cd5c080ac95196e292</code></td>
+  <td><code class="notranslate">86479dad35e93497c41fedfefe4534ad8f5dad78</code></td>
 
   </tr>
 
@@ -569,9 +573,9 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <h2 dir="auto">SHA-256</h2>
 
-  <pre class="notranslate"><code class="notranslate">650b081ab976eee4aee0b72002a5623878fa7f083d5bc93e63263e85f3aca153  TSSM-Dehydrated-0.9.10-3DS.cia
+  <pre class="notranslate"><code class="notranslate">3a15f7a1f9a88f02ca65e75327d5ac278301cdf025e4c15b467119b86b1d2689  TSSM-Dehydrated-0.9.10-3DS.cia
 
-  a40d583e7a9cef9d38c0354462fdbbaec85c3263a4622744ba780810fff80b1e  TSSM-Dehydrated-0.9.10-3DS.3dsx
+  c75a53d66fd4c02ff1d1e3df54825923f27c66f234f8422b4bf6eefd505f4b5e  TSSM-Dehydrated-0.9.10-3DS.3dsx
 
   77fc9d7d2caf22fef4b3c8fb06a8c4b9e462f8bc18d7c442b878c666603b2669  TSSM-Dehydrated-0.9.10-Switch.nro
 
