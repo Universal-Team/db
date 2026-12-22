@@ -20,8 +20,8 @@ downloads:
     size_str: 2 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/LEGAL-NOTICE.md
   SHA256SUMS:
-    size: 825
-    size_str: 825 Bytes
+    size: 1020
+    size_str: 1020 Bytes
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/SHA256SUMS
   SHA256SUMS.sig:
     size: 182
@@ -36,9 +36,21 @@ downloads:
     size_str: 7 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/THIRD-PARTY-NOTICES-macOS.txt
   THIRD-PARTY-NOTICES.txt:
-    size: 240696
-    size_str: 235 KiB
+    size: 246326
+    size_str: 240 KiB
     url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/THIRD-PARTY-NOTICES.txt
+  TSSM-Dehydrated-0.9.10-3DS-cia-QR.png:
+    size: 609
+    size_str: 609 Bytes
+    url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS-cia-QR.png
+  TSSM-Dehydrated-0.9.10-3DS.3dsx:
+    size: 8700760
+    size_str: 8 MiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS.3dsx
+  TSSM-Dehydrated-0.9.10-3DS.cia:
+    size: 5555136
+    size_str: 5 MiB
+    url: https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS.cia
   TSSM-Dehydrated-0.9.10-Windows-x64.zip:
     size: 6745335
     size_str: 6 MiB
@@ -71,6 +83,8 @@ preinstall_message: 'Requires a New 3DS, New 3DS XL, or New 2DS XL running Luma3
 
   3. For sound, open Rosalina (L + Down + SELECT), choose Miscellaneous options >
   Dump DSP firmware, then restart the game if it’s already running.'
+qr:
+  TSSM-Dehydrated-0.9.10-3DS.cia: https://db.universal-team.net/assets/images/qr/tssm-dehydrated-0-9-10-3ds-cia.png
 source: https://github.com/aidp2/tssm-ports
 stars: 28
 systems:
@@ -127,9 +141,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <hr>
 
   <p dir="auto"><strong>TSSM Dehydrated 0.9.10 is out for Windows (64-bit and 32-bit),
-  Linux (and the Steam Deck), macOS, Android and the Nintendo Switch.</strong> On
-  a New 3DS, keep playing 0.9.9 from the <a href="https://github.com/aidp2/tssm-ports/releases/tag/v0.9.9">0.9.9
-  page</a>; the 3DS comes next.</p>
+  Linux (and the Steam Deck), macOS, Android, the Nintendo Switch and the New 3DS.</strong></p>
 
   <h2 dir="auto">What is new in 0.9.10</h2>
 
@@ -142,7 +154,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   saves, settings and mods stay.</li>
 
   <li>Updates are now signed, so the game only installs real TSSM Dehydrated releases.
-  [Windows, Linux, macOS, Android, Switch]</li>
+  [Windows, Linux, macOS, Android, Switch, New 3DS]</li>
 
   <li>"Enemy clouds" setting in Settings &gt; Display, under Frame rate cap (see Fixed).</li>
 
@@ -167,9 +179,9 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <p dir="auto">Already on 0.9.9? On Windows or Linux, unzip 0.9.10 over 0.9.9 once
   (0.9.9 has no self-updater); on a Mac, replace the app with the new one once. After
-  that the game updates itself. On a phone or a Switch, use "Check for updates" in
-  the settings window. 0.9.10 still plays co-op with 0.9.9. If the game says your
-  files changed, extract them again from your disc. The 3DS comes next.</p>
+  that the game updates itself. On a phone, a Switch or a New 3DS, use "Check for
+  updates" in the settings window. 0.9.10 still plays co-op with 0.9.9. If the game
+  says your files changed, extract them again from your disc.</p>
 
   <h2 dir="auto">Installing, game files and co-op</h2>
 
@@ -250,6 +262,37 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.10-3DS.cia</code></td>
+
+  <td>New 3DS, installed to the HOME Menu (install with FBI)</td>
+
+  <td>5,555,136</td>
+
+  </tr>
+
+  <tr>
+
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.10-3DS.3dsx</code></td>
+
+  <td>New 3DS, started from the Homebrew Launcher</td>
+
+  <td>8,700,760</td>
+
+  </tr>
+
+  <tr>
+
+  <td><code class="notranslate">TSSM-Dehydrated-0.9.10-3DS-cia-QR.png</code></td>
+
+  <td>the QR code below, for installing the <code class="notranslate">.cia</code>
+  with FBI</td>
+
+  <td>609</td>
+
+  </tr>
+
+  <tr>
+
   <td><code class="notranslate">TSSM-Dehydrated-0.9.10-Switch.nro</code></td>
 
   <td>Nintendo Switch, started from the Homebrew Menu</td>
@@ -285,7 +328,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <td>the SHA-256 of each program file; the in-game updaters check every download
   against it</td>
 
-  <td>825</td>
+  <td>1,020</td>
 
   </tr>
 
@@ -306,7 +349,7 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <td>the licences of the libraries inside these files</td>
 
-  <td>240,696</td>
+  <td>246,326</td>
 
   </tr>
 
@@ -353,6 +396,19 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   </tbody>
 
   </table></markdown-accessiblity-table>
+
+  <p dir="auto">The two 3DS files are the same program; pick one or use both (they
+  share settings and saves).</p>
+
+  <p dir="auto"><strong>Install the New 3DS <code class="notranslate">.cia</code>
+  straight from this page with FBI:</strong> on the 3DS, open FBI, choose <em>Remote
+  Install</em>, then <em>Scan QR Code</em>, and point the camera at this code. FBI
+  downloads the <code class="notranslate">.cia</code> from this page and installs
+  it, the same as <em>Install CIA</em>.</p>
+
+  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS-cia-QR.png"><img
+  src="https://github.com/aidp2/tssm-ports/releases/download/v0.9.10/TSSM-Dehydrated-0.9.10-3DS-cia-QR.png"
+  width="250" alt="QR code for TSSM-Dehydrated-0.9.10-3DS.cia" style="max-width: 100%;"></a></p>
 
   <h2 dir="auto">Source and rebuilding</h2>
 
@@ -414,6 +470,17 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <tr>
 
+  <td>3DS <code class="notranslate">.cia</code> and <code class="notranslate">.3dsx</code>,
+  0.9.10</td>
+
+  <td><code class="notranslate">3ds</code></td>
+
+  <td><code class="notranslate">7c70f99fbe873ba6936030cd5c080ac95196e292</code></td>
+
+  </tr>
+
+  <tr>
+
   <td>Switch <code class="notranslate">.nro</code>, 0.9.10</td>
 
   <td><code class="notranslate">switch</code></td>
@@ -447,6 +514,12 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   <code class="notranslate">-DTSSM_DESKTOP_UPDATE=ON</code>; for the 32-bit zip <code
   class="notranslate">-DTSSM_BUILD_32BIT=ON</code>).</li>
 
+  <li><strong>3DS:</strong> <code class="notranslate">docs/3DS.md</code>, <em>Building
+  the TSSM Dehydrated release</em> (devkitARM r68, devkitPro''s 3ds-mbedtls 2.28.8-1,
+  makerom v0.19.0, bannertool 1.2.0, FFmpeg n9.0.2; <code class="notranslate">tools/3ds/build_sdl.sh</code>
+  applies the SDL patches in <code class="notranslate">tools/3ds/sdl</code> itself;
+  <code class="notranslate">-DTSSM_UPDATE=ON</code>).</li>
+
   <li><strong>Switch:</strong> <code class="notranslate">docs/SWITCH.md</code>, <em>Building
   the TSSM Dehydrated release</em> (devkitA64 r30, devkitPro''s SDL fork at <code
   class="notranslate">c329016c</code>, FFmpeg n9.0.2; <code class="notranslate">-DTSSM_UPDATE=ON</code>).</li>
@@ -474,10 +547,10 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
   </ul>
 
   <p dir="auto">FFmpeg (Copyright (c) 2000-2026 the FFmpeg developers) is linked statically
-  into the Switch and Android files, comes as five DLLs in the Windows zips and as
-  five shared libraries in the Linux archive, under the LGPL 2.1. Its unchanged source
-  is attached as <code class="notranslate">FFmpeg-n9.0.2.tar.gz</code> (SHA-256 <code
-  class="notranslate">6e374ed621e48faa40639307dff48ba6fe574a509977956d2cce9669b7cc27e9</code>);
+  into the 3DS, Switch and Android files, comes as five DLLs in the Windows zips and
+  as five shared libraries in the Linux archive, under the LGPL 2.1. Its unchanged
+  source is attached as <code class="notranslate">FFmpeg-n9.0.2.tar.gz</code> (SHA-256
+  <code class="notranslate">6e374ed621e48faa40639307dff48ba6fe574a509977956d2cce9669b7cc27e9</code>);
   <code class="notranslate">THIRD-PARTY-NOTICES.txt</code> says how it was configured
   and how to run the programs with a different FFmpeg.</p>
 
@@ -496,7 +569,11 @@ update_notes: '<h2 dir="auto">Legal notice</h2>
 
   <h2 dir="auto">SHA-256</h2>
 
-  <pre class="notranslate"><code class="notranslate">77fc9d7d2caf22fef4b3c8fb06a8c4b9e462f8bc18d7c442b878c666603b2669  TSSM-Dehydrated-0.9.10-Switch.nro
+  <pre class="notranslate"><code class="notranslate">650b081ab976eee4aee0b72002a5623878fa7f083d5bc93e63263e85f3aca153  TSSM-Dehydrated-0.9.10-3DS.cia
+
+  a40d583e7a9cef9d38c0354462fdbbaec85c3263a4622744ba780810fff80b1e  TSSM-Dehydrated-0.9.10-3DS.3dsx
+
+  77fc9d7d2caf22fef4b3c8fb06a8c4b9e462f8bc18d7c442b878c666603b2669  TSSM-Dehydrated-0.9.10-Switch.nro
 
   e7801e5da6558033f621ac33a505d645dddf9e9f997189fecace875fe0bf2e7b  TSSM-Dehydrated-0.9.10-Android.apk
 
