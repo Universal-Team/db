@@ -10,9 +10,9 @@ description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
 downloads:
   PictoRelay.cia:
-    size: 7649216
+    size: 7672768
     size_str: 7 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.8/PictoRelay.cia
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.9/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -32,24 +32,14 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>Chat uses much less memory</li>
-
-  <li>L and R together jump to the newest message</li>
-
-  <li>24-hour clock setting</li>
-
-  <li>HOME is off while updating</li>
-
-  <li>The 3D light stays on</li>
-
-  <li>Animated badges</li>
+  <li>Save up to 20 pads, on pages A to D</li>
 
   <li>Bugfixes</li>
 
   </ul>'
-updated: '2026-12-23T07:22:28Z'
-version: v1.7.8
-version_title: v1.7.8
+updated: '2026-12-23T22:00:24Z'
+version: v1.7.9
+version_title: v1.7.9
 website: https://pictorelay.com/3ds
 ---
 **Features:**
