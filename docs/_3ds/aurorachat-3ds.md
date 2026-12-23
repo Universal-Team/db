@@ -10,13 +10,13 @@ description: Aurorachat 3DS Client
 download_page: https://github.com/googtendo/aurorachat-3ds/releases
 downloads:
   aurorachat.3dsx:
-    size: 1101592
-    size_str: 1 MiB
-    url: https://github.com/googtendo/aurorachat-3ds/releases/download/v7.3/aurorachat.3dsx
+    size: 3283636
+    size_str: 3 MiB
+    url: https://github.com/googtendo/aurorachat-3ds/releases/download/v7.4/aurorachat.3dsx
   aurorachat.cia:
-    size: 1110464
-    size_str: 1 MiB
-    url: https://github.com/googtendo/aurorachat-3ds/releases/download/v7.3/aurorachat.cia
+    size: 3343296
+    size_str: 3 MiB
+    url: https://github.com/googtendo/aurorachat-3ds/releases/download/v7.4/aurorachat.cia
 github: googtendo/aurorachat-3ds
 icon: https://raw.githubusercontent.com/googtendo/aurorachat-3ds/main/meta/icon.png
 image: https://raw.githubusercontent.com/googtendo/aurorachat-3ds/main/meta/banner.png
@@ -34,27 +34,21 @@ unique_ids:
 - '0x1AC2'
 update_notes: '<ul dir="auto">
 
-  <li>added the ability for servers ip to be changed</li>
+  <li>added embed threading</li>
 
-  <li>added an evil theme</li>
+  <li>added some markdown</li>
 
-  <li>ability to upload images</li>
+  <li>basic drawing</li>
 
-  <li>change dms and rooms to be one button</li>
+  <li>registering auto logs in now hopefully</li>
 
-  <li>added rules</li>
+  <li>added background music</li>
 
-  <li>changed chat to have the ability to be scrolled with the touchscreen</li>
+  </ul>
 
-  <li>tiny bit of 3ds friends status</li>
-
-  <li>now has a message for when registers are disabled<br>
-
-  <strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/googtendo/aurorachat-3ds/compare/v7.2...v7.3"><tt>v7.2...v7.3</tt></a></li>
-
-  </ul>'
-updated: '2026-12-01T23:39:53Z'
-version: v7.3
-version_title: v7.3
+  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/googtendo/aurorachat-3ds/compare/v7.3...v7.4"><tt>v7.3...v7.4</tt></a></p>'
+updated: '2026-12-23T01:49:25Z'
+version: v7.4
+version_title: v7.4
 ---
 A chatting app primarily for Homebrewed Nintendo consoles.
