@@ -29,7 +29,7 @@ license: mit
 license_name: MIT License
 llm_generation: 'yes'
 source: https://github.com/mattvideoproductions/Terraria3D
-stars: 8
+stars: 9
 systems:
 - 3DS
 title: Terraria3D
