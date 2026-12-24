@@ -11,13 +11,13 @@ download_filter: ^smw3ds\.(3dsx|cia)$
 download_page: https://github.com/VibeMonkey999/smw3ds/releases
 downloads:
   smw3ds.3dsx:
-    size: 2398336
+    size: 2398440
     size_str: 2 MiB
-    url: https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.0/smw3ds.3dsx
+    url: https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.1/smw3ds.3dsx
   smw3ds.cia:
     size: 1721280
     size_str: 1 MiB
-    url: https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.0/smw3ds.cia
+    url: https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.1/smw3ds.cia
 github: VibeMonkey999/smw3ds
 icon: https://raw.githubusercontent.com/VibeMonkey999/smw3ds/main/docs/images/icon.png
 image: https://raw.githubusercontent.com/VibeMonkey999/smw3ds/main/docs/images/banner.png
@@ -44,89 +44,19 @@ systems:
 title: smw3ds
 unique_ids:
 - '0xF53D0'
-update_notes: '<p dir="auto">The headline of this release is the <strong>tall widescreen
-  view</strong>: in the <em>Widescreen</em> display<br>
-
-  mode the game now fills all 240 lines of the top screen, not only its width. It
-  also<br>
-
-  unlocks the debug features Nintendo left in the game.</p>
-
-  <h3 dir="auto">Added</h3>
-
-  <ul dir="auto">
-
-  <li><strong>Widescreen fills the whole screen.</strong> Levels show 8 more lines
-  of the game above and<br>
-
-  below, still pixel for pixel (no more black bars at the top and bottom), with the<br>
-
-  status bar at the top of the screen as on a TV. The overworld, the title screen
-  (demo,<br>
-
-  file and player select) and rooms that stay 256 wide (entrances, Yoshi''s House,
-  bonus<br>
-
-  rooms, the bosses'' rooms) fill the 240 lines too; castle and ghost house entrance<br>
-
-  scenes stay as they were. Works in 3D.</li>
-
-  <li><strong>DEBUG MODE</strong> cheat (CHEATS page): the debug code Nintendo left
-  in the game, which the<br>
-
-  retail ROM skips. In a level, hold L and press A to step through always-full cape<br>
-
-  flight and free movement (d-pad, Y faster, invincible); paused, SELECT exits any
-  level<br>
-
-  as beaten (with B: the secret exit); map tiles can be left in any direction;<br>
-
-  SELECT+Up cycles the power-up; SELECT on the map changes Yoshi''s colour; L+R replays
-  a<br>
-
-  castle cutscene (L+R+Up: the next one); the timer running out doesn''t kill. These
-  are<br>
-
-  the debug features that are switched on in Nintendo''s localization prototype of
-  the<br>
-
-  game. The <strong>DEBUG CONTROLS</strong> row under it lists the controls for where
-  you are on the<br>
-
-  bottom screen while playing.</li>
-
-  </ul>
+update_notes: '<p dir="auto">A small fix to 1.2.0''s tall widescreen view.</p>
 
   <h3 dir="auto">Fixed</h3>
 
   <ul dir="auto">
 
-  <li>Widescreen: falling spikes (Roy''s Castle, Vanilla and Valley Fortress), Rip
-  Van Fish,<br>
+  <li>Widescreen: the bonus game (after 100 bonus stars) no longer shows missing tiles
+  at<br>
 
-  Chucks, jumping Piranha Plants and pipe Lakitus react at the same distance as on
-  a SNES<br>
+  the top of the screen. Its room was made for the SNES''s 224 lines, so like the
+  castle<br>
 
-  (some reacted too early with the wider view).</li>
-
-  <li>Widescreen: enemies that had to wait for a free sprite slot (Cheese Bridge Area''s
-  saws,<br>
-
-  Forest of Illusion 2) no longer appear inside the screen.</li>
-
-  <li>Widescreen: walking from Yoshi''s Island onto the main map no longer makes Mario''s<br>
-
-  portrait in the map border disappear for a moment.</li>
-
-  <li>3D: a status bar piece''s edges no longer show as a black line next to TIME
-  (Iggy''s<br>
-
-  Castle, right eye).</li>
-
-  <li>Hacks: two of the game''s own routines were wrongly detected as patched by a
-  hack in<br>
-
-  every ROM; hacks that edited the dragon coin routine run their own code there again.</li>
+  and ghost house entrance scenes it keeps them, with black bars above and below.</li>
 
   </ul>
 
@@ -138,7 +68,7 @@ update_notes: '<p dir="auto">The headline of this release is the <strong>tall wi
 
   </ul>
 
-  <p dir="auto"><strong>Download:</strong> <code class="notranslate">smw3ds-1.2.0.zip</code>
+  <p dir="auto"><strong>Download:</strong> <code class="notranslate">smw3ds-1.2.1.zip</code>
   has the files in their SD card folders plus a README.txt: <code class="notranslate">3ds/smw3ds/smw3ds.3dsx</code>
   for the Homebrew Launcher, <code class="notranslate">cias/smw3ds.cia</code> to install
   with FBI (either is enough). The build holds nothing from the game: you need your
@@ -151,12 +81,12 @@ update_notes: '<p dir="auto">The headline of this release is the <strong>tall wi
   below: FBI downloads this release''s <code class="notranslate">smw3ds.cia</code>
   and installs it. You still need your own ROM on the SD card.</p>
 
-  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.0/smw3ds-cia-qr.png"><img
-  src="https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.0/smw3ds-cia-qr.png"
+  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.1/smw3ds-cia-qr.png"><img
+  src="https://github.com/VibeMonkey999/smw3ds/releases/download/v1.2.1/smw3ds-cia-qr.png"
   alt="QR code: smw3ds.cia" style="max-width: 100%;"></a></p>'
-updated: '2026-12-13T10:46:42Z'
-version: v1.2.0
-version_title: smw3ds 1.2.0
+updated: '2026-12-24T11:51:27Z'
+version: v1.2.1
+version_title: smw3ds 1.2.1
 ---
 A native port of Super Mario World to the Nintendo 3DS, built on [snesrev/smw](https://github.com/snesrev/smw), a C reimplementation of the SNES game. It is not an emulator: the game runs as native ARM code and the 3DS GPU draws the picture.
 
