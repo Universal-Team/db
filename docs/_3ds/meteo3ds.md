@@ -12,13 +12,13 @@ description: 'Meteo3DS - a polished bilingual (EN/DE) weather app for the Ninten
 download_page: https://github.com/xPsycho999/Meteo3DS/releases
 downloads:
   Meteo3DS.3dsx:
-    size: 221008
-    size_str: 215 KiB
-    url: https://github.com/xPsycho999/Meteo3DS/releases/download/v1.1.0/Meteo3DS.3dsx
+    size: 270872
+    size_str: 264 KiB
+    url: https://github.com/xPsycho999/Meteo3DS/releases/download/v1.1.1/Meteo3DS.3dsx
   Meteo3DS.cia:
-    size: 467904
-    size_str: 456 KiB
-    url: https://github.com/xPsycho999/Meteo3DS/releases/download/v1.1.0/Meteo3DS.cia
+    size: 521152
+    size_str: 508 KiB
+    url: https://github.com/xPsycho999/Meteo3DS/releases/download/v1.1.1/Meteo3DS.cia
 github: xPsycho999/Meteo3DS
 icon: https://raw.githubusercontent.com/xPsycho999/Meteo3DS/main/icon.png
 image: https://raw.githubusercontent.com/xPsycho999/Meteo3DS/main/cia/banner.png
@@ -36,48 +36,26 @@ systems:
 title: Meteo3DS
 unique_ids:
 - '0xF2C5A'
-update_notes: '<h2 dir="auto">Meteo3DS v1.1.0 — UI Overhaul &amp; Hourly Precipitation</h2>
+update_notes: '<h2 dir="auto">Meteo3DS v1.1.1 — Bug Fixes</h2>
 
-  <h3 dir="auto">What''s New</h3>
-
-  <p dir="auto"><strong>Hourly Graph</strong></p>
+  <h3 dir="auto">Fixed</h3>
 
   <ul dir="auto">
 
-  <li>Shows actual precipitation amount in <strong>mm</strong> alongside the probability
-  percentage</li>
+  <li><strong>Offline:</strong> when an update fails, the app keeps the last forecast
+  and shows when the data is from.</li>
 
-  <li>Full 24-hour temperature line-graph with precipitation bars</li>
+  <li><strong>City switch:</strong> the app no longer shows the weather of the previous
+  city while the new one loads.</li>
 
-  </ul>
+  <li><strong>Pollen and air quality:</strong> places without data now show "n/a"
+  instead of "none".</li>
 
-  <p dir="auto"><strong>Dynamic Sun &amp; Moon</strong></p>
+  <li><strong>Hourly graph:</strong> the rain labels no longer overlap the temperature
+  curve.</li>
 
-  <ul dir="auto">
-
-  <li>The sun travels along a realistic arc across the sky based on real sunrise/sunset
-  times</li>
-
-  <li>The moon tracks the complementary nighttime arc — both independent from other
-  weather elements</li>
-
-  </ul>
-
-  <p dir="auto"><strong>Smoother Animations</strong></p>
-
-  <ul dir="auto">
-
-  <li>Cleaner tab transitions with a directional crossfade</li>
-
-  <li>Settings &amp; Credits overlays slide in smoothly</li>
-
-  </ul>
-
-  <p dir="auto"><strong>Dawn &amp; Dusk Sky</strong></p>
-
-  <ul dir="auto">
-
-  <li>The sky gradient shifts to warm dawn/dusk colors around sunrise and sunset</li>
+  <li><strong>Settings:</strong> a tap on the top edge of the Credits row now opens
+  the Credits.</li>
 
   </ul>
 
@@ -91,7 +69,7 @@ update_notes: '<h2 dir="auto">Meteo3DS v1.1.0 — UI Overhaul &amp; Hourly Preci
   Custom Firmware)</li>
 
   </ul>'
-updated: '2026-07-06T03:26:32Z'
-version: v1.1.0
-version_title: Meteo3DS v1.1.0 — UI Overhaul & Hourly Precipitation
+updated: '2026-12-24T18:23:36Z'
+version: v1.1.1
+version_title: Meteo3DS v1.1.1 — Bug Fixes
 ---

@@ -23,16 +23,16 @@ image_length: 1291
 layout: app
 llm_generation: unknown
 prerelease:
-  download_page: https://codeberg.org/NitrousTracker/nitroustracker/releases/tag/release/0.7.0b5
+  download_page: https://codeberg.org/NitrousTracker/nitroustracker/releases/tag/release/0.7.0b6
   downloads:
-    NitrousTracker-0.7.0b5-n3ds.zip:
-      size: 1891632
+    NitrousTracker-0.7.0b6-n3ds.zip:
+      size: 1893410
       size_str: 1 MiB
-      url: https://codeberg.org/NitrousTracker/nitroustracker/releases/download/release%2F0.7.0b5/NitrousTracker-0.7.0b5-n3ds.zip
-    NitrousTracker-0.7.0b5-nds.zip:
-      size: 2558098
+      url: https://codeberg.org/NitrousTracker/nitroustracker/releases/download/release%2F0.7.0b6/NitrousTracker-0.7.0b6-n3ds.zip
+    NitrousTracker-0.7.0b6-nds.zip:
+      size: 2572839
       size_str: 2 MiB
-      url: https://codeberg.org/NitrousTracker/nitroustracker/releases/download/release%2F0.7.0b5/NitrousTracker-0.7.0b5-nds.zip
+      url: https://codeberg.org/NitrousTracker/nitroustracker/releases/download/release%2F0.7.0b6/NitrousTracker-0.7.0b6-nds.zip
   update_notes: '<p><strong>This is a beta release!</strong> Report any issues found
     via the Codeberg repository.</p>
 
@@ -74,6 +74,10 @@ prerelease:
 
     <li>[#35] added support for loading and saving instruments (.xi files)</li>
 
+    <li>[#65] added support for importing .mod files</li>
+
+    <li>[#265] added a larger pattern view font size</li>
+
     <li>added support for configuring instrument panning envelopes</li>
 
     <li>added support for configuring instrument envelope loops</li>
@@ -85,11 +89,9 @@ prerelease:
 
     <li>[#273] added support for previewing samples while the song is playing</li>
 
-    <li>[#65] added support for importing .mod files</li>
-
     <li>3DS: open the NitrousTracker manual directly from the program</li>
 
-    <li>NDS: updated BlocksDS to 1.24.0</li>
+    <li>NDS: updated BlocksDS to 2.1.0</li>
 
     </ul>
 
@@ -111,6 +113,8 @@ prerelease:
     <li>NDS: debug build now shows wifi debug messages</li>
 
     <li>numerous minor ui/ux tweaks (prayerie)</li>
+
+    <li>[#289] preserve effect type for interpolated parameter values (glyphicCanyon)</li>
 
     <li>sample snapping to zero crossing now respects zoom level</li>
 
@@ -152,30 +156,32 @@ prerelease:
     \ play routine quirks. some\n    quirks are adjusted for on load - resaving such\
     \ songs should make them play more accurately in\n    FT2-compatible players as\
     \ well.\n- added support for inputting most effects\n- [#35] added support for\
-    \ loading and saving instruments (.xi files)\n- added support for configuring\
-    \ instrument panning envelopes\n- added support for configuring instrument envelope\
-    \ loops\n- [#106] added support for configuring instrument vibrato\n- added support\
-    \ for editing note components with buttons only - use A / A + D-Pad\n- [#273]\
-    \ added support for previewing samples while the song is playing\n- [#65] added\
-    \ support for importing .mod files\n- 3DS: open the NitrousTracker manual directly\
-    \ from the program\n- NDS: updated BlocksDS to 1.24.0\n\nImprovements:\n\n- 24/32-bit\
-    \ wav samples now load faster\n- browsing themes no longer pauses playback\n-\
-    \ fx keyboard now supports pen sliding (prayerie)\n- greatly improved bpm/timing\
-    \ accuracy\n- [#230] loop points are now retained when disabling and re-enabling\
-    \ sample loop\n- NDS: debug build now shows wifi debug messages\n- numerous minor\
-    \ ui/ux tweaks (prayerie)\n- sample snapping to zero crossing now respects zoom\
-    \ level\n- themes are now bundled within the .nds/.3dsx file\n\nFixes:\n\n- [#152]\
-    \ fixed inconsistent sample preview looping behaviour\n- [#284] fixed issues when\
-    \ using \"+\" after \"draw env\" was enabled first\n- [#283] fixed pattern \"\
-    del\" button being incorrectly greyed out at times\n- [#148] fixed sustain envelope\
-    \ not working in certain situations\n- fixed DSi mode frequency setting not being\
-    \ applied on load\n- fixed default sample/instrument filenames containing prohibited\
-    \ characters\n- fixed exported .xm files including an unnecessary zero byte, causing\
-    \ problems with mmutil\n- fixed file corruption when out of memory and trying\
-    \ to save .xm files with 8-bit samples"
-  updated: '2026-10-24T17:43:31Z'
-  version: release/0.7.0b5
-  version_title: NitrousTracker v0.7.0 beta 5
+    \ loading and saving instruments (.xi files)\n- [#65] added support for importing\
+    \ .mod files\n- [#265] added a larger pattern view font size\n- added support\
+    \ for configuring instrument panning envelopes\n- added support for configuring\
+    \ instrument envelope loops\n- [#106] added support for configuring instrument\
+    \ vibrato\n- added support for editing note components with buttons only - use\
+    \ A / A + D-Pad\n- [#273] added support for previewing samples while the song\
+    \ is playing\n- 3DS: open the NitrousTracker manual directly from the program\n\
+    - NDS: updated BlocksDS to 2.1.0\n\nImprovements:\n\n- 24/32-bit wav samples now\
+    \ load faster\n- browsing themes no longer pauses playback\n- fx keyboard now\
+    \ supports pen sliding (prayerie)\n- greatly improved bpm/timing accuracy\n- [#230]\
+    \ loop points are now retained when disabling and re-enabling sample loop\n- NDS:\
+    \ debug build now shows wifi debug messages\n- numerous minor ui/ux tweaks (prayerie)\n\
+    - [#289] preserve effect type for interpolated parameter values (glyphicCanyon)\n\
+    - sample snapping to zero crossing now respects zoom level\n- themes are now bundled\
+    \ within the .nds/.3dsx file\n\nFixes:\n\n- [#152] fixed inconsistent sample preview\
+    \ looping behaviour\n- [#284] fixed issues when using \"+\" after \"draw env\"\
+    \ was enabled first\n- [#283] fixed pattern \"del\" button being incorrectly greyed\
+    \ out at times\n- [#148] fixed sustain envelope not working in certain situations\n\
+    - fixed DSi mode frequency setting not being applied on load\n- fixed default\
+    \ sample/instrument filenames containing prohibited characters\n- fixed exported\
+    \ .xm files including an unnecessary zero byte, causing problems with mmutil\n\
+    - fixed file corruption when out of memory and trying to save .xm files with 8-bit\
+    \ samples"
+  updated: '2026-12-24T20:13:45Z'
+  version: release/0.7.0b6
+  version_title: NitrousTracker v0.7.0 beta 6
 source: https://codeberg.org/NitrousTracker/nitroustracker
 stars: 12
 systems:
@@ -207,23 +213,9 @@ With NitrousTracker, you can carry your XMs around in your DS and compose whenev
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.3dsx</summary>
+<details class="alert alert-secondary"><summary>nitroustracker.nds</summary>
 <ol>
-<li>Download <code>NitrousTracker-0.7.0b5-n3ds.zip</code></li>
-<li>Extract <code>/nitroustracker.3dsx</code> from the zip to <code>/3ds/nitroustracker.3dsx</code> on your SD card</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.midi.nds</summary>
-<ol>
-<li>Download <code>NitrousTracker-0.7.0b5-nds.zip</code></li>
-<li>Extract <code>/nitroustracker.midi.nds</code> from the zip to where you keep NDS files on your SD card</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.nds</summary>
-<ol>
-<li>Download <code>NitrousTracker-0.7.0b5-nds.zip</code></li>
+<li>Download <code>NitrousTracker-0.6.6-nds.zip</code></li>
 <li>Extract <code>/nitroustracker.nds</code> from the zip to where you keep NDS files on your SD card</li>
 </ol>
 </details>
@@ -235,10 +227,24 @@ With NitrousTracker, you can carry your XMs around in your DS and compose whenev
 </ol>
 </details>
 
-<details class="alert alert-secondary"><summary>nitroustracker.nds</summary>
+<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.3dsx</summary>
 <ol>
-<li>Download <code>NitrousTracker-0.6.6-nds.zip</code></li>
+<li>Download <code>NitrousTracker-0.7.0b6-n3ds.zip</code></li>
+<li>Extract <code>/nitroustracker.3dsx</code> from the zip to <code>/3ds/nitroustracker.3dsx</code> on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.nds</summary>
+<ol>
+<li>Download <code>NitrousTracker-0.7.0b6-nds.zip</code></li>
 <li>Extract <code>/nitroustracker.nds</code> from the zip to where you keep NDS files on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.midi.nds</summary>
+<ol>
+<li>Download <code>NitrousTracker-0.7.0b6-nds.zip</code></li>
+<li>Extract <code>/nitroustracker.midi.nds</code> from the zip to where you keep NDS files on your SD card</li>
 </ol>
 </details>
 
