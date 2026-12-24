@@ -38,8 +38,8 @@ systems:
 title: LEGO Island
 unique_ids:
 - '0x76E7E'
-update_notes: '<p dir="auto">GitHub Actions build log: <a href="https://github.com/isledecomp/isle-portable/actions/runs/51475637508">https://github.com/isledecomp/isle-portable/actions/runs/51475637508</a></p>'
-updated: '2026-12-24T01:04:43Z'
+update_notes: '<p dir="auto">GitHub Actions build log: <a href="https://github.com/isledecomp/isle-portable/actions/runs/51490225554">https://github.com/isledecomp/isle-portable/actions/runs/51490225554</a></p>'
+updated: '2026-12-24T02:34:46Z'
 version: continuous
 version_title: Continuous build
 wiki: https://github.com/isledecomp/isle-portable/wiki

@@ -11,11 +11,11 @@ download_filter: ^DK64Recompiled3D-3ds\.cia$|^DK64\.3dsx$
 download_page: https://github.com/oneup03/Donkey-Kong-64-3D/releases
 downloads:
   DK64.3dsx:
-    size: 8988232
+    size: 9044440
     size_str: 8 MiB
     url: https://github.com/oneup03/Donkey-Kong-64-3D/releases/download/rolling/DK64.3dsx
   DK64Recompiled3D-3ds.cia:
-    size: 5891008
+    size: 5923776
     size_str: 5 MiB
     url: https://github.com/oneup03/Donkey-Kong-64-3D/releases/download/rolling/DK64Recompiled3D-3ds.cia
 github: oneup03/Donkey-Kong-64-3D
@@ -31,17 +31,17 @@ preinstall_message: 'You must provide your own dump of the US version of the gam
 qr:
   DK64Recompiled3D-3ds.cia: https://db.universal-team.net/assets/images/qr/dk64recompiled3d-3ds-cia.png
 source: https://github.com/oneup03/Donkey-Kong-64-3D
-stars: 32
+stars: 33
 systems:
 - 3DS
 title: Donkey Kong 64 3D
 unique_ids:
 - '0xF534E'
 update_notes: '<p dir="auto">Built from <a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/oneup03/Donkey-Kong-64-3D/commit/639afd0827b5c0461642d4eccb3573f7194d2a43/hovercard"
-  href="https://github.com/oneup03/Donkey-Kong-64-3D/commit/639afd0827b5c0461642d4eccb3573f7194d2a43"><tt>639afd0</tt></a>
-  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/oneup03/Donkey-Kong-64-3D/commit/639afd0827b5c0461642d4eccb3573f7194d2a43/hovercard"
-  href="https://github.com/oneup03/Donkey-Kong-64-3D/commit/639afd0827b5c0461642d4eccb3573f7194d2a43"><tt>639afd0</tt></a>)</p>
+  data-hovercard-url="https://github.com/oneup03/Donkey-Kong-64-3D/commit/fe65a80b13a7bbd8cad0208d61bbfb745f99592a/hovercard"
+  href="https://github.com/oneup03/Donkey-Kong-64-3D/commit/fe65a80b13a7bbd8cad0208d61bbfb745f99592a"><tt>fe65a80</tt></a>
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/oneup03/Donkey-Kong-64-3D/commit/fe65a80b13a7bbd8cad0208d61bbfb745f99592a/hovercard"
+  href="https://github.com/oneup03/Donkey-Kong-64-3D/commit/fe65a80b13a7bbd8cad0208d61bbfb745f99592a"><tt>fe65a80</tt></a>)</p>
 
   <h3 dir="auto">Nintendo 3DS</h3>
 
@@ -53,7 +53,7 @@ update_notes: '<p dir="auto">Built from <a class="commit-link" data-hovercard-ty
 
   <p dir="auto">For the Homebrew Launcher: the zip, or DK64.3dsx alone (in sdmc:/3ds/DK64/
   or sdmc:/3ds/). The README has the details.</p>'
-updated: '2026-12-12T08:13:05Z'
+updated: '2026-12-24T02:28:51Z'
 version: rolling
 version_title: Rolling Release
 website: https://github.com/oneup03/Donkey-Kong-64-3D/blob/main/platform/3ds/README.md

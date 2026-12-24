@@ -10,58 +10,19 @@ description: TJAPlayer for 3DS - Music game of the TJA file.
 download_page: https://github.com/LuMariGames/TJAP_3DS/releases
 downloads:
   TJAP_3DS.3dsx:
-    size: 10304128
+    size: 10304088
     size_str: 9 MiB
-    url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5A/TJAP_3DS.3dsx
+    url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.3dsx
   TJAP_3DS.cia:
     size: 10458048
     size_str: 9 MiB
-    url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5A/TJAP_3DS.cia
+    url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.cia
 github: LuMariGames/TJAP_3DS
 icon: https://raw.githubusercontent.com/LuMariGames/TJAP_3DS/main/resource/icon.png
 image: https://raw.githubusercontent.com/togetg/TJAPlayer_for_3DS/master/resource/banner.png
 image_length: 17026
 layout: app
 llm_generation: unknown
-prerelease:
-  download_page: https://github.com/LuMariGames/TJAP_3DS/releases/tag/v2.4.5B
-  downloads:
-    TJAP_3DS.3dsx:
-      size: 10304088
-      size_str: 9 MiB
-      url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.3dsx
-    TJAP_3DS.cia:
-      size: 10458048
-      size_str: 9 MiB
-      url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v2.4.5B/TJAP_3DS.cia
-  qr:
-    TJAP_3DS.cia: https://db.universal-team.net/assets/images/qr/prerelease/tjap_3ds-cia.png
-  update_notes: '<h2 dir="auto">チェンジログ</h2>
-
-    <ul dir="auto">
-
-    <li>演奏画面の表示順を変更しました。</li>
-
-    </ul>
-
-    <h2 dir="auto">Changelog</h2>
-
-    <ul dir="auto">
-
-    <li>The display order on the performance screen has been changed.</li>
-
-    </ul>'
-  update_notes_md: '## チェンジログ
-
-    - 演奏画面の表示順を変更しました。
-
-
-    ## Changelog
-
-    - The display order on the performance screen has been changed.'
-  updated: '2026-12-15T20:18:28Z'
-  version: v2.4.5B
-  version_title: TJAPlayer for 3DS v2.4.5(B)
 qr:
   TJAP_3DS.cia: https://db.universal-team.net/assets/images/qr/tjap_3ds-cia.png
 screenshots:
@@ -80,9 +41,9 @@ update_notes: '<h2 dir="auto">チェンジログ</h2>
 
   <ul dir="auto">
 
-  <li>文字コード自動変換機能の強化</li>
+  <li>演奏画面の表示順を変更しました。</li>
 
-  <li>段位道場で全体のオフセットを変更出来る様にしました。</li>
+  <li>譜面分岐に関連する風船音符の不具合修正</li>
 
   </ul>
 
@@ -90,14 +51,14 @@ update_notes: '<h2 dir="auto">チェンジログ</h2>
 
   <ul dir="auto">
 
-  <li>Enhancement of the automatic character code conversion function.</li>
+  <li>The display order on the performance screen has been changed.</li>
 
-  <li>Dan-i Dojo allows you to change the overall offset.</li>
+  <li>Fixed a bug in balloon notes related to the score branch.</li>
 
   </ul>'
-updated: '2026-12-07T04:13:19Z'
-version: v2.4.5A
-version_title: TJAPlayer for 3DS v2.4.5(A)
+updated: '2026-12-15T20:18:28Z'
+version: v2.4.5B
+version_title: TJAPlayer for 3DS v2.4.5(B)
 wiki: https://github.com/LuMariGames/TJAP_3DS/wiki
 ---
 TJAPlayer for 3DSを約2年ぶりにTogeToge公認の上、更新しました。
