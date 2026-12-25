@@ -10,17 +10,25 @@ description: Record games, the HOME Menu and apps on your 3DS
 download_page: https://github.com/BolgarMaxym97/3ds-recorder/releases
 downloads:
   3ds-recorder.3dsx:
-    size: 8951212
-    size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.1/3ds-recorder.3dsx
+    size: 11106432
+    size_str: 10 MiB
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/3ds-recorder.3dsx
   3ds-recorder.cia:
-    size: 8942528
-    size_str: 8 MiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.1/3ds-recorder.cia
-  qr-v2.2.1.png:
-    size: 1489
+    size: 11084736
+    size_str: 10 MiB
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/3ds-recorder.cia
+  hotkeys-2.3.0.png:
+    size: 35449
+    size_str: 34 KiB
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/hotkeys-2.3.0.png
+  korean-2.3.0.png:
+    size: 27755
+    size_str: 27 KiB
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/korean-2.3.0.png
+  qr-v2.3.0.png:
+    size: 1400
     size_str: 1 KiB
-    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.1/qr-v2.2.1.png
+    url: https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/qr-v2.3.0.png
 github: BolgarMaxym97/3ds-recorder
 icon: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/icon.png
 image: https://raw.githubusercontent.com/BolgarMaxym97/3ds-recorder/main/app/assets/banner.png
@@ -46,46 +54,86 @@ systems:
 title: 3DS Recorder
 unique_ids:
 - '0xB3DA3'
-update_notes: "<p dir=\"auto\"><strong>2.2.1: fixes dropped frames in 2.2.0 recordings,\
-  \ mostly on Old 3DS. Please update if you installed 2.2.0.</strong></p>\n<ul dir=\"\
-  auto\">\n<li><strong>Steadier recordings.</strong> 2.2.0 started most recordings\
-  \ with a small file and made it bigger while recording. On some SD cards that took\
-  \ up to several seconds each time, and frames were lost. The recorder now makes\
-  \ room for the next recording ahead of time again: while a game is on screen, in\
-  \ small steps with pauses, about 45 seconds after the game starts. It stops when\
-  \ you press HOME or close the lid, so HOME Menu stays smooth.</li>\n<li><strong>Record\
-  \ sooner after a recording.</strong> Room for the next recording is made about 20\
-  \ seconds after you stop one (a minute in the games that need the console's extra\
-  \ memory).</li>\n<li><strong>Replay on a nearly full card.</strong> If the room\
-  \ made for the next recording leaves none for Replay, Replay gets it.</li>\n<li><strong>ZL\
-  \ / ZR hotkeys (New 3DS).</strong> Where the recorder's request does nothing in\
-  \ a game (Pokémon Sun, for example), it is no longer repeated each time the game\
-  \ restarts. ZL / ZR hotkeys still do not work in such games: pick other buttons\
-  \ there.</li>\n</ul>\n<p dir=\"auto\">Up to 1 GB of the SD card can be taken in\
-  \ advance for the next recording; at least 256 MB always stays free, and the space\
-  \ goes back when that recording is saved.</p>\n<p dir=\"auto\">Tested on an Old\
-  \ 3DS.</p>\n<p dir=\"auto\"><strong>2.2.0: steadier recordings, game names and multi-delete\
-  \ in the Gallery, a warning before the SD card is full, and Replay starts sooner.</strong></p>\n\
-  <ul dir=\"auto\">\n<li><strong>Steadier recordings.</strong> The way the recorder\
-  \ captures, encodes and writes was reworked for both Old and New 3DS: fewer frames\
-  \ are lost when the SD card stalls and in heavy games (Pokémon Ultra Sun / Ultra\
-  \ Moon, Super Smash Bros., Metroid: Samus Returns). When a card stalls for long,\
-  \ some frames can still be dropped. The recorder reserves space on the card ahead\
-  \ of time while the app is open.</li>\n<li><strong>Game names in the Gallery.</strong>\
-  \ A recording shows the games played in it, also when there was more than one. Recordings\
-  \ from older versions have no names.</li>\n<li><strong>Delete several files at once.</strong>\
-  \ Gallery → <strong>SELECT</strong>, mark the files, delete.</li>\n<li><strong>SD\
-  \ card warning.</strong> The LED blinks orange three times when under 10 minutes\
-  \ of recording fit on the card.</li>\n<li><strong>Skip Short Recordings</strong>\
-  \ (Settings → Recorder, off at first): a recording you stop with the hotkey within\
-  \ 3 seconds is not kept.</li>\n<li><strong>Replay</strong> starts sooner after a\
-  \ game launch in the cases where it took up to a minute (Replay Length up to 30\
-  \ s), and a recording goes on sooner after the lid opens.</li>\n<li><strong>ZL /\
-  \ ZR hotkeys in games (New 3DS).</strong> Many games switch these buttons off. The\
-  \ recorder now tries once, about 15 s into the game, to turn them on again, and\
-  \ leaves games alone that read the C-stick or Circle Pad Pro their own way. This\
-  \ part has not run on a real New 3DS yet. If a game's controls misbehave, put <code\
-  \ class=\"notranslate\">zlzr_in_games=off</code> in <code class=\"notranslate\"\
+update_notes: "<p dir=\"auto\"><strong>2.3.0: hotkeys for only the top or only the\
+  \ bottom screen, Korean, and steadier first recordings on Old 3DS.</strong></p>\n\
+  <p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/hotkeys-2.3.0.png\"\
+  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/hotkeys-2.3.0.png\"\
+  \ width=\"400\" alt=\"The Hotkeys page on an Old 3DS: Record the top screen only,\
+  \ Record the bottom screen only\" style=\"max-width: 100%;\"></a> <a target=\"_blank\"\
+  \ rel=\"noopener noreferrer\" href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/korean-2.3.0.png\"\
+  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/korean-2.3.0.png\"\
+  \ width=\"400\" alt=\"The language list on an Old 3DS with Korean chosen\" style=\"\
+  max-width: 100%;\"></a></p>\n<ul dir=\"auto\">\n<li><strong>Hotkeys for one screen</strong>\
+  \ (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\"\
+  \ data-id=\"7213602775\" data-permission-text=\"Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/60\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/60/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/60\">#60</a>): Settings\
+  \ → Recorder → Start / stop. Two more hotkeys record only the top or only the bottom\
+  \ screen, whatever Screens says; the usual one still records what Screens says.\
+  \ Any of the three stops a recording. The two are not set at first. With Record\
+  \ From Replay on, a recording of other screens than Replay's starts without the\
+  \ Replay part.</li>\n<li><strong>Korean</strong> (<a class=\"issue-link js-issue-link\"\
+  \ data-error-text=\"Failed to load title\" data-id=\"7213168577\" data-permission-text=\"\
+  Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/58\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/58/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/58\">#58</a>): the\
+  \ app, the phone page and the converter page. No native speaker has read it yet,\
+  \ so corrections are very welcome in <a class=\"issue-link js-issue-link\" data-error-text=\"\
+  Failed to load title\" data-id=\"7213168577\" data-permission-text=\"Title is private\"\
+  \ data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/58\" data-hovercard-type=\"\
+  issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/58/hovercard\" href=\"\
+  https://github.com/BolgarMaxym97/3ds-recorder/issues/58\">#58</a>.</li>\n<li><strong>Steadier\
+  \ first recordings, mostly on Old 3DS.</strong> Room for the next recording is now\
+  \ also made while the app's main screen is open (about half a minute), not only\
+  \ a minute into a game. In 2.2.1 most first recordings still had to make their file\
+  \ bigger while recording, which can cost frames.</li>\n<li><strong>Fixed: a rare\
+  \ crash of the recorder</strong> at the moment a recording stops.</li>\n<li><strong>Fixed:\
+  \ the app could stand still for up to a minute</strong> when you left the Gallery\
+  \ while recordings were being joined. Recordings of the bottom screen alone now\
+  \ have their picture in the Gallery's list.</li>\n<li><strong>App updates</strong>\
+  \ should fail less often: when GitHub refuses a download, the update server gives\
+  \ its own copy.</li>\n</ul>\n<p dir=\"auto\">Tested on an Old 3DS: the hotkeys,\
+  \ Record From Replay, first recordings, quick starts and stops. The Gallery fix\
+  \ was checked in an emulator only. We have no New 3DS.</p>\n<p dir=\"auto\"><strong>2.2.1:\
+  \ fixes dropped frames in 2.2.0 recordings, mostly on Old 3DS. Please update if\
+  \ you installed 2.2.0.</strong></p>\n<ul dir=\"auto\">\n<li><strong>Steadier recordings.</strong>\
+  \ 2.2.0 started most recordings with a small file and made it bigger while recording.\
+  \ On some SD cards that took up to several seconds each time, and frames were lost.\
+  \ The recorder now makes room for the next recording ahead of time again: while\
+  \ a game is on screen, in small steps with pauses, about 45 seconds after the game\
+  \ starts. It stops when you press HOME or close the lid, so HOME Menu stays smooth.</li>\n\
+  <li><strong>Record sooner after a recording.</strong> Room for the next recording\
+  \ is made about 20 seconds after you stop one (a minute in the games that need the\
+  \ console's extra memory).</li>\n<li><strong>Replay on a nearly full card.</strong>\
+  \ If the room made for the next recording leaves none for Replay, Replay gets it.</li>\n\
+  <li><strong>ZL / ZR hotkeys (New 3DS).</strong> Where the recorder's request does\
+  \ nothing in a game (Pokémon Sun, for example), it is no longer repeated each time\
+  \ the game restarts. ZL / ZR hotkeys still do not work in such games: pick other\
+  \ buttons there.</li>\n</ul>\n<p dir=\"auto\">Up to 1 GB of the SD card can be taken\
+  \ in advance for the next recording; at least 256 MB always stays free, and the\
+  \ space goes back when that recording is saved.</p>\n<p dir=\"auto\">Tested on an\
+  \ Old 3DS.</p>\n<p dir=\"auto\"><strong>2.2.0: steadier recordings, game names and\
+  \ multi-delete in the Gallery, a warning before the SD card is full, and Replay\
+  \ starts sooner.</strong></p>\n<ul dir=\"auto\">\n<li><strong>Steadier recordings.</strong>\
+  \ The way the recorder captures, encodes and writes was reworked for both Old and\
+  \ New 3DS: fewer frames are lost when the SD card stalls and in heavy games (Pokémon\
+  \ Ultra Sun / Ultra Moon, Super Smash Bros., Metroid: Samus Returns). When a card\
+  \ stalls for long, some frames can still be dropped. The recorder reserves space\
+  \ on the card ahead of time while the app is open.</li>\n<li><strong>Game names\
+  \ in the Gallery.</strong> A recording shows the games played in it, also when there\
+  \ was more than one. Recordings from older versions have no names.</li>\n<li><strong>Delete\
+  \ several files at once.</strong> Gallery → <strong>SELECT</strong>, mark the files,\
+  \ delete.</li>\n<li><strong>SD card warning.</strong> The LED blinks orange three\
+  \ times when under 10 minutes of recording fit on the card.</li>\n<li><strong>Skip\
+  \ Short Recordings</strong> (Settings → Recorder, off at first): a recording you\
+  \ stop with the hotkey within 3 seconds is not kept.</li>\n<li><strong>Replay</strong>\
+  \ starts sooner after a game launch in the cases where it took up to a minute (Replay\
+  \ Length up to 30 s), and a recording goes on sooner after the lid opens.</li>\n\
+  <li><strong>ZL / ZR hotkeys in games (New 3DS).</strong> Many games switch these\
+  \ buttons off. The recorder now tries once, about 15 s into the game, to turn them\
+  \ on again, and leaves games alone that read the C-stick or Circle Pad Pro their\
+  \ own way. This part has not run on a real New 3DS yet. If a game's controls misbehave,\
+  \ put <code class=\"notranslate\">zlzr_in_games=off</code> in <code class=\"notranslate\"\
   >/3ds/recorder/config.ini</code> or pick other buttons, and please open an issue.</li>\n\
   <li><strong>Fixed:</strong> empty (0 KB) recordings when the card is full, a damaged\
   \ cut-off recording blocking new ones, the app crashing when closed while it sends\
@@ -263,9 +311,9 @@ update_notes: "<p dir=\"auto\"><strong>2.2.1: fixes dropped frames in 2.2.0 reco
   \ <strong>R + SELECT</strong> starts and stops a recording, <strong>Y + SELECT</strong>\
   \ takes a screenshot. Details: <a href=\"https://github.com/BolgarMaxym97/3ds-recorder#readme\"\
   >README</a>.</p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\"\
-  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.0/qr-v2.2.0.png\"\
-  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.0/qr-v2.2.0.png\"\
-  \ width=\"160\" alt=\"QR code: 3ds-recorder.cia 2.2.0\" style=\"max-width: 100%;\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/qr-v2.3.0.png\"\
+  ><img src=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.3.0/qr-v2.3.0.png\"\
+  \ width=\"160\" alt=\"QR code: 3ds-recorder.cia 2.3.0\" style=\"max-width: 100%;\"\
   ></a></p>\n<p dir=\"auto\">The promo video (<code class=\"notranslate\">promo-2.0.0.mp4</code>,\
   \ 1080p60) and screenshots of the new screens from a real Old 3DS are in the <a\
   \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/releases/tag/v2.0.0\">2.0.0\
@@ -274,15 +322,48 @@ update_notes: "<p dir=\"auto\"><strong>2.2.1: fixes dropped frames in 2.2.0 reco
   \ rel=\"nofollow\">Ko-fi</a> and a <a href=\"https://send.monobank.ua/jar/9jJDGho7H8\"\
   \ rel=\"nofollow\">Monobank jar</a> (also in the app: Help → Support the project).\
   \ A star, a bug report or a video made with it helps just as much.</p>\n<hr>\n<p\
-  \ dir=\"auto\"><strong>2.2.0: рівніші записи, назви ігор і видалення кількох файлів\
-  \ у Галереї, попередження, перш ніж SD-картка заповниться, і швидший старт Повтору.</strong></p>\n\
-  <ul dir=\"auto\">\n<li><strong>Рівніші записи.</strong> Захоплення, кодування і\
-  \ запис на картку перероблено для Old і New 3DS: менше кадрів губиться, коли SD-картка\
-  \ гальмує, і у важких іграх (Pokémon Ultra Sun / Ultra Moon, Super Smash Bros.,\
-  \ Metroid: Samus Returns). Якщо картка гальмує довго, частина кадрів усе ще може\
-  \ випасти. Рекордер наперед резервує місце на картці, поки додаток відкритий.</li>\n\
-  <li><strong>Назви ігор у Галереї.</strong> На записі видно, в які ігри ви грали,\
-  \ навіть якщо їх було кілька. У записах зі старіших версій назв немає.</li>\n<li><strong>Видалення\
+  \ dir=\"auto\"><strong>2.3.0: хоткеї лише для верхнього або лише для нижнього екрана,\
+  \ корейська мова і рівніші перші записи на Old 3DS.</strong></p>\n<ul dir=\"auto\"\
+  >\n<li><strong>Хоткеї для одного екрана</strong> (<a class=\"issue-link js-issue-link\"\
+  \ data-error-text=\"Failed to load title\" data-id=\"7213602775\" data-permission-text=\"\
+  Title is private\" data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/60\"\
+  \ data-hovercard-type=\"issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/60/hovercard\"\
+  \ href=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/60\">#60</a>): Налаштування\
+  \ → Рекордер → Старт / стоп. Ще два хоткеї записують лише верхній або лише нижній\
+  \ екран, хай що вибрано в «Екрани»; звичайний хоткей записує те, що в «Екрани».\
+  \ Зупиняє запис будь-який із трьох. Спершу ці два не задані. З увімкненим «Запис\
+  \ із Повтору» запис інших екранів, ніж у Повтору, починається без його секунд.</li>\n\
+  <li><strong>Корейська мова</strong> (<a class=\"issue-link js-issue-link\" data-error-text=\"\
+  Failed to load title\" data-id=\"7213168577\" data-permission-text=\"Title is private\"\
+  \ data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/58\" data-hovercard-type=\"\
+  issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/58/hovercard\" href=\"\
+  https://github.com/BolgarMaxym97/3ds-recorder/issues/58\">#58</a>): додаток, сторінка\
+  \ в телефоні та сторінка конвертера. Носій мови її ще не читав, тож виправлення\
+  \ дуже бажані в <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to\
+  \ load title\" data-id=\"7213168577\" data-permission-text=\"Title is private\"\
+  \ data-url=\"https://github.com/BolgarMaxym97/3ds-recorder/issues/58\" data-hovercard-type=\"\
+  issue\" data-hovercard-url=\"/BolgarMaxym97/3ds-recorder/issues/58/hovercard\" href=\"\
+  https://github.com/BolgarMaxym97/3ds-recorder/issues/58\">#58</a>.</li>\n<li><strong>Рівніші\
+  \ перші записи, насамперед на Old 3DS.</strong> Місце під наступний запис тепер\
+  \ готується й тоді, коли відкрито головний екран додатка (близько пів хвилини),\
+  \ а не лише через хвилину гри. У 2.2.1 більшість перших записів ще збільшували свій\
+  \ файл під час запису, а це може коштувати кадрів.</li>\n<li><strong>Виправлено\
+  \ рідкісний збій рекордера</strong> в мить зупинки запису.</li>\n<li><strong>Виправлено\
+  \ зависання додатка</strong> (до хвилини) на виході з Галереї, поки склеюються записи.\
+  \ Записи лише нижнього екрана тепер мають картинку у списку Галереї.</li>\n<li><strong>Оновлення\
+  \ через додаток</strong> мають рідше зриватись: коли GitHub відмовляє, сервер оновлень\
+  \ віддає власну копію.</li>\n</ul>\n<p dir=\"auto\">Перевірено на Old 3DS: хоткеї,\
+  \ «Запис із Повтору», перші записи, швидкі старти й зупинки. Виправлення Галереї\
+  \ перевірене лише в емуляторі. New 3DS у нас немає.</p>\n<p dir=\"auto\"><strong>2.2.0:\
+  \ рівніші записи, назви ігор і видалення кількох файлів у Галереї, попередження,\
+  \ перш ніж SD-картка заповниться, і швидший старт Повтору.</strong></p>\n<ul dir=\"\
+  auto\">\n<li><strong>Рівніші записи.</strong> Захоплення, кодування і запис на картку\
+  \ перероблено для Old і New 3DS: менше кадрів губиться, коли SD-картка гальмує,\
+  \ і у важких іграх (Pokémon Ultra Sun / Ultra Moon, Super Smash Bros., Metroid:\
+  \ Samus Returns). Якщо картка гальмує довго, частина кадрів усе ще може випасти.\
+  \ Рекордер наперед резервує місце на картці, поки додаток відкритий.</li>\n<li><strong>Назви\
+  \ ігор у Галереї.</strong> На записі видно, в які ігри ви грали, навіть якщо їх\
+  \ було кілька. У записах зі старіших версій назв немає.</li>\n<li><strong>Видалення\
   \ кількох файлів.</strong> Галерея → <strong>SELECT</strong>, позначте файли, видаліть.</li>\n\
   <li><strong>Попередження про місце.</strong> LED тричі блимає помаранчевим, коли\
   \ на картку вміщується менш ніж 10 хвилин запису.</li>\n<li><strong>Пропускати короткі\
@@ -444,9 +525,9 @@ update_notes: "<p dir=\"auto\"><strong>2.2.1: fixes dropped frames in 2.2.0 reco
   \ rel=\"nofollow\">Ko-fi</a> і <a href=\"https://send.monobank.ua/jar/9jJDGho7H8\"\
   \ rel=\"nofollow\">банка Monobank</a> (і в додатку: Допомога → Підтримати проєкт).\
   \ Зірка, звіт про помилку чи відео, зроблене з ним, допомагають не менше.</p>"
-updated: '2026-12-23T09:58:18Z'
-version: v2.2.1
-version_title: 3DS Recorder 2.2.1
+updated: '2026-12-25T07:33:28Z'
+version: v2.3.0
+version_title: 3DS Recorder 2.3.0
 website: https://github.com/BolgarMaxym97/3ds-recorder
 ---
 Records the whole console: both screens with game sound, in any game, the HOME Menu or a system app. Press a button combination to start and again to stop, and the video is saved to the SD card. No PC or capture card needed.
