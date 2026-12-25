@@ -9,9 +9,9 @@ created: '2026-07-14T00:58:02Z'
 download_page: https://github.com/xPsycho999/freeciv3ds/releases
 downloads:
   3ds_port.3dsx:
-    size: 17731276
-    size_str: 16 MiB
-    url: https://github.com/xPsycho999/freeciv3ds/releases/download/v0.5.0/3ds_port.3dsx
+    size: 16572016
+    size_str: 15 MiB
+    url: https://github.com/xPsycho999/freeciv3ds/releases/download/v0.6.0/3ds_port.3dsx
 github: xPsycho999/freeciv3ds
 icon: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon.png
 image: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon-big.png
@@ -25,29 +25,32 @@ stars: 2
 systems:
 - 3DS
 title: freeciv3ds
-update_notes: '<p dir="auto">New:</p>
+update_notes: '<p dir="auto">Faster:</p>
 
   <ul dir="auto">
 
-  <li><strong>City pages:</strong> place citizens on tiles, change specialists, and
-  sell buildings.</li>
+  <li><strong>New games</strong> start in about half the time: 5 s, was 10 s. Saved
+  games load faster too.</li>
 
-  <li><strong>Spaceship:</strong> see your ship and the ships of others, and launch
-  yours.</li>
+  <li><strong>Turns</strong> are much shorter. The autosave is written while you play
+  on, and the AI plans its research faster.</li>
 
-  <li><strong>Animated start menu</strong> with a moving landscape.</li>
+  </ul>
 
-  <li><strong>Turns:</strong> the map stays on the screen while the other players
-  move, and the new turn and year slide in.</li>
+  <p dir="auto">New:</p>
 
-  <li><strong>Animations</strong> for panels and buttons. You can turn them off in
-  the options.</li>
+  <ul dir="auto">
 
-  <li><strong>New options screen:</strong> both choices of each option side by side,
-  with an explanation on the top screen.</li>
+  <li><strong>Units glide</strong> from tile to tile, also the units of others that
+  you can see.</li>
 
-  <li><strong>Performance log:</strong> if the game is slow for you, attach <code
-  class="notranslate">sdmc:/3ds/freeciv/perf.log</code> to your report.</li>
+  <li><strong>Fights</strong> show the strike, an explosion, and the hit points that
+  the winner has left.</li>
+
+  <li>"Animations" in the options turns the movement off. The hit points still show
+  then.</li>
+
+  <li>The performance log shows which part of a turn takes how long.</li>
 
   </ul>
 
@@ -55,22 +58,14 @@ update_notes: '<p dir="auto">New:</p>
 
   <ul dir="auto">
 
-  <li>Load Game froze the menu for seconds if you had many saves.</li>
-
-  <li>The labels of the buttons at the right edge were cut off.</li>
+  <li>While a saved game loads, the text no longer says "Generating world...".</li>
 
   </ul>
 
-  <p dir="auto"><strong>Good to know: old autosaves are now deleted.</strong> The
-  game keeps the last 20 autosaves and deletes older ones, a few after each turn.
-  This also applies to the autosaves you already have. To keep them all, open Options
-  in the start menu and set Autosaves to "All" before you play on. Saves you made
-  with SAV are never deleted.</p>
+  <p dir="auto">Times measured on a New 3DS XL. The full list is in the <a href="https://github.com/xPsycho999/freeciv3ds/blob/main/CHANGELOG.md">changelog</a>.</p>
 
-  <p dir="auto">Tested on a New 3DS XL. The full list is in the <a href="https://github.com/xPsycho999/freeciv3ds/blob/main/CHANGELOG.md">changelog</a>.</p>
-
-  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/xPsycho999/freeciv3ds/compare/v0.4.0...v0.5.0"><tt>v0.4.0...v0.5.0</tt></a></p>'
-updated: '2026-12-25T17:43:11Z'
-version: v0.5.0
-version_title: Freeciv 3DS v0.5.0
+  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/xPsycho999/freeciv3ds/compare/v0.5.0...v0.6.0"><tt>v0.5.0...v0.6.0</tt></a></p>'
+updated: '2026-12-25T18:33:43Z'
+version: v0.6.0
+version_title: Freeciv 3DS v0.6.0
 ---
