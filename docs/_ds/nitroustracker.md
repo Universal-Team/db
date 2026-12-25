@@ -3,6 +3,8 @@ author: NitrousTracker contributors - original by Tobias Weyand
 avatar: https://codeberg.org/avatars/dfbeab2ccbd74b48c2eded683b6fc5fe8c64ad01d4a41725cc263d2522c26b4e
 categories:
 - app
+color: '#876f18'
+color_bg: '#806917'
 created: '2026-07-24T13:42:31Z'
 description: Unofficial fork of 0xtob's NitroTracker, a Fasttracker II-style tracker
   for the DS.
@@ -17,6 +19,7 @@ forgejo: NitrousTracker/NitrousTracker
 forgejo_host: codeberg.org
 icon: https://codeberg.org/NitrousTracker/nitroustracker/raw/branch/develop/assets/icon48.png
 image: https://codeberg.org/NitrousTracker/nitroustracker/raw/branch/develop/assets/icon48.png
+image_length: 1291
 layout: app
 llm_generation: unknown
 prerelease:
@@ -210,23 +213,9 @@ With NitrousTracker, you can carry your XMs around in your DS and compose whenev
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.3dsx</summary>
+<details class="alert alert-secondary"><summary>nitroustracker.nds</summary>
 <ol>
-<li>Download <code>NitrousTracker-0.7.0b6-n3ds.zip</code></li>
-<li>Extract <code>/nitroustracker.3dsx</code> from the zip to <code>/3ds/nitroustracker.3dsx</code> on your SD card</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.midi.nds</summary>
-<ol>
-<li>Download <code>NitrousTracker-0.7.0b6-nds.zip</code></li>
-<li>Extract <code>/nitroustracker.midi.nds</code> from the zip to where you keep NDS files on your SD card</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.nds</summary>
-<ol>
-<li>Download <code>NitrousTracker-0.7.0b6-nds.zip</code></li>
+<li>Download <code>NitrousTracker-0.6.6-nds.zip</code></li>
 <li>Extract <code>/nitroustracker.nds</code> from the zip to where you keep NDS files on your SD card</li>
 </ol>
 </details>
@@ -238,10 +227,24 @@ With NitrousTracker, you can carry your XMs around in your DS and compose whenev
 </ol>
 </details>
 
-<details class="alert alert-secondary"><summary>nitroustracker.nds</summary>
+<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.3dsx</summary>
 <ol>
-<li>Download <code>NitrousTracker-0.6.6-nds.zip</code></li>
+<li>Download <code>NitrousTracker-0.7.0b6-n3ds.zip</code></li>
+<li>Extract <code>/nitroustracker.3dsx</code> from the zip to <code>/3ds/nitroustracker.3dsx</code> on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.nds</summary>
+<ol>
+<li>Download <code>NitrousTracker-0.7.0b6-nds.zip</code></li>
 <li>Extract <code>/nitroustracker.nds</code> from the zip to where you keep NDS files on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>[prerelease] nitroustracker.midi.nds</summary>
+<ol>
+<li>Download <code>NitrousTracker-0.7.0b6-nds.zip</code></li>
+<li>Extract <code>/nitroustracker.midi.nds</code> from the zip to where you keep NDS files on your SD card</li>
 </ol>
 </details>
 
