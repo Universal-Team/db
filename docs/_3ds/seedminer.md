@@ -22,7 +22,7 @@ license: mit
 license_name: MIT License
 llm_generation: 'no'
 source: https://github.com/zoogie/seedminer
-stars: 104
+stars: 105
 systems:
 - 3DS
 title: seedminer

@@ -39,7 +39,7 @@ llm_generation: 'yes'
 qr:
   vibe-machine.cia: https://db.universal-team.net/assets/images/qr/vibe-machine-cia.png
 source: https://github.com/noble1911/vibe-machine
-stars: 1
+stars: 2
 systems:
 - 3DS
 title: vibe-machine

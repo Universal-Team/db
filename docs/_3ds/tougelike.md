@@ -11,13 +11,13 @@ download_filter: ^tougelike\.(cia|3dsx)$
 download_page: https://github.com/njlent/tougelike-3ds-pub/releases
 downloads:
   tougelike.3dsx:
-    size: 52628516
+    size: 52748956
     size_str: 50 MiB
-    url: https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.3dsx
+    url: https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.75/tougelike.3dsx
   tougelike.cia:
-    size: 52777920
+    size: 52868032
     size_str: 50 MiB
-    url: https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.74/tougelike.cia
+    url: https://github.com/njlent/tougelike-3ds-pub/releases/download/v0.1.75/tougelike.cia
 github: njlent/tougelike-3ds-pub
 icon: https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/icon.png
 image: https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/banner.png
@@ -56,46 +56,31 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <h2 dir="auto">What''s new</h2>
 
-  <h3 dir="auto">Summary since 3DS 00.01.72</h3>
+  <h3 dir="auto">Summary since 3DS 00.01.74</h3>
 
   <ul dir="auto">
 
-  <li>New: SETS in the pause menu shows what each of your tag sets does at 2, 4 and
-  6, which modules and parts count toward it, and how many more the next bonus needs.
-  ALL SETS, to its right, lists every set in the game.</li>
+  <li>Much faster late-game runs on an o3DS/o2DS, with no visual changes: in the endgame
+  benchmark at o3DS speed, average frame time dropped by a quarter (39.2 ms to 29.0
+  ms), and frames hitting 30 fps rose from 39% to 93%.</li>
 
-  <li>Fixed: the Retro achievement can be earned now. It needs CRT SCANLINES and VERTEX
-  SNAP on for a whole run.</li>
-
-  <li>The pause screen keeps every set name and part on screen, even with a full rack.</li>
+  <li>Smoother n3DS/n2DS runs with extra CPU headroom: the late-game benchmark runs
+  at 55 fps (57 steps a second, 13.1 ms average step, zero steps over 33.3 ms) on
+  a real New 3DS.</li>
 
   </ul>
 
-  <h3 dir="auto">3DS 00.01.74</h3>
+  <h3 dir="auto">3DS 00.01.75</h3>
 
   <ul dir="auto">
 
-  <li>The pause menu has a new SETS row. Its THIS RUN tab lists your run''s tag sets,
-  and the top screen shows what each set does at 2, 4 and 6, which of your modules
-  and parts count toward it, and how many more its next bonus needs, as the pause
-  screen of the web version does.</li>
+  <li>Busy late-game runs hold 30 fps far more reliably on an Old 3DS, with no visual
+  changes. In the endgame benchmark at o3DS speed, frame times dropped by about a
+  quarter (39.2 ms to 29.0 ms) and frames hitting 30 fps rose from 39% to 93%.</li>
 
-  <li>The ALL SETS tab, to the right, lists every set in the game with your count
-  this run, its bonuses and the modules that carry its tag.</li>
-
-  <li>The set names on the pause screen no longer run off its right edge, and sets
-  without a bonus yet are grey. With a full rack and every set running, the parts
-  list splits into two columns so everything stays on screen.</li>
-
-  </ul>
-
-  <h3 dir="auto">3DS 00.01.73</h3>
-
-  <ul dir="auto">
-
-  <li>The Retro achievement could never unlock on the 3DS, because it asked for display
-  settings the console doesn''t have. It now unlocks after a run with CRT SCANLINES
-  and VERTEX SNAP on from start to end, and the ACHIEVEMENTS page says so.</li>
+  <li>New 3DS runs stay smoother through heavy late-game traffic with extra headroom,
+  running the late-game benchmark at 55 fps (57 steps a second, 13.1 ms average step)
+  on a real console.</li>
 
   </ul>
 
@@ -127,9 +112,9 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <td>HOME Menu, installed with FBI</td>
 
-  <td>50.3 MB</td>
+  <td>50.4 MB</td>
 
-  <td><code class="notranslate">f66d9a09da48df6a2ab30ab9fafa2d497d8aadc516bfbf0e6f96dc45d3a8798c</code></td>
+  <td><code class="notranslate">9c089aab9c727a8baaa8a868a966d0cc73f74997da19078b3ac1da77d4e75501</code></td>
 
   </tr>
 
@@ -139,9 +124,9 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <td>Homebrew Launcher</td>
 
-  <td>50.2 MB</td>
+  <td>50.3 MB</td>
 
-  <td><code class="notranslate">432b1715c82a5c708d760fbcf8d3e0ca92201a98ac50255b34bc9c2d1b8db873</code></td>
+  <td><code class="notranslate">bc36e6ec4cc06b8dafdc3d23a27672c0fcf0396209ccd2f6ee88babd059b2490</code></td>
 
   </tr>
 
@@ -151,9 +136,9 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <td>Emulators such as Azahar</td>
 
-  <td>50.3 MB</td>
+  <td>50.4 MB</td>
 
-  <td><code class="notranslate">e3c9be6ff98517255aab8c08044f2b1fd24c1b1d9acd59a5417cd5a51ee00735</code></td>
+  <td><code class="notranslate">d88f755af600ba6a70879f025c4b90f5d265d388bd8c20b0f386a670975915d6</code></td>
 
   </tr>
 
@@ -218,16 +203,16 @@ update_notes: '<p dir="auto"><strong>Tougelike for Nintendo 3DS</strong> is the 
 
   <h2 dir="auto">Version</h2>
 
-  <p dir="auto">3DS 00.01.74, built on Tougelike 00.22.41 (upstream commit <code class="notranslate">16b4edf</code>).
-  Full history: <a href="https://github.com/njlent/tougelike-3ds-pub/blob/v0.1.74/CHANGELOG.md">CHANGELOG.md</a>.</p>
+  <p dir="auto">3DS 00.01.75, built on Tougelike 00.22.41 (upstream commit <code class="notranslate">16b4edf</code>).
+  Full history: <a href="https://github.com/njlent/tougelike-3ds-pub/blob/v0.1.75/CHANGELOG.md">CHANGELOG.md</a>.</p>
 
   <p dir="auto">Tougelike by Noel Justin Lent (njlent). Copying or sharing this build
   needs the author''s permission, so link to this page instead. The licence is in
-  <a href="https://github.com/njlent/tougelike-3ds-pub/blob/v0.1.74/LICENSE">LICENSE</a>
+  <a href="https://github.com/njlent/tougelike-3ds-pub/blob/v0.1.75/LICENSE">LICENSE</a>
   and in the game under LICENCE.</p>'
-updated: '2026-11-30T20:58:27Z'
-version: v0.1.74
-version_title: Tougelike for Nintendo 3DS 00.01.74
+updated: '2026-12-25T22:05:13Z'
+version: v0.1.75
+version_title: Tougelike for Nintendo 3DS 00.01.75
 ---
 Tougelike is a night racing roguelike set on Japanese mountain roads. Navigate through challenging terrain, avoid obstacles, and survive the night in this fast-paced adventure.
 
