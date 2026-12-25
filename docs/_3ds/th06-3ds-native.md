@@ -80,8 +80,9 @@ update_notes: '<h1 dir="auto">1.3 Release</h1>
 
   <h3 dir="auto">FBI Install QR code</h3>
 
-  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="assets/v1.4.0.png"><img
-  src="assets/v1.4.0.png" alt="FBI install QR code" style="max-width: 100%;"></a><br>
+  <p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/Faveing2/th06-3ds-native/main/assets/v1.4.0.png"><img
+  src="https://raw.githubusercontent.com/Faveing2/th06-3ds-native/main/assets/v1.4.0.png"
+  alt="FBI install QR code" style="max-width: 100%;"></a><br>
 
   <em>No assets are distributed in this binary, you must follow the instructions in
   the README to install the game</em></p>'
