@@ -9,9 +9,9 @@ created: '2026-07-14T00:58:02Z'
 download_page: https://github.com/xPsycho999/freeciv3ds/releases
 downloads:
   3ds_port.3dsx:
-    size: 16580476
-    size_str: 15 MiB
-    url: https://github.com/xPsycho999/freeciv3ds/releases/download/v0.3.0/3ds_port.3dsx
+    size: 17684404
+    size_str: 16 MiB
+    url: https://github.com/xPsycho999/freeciv3ds/releases/download/v0.4.0/3ds_port.3dsx
 github: xPsycho999/freeciv3ds
 icon: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon.png
 image: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon-big.png
@@ -29,25 +29,21 @@ update_notes: '<p dir="auto">New:</p>
 
   <ul dir="auto">
 
-  <li><strong>Sound:</strong> music and sound effects from Freeciv. This needs <code
-  class="notranslate">sdmc:/3ds/dspfirm.cdc</code>; the start menu<br>
+  <li><strong>Isometric map</strong> with new art. The old overhead map is still there
+  under OPT.</li>
 
-  says so if it is missing, and how to create it.</li>
+  <li><strong>New game setup:</strong> nation, opponents, difficulty, map size and
+  land.</li>
 
-  <li><strong>Top screen:</strong> gold and income, current research and turns left,
-  the selected tile''s terrain, food,<br>
+  <li><strong>Unit menu on X:</strong> every job for Workers, automatic Workers and
+  Explorers, trade routes, wonders, embassies, spying, upgrades.</li>
 
-  shields, trade and features (<a href="https://github.com/xPsycho999/freeciv3ds/issues/2"
-  data-hovercard-type="issue" data-hovercard-url="/xPsycho999/freeciv3ds/issues/2/hovercard">#2</a>),
-  what the<br>
+  <li><strong>Ships</strong> carry your units, and you can <strong>declare war</strong>.</li>
 
-  selected unit is doing, and Freeciv''s newest messages.</li>
+  <li><strong>End screen</strong> with the scores of all players.</li>
 
-  <li><strong>Message history:</strong> MSG on the action bar shows the last 200 lines.</li>
-
-  <li><strong>Named saves:</strong> SAV asks for a name.</li>
-
-  <li><strong>Stacks:</strong> tap a stack again to select the next unit in it.</li>
+  <li><strong>Main menu</strong> from a running game: load a save or start again without
+  closing the app.</li>
 
   </ul>
 
@@ -55,31 +51,24 @@ update_notes: '<p dir="auto">New:</p>
 
   <ul dir="auto">
 
-  <li>X did nothing in a new game, because it started with a unit that can''t found
-  cities, and never said<br>
+  <li>The game hung forever after a victory or a defeat.</li>
 
-  why (<a href="https://github.com/xPsycho999/freeciv3ds/issues/1" data-hovercard-type="issue"
-  data-hovercard-url="/xPsycho999/freeciv3ds/issues/1/hovercard">#1</a>). A new game
-  now starts with the<br>
+  <li>Y disbanded a unit without asking.</li>
 
-  Settlers selected, and X always says what it did or why it couldn''t.</li>
+  <li>The D-Pad didn''t move fortified, sentried or working units.</li>
 
-  <li>Starting a new game is faster.</li>
-
-  <li>On New 3DS, button presses could clash with the engine running on the other
-  core.</li>
+  <li>Moves that aren''t possible now say why.</li>
 
   </ul>
 
-  <p dir="auto">For developers: <code class="notranslate">scripts/setup.sh</code>
-  builds everything from a fresh checkout, and <code class="notranslate">scripts/check.sh</code><br>
+  <p dir="auto"><strong>Good to know:</strong> X now opens a menu. Press X twice to
+  found a city.</p>
 
-  plays short games through the client''s code on a PC.</p>
+  <p dir="auto">Tested on a New 3DS XL. Saves from v0.3.0 still work. The full list
+  is in the <a href="https://github.com/xPsycho999/freeciv3ds/blob/main/CHANGELOG.md">changelog</a>.</p>
 
-  <p dir="auto">Tested on a New 3DS XL.</p>
-
-  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/xPsycho999/freeciv3ds/compare/v0.2.0...v0.3.0"><tt>v0.2.0...v0.3.0</tt></a></p>'
-updated: '2026-12-24T23:32:58Z'
-version: v0.3.0
-version_title: Freeciv 3DS v0.3.0
+  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/xPsycho999/freeciv3ds/compare/v0.3.0...v0.4.0"><tt>v0.3.0...v0.4.0</tt></a></p>'
+updated: '2026-12-25T15:26:25Z'
+version: v0.4.0
+version_title: Freeciv 3DS v0.4.0
 ---
