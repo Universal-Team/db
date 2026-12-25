@@ -9,9 +9,9 @@ created: '2026-07-14T00:58:02Z'
 download_page: https://github.com/xPsycho999/freeciv3ds/releases
 downloads:
   3ds_port.3dsx:
-    size: 17684404
+    size: 17731276
     size_str: 16 MiB
-    url: https://github.com/xPsycho999/freeciv3ds/releases/download/v0.4.0/3ds_port.3dsx
+    url: https://github.com/xPsycho999/freeciv3ds/releases/download/v0.5.0/3ds_port.3dsx
 github: xPsycho999/freeciv3ds
 icon: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon.png
 image: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon-big.png
@@ -29,21 +29,25 @@ update_notes: '<p dir="auto">New:</p>
 
   <ul dir="auto">
 
-  <li><strong>Isometric map</strong> with new art. The old overhead map is still there
-  under OPT.</li>
+  <li><strong>City pages:</strong> place citizens on tiles, change specialists, and
+  sell buildings.</li>
 
-  <li><strong>New game setup:</strong> nation, opponents, difficulty, map size and
-  land.</li>
+  <li><strong>Spaceship:</strong> see your ship and the ships of others, and launch
+  yours.</li>
 
-  <li><strong>Unit menu on X:</strong> every job for Workers, automatic Workers and
-  Explorers, trade routes, wonders, embassies, spying, upgrades.</li>
+  <li><strong>Animated start menu</strong> with a moving landscape.</li>
 
-  <li><strong>Ships</strong> carry your units, and you can <strong>declare war</strong>.</li>
+  <li><strong>Turns:</strong> the map stays on the screen while the other players
+  move, and the new turn and year slide in.</li>
 
-  <li><strong>End screen</strong> with the scores of all players.</li>
+  <li><strong>Animations</strong> for panels and buttons. You can turn them off in
+  the options.</li>
 
-  <li><strong>Main menu</strong> from a running game: load a save or start again without
-  closing the app.</li>
+  <li><strong>New options screen:</strong> both choices of each option side by side,
+  with an explanation on the top screen.</li>
+
+  <li><strong>Performance log:</strong> if the game is slow for you, attach <code
+  class="notranslate">sdmc:/3ds/freeciv/perf.log</code> to your report.</li>
 
   </ul>
 
@@ -51,24 +55,22 @@ update_notes: '<p dir="auto">New:</p>
 
   <ul dir="auto">
 
-  <li>The game hung forever after a victory or a defeat.</li>
+  <li>Load Game froze the menu for seconds if you had many saves.</li>
 
-  <li>Y disbanded a unit without asking.</li>
-
-  <li>The D-Pad didn''t move fortified, sentried or working units.</li>
-
-  <li>Moves that aren''t possible now say why.</li>
+  <li>The labels of the buttons at the right edge were cut off.</li>
 
   </ul>
 
-  <p dir="auto"><strong>Good to know:</strong> X now opens a menu. Press X twice to
-  found a city.</p>
+  <p dir="auto"><strong>Good to know: old autosaves are now deleted.</strong> The
+  game keeps the last 20 autosaves and deletes older ones, a few after each turn.
+  This also applies to the autosaves you already have. To keep them all, open Options
+  in the start menu and set Autosaves to "All" before you play on. Saves you made
+  with SAV are never deleted.</p>
 
-  <p dir="auto">Tested on a New 3DS XL. Saves from v0.3.0 still work. The full list
-  is in the <a href="https://github.com/xPsycho999/freeciv3ds/blob/main/CHANGELOG.md">changelog</a>.</p>
+  <p dir="auto">Tested on a New 3DS XL. The full list is in the <a href="https://github.com/xPsycho999/freeciv3ds/blob/main/CHANGELOG.md">changelog</a>.</p>
 
-  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/xPsycho999/freeciv3ds/compare/v0.3.0...v0.4.0"><tt>v0.3.0...v0.4.0</tt></a></p>'
-updated: '2026-12-25T15:26:25Z'
-version: v0.4.0
-version_title: Freeciv 3DS v0.4.0
+  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/xPsycho999/freeciv3ds/compare/v0.4.0...v0.5.0"><tt>v0.4.0...v0.5.0</tt></a></p>'
+updated: '2026-12-25T17:43:11Z'
+version: v0.5.0
+version_title: Freeciv 3DS v0.5.0
 ---

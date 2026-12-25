@@ -11,29 +11,29 @@ description: An ebook and manga reader for Nintendo 3DS
 download_page: https://github.com/RigleGit/3dslibris/releases
 downloads:
   3dslibris-debug.3dsx:
-    size: 16275920
+    size: 16277796
     size_str: 15 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-debug.3dsx
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-debug.3dsx
   3dslibris-debug.cia:
     size: 14672832
     size_str: 13 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-debug.cia
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-debug.cia
   3dslibris-sdmc.zip:
     size: 5298918
     size_str: 5 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-sdmc.zip
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-sdmc.zip
   3dslibris-source.tar.gz:
-    size: 69012178
+    size: 69013803
     size_str: 65 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris-source.tar.gz
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-source.tar.gz
   3dslibris.3dsx:
-    size: 16530320
+    size: 16533304
     size_str: 15 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris.3dsx
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris.3dsx
   3dslibris.cia:
     size: 14914496
     size_str: 14 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.2/3dslibris.cia
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris.cia
 github: RigleGit/3dslibris
 icon: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png
 image: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/banner.png
@@ -57,32 +57,26 @@ systems:
 title: 3dslibris
 unique_ids:
 - '0x3D51B'
-update_notes: '<h2 dir="auto">3dslibris 4.1.2</h2>
+update_notes: '<h2 dir="auto">3dslibris 4.1.3</h2>
 
-  <p dir="auto">Old 3DS owners get faster page turns and screen dimming that works.</p>
+  <p dir="auto">You can now choose the hyphenation language for each book.</p>
 
   <h3 dir="auto">Fixes and improvements</h3>
 
   <ul dir="auto">
 
-  <li>Old 3DS: page turns in EPUB, MOBI, FB2 and other text books take less than half
-  the time. PDF and CBZ are as slow as before.</li>
+  <li><a href="https://github.com/RigleGit/3dslibris/issues/201" data-hovercard-type="issue"
+  data-hovercard-url="/RigleGit/3dslibris/issues/201/hovercard">#201</a>: if a book
+  has big gaps between words, open its settings, go to the last page and set <code
+  class="notranslate">hyphenation</code> to the book''s language. You can also turn
+  it off there.</li>
 
-  <li>Old 3DS: <code class="notranslate">dim screens</code> now dims the screens.
-  It had done nothing since it was added in 4.1.0.</li>
+  <li>More books get hyphens without changing anything.</li>
 
-  <li><a href="https://github.com/RigleGit/3dslibris/issues/196" data-hovercard-type="issue"
-  data-hovercard-url="/RigleGit/3dslibris/issues/196/hovercard">#196</a>: if your
-  brightness is already at its lowest, dimming darkens the picture.</li>
+  <li><code class="notranslate">text alignment</code> for each book is now on that
+  page too.</li>
 
-  <li><a href="https://github.com/RigleGit/3dslibris/issues/200" data-hovercard-type="issue"
-  data-hovercard-url="/RigleGit/3dslibris/issues/200/hovercard">#200</a>: removed
-  the memory check where the reported crash happened. We couldn''t reproduce the crash,
-  so tell us if you still get it.</li>
-
-  <li>EPUB: lines starting with a subscript or superscript no longer overlap the line
-  above, and small subscripts and superscripts are easier to read in some books. Books
-  you''ve already opened may need a font size change to show this.</li>
+  <li>EPUB: turning hyphenation off now works in books that list several languages.</li>
 
   </ul>
 
@@ -104,9 +98,9 @@ update_notes: '<h2 dir="auto">3dslibris 4.1.2</h2>
   <p dir="auto">Thanks to everyone trying the builds and reporting issues. You can
   support the project with a ⭐ on GitHub or <a href="https://ko-fi.com/rigle" rel="nofollow">a
   coffee</a>.</p>'
-updated: '2026-12-16T17:20:02Z'
-version: v4.1.2
-version_title: v4.1.2
+updated: '2026-12-25T17:56:00Z'
+version: v4.1.3
+version_title: v4.1.3
 ---
 ### Installation instructions
 
