@@ -1,0 +1,18 @@
+{
+	"github": "tinaut1986/NSA",
+	"author": "tinaut1986",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"utility"
+	],
+	"unique_ids": [
+		1028512
+	],
+	"llm_generation": "yes",
+	"image": "https://raw.githubusercontent.com/tinaut1986/NSA/master/docs/images/main-menu.png",
+	"icon": "https://raw.githubusercontent.com/tinaut1986/NSA/master/meta/icon_3ds.png",
+	"long_description": "NSA is an open source title manager for the Nintendo 3DS, based on [FBI](https://github.com/Steveice10/FBI) 2.6.1 with a new interface, new tools and its own updater. It does everything FBI does, so it can take its place, but it installs as its own app and keeps its data in `sdmc:/nsa/`.\n\n- **Install** CIAs and tickets from the SD card, from a computer on your network, or from a URL or QR code, with a download queue that keeps going in the background.\n- **Store**: browse and install the homebrew of Universal-DB, and add other stores in the Universal-Updater format.\n- **Send files and installed titles to another 3DS** running NSA, over Wi-Fi or with no router at all. Interrupted transfers resume where they stopped.\n- **Manage titles, tickets and data**: list or icon grid with filters and search, back up, restore and send save data, extra data and SpotPass data (Checkpoint backups are found too), export a title as a CIA.\n- **File browser** for the SD card with a picture viewer, text viewer and editor, an audio player (MP3, WAV, FLAC, Ogg Vorbis), `.zip` and `.7z` extraction and folder sizes.\n- **Utilities**: the DSP firmware (dump the console's or use OpenDSP), Luma3DS game patching and button remapping.\n- **Web page** (optional, protected by a PIN) to manage the console from your computer's browser.\n- **Advanced** tools for the NAND and system data, behind a warning.\n- A main menu you arrange yourself, a guide with short tours, three themes and your own, 11 languages, stereoscopic 3D, optional background music, and updates from Settings on the Stable or Beta channel.\n\nSome tools need Luma3DS, as in FBI.",
+	"download_filter": "^NSA-v[0-9.]+\\.(cia|3dsx)$"
+}
