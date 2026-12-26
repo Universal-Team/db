@@ -1,0 +1,18 @@
+{
+	"github": "EthanB100/SARecomp3DS",
+	"title": "Sonic Adventure 3DS",
+	"description": "Sonic Adventure (Dreamcast) recompilation project for the New 3DS",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/EthanB100/universal-db-images/main/icon%2048x48.png",
+	"image": "https://raw.githubusercontent.com/EthanB100/universal-db-images/main/banner%20256x128.png",
+	"unique_ids": [
+		1045342
+	],
+	"preinstall_message": "Attention: New 3DS ONLY. You need your own game files of the Dreamcast (.gdi), PAL version of the game and put them into 3ds/sarecomp. Sound needs the file dspfirm.cdc which goes into the 3ds folder itself."
+}
