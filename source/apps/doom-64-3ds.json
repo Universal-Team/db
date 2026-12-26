@@ -1,0 +1,63 @@
+{
+	"github": "Computer-Freak-2004/doom64-3ds",
+	"author": "Computer-Freak-2004",
+	"title": "Doom 64 3DS",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"unique_ids": [877629],
+	"installed_files": ["/3ds/doom64/doom64.3dsx"],
+	"preinstall_message": "The Doom 64 game files need to be generated with the WadGen tool before playing. Refer to the Quick Start section in the README for details:\ngithub.com/Computer-Freak-2004/doom64-3ds",
+	"icon": "https://raw.githubusercontent.com/Computer-Freak-2004/doom64-3ds/refs/heads/main/assets/icon.png",
+	"image": "https://raw.githubusercontent.com/Computer-Freak-2004/doom64-3ds/refs/heads/main/assets/banner.png",
+	"scripts": {
+		"doom64.3dsx": [
+			{
+				"type": "downloadRelease",
+				"repo": "Computer-Freak-2004/doom64-3ds",
+				"file": "doom64-3ds-v.*\\.zip",
+				"output": "/doom64-3ds.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/doom64-3ds.zip",
+				"input": "^3ds",
+				"output": "/3ds"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/doom64-3ds.zip"
+			}
+		],
+		"doom64.cia": [
+			{
+				"type": "downloadRelease",
+				"repo": "Computer-Freak-2004/doom64-3ds",
+				"file": "doom64-3ds-v.*\\.zip",
+				"output": "/doom64-3ds.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/doom64-3ds.zip",
+				"input": "doom64.cia",
+				"output": "/doom64.cia"
+			},
+			{
+				"type": "installCia",
+				"file": "/doom64.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/doom64-3ds.zip"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/doom64.cia"
+			}
+		]
+	}
+}
