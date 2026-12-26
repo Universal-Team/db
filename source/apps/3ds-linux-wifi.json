@@ -1,0 +1,36 @@
+{
+	"github": "KrisTheDog/3ds-linux-wifi",
+	"title": "Linux with wifi",
+	"description": "Fork of 3ds linux kernel with wifi support",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"utility"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/KrisTheDog/3ds-linux-wifi/refs/heads/main/Linux3dsWifi.jpg",
+	"long_description": "Only has been tested on new 3ds old 3ds build might release later. Fork of the linux for 3ds that includes wifi support and setup gm9 script to extract and convert your wifi firmware to be usable in linux (no pc needed) also includes some statically linked binaries like hyfetch mc git curl lynx and also starts ssh server on boot (if SSH=1 in config.txt)",
+	"preinstall_message": "before first boot launch godmode, press home button, go to lua scripts and select WifiFirmwareForLinux",
+	"download_filter": "^3ds-linux-wifi.zip$",
+	"scripts": {
+		"InstallLinux": [
+			{
+				"type": "downloadRelease",
+				"repo": "KrisTheDog/3ds-linux-wifi",
+				"file": "3ds-linux-wifi.zip",
+				"output": "/3ds-linux-wifi.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/3ds-linux-wifi.zip",
+				"input": "",
+				"output": "/"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/3ds-linux-wifi.zip"
+			}
+		]
+	}
+}
