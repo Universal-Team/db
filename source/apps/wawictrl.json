@@ -1,0 +1,21 @@
+{
+  "github": "soka575-wawa/WAWIctrl",
+  "author": "Soka575-wawa",
+  "systems": [
+    "3DS"
+  ],
+  "categories": [
+    "utility"
+  ],
+  "llm_generation": "yes",
+  "description": "Use your Nintendo 3DS as a wireless controller for Android, Windows, and Linux devices over a local Wi-Fi connection.",
+  "icon": "https://raw.githubusercontent.com/soka575-wawa/WAWIctrl/main/WAWIctrl-source/3ds/assets/icon.png",
+  "image": "https://raw.githubusercontent.com/soka575-wawa/WAWIctrl/main/WAWIctrl-source/3ds/assets/banner.png",
+  "unique_ids": [
+    985601
+  ],
+  "long_description": "1) Install the Android APK or launch the desktop receiver; install the 3DS CIA with FBI or copy the 3DSX/SMDH files to sdmc:/3ds/WAWIctrl/.\n2) Connect the 3DS and receiver to the same Wi-Fi network or phone hotspot. Client isolation must not block local traffic.\n3) Start the receiver and note its LAN IPv4 address. UDP port defaults to 4950.\n4) Enter the receiver IP and same UDP port in the 3DS settings.\n5) Start the 3DS controller and confirm packet/connection indicators.",
+  "download_filter": "^WAWIctrl\\.(3dsx|cia)$",
+  "wiki": "https://www.gamebrew.org/wiki/WAWIctrl_3DS",
+  "preinstall_message": "Don't forget to install a receiver for your Android, Windows, or Linux device!"
+}
