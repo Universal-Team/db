@@ -13,13 +13,13 @@ description: 'Visual novel player for Nintendo 3DS: plays VNDS novels from DS, P
 download_page: https://github.com/Pedro8b/VN3DS/releases
 downloads:
   VN3DS.3dsx:
-    size: 2090168
-    size_str: 1 MiB
-    url: https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.3dsx
-  VN3DS.cia:
-    size: 2253760
+    size: 2930532
     size_str: 2 MiB
-    url: https://github.com/Pedro8b/VN3DS/releases/download/v1.0.0/VN3DS.cia
+    url: https://github.com/Pedro8b/VN3DS/releases/download/v1.1.0/VN3DS.3dsx
+  VN3DS.cia:
+    size: 3089344
+    size_str: 2 MiB
+    url: https://github.com/Pedro8b/VN3DS/releases/download/v1.1.0/VN3DS.cia
 github: Pedro8b/VN3DS
 icon: https://raw.githubusercontent.com/Pedro8b/VN3DS/main/icon.png
 image: https://raw.githubusercontent.com/Pedro8b/VN3DS/main/cia/banner.png
@@ -37,19 +37,19 @@ systems:
 title: VN3DS
 unique_ids:
 - '0xF7D53'
-update_notes: '<p dir="auto">First public release of <strong>VN3DS</strong>, a visual
-  novel player for Nintendo 3DS that plays VNDS novels from the DS, PS Vita and Android
-  ports without converting them.</p>
+update_notes: '<p dir="auto">VN3DS 1.1.0 can import <strong>Ren''Py games</strong>
+  on the console itself and play <strong>videos</strong>.</p>
 
   <h3 dir="auto">Downloads</h3>
 
   <ul dir="auto">
 
-  <li><strong><code class="notranslate">VN3DS.cia</code></strong>: install with FBI;
-  it appears on the HOME Menu.</li>
+  <li><strong><code class="notranslate">VN3DS.cia</code></strong>: install with FBI,
+  over 1.0.0 if you have it; it appears on the HOME Menu.</li>
 
   <li><strong><code class="notranslate">VN3DS.3dsx</code></strong>: copy to <code
-  class="notranslate">sdmc:/3ds/</code> and run from the Homebrew Launcher.</li>
+  class="notranslate">sdmc:/3ds/</code> (replace the old file) and run from the Homebrew
+  Launcher.</li>
 
   </ul>
 
@@ -57,43 +57,81 @@ update_notes: '<p dir="auto">First public release of <strong>VN3DS</strong>, a v
   Sound needs <code class="notranslate">sdmc:/3ds/dspfirm.cdc</code> (run <a href="https://github.com/zoogie/DSP1">DSP1</a>
   once).</p>
 
-  <h3 dir="auto">Features</h3>
+  <h3 dir="auto">New</h3>
 
   <ul dir="auto">
 
-  <li>Classic VNDS, Vita and Higurashi‑Vita folders, a whole novel in one <code class="notranslate">.zip</code>,
-  and <code class="notranslate">.legArchive</code> files are all detected automatically.
-  <code class="notranslate">vn3ds.ini</code> covers anything unusual.</li>
+  <li><strong>Ren''Py import.</strong> Copy an unpacked Ren''Py game to the novels
+  folder and pick it in the list. It is converted once and then opens like any other
+  novel. Dialogue, sprites, backgrounds, music, sounds, voice, menus, variables, simple
+  Python and screens with buttons carry over. Complex Python, minigames, layered images
+  and Live2D don''t; <code class="notranslate">renpy_import.txt</code> in the converted
+  folder lists what was skipped or simplified. <a href="https://github.com/Pedro8b/VN3DS/blob/main/README.md#-renpy-games">How
+  to import</a></li>
 
-  <li>Plays Ogg Vorbis, MP3, AAC/M4A (incl. HE‑AAC), WavPack, WAV and FLAC. Files
-  are matched by name even when the extension in the script is wrong.</li>
+  <li><strong>Videos.</strong> WebM videos of a Ren''Py game can be kept as videos,
+  turned into still frames, or skipped. Full conversion is slow on the console: a
+  game with 33 seconds of 1080p video took about 20 minutes on an Old 3DS. The PC
+  converter <a href="https://github.com/Pedro8b/VN3DS/blob/main/tools/rpy2vnds/README.md"><code
+  class="notranslate">tools/rpy2vnds</code></a> is much faster (build it from source).</li>
 
-  <li>Loads PNG, JPEG, BMP, GIF, TGA and PSD at any resolution, with Fit, Zoom or
-  Stretch.</li>
+  <li><strong>Choices in Higurashi scripts</strong> (<code class="notranslate">Select</code>).
+  They are stored in saves, so loading keeps the branch you picked.</li>
 
-  <li>Stereoscopic 3D, four screen layouts (including a standard ADV text box over
-  the picture), and an option that stands sprites on the bottom edge of the picture.
-  Each novel keeps its own value for that option, stored in its saves.</li>
+  <li><strong>Ogg Opus</strong> sound and <strong>WebP</strong> pictures.</li>
 
-  <li>Runs Higurashi‑Vita scripts on an embedded Lua 5.1, with chapters and TIPS.</li>
-
-  <li>30 save slots plus quick save and autosave, and a novel reopens at its last
-  save. Saves can be loaded by DS VNDS.</li>
-
-  <li>Skip goes line by line and speeds up the longer R is held. Auto mode and a text
-  backlog are included, and Ren''Py‑converted scripts are tidied up when shown.</li>
+  <li><code class="notranslate">video</code> and <code class="notranslate">beep</code>
+  (voice beeps) commands for VNDS scripts.</li>
 
   </ul>
 
-  <p dir="auto">Runs on Old 3DS / 2DS and New 3DS / 2DS XL.</p>
+  <h3 dir="auto">Fixed</h3>
+
+  <ul dir="auto">
+
+  <li>Zipped novels no longer run out of memory when switching between long songs.</li>
+
+  <li>Pictures taller or wider than 1024 pixels keep their proportions.</li>
+
+  </ul>
+
+  <p dir="auto">Ren''Py import and video were tested on an Old 3DS, not yet on other
+  models. If a game doesn''t convert well, open an <a href="https://github.com/Pedro8b/VN3DS/issues">issue</a>
+  and attach its <code class="notranslate">renpy_import.txt</code>.</p>
 
   <hr>
 
-  <p dir="auto"><strong>RU:</strong> первый публичный релиз. Описание на русском в
-  <a href="https://github.com/Pedro8b/VN3DS/blob/main/README.ru.md">README.ru.md</a>.</p>'
-updated: '2026-10-07T18:49:42Z'
-version: v1.0.0
-version_title: VN3DS v1.0.0
+  <p dir="auto"><strong>RU:</strong> VN3DS 1.1.0 умеет импортировать <strong>игры
+  на Ren''Py</strong> прямо на консоли и показывать <strong>видео</strong>.</p>
+
+  <ul dir="auto">
+
+  <li><strong>Импорт Ren''Py.</strong> Скопируй распакованную игру в папку новелл
+  и выбери её в списке: она один раз сконвертируется и дальше открывается как обычная
+  новелла. Сложный Python, мини-игры, layered images и Live2D не переносятся. <a href="https://github.com/Pedro8b/VN3DS/blob/main/README.ru.md#-%D0%B8%D0%B3%D1%80%D1%8B-%D0%BD%D0%B0-renpy">Как
+  импортировать</a></li>
+
+  <li><strong>Видео</strong> из Ren''Py-игр (WebM): целиком, кадрами или без них.
+  Полная конвертация на консоли долгая: 33 секунды 1080p на Old 3DS заняли около 20
+  минут.</li>
+
+  <li><strong>Выборы в скриптах Higurashi</strong> (<code class="notranslate">Select</code>),
+  они сохраняются вместе с игрой.</li>
+
+  <li>Звук <strong>Ogg Opus</strong>, картинки <strong>WebP</strong>, команды <code
+  class="notranslate">video</code> и <code class="notranslate">beep</code> для скриптов
+  VNDS.</li>
+
+  <li>Исправлено: новеллам в zip теперь хватает памяти при смене длинных треков; картинки
+  больше 1024 пикселей не искажаются.</li>
+
+  </ul>
+
+  <p dir="auto">Импорт и видео проверены на Old 3DS, на других моделях пока нет. <code
+  class="notranslate">VN3DS.cia</code> ставится поверх 1.0.0.</p>'
+updated: '2026-12-26T12:16:50Z'
+version: v1.1.0
+version_title: VN3DS v1.1.0
 ---
 VNDS player for 3ds. Working 3D and flexible settings. Supports original vnds and vita vnds games.
 Games are installed in /vnds/novels/
