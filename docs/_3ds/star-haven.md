@@ -3,8 +3,6 @@ author: SecondaryLifer
 avatar: https://avatars.githubusercontent.com/u/342609230?v=4
 categories:
 - game
-color: '#5c4653'
-color_bg: '#5c4653'
 created: '2026-10-14T16:42:45Z'
 description: Native Nintendo 3DS port of Paper Mario (N64), built from the decompilation.
   Bring your own ROM.

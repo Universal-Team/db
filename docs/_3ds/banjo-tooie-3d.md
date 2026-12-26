@@ -21,7 +21,6 @@ downloads:
 github: oneup03/Tooie3D
 icon: https://raw.githubusercontent.com/oneup03/Tooie3D/main/platform/3ds/icon.png
 image: https://raw.githubusercontent.com/oneup03/Tooie3D/main/platform/3ds/icon.png
-image_length: 6217
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

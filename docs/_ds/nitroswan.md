@@ -39,6 +39,7 @@ update_notes: '<ul dir="auto">
 updated: '2026-12-08T18:41:29Z'
 version: v0.7.8
 version_title: NitroSwan V0.7.8
+wiki: https://github.com/FluBBaOfWard/NitroSwan/wiki
 ---
 ### Installation instructions
 

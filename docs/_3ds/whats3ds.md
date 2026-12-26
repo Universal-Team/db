@@ -25,7 +25,6 @@ downloads:
 github: KaykCaputo/Whats3DS
 icon: https://raw.githubusercontent.com/KaykCaputo/Whats3DS/master/assets/icon.png
 image: https://raw.githubusercontent.com/KaykCaputo/Whats3DS/master/assets/home-menu-banner.png
-image_length: 7032
 layout: app
 license: mpl-2.0
 license_name: Mozilla Public License 2.0
@@ -118,4 +117,5 @@ update_notes: '<h2 dir="auto">Changes</h2>
 updated: '2026-12-23T14:46:53Z'
 version: v0.2.3
 version_title: v0.2.3
+wiki: https://github.com/KaykCaputo/Whats3DS/wiki
 ---

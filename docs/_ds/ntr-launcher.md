@@ -3,8 +3,6 @@ author: Apache Thunder
 avatar: https://avatars.githubusercontent.com/u/11767416?v=4
 categories:
 - utility
-color: '#8b8d89'
-color_bg: '#7e807c'
 created: '2017-02-12T20:50:13Z'
 description: 'NTR Launcher - Bring back classic DS boot animation + boot older flashcarts! '
 download_page: https://github.com/ApacheThunder/NTR_Launcher/releases
@@ -14,7 +12,7 @@ downloads:
     size_str: 4 MiB
     url: https://github.com/ApacheThunder/NTR_Launcher/releases/download/3.3/NTR_Launcher.zip
 github: ApacheThunder/NTR_Launcher
-icon: https://db.universal-team.net/assets/images/icons/ntr-launcher.png
+icon: https://raw.githubusercontent.com/ApacheThunder/NTR_Launcher/dsi/icon.bmp
 image: https://db.universal-team.net/assets/images/images/ntr-launcher.png
 image_length: 314
 layout: app
@@ -37,6 +35,7 @@ update_notes: '<ul dir="auto">
 updated: '2026-12-20T02:45:36Z'
 version: '3.3'
 version_title: 3.3 Release Build
+wiki: https://github.com/ApacheThunder/NTR_Launcher/wiki
 ---
 A DS Slot-1 Launcher. Original code from NitroHax but with cheat engine/menu stripped out. Useful for launching older DS flashcarts.
 Credits go to Chishm for NitroHax which this source is based from and WinterMute for dslink source/reset code.

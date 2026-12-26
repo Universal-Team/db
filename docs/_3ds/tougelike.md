@@ -3,8 +3,6 @@ author: noeljustin
 avatar: https://avatars.githubusercontent.com/u/10400593?v=4
 categories:
 - game
-color: '#272626'
-color_bg: '#272626'
 created: '2026-11-10T16:26:25Z'
 description: Night racing roguelike on Japanese mountain roads.
 download_filter: ^tougelike\.(cia|3dsx)$
@@ -21,7 +19,6 @@ downloads:
 github: njlent/tougelike-3ds-pub
 icon: https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/icon.png
 image: https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/banner.png
-image_length: 70297
 layout: app
 license: other
 license_name: Other

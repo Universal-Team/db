@@ -3,8 +3,6 @@ author: AlekMaul / wavemotion-dave
 avatar: https://avatars.githubusercontent.com/u/75039837?v=4
 categories:
 - emulator
-color: '#969188'
-color_bg: '#807b74'
 created: '2020-11-25T18:16:27Z'
 description: Atari 2600 emulator for DS (original code by AlekMaul). This is the PHOENIX
   EDITION which brings greater speed, compatibility and accuracy to the emulation
@@ -28,7 +26,7 @@ downloads:
     size_str: 1 MiB
     url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.5/StellaDS.nds
 github: wavemotion-dave/StellaDS
-icon: https://db.universal-team.net/assets/images/icons/stellads.png
+icon: https://raw.githubusercontent.com/wavemotion-dave/StellaDS/master/logo.bmp
 image: https://raw.githubusercontent.com/wavemotion-dave/StellaDS/master/arm9/gfx/bgTop.png
 image_length: 10279
 layout: app
@@ -60,4 +58,5 @@ update_notes: '<p dir="auto">8.5 : 10-Dec-2026 by wavemotion-dave</p>
 updated: '2026-12-10T13:40:44Z'
 version: '8.5'
 version_title: Version 8.5
+wiki: https://github.com/wavemotion-dave/StellaDS/wiki
 ---
