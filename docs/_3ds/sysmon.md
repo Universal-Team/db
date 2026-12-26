@@ -86,7 +86,6 @@ update_notes: '<h2 dir="auto">What''s New in v0.3.6</h2>
 updated: '2026-12-17T02:21:18Z'
 version: v0.3.6
 version_title: v0.3.6
-wiki: https://github.com/Just-a-Spider/SysMon/wiki
 ---
 **Note: This application requires sysmon-server running on a Linux PC.**
 

@@ -71,5 +71,4 @@ update_notes: '<p dir="auto">Most of this release is the work of <a class="user-
 updated: '2026-12-24T18:33:35Z'
 version: v1.1.0
 version_title: 3ds-fastfetch v1.1.0
-wiki: https://github.com/xPsycho999/3ds-fastfetch/wiki
 ---

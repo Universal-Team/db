@@ -3,6 +3,8 @@ author: xPsycho999
 avatar: https://avatars.githubusercontent.com/u/47577362?v=4
 categories:
 - app
+color: '#90b8d3'
+color_bg: '#576f80'
 created: '2026-06-20T04:10:22Z'
 description: 'Meteo3DS - a polished bilingual (EN/DE) weather app for the Nintendo
   3DS (Open-Meteo): live forecast, hourly/7-day, air quality & pollen, multi-city,
@@ -20,6 +22,7 @@ downloads:
 github: xPsycho999/Meteo3DS
 icon: https://raw.githubusercontent.com/xPsycho999/Meteo3DS/main/icon.png
 image: https://raw.githubusercontent.com/xPsycho999/Meteo3DS/main/cia/banner.png
+image_length: 13386
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

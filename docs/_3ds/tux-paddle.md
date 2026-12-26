@@ -3,6 +3,8 @@ author: effL
 avatar: https://avatars.githubusercontent.com/u/305070949?v=4
 categories:
 - game
+color: '#4a3222'
+color_bg: '#4a3222'
 created: '2026-07-14T20:34:55Z'
 description: A fork of the Scratch Version of Nate Pong, built on the Scratch Everywhere!
   runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.

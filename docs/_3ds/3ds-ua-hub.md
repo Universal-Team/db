@@ -20,6 +20,7 @@ downloads:
 github: BolgarMaxym97/3ds-ua-hub
 icon: https://raw.githubusercontent.com/BolgarMaxym97/3ds-ua-hub/main/assets/icon.png
 image: https://raw.githubusercontent.com/BolgarMaxym97/3ds-ua-hub/main/assets/banner.png
+image_length: 12593
 layout: app
 llm_generation: 'yes'
 qr:

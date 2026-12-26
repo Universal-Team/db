@@ -21,6 +21,7 @@ downloads:
 github: davidabejon/3DSpotify
 icon: https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/icon.png
 image: https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/banner.png
+image_length: 23664
 layout: app
 license: apache-2.0
 license_name: Apache License 2.0

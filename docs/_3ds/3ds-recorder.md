@@ -529,7 +529,6 @@ updated: '2026-12-25T07:33:28Z'
 version: v2.3.0
 version_title: 3DS Recorder 2.3.0
 website: https://github.com/BolgarMaxym97/3ds-recorder
-wiki: https://github.com/BolgarMaxym97/3ds-recorder/wiki
 ---
 Records the whole console: both screens with game sound, in any game, the HOME Menu or a system app. Press a button combination to start and again to stop, and the video is saved to the SD card. No PC or capture card needed.
 

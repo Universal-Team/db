@@ -17,6 +17,7 @@ downloads:
 github: ewanc26/indigo
 icon: https://raw.githubusercontent.com/ewanc26/indigo/main/assets/icon.png
 image: https://raw.githubusercontent.com/ewanc26/indigo/main/assets/banner.png
+image_length: 711
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

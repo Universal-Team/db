@@ -3,6 +3,8 @@ author: googtendo
 avatar: https://avatars.githubusercontent.com/u/361321831?v=4
 categories:
 - app
+color: '#2d8d97'
+color_bg: '#267780'
 created: '2026-06-28T21:39:10Z'
 description: Aurorachat 3DS Client
 download_page: https://github.com/googtendo/aurorachat-3ds/releases
