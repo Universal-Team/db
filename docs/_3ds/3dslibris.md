@@ -11,29 +11,29 @@ description: An ebook and manga reader for Nintendo 3DS
 download_page: https://github.com/RigleGit/3dslibris/releases
 downloads:
   3dslibris-debug.3dsx:
-    size: 16277796
+    size: 16304556
     size_str: 15 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-debug.3dsx
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-debug.3dsx
   3dslibris-debug.cia:
-    size: 14672832
-    size_str: 13 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-debug.cia
-  3dslibris-sdmc.zip:
-    size: 5298918
-    size_str: 5 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-sdmc.zip
-  3dslibris-source.tar.gz:
-    size: 69013803
-    size_str: 65 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris-source.tar.gz
-  3dslibris.3dsx:
-    size: 16533304
-    size_str: 15 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris.3dsx
-  3dslibris.cia:
-    size: 14914496
+    size: 14701504
     size_str: 14 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.1.3/3dslibris.cia
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-debug.cia
+  3dslibris-sdmc.zip:
+    size: 5328592
+    size_str: 5 MiB
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-sdmc.zip
+  3dslibris-source.tar.gz:
+    size: 68918575
+    size_str: 65 MiB
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris-source.tar.gz
+  3dslibris.3dsx:
+    size: 16594972
+    size_str: 15 MiB
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris.3dsx
+  3dslibris.cia:
+    size: 14963648
+    size_str: 14 MiB
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.0/3dslibris.cia
 github: RigleGit/3dslibris
 icon: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png
 image: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/banner.png
@@ -57,26 +57,83 @@ systems:
 title: 3dslibris
 unique_ids:
 - '0x3D51B'
-update_notes: '<h2 dir="auto">3dslibris 4.1.3</h2>
+update_notes: '<h2 dir="auto">3dslibris 4.2.0</h2>
 
-  <p dir="auto">You can now choose the hyphenation language for each book.</p>
+  <p dir="auto">Word documents now look much closer to the original, and many problems
+  with chapter lists, notes and pictures are fixed.</p>
+
+  <h3 dir="auto">New</h3>
+
+  <ul dir="auto">
+
+  <li>Word: <code class="notranslate">.docm</code>, <code class="notranslate">.dotx</code>
+  and <code class="notranslate">.dotm</code> files open too.</li>
+
+  <li>Word: lists show their real numbers, letters and nesting (<code class="notranslate">1.1.</code>,
+  <code class="notranslate">(ii)</code>, <code class="notranslate">B)</code>), and
+  numbered headings show their number in the index.</li>
+
+  <li>Word and ODT: paragraphs follow the alignment set in the document, and the <code
+  class="notranslate">text alignment</code>, <code class="notranslate">hyphenation</code>
+  and paragraph spacing settings now work.</li>
+
+  <li>Markdown: headings appear in the index.</li>
+
+  <li><code class="notranslate">X</code> also takes you back after jumping between
+  bookmarks.</li>
+
+  </ul>
 
   <h3 dir="auto">Fixes and improvements</h3>
 
   <ul dir="auto">
 
-  <li><a href="https://github.com/RigleGit/3dslibris/issues/201" data-hovercard-type="issue"
-  data-hovercard-url="/RigleGit/3dslibris/issues/201/hovercard">#201</a>: if a book
-  has big gaps between words, open its settings, go to the last page and set <code
-  class="notranslate">hyphenation</code> to the book''s language. You can also turn
-  it off there.</li>
+  <li>Word: text around bold or italic words, pictures and text boxes no longer goes
+  missing.</li>
 
-  <li>More books get hyphens without changing anything.</li>
+  <li>Word: the footnote popup shows the whole note, each table row is on one line,
+  pictures use the size set in the document, and page breaks are respected.</li>
 
-  <li><code class="notranslate">text alignment</code> for each book is now on that
-  page too.</li>
+  <li>Word: the index lists only real headings and opens the right page. Some Word
+  Online files that didn''t open now do.</li>
 
-  <li>EPUB: turning hyphenation off now works in books that list several languages.</li>
+  <li>EPUB: some books showed made-up entries or only part of their chapter list.</li>
+
+  <li>EPUB: some books failed to open, or were prepared again every time.</li>
+
+  <li>FB2: note links work.</li>
+
+  <li>MOBI: chapters and links could open the wrong page, and some pictures were missing.</li>
+
+  <li>The last lines of a page could disappear, mostly on the first page of MOBI,
+  ODT and text files, or next to a tall picture.</li>
+
+  <li>The note popup shows the whole note when it continues on the next page.</li>
+
+  <li>Pictures no longer cover text or get squeezed flat, and aligned text respects
+  the margins of its paragraph.</li>
+
+  <li>Changing the font or spacing no longer moves your page and bookmarks in the
+  books you had closed.</li>
+
+  <li>Switching between two books no longer prepares them again each time, unless
+  the SD card is almost full.</li>
+
+  <li>When a book can''t be opened, the reader tells you why.</li>
+
+  <li>Comics keep the zoom after pressing HOME or reopening them, the chapter keys
+  work, and pages with CMYK pictures show the right colors.</li>
+
+  <li>The help screen had <code class="notranslate">A</code> and <code class="notranslate">B</code>,
+  and the PDF chapter arrows, swapped.</li>
+
+  <li>Settings: tapping near the edge of a row no longer activates the one next to
+  it.</li>
+
+  <li>Library: footer buttons are no longer cut off inside folders.</li>
+
+  <li>Books are repaginated the first time you open them after updating. Your saved
+  position and bookmarks may be a few pages off.</li>
 
   </ul>
 
@@ -98,9 +155,10 @@ update_notes: '<h2 dir="auto">3dslibris 4.1.3</h2>
   <p dir="auto">Thanks to everyone trying the builds and reporting issues. You can
   support the project with a ⭐ on GitHub or <a href="https://ko-fi.com/rigle" rel="nofollow">a
   coffee</a>.</p>'
-updated: '2026-12-25T17:56:00Z'
-version: v4.1.3
-version_title: v4.1.3
+updated: '2026-12-27T14:05:17Z'
+version: v4.2.0
+version_title: v4.2.0
+wiki: https://github.com/RigleGit/3dslibris/wiki
 ---
 ### Installation instructions
 
