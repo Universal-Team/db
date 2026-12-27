@@ -25,5 +25,4 @@ update_notes: <p dir="auto">Add .cia file!</p>
 updated: '2026-10-10T02:21:00Z'
 version: '2.0'
 version_title: '2.0'
-wiki: https://github.com/Rib8653/3DS-linux-installer/wiki
 ---

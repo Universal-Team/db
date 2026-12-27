@@ -3,6 +3,8 @@ author: r4t
 avatar: https://avatars.githubusercontent.com/u/39613006?v=4
 categories:
 - app
+color: '#8c5763'
+color_bg: '#804f5a'
 created: '2024-09-14T15:03:43Z'
 description: a graphical 2D dice roller for the 3ds
 download_page: https://github.com/t0xid/3DiceRoller/releases
@@ -18,6 +20,7 @@ downloads:
 github: t0xid/3DiceRoller
 icon: https://raw.githubusercontent.com/t0xid/3DiceRoller/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/t0xid/3DiceRoller/refs/heads/main/icon.png
+image_length: 1353
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

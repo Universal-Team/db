@@ -3,6 +3,8 @@ author: Mode8fx
 avatar: https://avatars.githubusercontent.com/u/57763469?v=4
 categories:
 - game
+color: '#0a6c24'
+color_bg: '#0a6c24'
 created: '2021-11-13T05:10:52Z'
 description: Burninate the countryside!
 download_filter: 3ds

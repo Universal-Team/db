@@ -3,6 +3,8 @@ author: Stewmath
 avatar: https://avatars.githubusercontent.com/u/3671681?v=4
 categories:
 - emulator
+color: '#836f25'
+color_bg: '#806c24'
 created: '2013-02-22T17:16:52Z'
 description: '[Super] Gameboy [Color] emulator for the Nintendo [3]DS'
 download_page: https://github.com/Drenn1/GameYob/releases
@@ -12,7 +14,7 @@ downloads:
     size_str: 612 KiB
     url: https://github.com/Stewmath/GameYob/releases/download/v0.5.2/gameyob.zip
 github: Drenn1/GameYob
-icon: https://raw.githubusercontent.com/Drenn1/GameYob/master/platform/ds/icon.bmp
+icon: https://db.universal-team.net/assets/images/icons/gameyob.png
 image: https://db.universal-team.net/assets/images/images/gameyob.png
 image_length: 246
 layout: app

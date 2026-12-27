@@ -52,7 +52,6 @@ update_notes: '<ul dir="auto">
 updated: '2026-01-29T06:49:50Z'
 version: v0.1.1-alpha
 version_title: v0.1.1 alpha
-wiki: https://github.com/ashbit06/RanGen-3DS/wiki
 ---
 # RanGen 3DS
 

@@ -4,6 +4,8 @@ autogen_scripts: true
 avatar: https://avatars.githubusercontent.com/u/6239208?v=4
 categories:
 - game
+color: '#22a608'
+color_bg: '#1a8006'
 created: '2015-12-14T03:14:01Z'
 description: 'A Ludum Dare #34 Game'
 download_page: https://github.com/TurtleP/Antibounce/releases
@@ -19,6 +21,7 @@ downloads:
 github: TurtleP/Antibounce
 icon: https://raw.githubusercontent.com/TurtleP/Antibounce/master/graphics/icon.png
 image: https://raw.githubusercontent.com/TurtleP/Antibounce/master/graphics/title.png
+image_length: 1031
 layout: app
 llm_generation: 'no'
 qr:
@@ -41,7 +44,6 @@ update_notes: <p dir="auto">CIA release</p>
 updated: '2016-10-22T02:00:39Z'
 version: 1.2.1
 version_title: CIA
-wiki: https://github.com/TurtleP/Antibounce/wiki
 ---
 ### Installation instructions
 

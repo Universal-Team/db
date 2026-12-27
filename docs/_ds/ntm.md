@@ -16,6 +16,7 @@ downloads:
 github: Epicpkmn11/NTM
 icon: https://raw.githubusercontent.com/Epicpkmn11/NTM/master/icon.png
 image: https://raw.githubusercontent.com/Epicpkmn11/NTM/master/icon.png
+image_length: 497
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

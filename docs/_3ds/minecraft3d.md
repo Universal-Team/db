@@ -4,6 +4,8 @@ avatar: https://avatars.githubusercontent.com/u/24990002?v=4
 categories:
 - plugin
 - game
+color: '#4e6344'
+color_bg: '#4e6344'
 created: '2026-10-29T21:36:45Z'
 description: 'Adds stereoscopic 3D to Minecraft: New Nintendo 3DS Edition (USA) using
   a Luma3DS plugin. Developed with Claude AI, directed and hardware-tested by MattVidPro.'

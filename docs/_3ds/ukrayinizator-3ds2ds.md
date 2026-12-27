@@ -400,7 +400,6 @@ updated: '2026-11-07T07:37:30Z'
 version: v2.5.0
 version_title: v2.5.0
 website: https://github.com/BolgarMaxym97/3ds-ua
-wiki: https://github.com/BolgarMaxym97/3ds-ua/wiki
 ---
 Перекладає системний інтерфейс Nintendo 3DS, 3DS XL, 2DS, New 3DS, New 3DS XL і New 2DS XL українською: Меню HOME, Налаштування системи, Інтернет-браузер, eShop, Камеру, Звук, Mii Maker, Журнал дій, електронні довідники та решту системних застосунків.
 
@@ -409,13 +408,6 @@ wiki: https://github.com/BolgarMaxym97/3ds-ua/wiki
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>New 3DS / New 2DS XL - замість англійської</summary>
-<ol>
-<li>Download <code>3ds-ua-from-en-*-new3ds.zip</code></li>
-<li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>New 3DS / New 2DS XL - замість російської</summary>
 <ol>
 <li>Download <code>3ds-ua-from-ru-*-new3ds.zip</code></li>
@@ -423,9 +415,9 @@ wiki: https://github.com/BolgarMaxym97/3ds-ua/wiki
 </ol>
 </details>
 
-<details class="alert alert-secondary"><summary>Old 3DS / Old 2DS - замість англійської</summary>
+<details class="alert alert-secondary"><summary>New 3DS / New 2DS XL - замість англійської</summary>
 <ol>
-<li>Download <code>3ds-ua-from-en-*-old3ds.zip</code></li>
+<li>Download <code>3ds-ua-from-en-*-new3ds.zip</code></li>
 <li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
 </ol>
 </details>
@@ -433,6 +425,13 @@ wiki: https://github.com/BolgarMaxym97/3ds-ua/wiki
 <details class="alert alert-secondary"><summary>Old 3DS / Old 2DS - замість російської</summary>
 <ol>
 <li>Download <code>3ds-ua-from-ru-*-old3ds.zip</code></li>
+<li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>Old 3DS / Old 2DS - замість англійської</summary>
+<ol>
+<li>Download <code>3ds-ua-from-en-*-old3ds.zip</code></li>
 <li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
 </ol>
 </details>

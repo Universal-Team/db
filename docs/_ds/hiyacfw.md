@@ -3,6 +3,8 @@ author: DS-Homebrew
 avatar: https://avatars.githubusercontent.com/u/46971470?v=4
 categories:
 - utility
+color: '#666666'
+color_bg: '#666666'
 created: '2017-07-24T04:43:30Z'
 description: World's FIRST Nintendo DSi CFW!
 download_page: https://github.com/DS-Homebrew/hiyaCFW/releases
@@ -12,8 +14,9 @@ downloads:
     size_str: 220 KiB
     url: https://github.com/DS-Homebrew/hiyaCFW/releases/download/v1.6.2/hiyaCFW.7z
 github: DS-Homebrew/hiyaCFW
-icon: https://raw.githubusercontent.com/DS-Homebrew/hiyaCFW/unlaunch/icon.bmp
+icon: https://db.universal-team.net/assets/images/icons/hiyacfw.png
 image: https://raw.githubusercontent.com/DS-Homebrew/hiyaCFW/unlaunch/logo/logo.png
+image_length: 26522
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

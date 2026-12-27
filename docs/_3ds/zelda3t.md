@@ -3,6 +3,8 @@ author: nop90
 avatar: https://avatars.githubusercontent.com/u/6418965?v=4
 categories:
 - game
+color: '#cac590'
+color_bg: '#807c5b'
 created: '2017-08-17T18:53:01Z'
 description: Port to 3ds of the Zelda fan game Zelda Time to Triumph
 download_page: https://github.com/nop90/Zelda3T/releases
@@ -18,6 +20,7 @@ downloads:
 github: nop90/Zelda3T
 icon: https://raw.githubusercontent.com/nop90/Zelda3T/master/resources/icon.png
 image: https://raw.githubusercontent.com/nop90/Zelda3T/master/resources/banner.png
+image_length: 29329
 layout: app
 llm_generation: 'no'
 qr:

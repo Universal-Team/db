@@ -45,7 +45,6 @@ update_notes: '<p dir="auto">A new release to fix updater compatibility on boot9
 updated: '2017-06-05T12:32:58Z'
 version: v0.0.7
 version_title: SafeB9SInstaller v0.0.7
-wiki: https://github.com/d0k3/SafeB9SInstaller/wiki
 ---
 ### Installation instructions
 

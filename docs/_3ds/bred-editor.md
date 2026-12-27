@@ -21,6 +21,7 @@ downloads:
 github: AtexBg/bred-editor
 icon: https://raw.githubusercontent.com/AtexBg/bred-editor/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/AtexBg/bred-editor/refs/heads/main/cia/banner.png
+image_length: 8727
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

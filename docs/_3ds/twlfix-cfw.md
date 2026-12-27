@@ -3,6 +3,8 @@ author: MechanicalDragon
 avatar: https://avatars.githubusercontent.com/u/43786828?v=4
 categories:
 - utility
+color: '#e3d6d7'
+color_bg: '#807879'
 created: '2019-02-15T22:11:59Z'
 description: Uninstall the stock TWL apps, to allow system to reinstall them from
   CDN
@@ -15,6 +17,7 @@ downloads:
 github: MechanicalDragon0687/TWLFix-CFW
 icon: https://raw.githubusercontent.com/MechanicalDragon0687/TWLFix-CFW/master/icon.png
 image: https://raw.githubusercontent.com/MechanicalDragon0687/TWLFix-CFW/master/icon.png
+image_length: 614
 layout: app
 license: mit
 license_name: MIT License

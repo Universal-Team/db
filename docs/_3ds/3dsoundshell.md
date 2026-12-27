@@ -4,6 +4,8 @@ avatar: https://avatars.githubusercontent.com/u/234481129?v=4
 categories:
 - app
 - media
+color: '#14497f'
+color_bg: '#14497f'
 created: '2026-05-06T14:44:43Z'
 description: Un lecteur de musique pour 2/3DS avec eqaliser visuel, playlist, paramètre
   de vitesse et bien plus..
@@ -20,6 +22,7 @@ downloads:
 github: Adritrain09/3DSoundShell
 icon: https://raw.githubusercontent.com/Adritrain09/3DSoundShell/main/3DSoundShell.png
 image: https://raw.githubusercontent.com/Adritrain09/3DSoundShell/main/romfs/gfx/banner.png
+image_length: 11989
 layout: app
 license: apache-2.0
 license_name: Apache License 2.0

@@ -45,6 +45,5 @@ update_notes: '<p dir="auto">fixed most bugs in the issues tab!!</p>
 updated: '2026-09-10T17:37:52Z'
 version: v1.1.0
 version_title: BUG FIXES!!
-wiki: https://github.com/Animalino5/MSPA-3DS/wiki
 ---
 This is a Homestuck 3DS reader which works by fetching data from a Homestuck Mirror then displaying said data. (YOU NEED WIFI FOR THIS TO WORK)

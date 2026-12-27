@@ -3,6 +3,8 @@ author: Cavv
 avatar: https://avatars.githubusercontent.com/u/65863280?v=4
 categories:
 - game
+color: '#535353'
+color_bg: '#535353'
 created: '2026-01-27T15:37:04Z'
 description: An OMORI-inspired fan game for Nintendo DS.
 download_page: https://github.com/cavv-dev/WHITE-SPACE-DS/releases
@@ -12,8 +14,9 @@ downloads:
     size_str: 5 MiB
     url: https://github.com/cavv-dev/WHITE-SPACE-DS/releases/download/v1.0.0/WHITE-SPACE-DS.nds
 github: cavv-dev/WHITE-SPACE-DS
-icon: https://raw.githubusercontent.com/cavv-dev/WHITE-SPACE-DS/refs/heads/main/icon.bmp
-image: https://raw.githubusercontent.com/cavv-dev/WHITE-SPACE-DS/refs/heads/main/icon.bmp
+icon: https://db.universal-team.net/assets/images/icons/white-space-ds.png
+image: https://db.universal-team.net/assets/images/icons/white-space-ds.png
+image_length: 2104
 layout: app
 llm_generation: unknown
 qr:

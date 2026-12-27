@@ -3,6 +3,8 @@ author: Oldhimaster1
 avatar: https://avatars.githubusercontent.com/u/179153474?v=4
 categories:
 - app
+color: '#5a635b'
+color_bg: '#5a635b'
 created: '2026-04-03T20:43:47Z'
 description: Explore the world on your Nintendo 3DS with Street View, GeoGuessr-style
   gameplay, a 3D globe, terrain, GPS, and offline maps.
@@ -20,6 +22,7 @@ downloads:
 github: Oldhimaster1/3ds-Google-Maps
 icon: https://raw.githubusercontent.com/Oldhimaster1/3ds-Google-Maps/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/Oldhimaster1/3ds-Google-Maps/refs/heads/main/banner.png
+image_length: 42667
 layout: app
 license: mit
 license_name: MIT License

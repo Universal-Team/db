@@ -3,6 +3,8 @@ author: Cory Sanin
 avatar: https://avatars.githubusercontent.com/u/2897351?v=4
 categories:
 - utility
+color: '#7e9a6e'
+color_bg: '#68805b'
 created: '2017-11-11T08:27:21Z'
 description: '[3DS] Fast PlayCoin'
 download_page: https://github.com/CorySanin/FastPlayCoin/releases
@@ -18,6 +20,7 @@ downloads:
 github: CorySanin/FastPlayCoin
 icon: https://raw.githubusercontent.com/CorySanin/FastPlayCoin/master/resource/icon.png
 image: https://raw.githubusercontent.com/CorySanin/FastPlayCoin/master/resource/banner.png
+image_length: 19045
 layout: app
 llm_generation: 'no'
 preinstall_message: 'Caution: This app conflicts with "Devils and Realist: Treasure

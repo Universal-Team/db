@@ -3,6 +3,8 @@ author: Tobias
 avatar: https://avatars.githubusercontent.com/u/31214870?v=4
 categories:
 - game
+color: '#a39f9f'
+color_bg: '#807c7c'
 created: '2022-07-23T18:26:29Z'
 description: Visualisation of some sorting algorithms on the Nintendo 3DS
 download_page: https://github.com/memeToasty/3ds_sorting/releases
@@ -74,7 +76,6 @@ update_notes: '<h2 dir="auto">What''s Changed</h2>
 updated: '2023-06-24T15:44:37Z'
 version: v5.0
 version_title: v5.0
-wiki: https://github.com/memeToasty/3ds_sorting/wiki
 ---
 This application serves no purpose other than to show some visualisation of certain sorting algorithms, like one would know from famous YouTube videos.
 

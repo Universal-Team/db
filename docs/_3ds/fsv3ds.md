@@ -3,6 +3,8 @@ author: Bruce303lee
 avatar: https://avatars.githubusercontent.com/u/5742315?v=4
 categories:
 - utility
+color: '#8b7c58'
+color_bg: '#807251'
 created: '2026-08-16T00:32:04Z'
 description: A homebrew 3DS port of fsv, the 3D File System Visualizer
 download_page: https://github.com/Bruce303lee/fsv3ds/releases
@@ -18,6 +20,7 @@ downloads:
 github: Bruce303lee/fsv3ds
 icon: https://raw.githubusercontent.com/Bruce303lee/fsv3ds/main/forwarder/assets/icon.png
 image: https://raw.githubusercontent.com/Bruce303lee/fsv3ds/main/forwarder/assets/banner.png
+image_length: 1121
 layout: app
 license: lgpl-2.1
 license_name: GNU Lesser General Public License v2.1

@@ -3,6 +3,8 @@ author: TheCoolesttOne
 avatar: https://avatars.githubusercontent.com/u/155274623?v=4
 categories:
 - utility
+color: '#0f0001'
+color_bg: '#0f0001'
 created: '2023-12-31T01:12:07Z'
 description: a 3DS Homebrew troubleshooting application for testing each individual
   button

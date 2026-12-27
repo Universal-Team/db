@@ -20,6 +20,7 @@ downloads:
 github: PeterWarrington/lynx3ds
 icon: https://raw.githubusercontent.com/PeterWarrington/lynx3ds/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/PeterWarrington/lynx3ds/refs/heads/main/banner/banner.png
+image_length: 14722
 layout: app
 license: MIT
 license_name: MIT License

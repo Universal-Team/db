@@ -3,6 +3,8 @@ author: Lázaro Vieira
 avatar: https://avatars.githubusercontent.com/u/13871621?v=4
 categories:
 - utility
+color: '#546541'
+color_bg: '#546541'
 created: '2016-08-22T03:05:13Z'
 description: Homebrew alternative to Nintendo's dev unit software
 download_page: https://github.com/Ryuzaki-MrL/Cthulhu/releases
@@ -31,5 +33,4 @@ update_notes: '<p dir="auto">Small release that adds an option to set play coins
 updated: '2019-11-28T09:08:38Z'
 version: 1.3.5
 version_title: Cthulhu v1.3.5
-wiki: https://github.com/Ryuzaki-MrL/Cthulhu/wiki
 ---

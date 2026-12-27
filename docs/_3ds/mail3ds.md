@@ -22,6 +22,7 @@ downloads:
 github: BladeWheat/Mail3DS
 icon: https://raw.githubusercontent.com/BladeWheat/Mail3DS/master/icon.png
 image: https://raw.githubusercontent.com/BladeWheat/Mail3DS/master/cia_build/banner_256x128.png
+image_length: 14454
 layout: app
 license: mit
 license_name: MIT License
@@ -71,5 +72,4 @@ update_notes: '<h2 dir="auto">Mail3DS v1.1.0</h2>
 updated: '2026-08-26T17:42:11Z'
 version: v1.1.0
 version_title: v1.1.0
-wiki: https://github.com/BladeWheat/Mail3DS/wiki
 ---

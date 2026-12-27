@@ -21,6 +21,7 @@ downloads:
 github: AtexBg/fbge-installer
 icon: https://raw.githubusercontent.com/AtexBg/fbge-installer/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/AtexBg/fbge-installer/refs/heads/main/pictures/banner_upscaled.png
+image_length: 16838
 layout: app
 license: agpl-3.0
 license_name: GNU Affero General Public License v3.0
@@ -51,6 +52,5 @@ update_notes: '<p dir="auto">The 3ds-fbge program (short for 3ds-FrameBufferGrap
 updated: '2026-05-01T16:06:09Z'
 version: 0.6.0
 version_title: 0.6.0
-wiki: https://github.com/AtexBg/fbge-installer/wiki
 ---
 A simple tool which helps to install and use the 3DS-FBGE (3ds-FrameBufferGraphicalEnvironnement) binaries on the 3DS and inclues the needed files from the Linux3DS package. 

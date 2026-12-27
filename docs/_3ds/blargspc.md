@@ -31,7 +31,6 @@ update_notes: <p dir="auto">Play SNES SPC-dumped files on your 3DS</p>
 updated: '2016-02-25T20:42:30Z'
 version: v0.1
 version_title: blargSpc
-wiki: https://github.com/DiscostewSM/blargSpc/wiki
 ---
 BlargSPC is a homebrew SPC player that is capable to play SNES SPC-dumped files on the 3DS. It is based on the SPC/DSP cores og blargSNES.
 

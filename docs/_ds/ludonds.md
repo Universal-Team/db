@@ -16,6 +16,7 @@ downloads:
 github: SuperSaiyajinStackZ/LudoNDS
 icon: https://db.universal-team.net/assets/images/icons/ludonds.png
 image: https://raw.githubusercontent.com/SuperSaiyajinStackZ/LudoNDS/main/Cover_ReadMe.png
+image_length: 65046
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -108,7 +109,6 @@ update_notes: '<p dir="auto">This is LudoNDS v0.1.0, which is already fully play
 updated: '2021-01-24T23:00:05Z'
 version: v0.1.0
 version_title: StackDay Release!
-wiki: https://github.com/SuperSaiyajinStackZ/LudoNDS/wiki
 ---
 > The game is playable in Deutsch and English
 

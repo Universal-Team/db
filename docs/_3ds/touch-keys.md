@@ -3,6 +3,8 @@ author: LuMariGames
 avatar: https://avatars.githubusercontent.com/u/176740851?v=4
 categories:
 - game
+color: '#a0a0a0'
+color_bg: '#808080'
 created: '2025-02-20T08:51:44Z'
 description: 押して擦る！お手軽音ゲー
 download_page: https://github.com/LuMariGames/Touch-Keys/releases

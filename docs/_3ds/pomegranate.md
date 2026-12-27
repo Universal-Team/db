@@ -4,6 +4,8 @@ avatar: https://avatars.githubusercontent.com/u/73724119?v=4
 categories:
 - app
 - media
+color: '#8a7585'
+color_bg: '#806c7b'
 created: '2025-07-30T12:35:13Z'
 description: a silly music player!
 download_page: https://github.com/sheepy0125/pomegranate/releases
@@ -50,6 +52,5 @@ updated: '2026-02-14T04:01:11Z'
 version: v1.1.5
 version_title: v1.1.5
 website: https://git.sr.ht/~sheepy/pomegranate
-wiki: https://github.com/sheepy0125/pomegranate/wiki
 ---
 pomegranate is a silly GUI music player and organizer. it supports most audio file formats, has bumper controls for when the shell is closed, can organize your music library into artists and albums, can display album art, and has a very cute sheep for a mascot.

@@ -111,7 +111,6 @@ update_notes: '<a target="_blank" rel="noopener noreferrer" href="https://github
 updated: '2026-07-12T22:09:33Z'
 version: NdsFile
 version_title: Blimp Chicken DS
-wiki: https://github.com/My-name-is-TJ/blimp-chicken-ds/wiki
 ---
 **Blimp Chicken** is a 3D arcade flight and combat game for the Nintendo DS.
 

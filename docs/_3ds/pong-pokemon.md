@@ -20,6 +20,7 @@ downloads:
 github: Sunrase/Pong-Pokemon-3ds
 icon: https://raw.githubusercontent.com/Sunrase/Pong-Pokemon-3ds/main/icon.png
 image: https://raw.githubusercontent.com/Sunrase/Pong-Pokemon-3ds/main/banner.png
+image_length: 57509
 layout: app
 llm_generation: unknown
 qr:
@@ -52,7 +53,6 @@ update_notes: '<p dir="auto">Major :<br>
 updated: '2024-06-13T14:28:35Z'
 version: '4.0'
 version_title: Pong Pokemon
-wiki: https://github.com/Sunrase/Pong-Pokemon-3ds/wiki
 ---
 Just a pong game with Pokemon as a main theme.
 The ball is replaced by a pokeball and the background by a pokemon battle ground.

@@ -3,6 +3,8 @@ author: lartodor
 avatar: https://avatars.githubusercontent.com/u/277515341?v=4
 categories:
 - game
+color: '#3f8223'
+color_bg: '#3e8022'
 created: '2026-05-09T15:40:57Z'
 description: A maze speedrunning game with built in timers.
 download_page: https://github.com/lartodor/Nintendo-3DS-SpeedMaze/releases
@@ -72,6 +74,5 @@ update_notes: '<h2 dir="auto">What''s Changed</h2>
 updated: '2026-05-13T19:05:21Z'
 version: V1.1.0
 version_title: V1.1.0
-wiki: https://github.com/lartodor/Nintendo-3DS-SpeedMaze/wiki
 ---
 A speedrunning game where the player has to get through 10 different mazes. The game has a built in timer system. The game is highly customizable.

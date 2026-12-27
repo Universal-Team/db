@@ -4,6 +4,8 @@ avatar: https://avatars.githubusercontent.com/u/35138367?v=4
 categories:
 - utility
 - save-tool
+color: '#633f3e'
+color_bg: '#633f3e'
 created: '2022-07-26T21:35:24Z'
 description: Save data copier between MK7 and CTGP-7
 download_page: https://github.com/CyberYoshi64/CTGP7-SaveTransfer/releases
@@ -48,7 +50,6 @@ update_notes: '<ul dir="auto">
 updated: '2023-05-11T15:45:28Z'
 version: v0.4r1
 version_title: v0.4r1 - Sound Crash Fix
-wiki: https://github.com/CyberYoshi64/CTGP7-SaveTransfer/wiki
 ---
 This tool allows you to copy your save data between CTGP-7 and Mario Kart 7.
 Supported are Physical and Digital versions of all regions.

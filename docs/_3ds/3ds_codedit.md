@@ -23,6 +23,7 @@ downloads:
 github: dcuevasa/3DS_CodEdit
 icon: https://raw.githubusercontent.com/dcuevasa/3DS_CodEdit/refs/heads/next/res/ic_launcher_filemanager.png
 image: https://raw.githubusercontent.com/dcuevasa/3DS_CodEdit/refs/heads/next/res/banner.png
+image_length: 37646
 layout: app
 llm_generation: unknown
 qr:
@@ -38,7 +39,6 @@ update_notes: <p dir="auto">working</p>
 updated: '2026-03-29T20:46:33Z'
 version: v.1.0.0
 version_title: 3DS_CodEdit
-wiki: https://github.com/dcuevasa/3DS_CodEdit/wiki
 ---
 # 3DS CodEdit
 

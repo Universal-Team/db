@@ -3,6 +3,8 @@ author: Core 2 Extreme
 avatar: https://avatars.githubusercontent.com/u/45873899?v=4
 categories:
 - app
+color: '#86de86'
+color_bg: '#4d804d'
 created: '2019-05-30T14:38:37Z'
 description: Line for 3DS
 download_page: https://github.com/Core-2-Extreme/Line_for_3DS/releases
@@ -131,7 +133,6 @@ update_notes: '<p dir="auto"><strong>Just fixed deadlink in SETUP.md and no soft
 updated: '2024-01-30T13:44:30Z'
 version: v2.0.0.1
 version_title: Line for 3DS v2.0.0.1
-wiki: https://github.com/Core-2-Extreme/Line_for_3DS/wiki
 ---
 You can use line on your 3DS!
 * You need to set up your account

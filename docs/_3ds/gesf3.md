@@ -16,6 +16,7 @@ downloads:
 github: Foxy-no/GESF3
 icon: https://raw.githubusercontent.com/Foxy-no/GESF3/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/Foxy-no/GESF3/refs/heads/main/icon.png
+image_length: 1028
 layout: app
 license: mit
 license_name: MIT License

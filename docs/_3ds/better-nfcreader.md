@@ -39,6 +39,5 @@ update_notes: '<p dir="auto">I don''t remember what changed, go read the diffs.<
 updated: '2025-11-08T09:34:49Z'
 version: v2.3.0
 version_title: v2.3.0
-wiki: https://github.com/cylin577/Better-NFCReader/wiki
 ---
 This is a really cool app based on MrJPGames' NFCReader, I updated it to citro2d and make it possible to scan 0x7 tags.

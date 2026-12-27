@@ -43,5 +43,4 @@ update_notes: '<ul dir="auto">
 updated: '2026-07-09T22:30:44Z'
 version: '1.1'
 version_title: Release 1.1
-wiki: https://github.com/taxicat1/mpr-connect/wiki
 ---

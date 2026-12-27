@@ -3,6 +3,8 @@ author: imissuuuu
 avatar: https://avatars.githubusercontent.com/u/270337682?v=4
 categories:
 - app
+color: '#fdebeb'
+color_bg: '#807676'
 created: '2026-03-23T11:45:54Z'
 description: ' A homebrew music player for Nintendo 3DS that streams YouTube audio
   via a companion PC proxy   server.'

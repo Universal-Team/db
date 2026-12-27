@@ -57,5 +57,4 @@ updated: '2026-08-24T04:31:10Z'
 version: 2.1.0
 version_title: Version 2.1.0
 website: https://minicraft3ds.dev/
-wiki: https://github.com/KaliLugu/Minicraft3DS/wiki
 ---

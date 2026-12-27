@@ -20,6 +20,7 @@ downloads:
 github: trainboy2019/ButtonPresser3DS
 icon: https://raw.githubusercontent.com/trainboy2019/ButtonPresser3DS/master/icon.png
 image: https://raw.githubusercontent.com/trainboy2019/ButtonPresser3DS/master/resources/Banner.png
+image_length: 36405
 layout: app
 llm_generation: 'no'
 qr:
@@ -56,7 +57,6 @@ update_notes: '<p dir="auto">The buttons have gotten a few tweaks to make the ap
 updated: '2017-06-22T02:42:08Z'
 version: '2.0'
 version_title: Button Presser 3DS 2.0
-wiki: https://github.com/trainboy2019/ButtonPresser3DS/wiki
 ---
 ### Installation instructions
 

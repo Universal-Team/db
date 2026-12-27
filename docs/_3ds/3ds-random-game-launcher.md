@@ -21,6 +21,7 @@ downloads:
 github: selloa/3DS-Random-Game-Launcher
 icon: https://raw.githubusercontent.com/selloa/3DS-Random-Game-Launcher/main/icon.png
 image: https://raw.githubusercontent.com/selloa/3DS-Random-Game-Launcher/main/meta/banner.png
+image_length: 6126
 layout: app
 license: mit
 license_name: MIT License

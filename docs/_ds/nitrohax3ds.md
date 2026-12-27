@@ -69,7 +69,6 @@ update_notes: '<p dir="auto">This is a fork of NitroHax3DS that loads cheats fro
 updated: '2022-02-23T01:15:15Z'
 version: '0.101'
 version_title: Improved boot splash
-wiki: https://github.com/Epicpkmn11/NitroHax3DS/wiki
 ---
 This is for use on DSi/3DS from internal SD, if using a flashcard see [NitroHax](nitrohax).
 

@@ -3,6 +3,8 @@ author: nop90
 avatar: https://avatars.githubusercontent.com/u/6418965?v=4
 categories:
 - game
+color: '#d1babe'
+color_bg: '#807174'
 created: '2016-06-06T17:44:23Z'
 description: Port of Zelda OLB on 3ds
 download_page: https://github.com/nop90/ZeldaOLB/releases
@@ -43,7 +45,6 @@ update_notes: '<ul dir="auto">
 updated: '2017-06-07T19:23:53Z'
 version: v1,1
 version_title: Improved Italian translation and made some fixes
-wiki: https://github.com/nop90/ZeldaOLB/wiki
 ---
 ### Installation instructions
 

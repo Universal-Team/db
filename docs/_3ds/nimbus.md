@@ -99,7 +99,6 @@ update_notes: '<p dir="auto"><strong>Important: All existing users must update t
 updated: '2026-10-04T18:18:03Z'
 version: v2.2.0
 version_title: v2.2.0
-wiki: https://github.com/PretendoNetwork/nimbus/wiki
 ---
 #### Usage
 - Run the Nimbus homebrew and choose to use either a Pretendo or Nintendo account

@@ -3,6 +3,8 @@ author: KahnerC
 avatar: https://avatars.githubusercontent.com/u/160319898?v=4
 categories:
 - game
+color: '#4b433a'
+color_bg: '#4b433a'
 created: '2024-02-17T10:44:15Z'
 description: An uninspired card game for the Nintendo DS.
 download_page: https://github.com/KahnerC/SpiritedDS/releases
@@ -14,6 +16,7 @@ downloads:
 github: KahnerC/SpiritedDS
 icon: https://raw.githubusercontent.com/KahnerC/SpiritedDS/main/icon.png
 image: https://raw.githubusercontent.com/KahnerC/SpiritedDS/main/banner.png
+image_length: 117506
 layout: app
 llm_generation: unknown
 qr:
@@ -26,7 +29,6 @@ title: SpiritedDS
 updated: '2024-02-17T10:51:50Z'
 version: Version1.0
 version_title: Spirited DS V1.0
-wiki: https://github.com/KahnerC/SpiritedDS/wiki
 ---
 Spirited was a series about a rock star ghost who falls in love with an Australian dentist, fresh from the golden age of mad-lib television. Outside of a spartan DVD release, the series produced no merchandise...
 

@@ -26,7 +26,7 @@ llm_generation: 'yes'
 qr:
   daemoon-3ds-v0.1.2.cia: https://db.universal-team.net/assets/images/qr/daemoon-3ds-v0-1-2-cia.png
 source: https://github.com/mirusu400/DaeMoon
-stars: 5
+stars: 6
 systems:
 - 3DS
 title: DaeMoon
@@ -38,5 +38,4 @@ updated: '2026-09-12T13:14:10Z'
 version: v0.1.2
 version_title: Release v0.1.2
 website: https://daemoon.mir.sh
-wiki: https://github.com/mirusu400/DaeMoon/wiki
 ---

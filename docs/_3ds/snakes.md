@@ -20,6 +20,7 @@ downloads:
 github: DDews/Snakes
 icon: https://raw.githubusercontent.com/DDews/Snakes/master/meta/icon.png
 image: https://raw.githubusercontent.com/DDews/Snakes/master/meta/banner.png
+image_length: 9681
 layout: app
 llm_generation: 'no'
 qr:
@@ -142,5 +143,4 @@ update_notes: '<h1 dir="auto">Patch 0.2.5.2</h1>
 updated: '2017-01-24T22:01:22Z'
 version: 0.2.5
 version_title: Version 0.2.5.2
-wiki: https://github.com/DDews/Snakes/wiki
 ---

@@ -3,6 +3,8 @@ author: Steveice10 & Nintendo Homebrew
 avatar: https://avatars.githubusercontent.com/u/38025742?v=4
 categories:
 - utility
+color: '#c0d0ff'
+color_bg: '#606880'
 created: '2015-01-20T04:23:49Z'
 description: Open source title manager for the 3DS. (Archive)
 download_page: https://github.com/nh-server/FBI-NH/releases
@@ -22,6 +24,7 @@ downloads:
 github: nh-server/FBI-NH
 icon: https://raw.githubusercontent.com/nh-server/FBI-NH/master/meta/icon_3ds.png
 image: https://raw.githubusercontent.com/nh-server/FBI-NH/master/romfs/logo.png
+image_length: 573
 layout: app
 license: mit
 license_name: MIT License

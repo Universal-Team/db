@@ -3,6 +3,8 @@ author: WLHQ
 avatar: https://avatars.githubusercontent.com/u/106452668?v=4
 categories:
 - utility
+color: '#cbe1f8'
+color_bg: '#687480'
 created: '2024-04-26T03:11:09Z'
 description: A web server made in C for the 3DS.
 download_page: https://github.com/WLHQ/3DWEB/releases
@@ -18,6 +20,7 @@ downloads:
 github: WLHQ/3DWEB
 icon: https://raw.githubusercontent.com/WLHQ/3DWEB/main/resources/icon.png
 image: https://raw.githubusercontent.com/WLHQ/3DWEB/main/resources/banner.png
+image_length: 12457
 layout: app
 license: mit
 license_name: MIT License

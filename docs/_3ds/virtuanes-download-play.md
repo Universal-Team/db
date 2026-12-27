@@ -18,6 +18,7 @@ downloads:
 github: b00t3r/emus3ds-download-play
 icon: https://raw.githubusercontent.com/b00t3r/emus3ds-download-play/main/virtuanes_3ds_top.png
 image: https://raw.githubusercontent.com/b00t3r/emus3ds-download-play/main/virtuanes_3ds_top.png
+image_length: 32220
 layout: app
 llm_generation: 'yes'
 source: https://github.com/b00t3r/emus3ds-download-play

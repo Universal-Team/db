@@ -278,6 +278,5 @@ update_notes: '<p><strong>First release under the UC2 name.</strong> The project
 updated: '2026-10-25T15:20:10Z'
 version: v2.0.0
 version_title: UC2 v2.0.0 — first release under the UC2 name
-wiki: https://github.com/cylin577/UC2/wiki
 ---
 The calibration app for 3DSC2

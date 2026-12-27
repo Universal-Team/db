@@ -3,6 +3,8 @@ author: Zylonity
 avatar: https://avatars.githubusercontent.com/u/70657892?v=4
 categories:
 - game
+color: '#c4706f'
+color_bg: '#804948'
 created: '2024-12-20T20:01:00Z'
 description: Making a port of Flipline studio's Papa's pizzeria for the 3DS to use
   with homebrew
@@ -19,6 +21,7 @@ downloads:
 github: zylonity/PapasPizzeria-n3DS
 icon: https://raw.githubusercontent.com/zylonity/PapasPizzeria-n3DS/refs/heads/develop/icon.png
 image: https://raw.githubusercontent.com/zylonity/PapasPizzeria-n3DS/refs/heads/develop/icon.png
+image_length: 3365
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -126,5 +129,4 @@ update_notes: '<h2 dir="auto">v0.6.0</h2>
 updated: '2026-08-11T20:53:48Z'
 version: v0.6-alpha
 version_title: closing the gap
-wiki: https://github.com/zylonity/PapasPizzeria-n3DS/wiki
 ---

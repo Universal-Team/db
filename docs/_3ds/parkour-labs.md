@@ -17,6 +17,7 @@ downloads:
 github: soykhaler/ParkourLabs_godot
 icon: https://raw.githubusercontent.com/soykhaler/ParkourLabs_godot/main/res/3ds/icon.png
 image: https://raw.githubusercontent.com/soykhaler/ParkourLabs_godot/main/res/3ds/banner.png
+image_length: 29887
 layout: app
 llm_generation: 'no'
 qr:
@@ -32,6 +33,5 @@ update_notes: <p dir="auto">VPK File</p>
 updated: '2023-07-20T12:44:38Z'
 version: release
 version_title: release
-wiki: https://github.com/soykhaler/ParkourLabs_godot/wiki
 ---
 A port of the videogame Parkour Labs made for godot, was a homebrew port for PSVita

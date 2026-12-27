@@ -3,6 +3,8 @@ author: CacahueteDev
 avatar: https://avatars.githubusercontent.com/u/24205659?v=4
 categories:
 - game
+color: '#bca39a'
+color_bg: '#806f68'
 created: '2025-08-31T18:03:51Z'
 description: A Pong game with the volume and 3D sliders as controls, for the New 3DS
   !
@@ -19,6 +21,7 @@ downloads:
 github: CacahueteSansSel/SliderPong
 icon: https://raw.githubusercontent.com/CacahueteSansSel/SliderPong/refs/heads/main/resources/icon.png
 image: https://raw.githubusercontent.com/CacahueteSansSel/SliderPong/refs/heads/main/resources/banner.png
+image_length: 4996
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -35,6 +38,5 @@ unique_ids:
 updated: '2025-08-31T20:03:56Z'
 version: v1.0.1
 version_title: v1.0.1
-wiki: https://github.com/CacahueteSansSel/SliderPong/wiki
 ---
 A Pong game with the volume and 3D sliders as controls, for the New 3DS !

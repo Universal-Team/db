@@ -3,6 +3,8 @@ author: JeffRuLz
 avatar: https://avatars.githubusercontent.com/u/14222721?v=4
 categories:
 - game
+color: '#8b948e'
+color_bg: '#78807a'
 created: '2021-01-28T00:52:25Z'
 description: Port of Sonic 1 and 2 to the 3DS, based on Rubberduckycooly's Sonic 1/2
   (2013) decompilation
@@ -146,7 +148,6 @@ update_notes: '<h1 dir="auto"><a href="https://github.com/JeffRuLz/Sonic-1-2-201
 updated: '2022-10-08T20:05:50Z'
 version: v1.3.0
 version_title: New 3DS v1.3.0
-wiki: https://github.com/JeffRuLz/Sonic-1-2-2013-Decompilation/wiki
 ---
 Port of Sonic 1 and 2 to the 3DS, based on Rubberduckycooly's Sonic 1/2 (2013) decompilation.
 

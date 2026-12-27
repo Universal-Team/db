@@ -3,6 +3,8 @@ author: Voxel
 avatar: https://avatars.githubusercontent.com/u/16278868?v=4
 categories:
 - game
+color: '#4d200e'
+color_bg: '#4d200e'
 created: '2023-06-11T17:58:31Z'
 description: A port of PrBoom+ for the Nintendo 3DS
 download_page: https://github.com/Voxel9/PrBoom-Plus-3DS/releases

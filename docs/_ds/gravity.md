@@ -3,6 +3,8 @@ author: Garhoogin
 avatar: https://avatars.githubusercontent.com/u/22681618?v=4
 categories:
 - game
+color: '#414752'
+color_bg: '#414752'
 created: '2021-10-30T22:08:29Z'
 description: Gravity Game for DS.
 download_page: https://github.com/Garhoogin/Gravity/releases
@@ -12,8 +14,8 @@ downloads:
     size_str: 377 KiB
     url: https://github.com/Garhoogin/Gravity/releases/download/v1.0.0.0/gravity.nds
 github: Garhoogin/Gravity
-icon: https://raw.githubusercontent.com/Garhoogin/Gravity/main/icon.bmp
-image: https://raw.githubusercontent.com/Garhoogin/Gravity/main/icon.bmp
+icon: https://db.universal-team.net/assets/images/icons/gravity.png
+image: https://db.universal-team.net/assets/images/icons/gravity.png
 image_length: 630
 layout: app
 license: bsd-2-clause

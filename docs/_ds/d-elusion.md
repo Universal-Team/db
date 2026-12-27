@@ -3,6 +3,8 @@ author: N•I•L
 avatar: https://avatars.githubusercontent.com/u/70803115?v=4
 categories:
 - game
+color: '#897b7b'
+color_bg: '#807272'
 created: '2021-10-13T05:33:14Z'
 description: The lost kitty's saga
 download_page: https://github.com/NotImplementedLife/d-Elusion/releases
@@ -16,8 +18,9 @@ downloads:
     size_str: 1 MiB
     url: https://github.com/NotImplementedLife/d-Elusion/releases/download/0.3/d-Elusion.nds
 github: NotImplementedLife/d-Elusion
-icon: https://raw.githubusercontent.com/NotImplementedLife/d-Elusion/master/icon.bmp
-image: https://raw.githubusercontent.com/NotImplementedLife/d-Elusion/master/icon.bmp
+icon: https://db.universal-team.net/assets/images/icons/d-elusion.png
+image: https://db.universal-team.net/assets/images/icons/d-elusion.png
+image_length: 630
 layout: app
 llm_generation: 'no'
 qr:

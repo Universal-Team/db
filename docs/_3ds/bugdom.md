@@ -16,6 +16,7 @@ downloads:
 github: fordcars/Bugdom
 icon: https://raw.githubusercontent.com/fordcars/Bugdom/refs/heads/3ds-new-port/packaging/Bugdom128.png
 image: https://raw.githubusercontent.com/fordcars/Bugdom/refs/heads/3ds-new-port/docs/3ds/lawn_top_screen.png
+image_length: 148308
 layout: app
 license: other
 license_name: Other

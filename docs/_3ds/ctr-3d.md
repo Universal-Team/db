@@ -3,6 +3,8 @@ author: zando95
 avatar: https://avatars.githubusercontent.com/u/28520373?v=4
 categories:
 - game
+color: '#905846'
+color_bg: '#804e3e'
 created: '2026-09-16T16:14:30Z'
 description: Crash Team Racing for Nintendo 3DS
 download_page: https://github.com/zando95/CTR-3D/releases
@@ -22,6 +24,7 @@ downloads:
 github: zando95/CTR-3D
 icon: https://raw.githubusercontent.com/zando95/CTR-3D/main/meta/icon.png
 image: https://raw.githubusercontent.com/zando95/CTR-3D/main/meta/banner.png
+image_length: 692005
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -165,7 +168,6 @@ update_notes: '<a target="_blank" rel="noopener noreferrer" href="https://github
 updated: '2026-11-17T01:25:05Z'
 version: beta-1.1
 version_title: beta-1.1
-wiki: https://github.com/zando95/CTR-3D/wiki
 ---
 CTR 3D is a Nintendo 3DS port of the PS1 game CTR: Crash Team Racing. It's built on top of ctr-native, a PC port based on the decompilation work done by the community. It adds everything you'd expect in a 3DS port: a minimap on the bottom screen, widescreen compatibility, stereoscopic 3D effect. Runs at a locked 30fps on New 3DS. Very playable on older 3DS models too.
 

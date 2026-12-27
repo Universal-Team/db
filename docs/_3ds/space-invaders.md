@@ -3,6 +3,8 @@ author: Constantin Păun
 avatar: https://avatars.githubusercontent.com/u/64806451?v=4
 categories:
 - game
+color: '#00a5ff'
+color_bg: '#005380'
 created: '2024-12-18T23:38:46Z'
 description: A simple space invaders clone
 download_page: https://github.com/ConstantinZpher/Space-Invaders-3DS/releases
@@ -14,6 +16,7 @@ downloads:
 github: ConstantinZpher/Space-Invaders-3DS
 icon: https://raw.githubusercontent.com/ConstantinZpher/Space-Invaders-3DS/refs/heads/master/icon.png
 image: https://raw.githubusercontent.com/ConstantinZpher/Space-Invaders-3DS/refs/heads/master/icon.png
+image_length: 9778
 layout: app
 llm_generation: unknown
 source: https://github.com/ConstantinZpher/Space-Invaders-3DS

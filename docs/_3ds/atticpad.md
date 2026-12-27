@@ -21,6 +21,7 @@ downloads:
 github: atticpad/atticpad
 icon: https://raw.githubusercontent.com/atticpad/atticpad/main/clients/3ds/meta/icon.png
 image: https://raw.githubusercontent.com/atticpad/atticpad/main/clients/3ds/meta/banner3d/preview.png
+image_length: 62032
 layout: app
 license: mit
 license_name: MIT License

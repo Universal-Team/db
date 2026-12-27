@@ -3,6 +3,8 @@ author: Daniel
 avatar: https://avatars.githubusercontent.com/u/790119?v=4
 categories:
 - utility
+color: '#957d49'
+color_bg: '#806b3e'
 created: '2016-08-09T02:47:06Z'
 description: A ticket cleaner for the Nintendo 3DS.
 download_page: https://github.com/DanTheMan827/tikSweep/releases
@@ -22,6 +24,7 @@ downloads:
 github: DanTheMan827/tikSweep
 icon: https://raw.githubusercontent.com/DanTheMan827/tikSweep/master/icon.png
 image: https://raw.githubusercontent.com/DanTheMan827/tikSweep/master/banner.png
+image_length: 11389
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -51,18 +54,18 @@ version_title: v1.1.2
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>tikSweep.3dsx</summary>
-<ol>
-<li>Download <code>tikSweep.zip</code></li>
-<li>Extract <code>/3ds-arm/3ds/tikSweep/tikSweep.3dsx</code> from the zip to <code>/3ds/tikSweep.3dsx</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>tikSweep.cia</summary>
 <ol>
 <li>Download <code>tikSweep.cia</code> to <code>/cias/tikSweep.cia</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/tikSweep.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>tikSweep.3dsx</summary>
+<ol>
+<li>Download <code>tikSweep.zip</code></li>
+<li>Extract <code>/3ds-arm/3ds/tikSweep/tikSweep.3dsx</code> from the zip to <code>/3ds/tikSweep.3dsx</code> on your SD card</li>
 </ol>
 </details>
 

@@ -3,6 +3,8 @@ author: Adrian "asie" Siekierka
 avatar: https://avatars.githubusercontent.com/u/113514?v=4
 categories:
 - emulator
+color: '#6de0c1'
+color_bg: '#3e806e'
 created: '2021-05-18T19:23:58Z'
 description: NDS/3DS fork/port of the uxn/Varvara virtual machine
 download_page: https://github.com/asiekierka/uxnds/releases
@@ -14,6 +16,7 @@ downloads:
 github: asiekierka/uxnds
 icon: https://raw.githubusercontent.com/asiekierka/uxnds/main/misc/uxn48.png
 image: https://raw.githubusercontent.com/asiekierka/uxnds/main/misc/uxn48.png
+image_length: 224
 layout: app
 license: mit
 license_name: MIT License

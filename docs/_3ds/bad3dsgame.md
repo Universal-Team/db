@@ -58,5 +58,4 @@ update_notes: '<ul dir="auto">
 updated: '2026-08-28T23:19:18Z'
 version: v0.2.0
 version_title: Second Release
-wiki: https://github.com/Cracko298/Bad3DSGame/wiki
 ---

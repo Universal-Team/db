@@ -4,6 +4,8 @@ avatar: https://avatars.githubusercontent.com/u/17335608?v=4
 categories:
 - utility
 - media
+color: '#b5a47f'
+color_bg: '#807459'
 created: '2026-08-24T13:06:51Z'
 description: Observatory of Luma Screenshots for the 3DS
 download_page: https://github.com/verypedro/Comet/releases
@@ -19,6 +21,7 @@ downloads:
 github: verypedro/Comet
 icon: https://raw.githubusercontent.com/verypedro/Comet/main/icon.png
 image: https://raw.githubusercontent.com/verypedro/Comet/main/meta/banner.png
+image_length: 45799
 layout: app
 license: mit
 license_name: MIT License
@@ -77,6 +80,5 @@ update_notes: '<h2 dir="auto">Comet 3.4</h2>
 updated: '2026-11-15T02:47:20Z'
 version: v3.4
 version_title: Comet v3.4
-wiki: https://github.com/verypedro/Comet/wiki
 ---
 All-in-one screenshot manager for the 3DS, inspired by the Switch's Album app. Browse 3DS screenshots in real stereoscopic 3D, or manage DS screenshots. Filter, delete, and copy to the 3DS Camera Album individually or in batches.

@@ -3,6 +3,8 @@ author: Michael Theall
 avatar: https://avatars.githubusercontent.com/u/896483?v=4
 categories:
 - utility
+color: '#001900'
+color_bg: '#001900'
 created: '2014-11-23T22:40:26Z'
 description: FTP Server for 3DS/Switch
 download_page: https://github.com/mtheall/ftpd/releases
@@ -30,6 +32,7 @@ downloads:
 github: mtheall/ftpd
 icon: https://raw.githubusercontent.com/mtheall/ftpd/master/meta/icon.png
 image: https://raw.githubusercontent.com/mtheall/ftpd/master/meta/banner.png
+image_length: 2124
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

@@ -3,6 +3,8 @@ author: ScummVM
 avatar: https://avatars.githubusercontent.com/u/365181?v=4
 categories:
 - emulator
+color: '#507f20'
+color_bg: '#507f20'
 created: '2011-02-12T15:50:57Z'
 description: Point-and-click adventure game engines
 download_page: https://www.scummvm.org/downloads/
@@ -20,6 +22,7 @@ eval_downloads: true
 github: scummvm/scummvm
 icon: https://raw.githubusercontent.com/scummvm/scummvm/master/backends/platform/3ds/app/icon.png
 image: https://raw.githubusercontent.com/scummvm/scummvm/master/backends/platform/3ds/app/banner.png
+image_length: 17658
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

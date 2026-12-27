@@ -75,5 +75,4 @@ update_notes: '<p dir="auto">Installation for TWLMenu++ users:</p>
 updated: '2025-12-25T10:23:19Z'
 version: v2.1
 version_title: 'v2.1: TWL Christmas Release 🎄'
-wiki: https://github.com/DS-Homebrew/NesDS/wiki
 ---

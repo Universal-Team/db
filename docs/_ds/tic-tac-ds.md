@@ -3,6 +3,8 @@ author: Jonatan
 avatar: https://avatars.githubusercontent.com/u/66566027?v=4
 categories:
 - game
+color: '#906e34'
+color_bg: '#80612e'
 created: '2020-06-28T16:50:04Z'
 description: Tic Tac DS is a tic-tac-toe clone for the NDS.
 download_page: https://github.com/Jonatan6/Tic-Tac-DS/releases
@@ -12,7 +14,7 @@ downloads:
     size_str: 156 KiB
     url: https://github.com/Jonatan6/Tic-Tac-DS/releases/download/v3.1/tic-tac-ds.nds
 github: Jonatan6/Tic-Tac-DS
-icon: https://raw.githubusercontent.com/Jonatan6/Tic-Tac-DS/master/icon.bmp
+icon: https://db.universal-team.net/assets/images/icons/tic-tac-ds.png
 image: https://db.universal-team.net/assets/images/images/tic-tac-ds.png
 image_length: 9717
 layout: app
@@ -36,6 +38,5 @@ update_notes: <p dir="auto">This is a very minor release. The only thing I did w
 updated: '2021-03-07T17:14:33Z'
 version: v3.1
 version_title: Version 3.1
-wiki: https://github.com/Jonatan6/Tic-Tac-DS/wiki
 ---
 A very simplistic Tic-Tac-Toe clone for the Nintendo DS.

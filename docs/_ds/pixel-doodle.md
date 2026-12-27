@@ -338,6 +338,5 @@ update_notes: '<h1 dir="auto">Pixel Doodle 0.24.0</h1>
 updated: '2026-10-26T23:20:03Z'
 version: v0.24.0
 version_title: v0.24.0 First public release
-wiki: https://github.com/ArmstrongThomas/PixelDoodle/wiki
 ---
 Pixel Doodle is an offline pixel-art editor and animation tool for the Nintendo DS, DSi and 3DS. It supports canvases up to 512 px, eight layers, 256 frames, tags, linked cels, onion skin, Aseprite import/export, PNG import/export and a full set of drawing, selection, colour and palette tools.

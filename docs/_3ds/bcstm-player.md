@@ -4,6 +4,8 @@ avatar: https://avatars.githubusercontent.com/u/71648010?v=4
 categories:
 - app
 - media
+color: '#a1a0c9'
+color_bg: '#666580'
 created: '2021-02-04T09:53:45Z'
 description: BCSTM-Player for 3ds
 download_page: https://github.com/npid7/BCSTM-Player/releases
@@ -19,6 +21,7 @@ downloads:
 github: npid7/BCSTM-Player
 icon: https://raw.githubusercontent.com/npid7/BCSTM-Player/main/app/icon.png
 image: https://raw.githubusercontent.com/npid7/BCSTM-Player/main/app/banner.png
+image_length: 2829
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

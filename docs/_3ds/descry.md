@@ -4,6 +4,8 @@ avatar: https://avatars.githubusercontent.com/u/95235529?v=4
 categories:
 - app
 - media
+color: '#2d3213'
+color_bg: '#2d3213'
 created: '2026-07-06T13:48:43Z'
 description: a music tracker and live instrument for new nintendo 3ds. synthesize,
   sample, sequence and perform.

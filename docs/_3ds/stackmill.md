@@ -3,6 +3,8 @@ author: StackZ
 avatar: https://avatars.githubusercontent.com/u/47382115?v=4
 categories:
 - game
+color: '#aaaa92'
+color_bg: '#80806e'
 created: '2021-06-29T23:49:38Z'
 description: A clone of the mill game for Nintendo 3DS.
 download_page: https://github.com/SuperSaiyajinStackZ/StackMill/releases
@@ -18,6 +20,7 @@ downloads:
 github: SuperSaiyajinStackZ/StackMill
 icon: https://raw.githubusercontent.com/SuperSaiyajinStackZ/StackMill/main/3DS/app/icon.png
 image: https://raw.githubusercontent.com/SuperSaiyajinStackZ/StackMill/main/3DS/app/banner.png
+image_length: 6061
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

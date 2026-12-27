@@ -20,6 +20,7 @@ downloads:
 github: FlagBrew/PKSM
 icon: https://raw.githubusercontent.com/FlagBrew/PKSM/master/assets/icon.png
 image: https://raw.githubusercontent.com/FlagBrew/PKSM/master/assets/banner.png
+image_length: 8070
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

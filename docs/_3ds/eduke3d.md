@@ -71,7 +71,6 @@ update_notes: '<p dir="auto">Bugfixes (mostly memory management) and first CIA r
 updated: '2016-05-08T04:36:44Z'
 version: v1.0-beta
 version_title: Beta release (fixed)
-wiki: https://github.com/masterfeizz/EDuke3D/wiki
 ---
 ### Installation instructions
 

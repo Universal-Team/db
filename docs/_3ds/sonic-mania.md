@@ -95,5 +95,4 @@ updated: '2025-05-08T00:17:23Z'
 version: v1.1.0
 version_title: v1.1.0
 website: https://gbatemp.net/threads/release-sonic-mania-3ds-port.618771/
-wiki: https://github.com/SaturnSH2x2/RSDKv5-Decompilation/wiki
 ---

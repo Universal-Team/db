@@ -3,6 +3,8 @@ author: Memetrix
 avatar: https://avatars.githubusercontent.com/u/168015970?v=4
 categories:
 - app
+color: '#652325'
+color_bg: '#652325'
 created: '2026-09-08T12:50:20Z'
 description: Telegram for New Nintendo 3DS
 download_filter: ^Telegram-3DS\.cia$
@@ -15,6 +17,7 @@ downloads:
 github: Memetrix/telegram-3ds
 icon: https://raw.githubusercontent.com/Memetrix/telegram-3ds/main/resources/icon.png
 image: https://raw.githubusercontent.com/Memetrix/telegram-3ds/main/docs/images/aahead-banner.png
+image_length: 20470
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

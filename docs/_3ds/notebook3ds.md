@@ -3,6 +3,8 @@ author: Milk-Cool
 avatar: https://avatars.githubusercontent.com/u/43724263?v=4
 categories:
 - app
+color: '#f5ebf5'
+color_bg: '#807a80'
 created: '2024-12-13T15:37:21Z'
 description: A simple but capable notebook app for your 3DS
 download_page: https://github.com/Milk-Cool/Notebook3DS/releases
@@ -18,6 +20,7 @@ downloads:
 github: Milk-Cool/Notebook3DS
 icon: https://raw.githubusercontent.com/Milk-Cool/Notebook3DS/refs/tags/release-1.0.0/res/icon.png
 image: https://raw.githubusercontent.com/Milk-Cool/Notebook3DS/refs/tags/release-1.0.0/res/banner.png
+image_length: 16398
 layout: app
 license: mit
 license_name: MIT License

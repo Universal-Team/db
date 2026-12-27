@@ -16,6 +16,7 @@ downloads:
 github: mrdanielps/r3Ddragon
 icon: https://raw.githubusercontent.com/mrdanielps/r3Ddragon/master/icon.png
 image: https://raw.githubusercontent.com/mrdanielps/r3Ddragon/master/resources/banner.png
+image_length: 5927
 layout: app
 llm_generation: 'no'
 source: https://github.com/mrdanielps/r3Ddragon

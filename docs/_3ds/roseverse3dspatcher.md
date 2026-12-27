@@ -3,6 +3,8 @@ author: Project Rosé
 avatar: https://avatars.githubusercontent.com/u/181180816?v=4
 categories:
 - utility
+color: '#bae5a7'
+color_bg: '#68805d'
 created: '2026-09-01T20:43:05Z'
 description: The official patcher for Roséverse on Nintendo 3DS
 download_page: https://github.com/Project-Rose/Roseverse3DSPatcher/releases

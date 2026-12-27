@@ -21,6 +21,7 @@ downloads:
 github: azahar-emu/ArticSetupTool
 icon: https://raw.githubusercontent.com/azahar-emu/ArticSetupTool/refs/heads/main/app/resources/icon.png
 image: https://raw.githubusercontent.com/azahar-emu/ArticSetupTool/refs/heads/main/app/resources/banner.png
+image_length: 30801
 layout: app
 license: mit
 license_name: MIT License
@@ -42,6 +43,5 @@ update_notes: '<ul dir="auto">
 updated: '2025-04-15T10:19:20Z'
 version: v1.0.3
 version_title: A Hotfix Update
-wiki: https://github.com/azahar-emu/ArticSetupTool/wiki
 ---
 Helps installing system files and console unique data to the Azahar Emulator using your console. It broadcasts the System Settings application as well as the NIM sysmodule to be able to perform a system update and copies your console unique data to enable online functionality.

@@ -16,6 +16,7 @@ downloads:
 github: zdextiny/Bazado-DS
 icon: https://db.universal-team.net/assets/images/icons/bazado-ds.png
 image: https://raw.githubusercontent.com/zdextiny/Bazado-DS/main/gfx/banner.png
+image_length: 6383
 layout: app
 llm_generation: 'yes'
 qr:
@@ -62,5 +63,4 @@ update_notes: '<p dir="auto">Bazado-DS v1.0.0</p>
 updated: '2026-08-19T18:02:35Z'
 version: v1.0.0
 version_title: Bazado-DS v1.0.0
-wiki: https://github.com/zdextiny/Bazado-DS/wiki
 ---

@@ -3,6 +3,8 @@ author: BarBroth1
 avatar: https://avatars.githubusercontent.com/u/202528292?v=4
 categories:
 - game
+color: '#111111'
+color_bg: '#111111'
 created: '2026-07-27T12:21:29Z'
 description: As the name implies.
 download_page: https://github.com/babro1/Videogame/releases
@@ -14,6 +16,7 @@ downloads:
 github: babro1/Videogame
 icon: https://raw.githubusercontent.com/babro1/Videogame/refs/heads/main/logo.png
 image: https://raw.githubusercontent.com/babro1/Videogame/refs/heads/main/logo.png
+image_length: 207
 layout: app
 llm_generation: 'no'
 qr:

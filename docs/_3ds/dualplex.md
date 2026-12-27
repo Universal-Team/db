@@ -3,6 +3,8 @@ author: thoughts3rased
 avatar: https://avatars.githubusercontent.com/u/63254188?v=4
 categories:
 - media
+color: '#484233'
+color_bg: '#484233'
 created: '2026-08-14T17:21:56Z'
 description: Plex music client for 3DS
 download_page: https://github.com/thoughts3rased/DualPlex/releases
@@ -22,6 +24,7 @@ downloads:
 github: thoughts3rased/DualPlex
 icon: https://raw.githubusercontent.com/thoughts3rased/DualPlex/main/icon.png
 image: https://raw.githubusercontent.com/thoughts3rased/DualPlex/main/Banner.png
+image_length: 5534
 layout: app
 license: mit
 license_name: MIT License

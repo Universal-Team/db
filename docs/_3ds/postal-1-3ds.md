@@ -27,6 +27,7 @@ downloads:
 github: Taifuoguru/Postal-1-3DS
 icon: https://raw.githubusercontent.com/Taifuoguru/Postal-1-New-3DS-Port-Alpha-/main/Icon.png
 image: https://raw.githubusercontent.com/Taifuoguru/Postal-1-New-3DS-Port-Alpha-/main/Icon.png
+image_length: 2391
 layout: app
 license: gpl-2.0
 license_name: GNU General Public License v2.0
@@ -48,5 +49,4 @@ update_notes: <p dir="auto">Hi everyone! This is a completely new port compared 
 updated: '2026-09-17T20:33:40Z'
 version: 1.0.0
 version_title: 'Postal 1 Engine Port for 3DS '
-wiki: https://github.com/Taifuoguru/Postal-1-3DS/wiki
 ---

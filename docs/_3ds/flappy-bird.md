@@ -20,6 +20,7 @@ downloads:
 github: npid7/Flappy-Bird
 icon: https://raw.githubusercontent.com/npid7/Flappy-Bird/screenshots/app/icon.png
 image: https://raw.githubusercontent.com/npid7/Flappy-Bird/master/app/banner.png
+image_length: 5916
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

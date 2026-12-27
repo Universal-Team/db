@@ -17,6 +17,7 @@ downloads:
 github: classyham/3DS_DeadPixelChecker
 icon: https://raw.githubusercontent.com/classyham/3DS_DeadPixelChecker/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/classyham/3DS_DeadPixelChecker/refs/heads/main/icon.png
+image_length: 2970
 layout: app
 llm_generation: unknown
 screenshots:
@@ -38,6 +39,5 @@ update_notes: '<p dir="auto">The initial release.</p>
 updated: '2025-03-11T18:59:50Z'
 version: '1.0'
 version_title: 1.0.0
-wiki: https://github.com/classyham/3DS_DeadPixelChecker/wiki
 ---
 Cycles through colours to check for dead (sub)pixels
