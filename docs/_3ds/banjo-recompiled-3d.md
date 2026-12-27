@@ -3,6 +3,8 @@ author: oneup03
 avatar: https://avatars.githubusercontent.com/u/53631102?v=4
 categories:
 - game
+color: '#918779'
+color_bg: '#80776a'
 created: '2026-05-09T21:13:24Z'
 description: 3DS Port of Banjo-Kazooie made using rt64-3ds
 download_filter: ^BanjoRecompiled3D-3ds\.cia$|^BanjoRecomp\.3dsx$

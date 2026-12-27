@@ -3,6 +3,8 @@ author: Max Bolhar
 avatar: https://avatars.githubusercontent.com/u/38209425?v=4
 categories:
 - utility
+color: '#4f4c55'
+color_bg: '#4f4c55'
 created: '2026-11-08T07:44:38Z'
 description: Record games, the HOME Menu and apps on your 3DS
 download_page: https://github.com/BolgarMaxym97/3ds-recorder/releases

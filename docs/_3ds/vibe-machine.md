@@ -5,6 +5,8 @@ categories:
 - game
 - app
 - media
+color: '#7b8898'
+color_bg: '#677280'
 created: '2026-11-20T11:55:40Z'
 description: 'Vibe Machine: a loud 90s pocket synth & groovebox for the Nintendo 3DS
   (homebrew), powered by AMY'
@@ -29,6 +31,7 @@ downloads:
 github: noble1911/vibe-machine
 icon: https://raw.githubusercontent.com/noble1911/vibe-machine/main/cia/icon.png
 image: https://raw.githubusercontent.com/noble1911/vibe-machine/main/docs/images/banner.png
+image_length: 1051584
 layout: app
 license: mit
 license_name: MIT License

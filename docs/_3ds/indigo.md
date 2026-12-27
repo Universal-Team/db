@@ -3,6 +3,8 @@ author: Ewan Croft
 avatar: https://avatars.githubusercontent.com/u/156911937?v=4
 categories:
 - app
+color: '#c4dfce'
+color_bg: '#708076'
 created: '2026-10-02T22:29:06Z'
 description: A native Bluesky client for the Nintendo 3DS.
 download_filter: ^indigo\.3dsx$

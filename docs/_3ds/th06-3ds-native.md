@@ -21,6 +21,7 @@ downloads:
 github: Faveing2/th06-3ds-native
 icon: https://raw.githubusercontent.com/Faveing2/th06-3ds-native/main/icon.png
 image: https://raw.githubusercontent.com/Faveing2/th06-3ds-native/main/graphics/banner.png
+image_length: 21906
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

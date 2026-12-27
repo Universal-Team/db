@@ -21,6 +21,7 @@ downloads:
 github: git-effl/Tux-Paddle
 icon: https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/icon.png
 image: https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/3ds/banner.png
+image_length: 19775
 layout: app
 license: 'Main App: lgpl-3.0 / mit /fonts: cc by-sa 3.0 / sil ofl '
 license_name: 'Main App: GNU Lesser General Public License v3.0 / MIT License / Fonts:

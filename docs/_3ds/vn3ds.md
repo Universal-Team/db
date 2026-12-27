@@ -23,6 +23,7 @@ downloads:
 github: Pedro8b/VN3DS
 icon: https://raw.githubusercontent.com/Pedro8b/VN3DS/main/icon.png
 image: https://raw.githubusercontent.com/Pedro8b/VN3DS/main/cia/banner.png
+image_length: 6923
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

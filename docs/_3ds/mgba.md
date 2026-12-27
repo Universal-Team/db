@@ -3,6 +3,8 @@ author: mGBA
 avatar: https://avatars.githubusercontent.com/u/10085927?v=4
 categories:
 - emulator
+color: '#503a7e'
+color_bg: '#503a7e'
 created: '2014-12-09T21:37:23Z'
 description: mGBA Game Boy Advance Emulator
 download_page: https://github.com/mgba-emu/mgba/releases
@@ -15,6 +17,7 @@ eval_notes_md: true
 github: mgba-emu/mgba
 icon: https://raw.githubusercontent.com/mgba-emu/mgba/master/res/mgba-48.png
 image: https://raw.githubusercontent.com/mgba-emu/mgba/master/res/mgba-256.png
+image_length: 43839
 layout: app
 license: mpl-2.0
 license_name: Mozilla Public License 2.0

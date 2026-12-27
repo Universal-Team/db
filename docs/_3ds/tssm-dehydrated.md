@@ -4,6 +4,8 @@ autogen_scripts: false
 avatar: https://avatars.githubusercontent.com/u/353899193?v=4
 categories:
 - game
+color: '#563d20'
+color_bg: '#563d20'
 created: '2026-11-14T05:32:44Z'
 description: An unofficial New 3DS port of The SpongeBob SquarePants Movie Videogame,
   built on its matching decompilation. Bring your own game files.
@@ -64,6 +66,7 @@ downloads:
 github: aidp2/tssm-ports
 icon: https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_icon.png
 image: https://raw.githubusercontent.com/aidp2/tssm-ports/3ds/dist/3ds/cia_banner_dehydrated.png
+image_length: 3297
 layout: app
 license: cc0-1.0
 license_name: Creative Commons Zero v1.0 Universal

@@ -4,6 +4,8 @@ autogen_scripts: true
 avatar: https://avatars.githubusercontent.com/u/328761401?v=4
 categories:
 - game
+color: '#5c301a'
+color_bg: '#5c301a'
 created: '2026-11-13T13:20:42Z'
 description: A Recompilation of Conker's Bad Fur Day for 3DS
 download_filter: ^conker-3ds-recomp-.*\.cia$
@@ -16,6 +18,7 @@ downloads:
 github: Raihwy3/Conker3DSRecomp
 icon: https://raw.githubusercontent.com/Raihwy3/Conker3DSRecomp/main/game/platform/3ds/icon-c-logo.png
 image: https://raw.githubusercontent.com/Raihwy3/Conker3DSRecomp/main/game/platform/3ds/icon-c-logo.png
+image_length: 3338
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
