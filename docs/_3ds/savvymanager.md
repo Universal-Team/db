@@ -4,8 +4,6 @@ avatar: https://avatars.githubusercontent.com/u/16110127?v=4
 categories:
 - utility
 - save-tool
-color: '#e2afbc'
-color_bg: '#80636a'
 created: '2019-11-13T20:37:19Z'
 description: An editor/save manager for the Girls Mode/Girls Style/Style Savvy/Style
   Boutique games, on Nintendo 3DS
@@ -22,7 +20,6 @@ downloads:
 github: RocketRobz/SavvyManager
 icon: https://raw.githubusercontent.com/RocketRobz/SavvyManager/master/app/icon.png
 image: https://raw.githubusercontent.com/RocketRobz/SavvyManager/master/app/banner.png
-image_length: 42810
 layout: app
 license: mit
 license_name: MIT License

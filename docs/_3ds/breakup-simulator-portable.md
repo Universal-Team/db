@@ -16,7 +16,6 @@ downloads:
 github: Dangerbites/BreakupSimulator3DS
 icon: https://raw.githubusercontent.com/Dangerbites/BreakupSimulator3DS/main/breakup-icon.png
 image: https://raw.githubusercontent.com/Dangerbites/BreakupSimulator3DS/main/breakup-banner.png
-image_length: 58937
 layout: app
 license: mit
 license_name: MIT License

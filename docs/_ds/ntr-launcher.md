@@ -37,6 +37,7 @@ update_notes: '<ul dir="auto">
 updated: '2026-12-20T02:45:36Z'
 version: '3.3'
 version_title: 3.3 Release Build
+wiki: https://github.com/ApacheThunder/NTR_Launcher/wiki
 ---
 A DS Slot-1 Launcher. Original code from NitroHax but with cheat engine/menu stripped out. Useful for launching older DS flashcarts.
 Credits go to Chishm for NitroHax which this source is based from and WinterMute for dslink source/reset code.

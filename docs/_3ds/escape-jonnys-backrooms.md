@@ -22,7 +22,6 @@ downloads:
 github: Pixel6763/Escape-Jonny-s-Backrooms-3DS
 icon: https://raw.githubusercontent.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS/main/icon.png
 image: https://raw.githubusercontent.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS/main/icon.png
-image_length: 3375
 layout: app
 llm_generation: unknown
 qr:
@@ -67,6 +66,7 @@ update_notes: '<p dir="auto">Version 2.1.0: The Level Editor</p>
 updated: '2026-10-04T02:09:26Z'
 version: v2.1.0
 version_title: 2.1.0
+wiki: https://github.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS/wiki
 ---
 ### Installation instructions
 

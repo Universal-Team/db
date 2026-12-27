@@ -3,25 +3,22 @@ author: isledecomp
 avatar: https://avatars.githubusercontent.com/u/93691320?v=4
 categories:
 - game
-color: '#868649'
-color_bg: '#808045'
 created: '2024-05-16T23:08:15Z'
 description: A portable version of LEGO Island (1997)
 download_filter: (\.3dsx|\.cia)
 download_page: https://github.com/isledecomp/isle-portable/releases
 downloads:
   isle.3dsx:
-    size: 3120588
+    size: 3121580
     size_str: 2 MiB
     url: https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx
   isle.cia:
-    size: 2236864
+    size: 2237376
     size_str: 2 MiB
     url: https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia
 github: isledecomp/isle-portable
 icon: https://github.com/isledecomp/isle-portable/raw/master/packaging/3ds/icon.png
 image: https://github.com/isledecomp/isle-portable/raw/master/packaging/3ds/banner.png
-image_length: 18083
 layout: app
 license: lgpl-3.0
 license_name: GNU Lesser General Public License v3.0
@@ -32,14 +29,14 @@ preinstall_message: 'An existing copy of LEGO Island is required to use this pro
 qr:
   isle.cia: https://db.universal-team.net/assets/images/qr/isle-cia.png
 source: https://github.com/isledecomp/isle-portable
-stars: 1124
+stars: 1125
 systems:
 - 3DS
 title: LEGO Island
 unique_ids:
 - '0x76E7E'
-update_notes: '<p dir="auto">GitHub Actions build log: <a href="https://github.com/isledecomp/isle-portable/actions/runs/51981446490">https://github.com/isledecomp/isle-portable/actions/runs/51981446490</a></p>'
-updated: '2026-12-26T17:50:41Z'
+update_notes: '<p dir="auto">GitHub Actions build log: <a href="https://github.com/isledecomp/isle-portable/actions/runs/52042162528">https://github.com/isledecomp/isle-portable/actions/runs/52042162528</a></p>'
+updated: '2026-12-27T02:32:10Z'
 version: continuous
 version_title: Continuous build
 wiki: https://github.com/isledecomp/isle-portable/wiki

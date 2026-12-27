@@ -3,14 +3,11 @@ author: Jake Lindsey
 avatar: https://avatars.githubusercontent.com/u/49038292?v=4
 categories:
 - game
-color: '#316938'
-color_bg: '#316938'
 created: '2026-08-19T01:14:54Z'
 download_filter: emerald-online-3ds\.(cia|3dsx)
 github: xlindseyj/emerald-online-3ds
 icon: https://raw.githubusercontent.com/xlindseyj/emerald-online-3ds/main/assets/emerald-online-3ds-icon-512.png
 image: https://raw.githubusercontent.com/xlindseyj/emerald-online-3ds/main/assets/emerald-online-3ds-banner-720.png
-image_length: 593653
 layout: app
 license: other
 license_name: Other
@@ -29,6 +26,7 @@ systems:
 - 3DS
 title: emerald-online-3ds
 updated: '---'
+wiki: https://github.com/xlindseyj/emerald-online-3ds/wiki
 ---
 Emerald Online 3DS is a clean-room homebrew framework that adds online presence to your own legally obtained Pokémon Emerald (US) cartridge dump running on Nintendo 3DS.
 

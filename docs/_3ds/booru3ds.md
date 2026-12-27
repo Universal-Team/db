@@ -3,8 +3,6 @@ author: MisakiP_
 avatar: https://avatars.githubusercontent.com/u/255575508?v=4
 categories:
 - media
-color: '#cda288'
-color_bg: '#806555'
 created: '2026-08-21T20:49:41Z'
 description: A Safebooru and Konachan API client for the Nintendo 3DS. (SFW)
 download_page: https://github.com/Misakii-P/Booru3DS/releases

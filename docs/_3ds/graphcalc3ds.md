@@ -3,8 +3,6 @@ author: Sparkette
 avatar: https://avatars.githubusercontent.com/u/687313?v=4
 categories:
 - app
-color: '#becdda'
-color_bg: '#6f7880'
 created: '2015-10-04T00:18:09Z'
 description: Simple graphing calculator for 3DS
 download_page: https://github.com/flarn2006/graphcalc3ds/releases
@@ -20,7 +18,6 @@ downloads:
 github: flarn2006/graphcalc3ds
 icon: https://raw.githubusercontent.com/flarn2006/GraphCalc3DS/master/icon.png
 image: https://raw.githubusercontent.com/flarn2006/GraphCalc3DS/master/banner.png
-image_length: 48710
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -50,22 +47,23 @@ update_notes: '<p dir="auto">Small release to fix a bug in version 1.5. The bug 
 updated: '2016-12-03T21:05:23Z'
 version: v1.5.1
 version_title: Version 1.5.1
+wiki: https://github.com/flarn2006/GraphCalc3DS/wiki
 ---
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>GraphCalc3DS.3dsx</summary>
-<ol>
-<li>Download <code>GraphCalc3DS_3DSX.zip</code></li>
-<li>Extract <code>/GraphCalc3DS.3dsx</code> from the zip to <code>/3ds/GraphCalc3DS.3dsx</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>GraphCalc3DS.cia</summary>
 <ol>
 <li>Download <code>GraphCalc3DS.cia</code> to <code>/cias/GraphCalc3DS.cia</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/GraphCalc3DS.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>GraphCalc3DS.3dsx</summary>
+<ol>
+<li>Download <code>GraphCalc3DS_3DSX.zip</code></li>
+<li>Extract <code>/GraphCalc3DS.3dsx</code> from the zip to <code>/3ds/GraphCalc3DS.3dsx</code> on your SD card</li>
 </ol>
 </details>
 

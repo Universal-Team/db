@@ -3,8 +3,6 @@ author: Manuel Rodríguez Matesanz
 avatar: https://avatars.githubusercontent.com/u/17181899?v=4
 categories:
 - game
-color: '#5f9478'
-color_bg: '#528067'
 created: '2017-08-26T12:59:26Z'
 description: T-Rekt for 3DS in C++
 download_page: https://github.com/Manurocker95/TRekt_3D/releases
@@ -36,4 +34,5 @@ update_notes: <p dir="auto">Just one meteorite falls. Debug Mode activated by de
 updated: '2017-08-26T15:39:19Z'
 version: '1.0'
 version_title: '1.0'
+wiki: https://github.com/Manurocker95/TRekt_3D/wiki
 ---

@@ -20,7 +20,6 @@ downloads:
 github: badluma/Hackertyper3DS
 icon: https://raw.githubusercontent.com/badluma/Hackertyper3DS/main/assets/icon.png
 image: https://raw.githubusercontent.com/badluma/Hackertyper3DS/main/assets/banner.png
-image_length: 9817
 layout: app
 license: mit
 license_name: MIT License
@@ -36,6 +35,7 @@ update_notes: '<p dir="auto"><strong>Full Changelog</strong>: <a href="https://g
 updated: '2026-06-28T14:41:55Z'
 version: v1.0.0
 version_title: v1.0.0
+wiki: https://github.com/badluma/Hackertyper3DS/wiki
 ---
 # Hackertyper3DS
 

@@ -40,4 +40,5 @@ update_notes: <p dir="auto">v1.3 adds stereoscopic 3D</p>
 updated: '2026-07-27T13:18:04Z'
 version: V1.3
 version_title: BlockBlast3DS v1.3
+wiki: https://github.com/TheFilipcom4607/BlockBlast-3DS/wiki
 ---

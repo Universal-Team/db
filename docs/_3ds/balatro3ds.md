@@ -3,8 +3,6 @@ author: Gazpacho
 avatar: https://avatars.githubusercontent.com/u/29783694?v=4
 categories:
 - game
-color: '#764a4e'
-color_bg: '#764a4e'
 created: '2026-03-15T00:40:50Z'
 description: A fanmade Balatro clone for the 3DS
 download_page: https://github.com/idkhan/Balatro3DS/releases
@@ -20,7 +18,6 @@ downloads:
 github: idkhan/Balatro3DS
 icon: https://raw.githubusercontent.com/idkhan/Balatro3DS/refs/heads/main/resources/textures/1x/icon.png
 image: https://raw.githubusercontent.com/idkhan/Balatro3DS/refs/heads/main/banner.png
-image_length: 67130
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -66,6 +63,7 @@ update_notes: '<a target="_blank" rel="noopener noreferrer" href="https://github
 updated: '2026-12-06T00:15:10Z'
 version: v2.0.8-base
 version_title: Version 2.0.8
+wiki: https://github.com/idkhan/Balatro3DS/wiki
 ---
 The poker roguelike. Balatro is a hypnotically satisfying deckbuilder where you play illegal poker hands, discover game-changing jokers, and trigger adrenaline-pumping, outrageous combos, now on the 3DS.
 

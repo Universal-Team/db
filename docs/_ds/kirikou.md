@@ -3,8 +3,6 @@ author: rayasticot
 avatar: https://avatars.githubusercontent.com/u/88832503?v=4
 categories:
 - game
-color: '#4a2110'
-color_bg: '#4a2110'
 created: '2021-10-03T19:38:32Z'
 description: Explore the city of Bohicon and talk to the villagers ! /!\ A bit of
   gore (low-resolution) /!\
@@ -19,9 +17,8 @@ downloads:
     size_str: 7 MiB
     url: https://github.com/rayasticot/kirikou/releases/download/v1.0.2/kirikou2.nds
 github: rayasticot/kirikou
-icon: https://db.universal-team.net/assets/images/icons/kirikou.png
-image: https://db.universal-team.net/assets/images/icons/kirikou.png
-image_length: 632
+icon: https://raw.githubusercontent.com/rayasticot/kirikou/main/icon.bmp
+image: https://raw.githubusercontent.com/rayasticot/kirikou/main/icon.bmp
 layout: app
 llm_generation: 'no'
 qr:

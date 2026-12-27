@@ -16,7 +16,6 @@ downloads:
 github: Ryuzaki-MrL/RomFS-Explorer
 icon: https://raw.githubusercontent.com/Ryuzaki-MrL/RomFS-Explorer/master/meta/icon.png
 image: https://raw.githubusercontent.com/Ryuzaki-MrL/RomFS-Explorer/master/meta/banner.png
-image_length: 19162
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -33,6 +32,7 @@ update_notes: <p dir="auto">This release fixes files being overwritten even if y
 updated: '2016-09-23T00:16:29Z'
 version: v1.0.1
 version_title: Hotfix release
+wiki: https://github.com/Ryuzaki-MrL/RomFS-Explorer/wiki
 ---
 ### Installation instructions
 

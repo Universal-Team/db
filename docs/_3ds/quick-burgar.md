@@ -3,8 +3,6 @@ author: Oliwier098PL
 avatar: https://avatars.githubusercontent.com/u/178480450?v=4
 categories:
 - game
-color: '#de5a13'
-color_bg: '#80340b'
 created: '2026-05-05T20:42:13Z'
 description: A Homebrew game for the 3DS about cooking in a limited time.
 download_page: https://github.com/Oliwier098PL/Quick-Burgar/releases
@@ -130,6 +128,7 @@ update_notes: '<h2 dir="auto">I''m really sorry about the controls...</h2>
 updated: '2026-06-04T18:07:45Z'
 version: v0.3.0-alpha
 version_title: v0.3.0-alpha
+wiki: https://github.com/Oliwier098PL/Quick-Burgar/wiki
 ---
 A Homebrew game for the 3DS about cooking in limited time.
 You work in a fast food restaurant, customers here are not patient.

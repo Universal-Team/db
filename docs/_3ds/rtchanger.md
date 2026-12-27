@@ -25,7 +25,6 @@ downloads:
 github: Storm-Eagle20/RTChanger
 icon: https://raw.githubusercontent.com/Storm-Eagle20/RTChanger/master/assets/logo.png
 image: https://raw.githubusercontent.com/Storm-Eagle20/RTChanger/master/assets/banner.png
-image_length: 134009
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -45,4 +44,5 @@ update_notes: <p dir="auto">Please read the README.md before attempting to use t
 updated: '2017-07-31T14:06:14Z'
 version: '1.0'
 version_title: RTChanger v1.0
+wiki: https://github.com/Storm-Eagle20/RTChanger/wiki
 ---

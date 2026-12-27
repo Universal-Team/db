@@ -55,5 +55,6 @@ update_notes: <p dir="auto">new icon</p>
 updated: '2025-08-02T04:49:14Z'
 version: v2.1.0
 version_title: v2.1.0
+wiki: https://github.com/korbosoft/ds-micpassthrough/wiki
 ---
 Pass a Nintendo DS microphone to your PC

@@ -52,4 +52,5 @@ update_notes: '<p dir="auto"><em>The latest version of the GameYob port for the 
 updated: '2021-10-09T18:40:44Z'
 version: 1.0.8
 version_title: 1.0.8
+wiki: https://github.com/SombrAbsol/GameYob-3DS/wiki
 ---

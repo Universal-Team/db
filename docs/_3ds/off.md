@@ -3,8 +3,6 @@ author: fauxfennec
 avatar: https://avatars.githubusercontent.com/u/141457878?v=4
 categories:
 - game
-color: '#8c8c8c'
-color_bg: '#808080'
 created: '2024-06-12T12:16:57Z'
 download_page: https://github.com/fauxfennec/OFF3DS/releases
 downloads:
@@ -33,6 +31,7 @@ update_notes: <p dir="auto">miaou</p>
 updated: '2024-06-12T12:24:05Z'
 version: v1.0
 version_title: v1.0
+wiki: https://github.com/fauxfennec/OFF3DS/wiki
 ---
 A 3DS port of **OFF,** the cult classic 2008 surrealist RPG by Mortis Ghost. Built via [Easy3DS.](https://github.com/msikma/Easy3DS)
 

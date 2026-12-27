@@ -4,8 +4,6 @@ avatar: https://avatars.githubusercontent.com/u/288748141?v=4
 banner: https://raw.githubusercontent.com/quatric/3DS-DNS-Switcher/main/standalone/assets/banner-v3.png
 categories:
 - utility
-color: '#357cc1'
-color_bg: '#235280'
 created: '2026-08-29T23:53:44Z'
 description: A Nintendo 3DS application for quickly switching the DNS used by existing
   Wi-Fi connections.
@@ -22,7 +20,6 @@ downloads:
 github: quatric/3DS-DNS-Switcher
 icon: https://raw.githubusercontent.com/quatric/3DS-DNS-Switcher/main/standalone/assets/icon-v2.png
 image: https://raw.githubusercontent.com/quatric/3DS-DNS-Switcher/main/standalone/assets/icon-v2.png
-image_length: 3562
 layout: app
 llm_generation: 'yes'
 qr:
@@ -46,6 +43,7 @@ update_notes: '<h2 dir="auto">What''s new</h2>
 updated: '2026-09-28T18:15:31Z'
 version: v1.1
 version_title: v1.1
+wiki: https://github.com/quatric/3DS-DNS-Switcher/wiki
 ---
 A Nintendo 3DS application for quickly switching the DNS used by existing Wi-Fi connections.
 

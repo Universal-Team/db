@@ -3,8 +3,6 @@ author: dodosiiii
 avatar: https://avatars.githubusercontent.com/u/199525822?v=4
 categories:
 - app
-color: '#2e3d5d'
-color_bg: '#2e3d5d'
 created: '2026-10-11T11:59:39Z'
 description: C’est un navigateur pour la New Nintendo 3DS, pour le moment.
 download_page: https://github.com/dodosiiii/Pixelnaute/releases
@@ -24,7 +22,6 @@ downloads:
 github: dodosiiii/Pixelnaute
 icon: https://raw.githubusercontent.com/dodosiiii/Pixelnaute/main/assets/icon.png
 image: https://raw.githubusercontent.com/dodosiiii/Pixelnaute/main/assets/icon.png
-image_length: 2125
 layout: app
 license: other
 license_name: Pixelnaute Attribution License (custom)

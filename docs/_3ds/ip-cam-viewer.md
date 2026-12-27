@@ -22,7 +22,6 @@ downloads:
 github: MC-Gaming-59o/Homebrew-3DS-IP-Webcam-Viewer
 icon: https://raw.githubusercontent.com/MC-Gaming-59o/Homebrew-3DS-IP-Webcam-Viewer/main/icon.png
 image: https://raw.githubusercontent.com/MC-Gaming-59o/Homebrew-3DS-IP-Webcam-Viewer/main/icon.png
-image_length: 3574
 layout: app
 license: mit
 license_name: MIT License

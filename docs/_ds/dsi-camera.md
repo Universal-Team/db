@@ -3,8 +3,6 @@ author: Pk11
 avatar: https://avatars.githubusercontent.com/u/41608708?v=4
 categories:
 - utility
-color: '#676967'
-color_bg: '#676967'
 created: '2020-08-03T07:14:58Z'
 description: A simple example homebrew app that can use the DSi's cameras
 download_page: https://github.com/Epicpkmn11/dsi-camera/releases
@@ -18,8 +16,8 @@ downloads:
     size_str: 281 KiB
     url: https://github.com/Epicpkmn11/dsi-camera/releases/download/v1.1.0/dsi-camera.nds
 github: Epicpkmn11/dsi-camera
-icon: https://db.universal-team.net/assets/images/icons/dsi-camera.png
-image: https://db.universal-team.net/assets/images/icons/dsi-camera.png
+icon: https://raw.githubusercontent.com/Epicpkmn11/dsi-camera/master/icon.bmp
+image: https://raw.githubusercontent.com/Epicpkmn11/dsi-camera/master/icon.bmp
 image_length: 630
 layout: app
 license: unlicense

@@ -3,8 +3,6 @@ author: MechanicalDragon / Volkan Turkut
 avatar: https://avatars.githubusercontent.com/u/52756666?v=4
 categories:
 - utility
-color: '#646a92'
-color_bg: '#575d80'
 created: '2026-05-13T23:41:34Z'
 description: Generate and Install NDS Forwarders
 download_page: https://github.com/volkanturkut/NDSForwarder/releases
@@ -16,7 +14,6 @@ downloads:
 github: volkanturkut/NDSForwarder
 icon: https://raw.githubusercontent.com/volkanturkut/ndsForwarder/refs/heads/master/icon.png
 image: https://raw.githubusercontent.com/volkanturkut/ndsForwarder/refs/heads/master/icon.png
-image_length: 1089
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

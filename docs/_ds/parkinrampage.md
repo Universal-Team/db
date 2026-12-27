@@ -3,19 +3,15 @@ author: Tim 'Mighty Max' Seidel
 avatar: https://avatars.githubusercontent.com/u/16925975?v=4
 categories:
 - game
-color: '#6e7882'
-color_bg: '#6c7680'
 created: '2020-12-14T13:09:57Z'
 description: A classic puzzle game. Your goal is to move all cars out of the way,
   so the police can leave the parking lot.
 download_page: https://github.com/DesperateProgrammer/ParkingRampage
 downloads:
   ParkingRampage.nds:
-    size: 691200
-    size_str: 675 KiB
     url: https://github.com/DesperateProgrammer/ParkingRampage/raw/main/ParkingRampage.nds
 github: DesperateProgrammer/ParkingRampage
-icon: https://db.universal-team.net/assets/images/icons/parkinrampage.png
+icon: https://raw.githubusercontent.com/DesperateProgrammer/ParkingRampage/main/icon.bmp
 image: https://raw.githubusercontent.com/DesperateProgrammer/ParkingRampage/main/gfx/title.png
 image_length: 23442
 layout: app

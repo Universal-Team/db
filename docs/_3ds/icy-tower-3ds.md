@@ -3,8 +3,6 @@ author: breakgimme
 avatar: https://avatars.githubusercontent.com/u/30757793?v=4
 categories:
 - game
-color: '#37466e'
-color_bg: '#37466e'
 created: '2026-09-28T17:25:01Z'
 description: Open-source Icy Tower remake
 download_page: https://github.com/breakgimme/icytower-3ds/releases
@@ -20,7 +18,6 @@ downloads:
 github: breakgimme/icytower-3ds
 icon: https://raw.githubusercontent.com/breakgimme/icytower-3ds/refs/heads/master/icon.png
 image: https://raw.githubusercontent.com/breakgimme/icytower-3ds/refs/heads/master/banner.png
-image_length: 807
 layout: app
 license: mit
 license_name: MIT License

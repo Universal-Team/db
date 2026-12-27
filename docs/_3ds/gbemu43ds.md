@@ -3,8 +3,6 @@ author: TS-DEV-DEBUG-V2
 avatar: https://avatars.githubusercontent.com/u/266275506?v=4
 categories:
 - emulator
-color: '#796f7e'
-color_bg: '#796f7e'
 created: '2026-07-15T18:04:49Z'
 description: Gameboy emulator for the 3DS with lots of features like gameshark codes,
   game genie codes, gameboy printer emulator, and more 2 come !!
@@ -21,7 +19,6 @@ downloads:
 github: TS-DEV-DEBUG-V2/GBEMU43DS
 icon: https://raw.githubusercontent.com/TS-DEV-DEBUG-V2/GBEMU43DS/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/TS-DEV-DEBUG-V2/GBEMU43DS/refs/heads/main/banner.png
-image_length: 11823
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

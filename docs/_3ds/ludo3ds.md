@@ -3,8 +3,6 @@ author: StackZ
 avatar: https://avatars.githubusercontent.com/u/47382115?v=4
 categories:
 - game
-color: '#675f5d'
-color_bg: '#675f5d'
 created: '2020-10-11T22:29:51Z'
 description: Ein Ludo klon für den Nintendo 3DS.
 download_page: https://github.com/SuperSaiyajinStackZ/Ludo3DS/releases
@@ -128,6 +126,7 @@ update_notes: '<p dir="auto">This is Ludo3DS v0.4.0 which in my opinion is the f
 updated: '2021-01-24T23:00:01Z'
 version: v0.4.0
 version_title: StackDay Release!
+wiki: https://github.com/SuperSaiyajinStackZ/Ludo3DS/wiki
 ---
 > The game is playable in Deutsch and English
 

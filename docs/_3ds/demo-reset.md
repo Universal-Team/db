@@ -3,8 +3,6 @@ author: NPX-I7/Tobi
 avatar: https://avatars.githubusercontent.com/u/62360113?v=4
 categories:
 - utility
-color: '#e2e6cd'
-color_bg: '#7d8072'
 created: '2020-07-16T14:29:41Z'
 description: This app resets the democounter of the 3ds
 download_page: https://github.com/NPXTobi/Demo-Reset/releases
@@ -36,5 +34,6 @@ update_notes: <p dir="auto">The first version of Demo-Reset. Have Fun.</p>
 updated: '2020-07-16T15:14:32Z'
 version: 1.0.0
 version_title: 1.0.0
+wiki: https://github.com/NPXTobi/Demo-Reset/wiki
 ---
 App To reset the Democounter of the 3ds Console

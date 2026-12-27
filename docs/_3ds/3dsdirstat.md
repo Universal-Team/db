@@ -4,8 +4,6 @@ avatar: https://avatars.githubusercontent.com/u/18203032?v=4
 categories:
 - app
 - utility
-color: '#a7b9dc'
-color_bg: '#616b80'
 created: '2026-11-18T18:12:29Z'
 description: Visualize and manage the space taken by files on your 3DS
 download_page: https://github.com/Phibonacci/3dsDirStat/releases
@@ -21,7 +19,6 @@ downloads:
 github: Phibonacci/3dsDirStat
 icon: https://raw.githubusercontent.com/Phibonacci/3dsDirStat/refs/heads/main/assets/icon.png
 image: https://raw.githubusercontent.com/Phibonacci/3dsDirStat/refs/heads/main/assets/banner.png
-image_length: 13374
 layout: app
 license: MIT
 license_name: MIT License

@@ -59,6 +59,7 @@ update_notes: '<p dir="auto">For <strong>New 3DS / New 3DS XL / New 2DS XL</stro
 updated: '2026-11-04T18:27:10Z'
 version: v0.5.8
 version_title: 'Terraria 3D v0.5.8 (New 3DS): Cursor style is full manual mining'
+wiki: https://github.com/mattvideoproductions/Terraria3D/wiki
 ---
 A Luma3DS 3GX plugin for Terraria (USA), title ID **000400000016A900**, updated to **v5.6.0**. Adds layered stereoscopic depth, inventory sorting, larger stacks and other quality-of-life improvements.
 

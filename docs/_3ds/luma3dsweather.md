@@ -21,7 +21,6 @@ downloads:
 github: Dzhmelyk135/Luma3DSWeather
 icon: https://raw.githubusercontent.com/Dzhmelyk135/Luma3DSWeather/main/icon.png
 image: https://raw.githubusercontent.com/Dzhmelyk135/Luma3DSWeather/main/icon.png
-image_length: 4982
 layout: app
 license: mit
 license_name: MIT License

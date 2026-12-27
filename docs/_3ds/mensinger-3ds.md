@@ -80,4 +80,5 @@ update_notes: '<p dir="auto">--Español--</p>
 updated: '2026-09-07T05:08:29Z'
 version: v1.0.2
 version_title: Mensinger 3DS v1.0.2
+wiki: https://github.com/GABXRIEL/Mensinger3DS-Backend/wiki
 ---

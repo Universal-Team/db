@@ -93,6 +93,7 @@ update_notes: '<p dir="auto">This is the sixth public release of rehid.</p>
 updated: '2026-04-05T15:10:32Z'
 version: v5.0
 version_title: v5.0 Sixth Release
+wiki: https://github.com/hax0kartik/rehid/wiki
 ---
 # Rehid
 

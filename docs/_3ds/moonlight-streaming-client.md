@@ -3,8 +3,6 @@ author: zoeyjodon
 avatar: https://avatars.githubusercontent.com/u/76182954?v=4
 categories:
 - utility
-color: '#91959a'
-color_bg: '#787b80'
 created: '2023-10-17T20:37:53Z'
 description: Gamestream client for the New 3DS
 download_page: https://github.com/zoeyjodon/moonlight-N3DS/releases
@@ -20,7 +18,6 @@ downloads:
 github: zoeyjodon/moonlight-N3DS
 icon: https://raw.githubusercontent.com/zoeyjodon/moonlight-N3DS/n3ds-main/3ds/res/ic_moonlight.png
 image: https://raw.githubusercontent.com/zoeyjodon/moonlight-N3DS/n3ds-main/3ds/res/banner.png
-image_length: 7154
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

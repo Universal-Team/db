@@ -3,8 +3,6 @@ author: TehFridge
 avatar: https://avatars.githubusercontent.com/u/85436576?v=4
 categories:
 - app
-color: '#43bb71'
-color_bg: '#2e804d'
 created: '2024-04-30T20:49:23Z'
 description: Get your Żappsy™ straight with Żappka3DS
 download_page: https://github.com/TehFridge/Zappka3DS/releases
@@ -20,7 +18,6 @@ downloads:
 github: TehFridge/Zappka3DS
 icon: https://raw.githubusercontent.com/TehFridge/Zappka3DS/refs/heads/main/meta/icon.png
 image: https://raw.githubusercontent.com/TehFridge/Zappka3DS/refs/heads/main/meta/icon.png
-image_length: 2679
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

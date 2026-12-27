@@ -3,8 +3,6 @@ author: Tristán Álvarez
 avatar: https://avatars.githubusercontent.com/u/76444200?v=4
 categories:
 - utility
-color: '#701515'
-color_bg: '#701515'
 created: '2025-03-16T17:58:10Z'
 description: Editor de texto para 3Ds. | Text Editor for 3DS
 download_page: https://github.com/Tristanabs/bandolero3ds/releases
@@ -20,7 +18,6 @@ downloads:
 github: Tristanabs/bandolero3ds
 icon: https://raw.githubusercontent.com/Tristanabs/bandolero3ds/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/Tristanabs/bandolero3ds/refs/heads/main/icon.png
-image_length: 2256
 layout: app
 license: mit
 license_name: MIT License

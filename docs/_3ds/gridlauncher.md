@@ -18,7 +18,6 @@ downloads:
 github: SuperDubious-SmallLabs/GridLauncher
 icon: https://raw.githubusercontent.com/SuperDubious-SmallLabs/GridLauncher/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/wiki/SuperDubious-SmallLabs/GridLauncher/images/logodefault.png
-image_length: 7346
 layout: app
 llm_generation: minor
 screenshots:

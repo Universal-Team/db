@@ -20,6 +20,7 @@ systems:
 - DS
 title: toolchaingenericds-multimediaplayer
 updated: '---'
+wiki: https://github.com/cotodevel/toolchaingenericds-multimediaplayer/wiki
 ---
 TGDS Multimedia Player, supported formats are:
 - IMA-ADPCM (Intel)/WAV/MP3/ (Up to 192K)AAC - M4A - M4B/Ogg/FLAC/NSF/SPC/GBS/+ others working. Streaming mp3, ogg and acc is stripped since itｴs 2019 and the DS does not support HTTPS (TLS1.2+)

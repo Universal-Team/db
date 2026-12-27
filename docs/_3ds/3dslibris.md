@@ -4,8 +4,6 @@ avatar: https://avatars.githubusercontent.com/u/8595185?v=4
 categories:
 - app
 - media
-color: '#bfa387'
-color_bg: '#806d5a'
 created: '2026-03-12T11:06:40Z'
 description: An ebook and manga reader for Nintendo 3DS
 download_page: https://github.com/RigleGit/3dslibris/releases
@@ -37,7 +35,6 @@ downloads:
 github: RigleGit/3dslibris
 icon: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png
 image: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/banner.png
-image_length: 48063
 layout: app
 license: other
 license_name: Other

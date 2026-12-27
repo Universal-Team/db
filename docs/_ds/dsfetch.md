@@ -3,8 +3,6 @@ author: xPsycho999
 avatar: https://avatars.githubusercontent.com/u/47577362?v=4
 categories:
 - utility
-color: '#535f6d'
-color_bg: '#535f6d'
 created: '2026-06-20T03:49:29Z'
 description: A fastfetch-style system information tool for the Nintendo DS/DSi (libnds).
   Port of 3ds-fastfetch.
@@ -17,7 +15,6 @@ downloads:
 github: xPsycho999/DSFetch
 icon: https://raw.githubusercontent.com/xPsycho999/DSFetch/main/icons/icon.png
 image: https://raw.githubusercontent.com/xPsycho999/DSFetch/main/icons/banner.png
-image_length: 2820
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

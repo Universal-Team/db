@@ -3,8 +3,6 @@ author: Ankush Singh
 avatar: https://avatars.githubusercontent.com/u/50258860?v=4
 categories:
 - utility
-color: '#cceeee'
-color_bg: '#6d8080'
 created: '2026-08-30T18:15:19Z'
 description: Download files straight onto your Nintendo 3DS from a URL or QR code
 download_filter: .(cia|3dsx)$
@@ -21,7 +19,6 @@ downloads:
 github: ankushKun/3dsDL
 icon: https://raw.githubusercontent.com/ankushKun/3dsDL/main/resources/icon-3dsdl.png
 image: https://raw.githubusercontent.com/ankushKun/3dsDL/main/resources/banner-3dsdl.png
-image_length: 17478
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

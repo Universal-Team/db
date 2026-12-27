@@ -34,6 +34,7 @@ update_notes: '<p dir="auto">No real functionality changes but the code has been
 updated: '2025-06-01T15:15:35Z'
 version: v0.0.2a
 version_title: Alpha (Cleaned up code)
+wiki: https://github.com/Maxbrick/budgieSSH/wiki
 ---
 A working SSH client for the 3DS!    
 SSH = Secure Shell Connection; remotely access your computer via a virtual terminal from which you have full remote access to it.

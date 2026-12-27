@@ -21,7 +21,6 @@ downloads:
 github: gamestabled/OoT3D_Randomizer
 icon: https://raw.githubusercontent.com/gamestabled/OoT3D_Randomizer/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/gamestabled/OoT3D_Randomizer/refs/heads/main/banner.png
-image_length: 92320
 layout: app
 license: other
 license_name: Other

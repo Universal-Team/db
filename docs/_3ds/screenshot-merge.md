@@ -3,8 +3,6 @@ author: ihaveahax
 avatar: https://avatars.githubusercontent.com/u/590576?v=4
 categories:
 - utility
-color: '#5fab70'
-color_bg: '#478054'
 created: '2015-12-10T01:06:58Z'
 description: screenshot merging tool for Nintendo 3DS
 download_page: https://github.com/ihaveamac/screenshot-merge/releases
@@ -20,7 +18,6 @@ downloads:
 github: ihaveamac/screenshot-merge
 icon: https://raw.githubusercontent.com/ihaveamac/screenshot-merge/master/resources/icon.png
 image: https://raw.githubusercontent.com/ihaveamac/screenshot-merge/master/resources/banner.png
-image_length: 14368
 layout: app
 license: mit
 license_name: MIT License
@@ -70,4 +67,5 @@ update_notes: '<ul dir="auto">
 updated: '2018-02-02T21:52:20Z'
 version: '1.4'
 version_title: screenshot merge 1.4
+wiki: https://github.com/ihaveamac/screenshot-merge/wiki
 ---

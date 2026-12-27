@@ -3,8 +3,6 @@ author: UnknownShadow200
 avatar: https://avatars.githubusercontent.com/u/51250960?v=4
 categories:
 - game
-color: '#c5c5c5'
-color_bg: '#808080'
 created: '2014-12-17T03:42:16Z'
 description: Custom Minecraft Classic / ClassiCube client written in C  from scratch
   (formerly ClassicalSharp in C#)
@@ -29,7 +27,7 @@ llm_generation: unknown
 qr:
   ClassiCube-3ds.cia: https://db.universal-team.net/assets/images/qr/classicube-3ds-cia.png
 source: https://github.com/ClassiCube/ClassiCube
-stars: 2118
+stars: 2119
 systems:
 - 3DS
 title: ClassiCube

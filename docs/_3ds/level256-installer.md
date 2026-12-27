@@ -3,8 +3,6 @@ author: Tekito_256
 avatar: https://avatars.githubusercontent.com/u/84363225?v=4
 categories:
 - game
-color: '#6babed'
-color_bg: '#3a5c80'
 created: '2025-03-14T13:34:59Z'
 download_page: https://github.com/Tekito-256/level256-installer/releases
 downloads:
@@ -15,7 +13,6 @@ downloads:
 github: Tekito-256/level256-installer
 icon: https://raw.githubusercontent.com/Tekito-256/level256-installer/refs/heads/main/assets/meta/icon.png
 image: https://raw.githubusercontent.com/Tekito-256/level256-installer/refs/heads/main/assets/meta/banner.png
-image_length: 7273
 layout: app
 license: other
 license_name: Other

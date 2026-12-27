@@ -28,4 +28,5 @@ update_notes: '<p dir="auto">Fixed name of app in homebrew launcher</p>
   <p dir="auto">thanks to TheMaskedMan on discord for notifying me</p>'
 updated: '2020-05-28T05:55:43Z'
 version: 1.0.1
+wiki: https://github.com/MechanicalDragon0687/3DS-ParentalUnlock/wiki
 ---

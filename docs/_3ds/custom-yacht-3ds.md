@@ -3,8 +3,6 @@ author: chalenged
 avatar: https://avatars.githubusercontent.com/u/2724215?v=4
 categories:
 - game
-color: '#7c6e5c'
-color_bg: '#7c6e5c'
 created: '2025-10-25T00:25:34Z'
 description: A customizable yacht dice game for the 3ds using lovepotion
 download_page: https://github.com/chalenged/custom-yacht-3ds/releases

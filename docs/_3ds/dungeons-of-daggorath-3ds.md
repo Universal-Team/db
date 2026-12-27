@@ -3,8 +3,6 @@ author: pyroticinsanity
 avatar: https://avatars.githubusercontent.com/u/1209016?v=4
 categories:
 - game
-color: '#2d2d2d'
-color_bg: '#2d2d2d'
 created: '2020-02-13T21:20:32Z'
 description: Dungeons of Daggorath for the 3DS
 download_page: https://github.com/pyroticinsanity/3dsdod/releases
@@ -61,5 +59,6 @@ update_notes: '<p dir="auto">Attached are a CIA and 3DSX file depending on what 
 updated: '2020-06-05T14:07:08Z'
 version: '1.1'
 version_title: Dungeons of Daggorath 3DS - 1.1
+wiki: https://github.com/pyroticinsanity/3dsdod/wiki
 ---
 A port of the TRS-80 game "Dungeons of Daggorath." The original game is controlled by typing commands on the computer, so they are assigned to the 3DS buttons in this port. You can also make custom commands when you press the L button.

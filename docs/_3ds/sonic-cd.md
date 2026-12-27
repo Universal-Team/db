@@ -20,7 +20,6 @@ downloads:
 github: Voxel9/Sonic-CD-11-3DS-Redux
 icon: https://raw.githubusercontent.com/Voxel9/Sonic-CD-11-3DS-Redux/refs/heads/3ds-2025/RSDKv3.3DS/res/icon.png
 image: https://raw.githubusercontent.com/Voxel9/Sonic-CD-11-3DS-Redux/refs/heads/3ds-2025/RSDKv3.3DS/res/banner.png
-image_length: 61771
 layout: app
 license: other
 license_name: Other

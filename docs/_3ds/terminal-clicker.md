@@ -3,8 +3,6 @@ author: Sophie
 avatar: https://avatars.githubusercontent.com/u/181731403?v=4
 categories:
 - game
-color: '#282828'
-color_bg: '#282828'
 created: '2025-01-30T15:43:53Z'
 description: Terminal Interface Clicker for the 3ds
 download_page: https://github.com/PyJulian/termiclicker3ds/releases
@@ -16,7 +14,6 @@ downloads:
 github: PyJulian/termiclicker3ds
 icon: https://raw.githubusercontent.com/PyJulian/termiclicker3ds/refs/heads/main/TerminalClicker/icon.png
 image: https://raw.githubusercontent.com/PyJulian/termiclicker3ds/refs/heads/main/TerminalClicker/icon.png
-image_length: 545
 layout: app
 license: mit
 license_name: MIT License

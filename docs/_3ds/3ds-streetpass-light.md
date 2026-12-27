@@ -16,7 +16,6 @@ downloads:
 github: DisLoPik/3DS-StreetPass-Light
 icon: https://raw.githubusercontent.com/DisLoPik/3DS-StreetPass-Light/refs/heads/master/icon.png
 image: https://raw.githubusercontent.com/DisLoPik/3DS-StreetPass-Light/refs/heads/master/icon.png
-image_length: 3737
 layout: app
 license: mit
 license_name: MIT License
@@ -29,4 +28,5 @@ title: 3DS StreetPass Light
 updated: '2026-08-09T01:27:00Z'
 version: v1.,0
 version_title: 1.0 Public
+wiki: https://github.com/DisLoPik/3DS-StreetPass-Light/wiki
 ---

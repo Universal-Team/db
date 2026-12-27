@@ -20,7 +20,6 @@ downloads:
 github: Menshion01/CSTimer-3DS
 icon: https://raw.githubusercontent.com/Menshion01/CSTimer-3DS/refs/heads/main/icon/icon.png
 image: https://raw.githubusercontent.com/Menshion01/CSTimer-3DS/refs/heads/main/icon/banner.png
-image_length: 8258
 layout: app
 license: apache-2.0
 license_name: Apache License 2.0
@@ -41,4 +40,5 @@ update_notes: <p dir="auto">Fixed scrambler and font.</p>
 updated: '2026-09-06T02:42:14Z'
 version: 1.2.0
 version_title: 1.2.0
+wiki: https://github.com/Menshion01/CSTimer-3DS/wiki
 ---

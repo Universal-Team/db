@@ -72,4 +72,5 @@ update_notes: '<h2 dir="auto">Meteo3DS v1.1.1 — Bug Fixes</h2>
 updated: '2026-12-24T18:23:36Z'
 version: v1.1.1
 version_title: Meteo3DS v1.1.1 — Bug Fixes
+wiki: https://github.com/xPsycho999/Meteo3DS/wiki
 ---

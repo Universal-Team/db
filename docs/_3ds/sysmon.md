@@ -3,8 +3,6 @@ author: Just-a-Spider
 avatar: https://avatars.githubusercontent.com/u/120763283?v=4
 categories:
 - utility
-color: '#3b3b3a'
-color_bg: '#3b3b3a'
 created: '2025-02-10T01:38:42Z'
 description: Turn your Nintendo 3DS into a secondary PC hardware monitor, macro pad,
   and virtual gamepad controller.

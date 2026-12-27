@@ -20,7 +20,6 @@ downloads:
 github: randomerz/Slider3DS
 icon: https://raw.githubusercontent.com/randomerz/Slider3DS/main/slider3ds.png
 image: https://raw.githubusercontent.com/randomerz/Slider3DS/main/tools/cia/banner.png
-image_length: 42348
 layout: app
 llm_generation: 'yes'
 qr:

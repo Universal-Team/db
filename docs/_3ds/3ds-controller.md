@@ -53,4 +53,5 @@ update_notes: '<p dir="auto">Skipped 4 versions bc i forgot to upload them</p>
 updated: '2025-09-26T01:08:03Z'
 version: v0.0.5
 version_title: Yes, i skipped 4 versions.
+wiki: https://github.com/icicle1133/3ds-Controller/wiki
 ---

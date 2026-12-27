@@ -3,8 +3,6 @@ author: Manuel Rodríguez Matesanz
 avatar: https://avatars.githubusercontent.com/u/17181899?v=4
 categories:
 - game
-color: '#6d7a68'
-color_bg: '#6d7a68'
 created: '2017-01-31T16:20:47Z'
 description: A monkey who wants to survive!
 download_page: https://github.com/Manurocker95/Evolution_Sav3D_Me/releases
@@ -36,4 +34,5 @@ update_notes: <p dir="auto">Changed the splash screen</p>
 updated: '2017-08-23T11:38:07Z'
 version: '1.1'
 version_title: 'A New Release '
+wiki: https://github.com/Manurocker95/Evolution_Sav3D_Me/wiki
 ---

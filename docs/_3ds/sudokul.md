@@ -3,8 +3,6 @@ author: Mode8fx
 avatar: https://avatars.githubusercontent.com/u/57763469?v=4
 categories:
 - game
-color: '#e65333'
-color_bg: '#802e1c'
 created: '2021-09-27T23:23:10Z'
 description: Sudoku made with SDL2
 download_page: https://github.com/Mode8fx/SuDokuL/releases
@@ -36,7 +34,6 @@ downloads:
 github: Mode8fx/SuDokuL
 icon: https://github.com/Mode8fx/SuDokuL/raw/main/SuDokuLVS2019/3ds/logo_icon_3ds_48.png
 image: https://github.com/Mode8fx/SuDokuL/raw/main/SuDokuLVS2019/3ds/banner_3ds.png
-image_length: 11596
 layout: app
 license: mit
 license_name: MIT License
@@ -100,19 +97,19 @@ A Sudoku game made with SDL2. Features 4 difficulty levels, 8 scrolling backgrou
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>SuDokuL.3dsx</summary>
-<ol>
-<li>Download <code>SuDokuL-v*-3ds.zip</code></li>
-<li>Extract <code>/SuDokuL-3ds/3ds/SuDokuL/SuDokuL.3dsx</code> from the zip to <code>/3ds/SuDokuL.3dsx</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>SuDokuL.cia</summary>
 <ol>
 <li>Download <code>SuDokuL-v*-3ds-cia.zip</code></li>
 <li>Extract <code>/SuDokuL-3ds-cia/cias/SuDokuL.cia</code> from the zip to <code>/cias/SuDokuL.cia</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/SuDokuL.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>SuDokuL.3dsx</summary>
+<ol>
+<li>Download <code>SuDokuL-v*-3ds.zip</code></li>
+<li>Extract <code>/SuDokuL-3ds/3ds/SuDokuL/SuDokuL.3dsx</code> from the zip to <code>/3ds/SuDokuL.3dsx</code> on your SD card</li>
 </ol>
 </details>
 

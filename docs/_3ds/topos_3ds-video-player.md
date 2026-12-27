@@ -19,7 +19,6 @@ downloads:
 github: mockmodular/topos_3ds-video-player
 icon: https://raw.githubusercontent.com/mockmodular/topos_3ds-video-player/main/resource/icon.png
 image: https://raw.githubusercontent.com/mockmodular/topos_3ds-video-player/main/resource/icon.png
-image_length: 5767
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

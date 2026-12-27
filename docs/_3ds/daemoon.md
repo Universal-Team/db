@@ -38,4 +38,5 @@ updated: '2026-09-12T13:14:10Z'
 version: v0.1.2
 version_title: Release v0.1.2
 website: https://daemoon.mir.sh
+wiki: https://github.com/mirusu400/DaeMoon/wiki
 ---

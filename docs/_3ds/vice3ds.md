@@ -67,6 +67,7 @@ updated: '2023-02-11T20:33:51Z'
 version: 2.4.2
 version_title: vice3DS v2.4.2 Senbei
 website: https://gbatemp.net/threads/release-vice3ds-c64-emulator.534830/
+wiki: https://github.com/badda71/vice3ds/wiki
 ---
 Port of the VICE C64 (x64) emulator to 3DS. VICE - the Versatile Commodore Emulator - http://vice-emu.sourceforge.net/
 

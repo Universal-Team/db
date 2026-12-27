@@ -22,7 +22,6 @@ downloads:
 github: 8-bitStudio/3d-jelly
 icon: https://raw.githubusercontent.com/8-bitStudio/3d-jelly/main/gfx/icon.png
 image: https://raw.githubusercontent.com/8-bitStudio/3d-jelly/main/gfx/icon.png
-image_length: 4191
 layout: app
 license: gpl-2.0
 license_name: GNU General Public License v2.0
@@ -86,6 +85,7 @@ update_notes: '<h2 dir="auto">Added</h2>
 updated: '2026-06-06T02:07:44Z'
 version: v0.4.2
 version_title: 3dJelly v0.4.2
+wiki: https://github.com/8-bitStudio/3d-jelly/wiki
 ---
 3dJelly is a Jellyfin client for Nintendo 3DS. It can connect to a Jellyfin server, browse libraries, and play video through server-side transcoding.
 

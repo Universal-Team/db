@@ -17,7 +17,6 @@ downloads:
 github: gearmo3ds/noisecommander3dsdemo
 icon: https://raw.githubusercontent.com/gearmo3ds/noisecommander3dsdemo/master/icon.png
 image: https://raw.githubusercontent.com/gearmo3ds/noisecommander3dsdemo/master/banner.png
-image_length: 40664
 layout: app
 llm_generation: 'no'
 qr:
@@ -56,6 +55,7 @@ updated: '2026-05-28T06:41:02Z'
 version: 0.1.11
 version_title: Last bugfixes before new GUI rewrite
 website: https://www.patreon.com/NoiseCommander3DS
+wiki: https://github.com/gearmo3ds/noisecommander3dsdemo/wiki
 ---
 Beat-making audio sequencer and DJ-tool
 

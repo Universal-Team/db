@@ -3,8 +3,6 @@ author: MisakiP_
 avatar: https://avatars.githubusercontent.com/u/255575508?v=4
 categories:
 - game
-color: '#84756f'
-color_bg: '#80716b'
 created: '2026-10-17T19:04:38Z'
 description: 'resceu princes from bigger gumba (Supra Mayro Bross: Legend of the Lost
   Kingdom remake for the Nintendo 3DS)'

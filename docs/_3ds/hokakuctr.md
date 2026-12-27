@@ -57,6 +57,7 @@ updated: '2024-04-02T17:28:11Z'
 version: v1.0.3
 version_title: v1.0.3
 website: https://pretendo.network/
+wiki: https://github.com/PretendoNetwork/HokakuCTR/wiki
 ---
 ## Usage
 

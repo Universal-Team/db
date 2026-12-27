@@ -22,7 +22,6 @@ downloads:
 github: Taifuoguru/CyberCamera
 icon: https://raw.githubusercontent.com/Taifuoguru/CyberCamera/main/%C4%B0con.jpg
 image: https://raw.githubusercontent.com/Taifuoguru/CyberCamera/main/Banner.jpg
-image_length: 1591
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

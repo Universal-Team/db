@@ -4,8 +4,6 @@ avatar: https://avatars.githubusercontent.com/u/57022113?v=4
 categories:
 - utility
 - save-tool
-color: '#ffde80'
-color_bg: '#806f40'
 created: '2023-11-06T22:32:04Z'
 description: Citrahold allows you to sync saves between Citra and your 3DS
 download_page: https://github.com/regimensocial/Citrahold-3DS/releases
@@ -59,6 +57,7 @@ update_notes: '<h1 dir="auto">PLEASE READ -&gt; SET YOUR TIME ZONE CORRECTLY IN 
 updated: '2024-12-24T03:06:39Z'
 version: v1.1.2
 version_title: Citrahold 3DS v1.1.2
+wiki: https://github.com/regimensocial/Citrahold-3DS/wiki
 ---
 Citrahold provides you with everything you need to easily move game saves from a physical 3DS to a 3DS emulator on your computer (and vice versa).
 

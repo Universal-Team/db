@@ -3,8 +3,6 @@ author: drummyfish, blitzdoughnuts
 avatar: https://avatars.githubusercontent.com/u/140563955?v=4
 categories:
 - game
-color: '#5a5064'
-color_bg: '#5a5064'
 created: '2025-03-09T23:02:59Z'
 description: A suckless FPS game developed by Miloslav Ciz, ported to the 3DS by me
   using devkitpro.

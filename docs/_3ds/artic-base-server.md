@@ -4,8 +4,6 @@ avatar: https://avatars.githubusercontent.com/u/188636407?v=4
 categories:
 - emulator
 - utility
-color: '#bdd4d4'
-color_bg: '#728080'
 created: '2024-05-12T17:18:02Z'
 description: A tool for broadcasting games from your console to a compatible 3DS emulator.
 download_page: https://github.com/PabloMK7/ArticBaseServer/releases
@@ -76,6 +74,7 @@ update_notes: '<ul>
 updated: '2024-07-16T21:01:32Z'
 version: v1.2.0
 version_title: The Fourth Release
+wiki: https://github.com/azahar-emu/ArticBaseServer/wiki
 ---
 Allows playing your physical or digital games on an emulator without having to dump them.
 

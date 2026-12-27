@@ -20,7 +20,6 @@ downloads:
 github: Michele-3ds/NightClock
 icon: https://raw.githubusercontent.com/Michele-3ds/NightClock/main/icon.png
 image: https://raw.githubusercontent.com/Michele-3ds/NightClock/main/banner.png
-image_length: 44840
 layout: app
 license: mit
 license_name: MIT License

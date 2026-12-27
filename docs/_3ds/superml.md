@@ -3,8 +3,6 @@ author: Charles Averill
 avatar: https://avatars.githubusercontent.com/u/46544495?v=4
 categories:
 - app
-color: '#bf6b3c'
-color_bg: '#804728'
 created: '2025-11-17T10:26:49Z'
 description: An interpreter and text editor for a subset of the Caml Programming Language
   for the Nintendo 3DS

@@ -4,8 +4,6 @@ avatar: https://avatars.githubusercontent.com/u/246964079?v=4
 categories:
 - app
 - utility
-color: '#84c7c3'
-color_bg: '#55807d'
 created: '2026-08-27T12:25:45Z'
 description: Unofficial LocalSend client for Nintendo 3DS.
 download_filter: cia|3dsx
@@ -22,7 +20,6 @@ downloads:
 github: thevalmarch/localsend3ds
 icon: https://raw.githubusercontent.com/thevalmarch/localsend3ds/main/icon.png
 image: https://raw.githubusercontent.com/thevalmarch/localsend3ds/main/icon.png
-image_length: 2731
 layout: app
 license: mit
 license_name: MIT License

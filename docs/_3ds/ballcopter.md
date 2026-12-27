@@ -3,8 +3,6 @@ author: '!mp!sh'
 avatar: https://avatars.githubusercontent.com/u/190294319?v=4
 categories:
 - game
-color: '#51142e'
-color_bg: '#51142e'
 created: '2025-06-20T15:09:06Z'
 description: Like Flappy Bird, but in GLORIOUS 3D
 download_page: https://github.com/impi5h/Ballcopter3DS/releases

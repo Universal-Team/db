@@ -21,7 +21,6 @@ downloads:
 github: Zakary2841/WifiManager
 icon: https://raw.githubusercontent.com/Zakary2841/WifiManager/refs/heads/master/meta/icon.png
 image: https://raw.githubusercontent.com/Zakary2841/WifiManager/refs/heads/master/meta/banner.png
-image_length: 6073
 layout: app
 license: mit
 license_name: MIT License

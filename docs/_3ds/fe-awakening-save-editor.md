@@ -20,7 +20,6 @@ downloads:
 github: jd-contreras/FE-Awakening-Save-Editor
 icon: https://raw.githubusercontent.com/jd-contreras/FE-Awakening-Save-Editor/main/icon.png
 image: https://raw.githubusercontent.com/jd-contreras/FE-Awakening-Save-Editor/main/banner.png
-image_length: 16162
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
@@ -61,6 +60,7 @@ update_notes: '<p dir="auto"><strong>Fix</strong></p>
 updated: '2026-10-12T22:14:28Z'
 version: v0.1.1
 version_title: FE Awakening Save Editor v0.1.1
+wiki: https://github.com/jd-contreras/FE-Awakening-Save-Editor/wiki
 ---
 Edit your Fire Emblem Awakening saves directly on your 3DS
 Units, stats, supports, inventory, gold, skills, classes, convoy, forges, Avatar looks, world map, renown and more

@@ -3,8 +3,6 @@ author: Serena Postelnek
 avatar: https://avatars.githubusercontent.com/u/6239208?v=4
 categories:
 - game
-color: '#343434'
-color_bg: '#343434'
 created: '2015-08-28T23:47:21Z'
 description: 'A Ludum Dare #33 Game'
 download_page: https://github.com/TurtleP/Hax0r/releases
@@ -42,19 +40,19 @@ version_title: Bugfixes 'n Stuff
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>Hax0r.3dsx</summary>
-<ol>
-<li>Download <code>Hax0r.zip</code></li>
-<li>Extract everything from the zip to <code>/3ds/Hax0r/</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>Hax0r.cia</summary>
 <ol>
 <li>Download <code>Hax0r.zip</code></li>
 <li>Extract everything from the zip to <code>/3ds/Hax0r/</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/3ds/Hax0r/Hax0r.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>Hax0r.3dsx</summary>
+<ol>
+<li>Download <code>Hax0r.zip</code></li>
+<li>Extract everything from the zip to <code>/3ds/Hax0r/</code> on your SD card</li>
 </ol>
 </details>
 

@@ -90,4 +90,5 @@ update_notes: '<p dir="auto"><strong>Omni10 v1.1.2</strong></p>
 updated: '2026-09-06T11:10:05Z'
 version: v1.1.2
 version_title: Omni10 v1.1.2
+wiki: https://github.com/Omni-3DS/Omni10-3DS/wiki
 ---

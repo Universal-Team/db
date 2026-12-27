@@ -32,7 +32,7 @@ preinstall_message: You will need to provide your own ROM and place it in sd:/3d
 qr:
   tmc-3ds-v2.2.cia: https://db.universal-team.net/assets/images/qr/tmc-3ds-v2-2-cia.png
 source: https://github.com/EstebanPdN/zelda-tmc-3ds
-stars: 882
+stars: 883
 systems:
 - 3DS
 title: zelda-tmc-3ds
@@ -66,4 +66,5 @@ update_notes: '<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="
 updated: '2026-10-18T09:05:14Z'
 version: v2.2
 version_title: v2.2
+wiki: https://github.com/EstebanPdN/zelda-tmc-3ds/wiki
 ---

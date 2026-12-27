@@ -3,8 +3,6 @@ author: Dingplay
 avatar: https://avatars.githubusercontent.com/u/92917369?v=4
 categories:
 - app
-color: '#fbb361'
-color_bg: '#805b31'
 created: '2026-09-17T20:07:56Z'
 description: 'Chat with your Dingplay friends from a 3DS: DMs, the world chat and
   console-only rooms online, or text / drawings / voice over Local Wireless.'
@@ -21,7 +19,6 @@ downloads:
 github: Sonalpt/Dingplay-chat-3DS
 icon: https://raw.githubusercontent.com/Sonalpt/Dingplay-chat-3DS/main/meta/icon.png
 image: https://raw.githubusercontent.com/Sonalpt/Dingplay-chat-3DS/main/meta/banner.png
-image_length: 9209
 layout: app
 llm_generation: 'no'
 qr:

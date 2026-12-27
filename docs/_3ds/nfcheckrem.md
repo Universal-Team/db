@@ -3,8 +3,6 @@ author: Golem64
 avatar: https://avatars.githubusercontent.com/u/65229557?v=4
 categories:
 - utility
-color: '#3f3428'
-color_bg: '#3f3428'
 created: '2024-03-29T19:18:41Z'
 description: Patch for Nintendo consoles to remove the read-only check on amiibos
   and allow for rewritable Ntag215 NFC tags
@@ -21,7 +19,6 @@ downloads:
 github: Golem642/NFCheckRem
 icon: https://raw.githubusercontent.com/Golem642/NFCheckRem/main/NFCheckRem.png
 image: https://raw.githubusercontent.com/Golem642/NFCheckRem/main/NFCheckRem.png
-image_length: 13600
 layout: app
 llm_generation: unknown
 preinstall_message: 'You will need to have "Game Patching" and "Loading external FIRMs
@@ -103,13 +100,13 @@ See the [GitHub repository](https://github.com/Golem642/NFCheckRem)
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>New 3DS and New 2DS</summary>
+<details class="alert alert-secondary"><summary>Old 3DS and Old 2DS</summary>
 <ol>
 <li>Download <code>0004013000004002.ips</code> to <code>/luma/sysmodules/0004013000004002.ips</code> on your SD card</li>
 </ol>
 </details>
 
-<details class="alert alert-secondary"><summary>Old 3DS and Old 2DS</summary>
+<details class="alert alert-secondary"><summary>New 3DS and New 2DS</summary>
 <ol>
 <li>Download <code>0004013000004002.ips</code> to <code>/luma/sysmodules/0004013000004002.ips</code> on your SD card</li>
 </ol>

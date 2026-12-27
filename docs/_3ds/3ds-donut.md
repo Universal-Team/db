@@ -3,8 +3,6 @@ author: Max Parry
 avatar: https://avatars.githubusercontent.com/u/66670928?v=4
 categories:
 - app
-color: '#313131'
-color_bg: '#313131'
 created: '2025-01-29T07:20:09Z'
 description: A Donut in C.
 download_filter: \.3dsx|cia
@@ -68,6 +66,7 @@ update_notes: '<p dir="auto">Sometimes the little things are the most important 
 updated: '2025-02-01T04:58:35Z'
 version: v1.5
 version_title: donuts & bolts
+wiki: https://github.com/Buggem/3ds-donut/wiki
 ---
 Donut.c is tired of the Wii, but don't worry guys, IT'S BACK ON THE 3DS!
 

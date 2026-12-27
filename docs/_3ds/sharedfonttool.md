@@ -3,8 +3,6 @@ author: Sun Daowen
 avatar: https://avatars.githubusercontent.com/u/2081018?v=4
 categories:
 - utility
-color: '#e06c24'
-color_bg: '#803d14'
 created: '2016-05-03T02:29:42Z'
 description: 3DS SharedFontTool
 download_page: https://github.com/dnasdw/SharedFontTool/releases
@@ -52,4 +50,5 @@ update_notes: '<p dir="auto">Fix START exit bug</p>
 updated: '2018-08-13T06:45:19Z'
 version: v3.1
 version_title: SharedFontTool v3.1
+wiki: https://github.com/dnasdw/SharedFontTool/wiki
 ---

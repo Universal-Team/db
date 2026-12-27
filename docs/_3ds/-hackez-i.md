@@ -32,5 +32,6 @@ unique_ids:
 updated: '2025-11-16T00:48:25Z'
 version: 1.0.4
 version_title: 1.0.4
+wiki: https://github.com/CrackedPixel/hackezi-3ds/wiki
 ---
 Kite, a beginner in the game The World, is playing with his real-life friend known in-game as Orca when they are attacked by an unidentified monster chasing Aura, a secretive girl. Afterwards, Orca, who died from the monsters attack, enters a coma in the real world. Unable to understand the reason for Orcas coma, Kite joins two new characters to find Aura and bring his friend back.

@@ -4,8 +4,6 @@ avatar: https://avatars.githubusercontent.com/u/47382115?v=4
 categories:
 - utility
 - save-tool
-color: '#8e98a8'
-color_bg: '#6c7380'
 created: '2020-08-12T22:06:02Z'
 description: This is LeafEdit's Pattern Editor as a separate app as well!
 download_page: https://github.com/SuperSaiyajinStackZ/LeafEdit-Pattern-Editor/releases
@@ -21,7 +19,6 @@ downloads:
 github: SuperSaiyajinStackZ/LeafEdit-Pattern-Editor
 icon: https://raw.githubusercontent.com/SuperSaiyajinStackZ/LeafEdit-Pattern-Editor/master/app/icon.png
 image: https://raw.githubusercontent.com/SuperSaiyajinStackZ/LeafEdit-Pattern-Editor/master/app/banner.png
-image_length: 24808
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

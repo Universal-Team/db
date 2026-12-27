@@ -3,8 +3,6 @@ author: PabloMK7
 avatar: https://avatars.githubusercontent.com/u/10946643?v=4
 categories:
 - utility
-color: '#8a959b'
-color_bg: '#727b80'
 created: '2022-05-23T21:53:52Z'
 description: Easy Boot9Strap Updater for the 3DS
 download_page: https://github.com/PabloMK7/EzB9SUpdater/releases
@@ -76,6 +74,7 @@ update_notes: '<h2 dir="auto">QR Code</h2>
 updated: '2022-05-24T16:33:09Z'
 version: v1.0.1
 version_title: First Release
+wiki: https://github.com/PabloMK7/EzB9SUpdater/wiki
 ---
 EzB9SUpdater is an utility that allows updating to the latest Boot9Strap version directly on the 3DS without the need of a computer or SD card reader. This tool downloads the latest Boot9Strap and SafeB9SInstaller to the SD card and starts the B9S update process. Since the app fetches the latest version and configuration from its github repo, it can be adjusted or disabled remotely if a new version of B9S is released again or compatibility is lost. As the app does exactly the same steps as the 3DS hacking guide, it's perfectly safe to use.
 

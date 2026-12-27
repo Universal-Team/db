@@ -68,6 +68,7 @@ update_notes: '<h1 dir="auto">Elli''s House — ports v0.1.0 preview</h1>
 updated: '2026-09-12T22:35:23Z'
 version: v0.1.0-port-preview
 version_title: Elli's House ports v0.1.0
+wiki: https://github.com/glacialmoongames/EllisHouseCpp/wiki
 ---
 ### Installation instructions
 

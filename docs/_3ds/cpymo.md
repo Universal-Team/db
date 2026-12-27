@@ -3,8 +3,6 @@ author: Strrationalism Studio
 avatar: https://avatars.githubusercontent.com/u/36921849?v=4
 categories:
 - emulator
-color: '#c1b295'
-color_bg: '#807662'
 created: '2021-12-07T16:15:06Z'
 description: PyMO AVG Game Engine implemention in C.
 download_filter: (\.3dsx|\.cia)
@@ -21,7 +19,6 @@ downloads:
 github: Strrationalism/CPyMO
 icon: https://raw.githubusercontent.com/Strrationalism/CPyMO/main/cpymo-backends/3ds/icon.png
 image: https://raw.githubusercontent.com/Strrationalism/CPyMO/main/cpymo-backends/3ds/banner.png
-image_length: 28367
 layout: app
 license: agpl-3.0
 license_name: GNU Affero General Public License v3.0

@@ -25,7 +25,6 @@ downloads:
 github: RocketRobz/SuperPhotoStudio
 icon: https://raw.githubusercontent.com/RocketRobz/SuperPhotoStudio/master/3ds/app/icon.png
 image: https://raw.githubusercontent.com/RocketRobz/SuperPhotoStudio/master/3ds/app/banner.png
-image_length: 31440
 layout: app
 license: mit
 license_name: MIT License

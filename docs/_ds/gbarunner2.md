@@ -4,8 +4,6 @@ autogen_scripts: true
 avatar: https://avatars.githubusercontent.com/u/5251038?v=4
 categories:
 - emulator
-color: '#48405c'
-color_bg: '#48405c'
 created: '2016-08-17T16:49:13Z'
 description: A GBA hypervisor for DS. (like nintendont for gc on wii)
 download_page: https://github.com/Gericom/GBARunner2/releases
@@ -27,7 +25,7 @@ downloads:
     size_str: 258 KiB
     url: https://github.com/Gericom/GBARunner2/releases/download/v20200812-131430_6e4ce45/GBARunner2_arm9dldi_ds.nds
 github: Gericom/GBARunner2
-icon: https://db.universal-team.net/assets/images/icons/gbarunner2.png
+icon: https://raw.githubusercontent.com/Gericom/GBARunner2/master/icon.bmp
 image: https://db.universal-team.net/assets/images/images/gbarunner2.png
 image_length: 324
 layout: app

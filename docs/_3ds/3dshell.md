@@ -21,7 +21,6 @@ downloads:
 github: joel16/3DShell
 icon: https://raw.githubusercontent.com/joel16/3DShell/master/res/ic_launcher_filemanager.png
 image: https://raw.githubusercontent.com/joel16/3DShell/master/res/banner.png
-image_length: 10753
 layout: app
 llm_generation: 'no'
 prerelease:

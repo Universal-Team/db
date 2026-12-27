@@ -3,8 +3,6 @@ author: wavemotion-dave
 avatar: https://avatars.githubusercontent.com/u/75039837?v=4
 categories:
 - emulator
-color: '#b4b4d3'
-color_bg: '#6d6d80'
 created: '2021-09-02T21:28:15Z'
 description: Nintellivision - an Intellivision Emulator for the DS/DSi. High compatibility,
   custom overlay support, high score saving, tons of input mapping - all the quality
@@ -20,7 +18,7 @@ downloads:
     size_str: 37 KiB
     url: https://github.com/wavemotion-dave/NINTV-DS/releases/download/6.4/README.md
 github: wavemotion-dave/NINTV-DS
-icon: https://db.universal-team.net/assets/images/icons/nintellivision.png
+icon: https://raw.githubusercontent.com/wavemotion-dave/NINTV-DS/main/logo.bmp
 image: https://raw.githubusercontent.com/wavemotion-dave/NINTV-DS/main/arm9/gfx/bgTop.png
 image_length: 40888
 layout: app
@@ -73,4 +71,5 @@ update_notes: '<p dir="auto">V6.4 : 17-Oct-2026 by wavemotion-dave</p>
 updated: '2026-10-17T11:38:32Z'
 version: '6.4'
 version_title: Version 6.4
+wiki: https://github.com/wavemotion-dave/NINTV-DS/wiki
 ---

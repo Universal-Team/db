@@ -3,8 +3,6 @@ author: Yuxin
 avatar: https://avatars.githubusercontent.com/u/11847274?v=4
 categories:
 - app
-color: '#7b8288'
-color_bg: '#737a80'
 created: '2025-03-18T06:48:34Z'
 description: Simulate Xbox controller inputs using your 3DS. Support Windows 10/11.
   (The development is over. Feel free to fork!)
@@ -21,7 +19,6 @@ downloads:
 github: lxfly2000/VConV
 icon: https://raw.githubusercontent.com/lxfly2000/VConV/master/vconv3ds/icon.png
 image: https://raw.githubusercontent.com/lxfly2000/VConV/master/vconv3ds/buildcia/banner.png
-image_length: 3409
 layout: app
 llm_generation: unknown
 qr:

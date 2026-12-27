@@ -3,8 +3,6 @@ author: oneup03
 avatar: https://avatars.githubusercontent.com/u/53631102?v=4
 categories:
 - game
-color: '#918779'
-color_bg: '#80776a'
 created: '2026-05-09T21:13:24Z'
 description: 3DS Port of Banjo-Kazooie made using rt64-3ds
 download_filter: ^BanjoRecompiled3D-3ds\.cia$|^BanjoRecomp\.3dsx$
@@ -31,7 +29,7 @@ preinstall_message: 'You must provide your own dump of the US v1.0 of the game a
 qr:
   BanjoRecompiled3D-3ds.cia: https://db.universal-team.net/assets/images/qr/banjorecompiled3d-3ds-cia.png
 source: https://github.com/oneup03/BanjoRecomp3D
-stars: 43
+stars: 44
 systems:
 - 3DS
 title: 'Banjo: Recompiled 3D'

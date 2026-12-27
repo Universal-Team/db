@@ -68,4 +68,5 @@ update_notes: '<p dir="auto">Faster:</p>
 updated: '2026-12-25T18:33:43Z'
 version: v0.6.0
 version_title: Freeciv 3DS v0.6.0
+wiki: https://github.com/xPsycho999/freeciv3ds/wiki
 ---

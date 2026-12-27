@@ -3,8 +3,6 @@ author: avncharlie
 avatar: https://avatars.githubusercontent.com/u/24058782?v=4
 categories:
 - utility
-color: '#19b14e'
-color_bg: '#128038'
 created: '2026-08-04T00:55:46Z'
 description: Control Spotify from your 3DS
 download_page: https://github.com/avncharlie/spotify3ds/releases
@@ -20,7 +18,6 @@ downloads:
 github: avncharlie/spotify3ds
 icon: https://raw.githubusercontent.com/avncharlie/spotify3ds/refs/heads/main/assets/icon.png
 image: https://raw.githubusercontent.com/avncharlie/spotify3ds/refs/heads/main/assets/banner.png
-image_length: 6009
 layout: app
 llm_generation: 'yes'
 qr:
@@ -48,6 +45,7 @@ update_notes: '<h2 dir="auto">What changed</h2>
 updated: '2026-10-03T14:45:16Z'
 version: 1.5.3
 version_title: 1.5.3
+wiki: https://github.com/avncharlie/spotify3ds/wiki
 ---
 Spotify3DS is a Spotify remote for the Nintendo 3DS.
 
