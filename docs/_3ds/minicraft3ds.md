@@ -22,7 +22,7 @@ license: other
 license_name: Other
 llm_generation: minor
 source: https://github.com/KaliLugu/Minicraft3DS
-stars: 8
+stars: 9
 systems:
 - 3DS
 title: Minicraft3DS

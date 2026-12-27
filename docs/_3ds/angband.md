@@ -212,7 +212,7 @@ prerelease:
   version: 4.2.6-364-gdf767401d
   version_title: 4.2.6-364-gdf767401d
 source: https://github.com/angband/angband
-stars: 1598
+stars: 1599
 systems:
 - 3DS
 - DS
