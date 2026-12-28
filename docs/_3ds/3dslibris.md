@@ -11,29 +11,29 @@ description: An ebook and manga reader for Nintendo 3DS
 download_page: https://github.com/RigleGit/3dslibris/releases
 downloads:
   3dslibris-debug.3dsx:
-    size: 16300880
+    size: 16262164
     size_str: 15 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris-debug.3dsx
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.2/3dslibris-debug.3dsx
   3dslibris-debug.cia:
-    size: 14697408
-    size_str: 14 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris-debug.cia
+    size: 14676928
+    size_str: 13 MiB
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.2/3dslibris-debug.cia
   3dslibris-sdmc.zip:
     size: 5328592
     size_str: 5 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris-sdmc.zip
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.2/3dslibris-sdmc.zip
   3dslibris-source.tar.gz:
-    size: 68941839
+    size: 68943122
     size_str: 65 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris-source.tar.gz
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.2/3dslibris-source.tar.gz
   3dslibris.3dsx:
-    size: 16594012
+    size: 16539508
     size_str: 15 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris.3dsx
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.2/3dslibris.3dsx
   3dslibris.cia:
-    size: 14963648
+    size: 14926784
     size_str: 14 MiB
-    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.1/3dslibris.cia
+    url: https://github.com/RigleGit/3dslibris/releases/download/v4.2.2/3dslibris.cia
 github: RigleGit/3dslibris
 icon: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png
 image: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/banner.png
@@ -57,55 +57,60 @@ systems:
 title: 3dslibris
 unique_ids:
 - '0x3D51B'
-update_notes: '<h2 dir="auto">3dslibris 4.2.1</h2>
+update_notes: '<h2 dir="auto">3dslibris 4.2.2</h2>
 
-  <p dir="auto">Fixes for missing text, Arabic and Hebrew books, and pictures that
-  covered the text above them.</p>
+  <p dir="auto">Fixes for chapter lists that opened the wrong page, jumps that were
+  not saved, and text that was cut off or hidden.</p>
 
   <h3 dir="auto">Fixes and improvements</h3>
 
   <ul dir="auto">
 
-  <li>Words could go missing on very full pages, mostly with a small font.</li>
+  <li>Jumps from the index, the bookmark list or <code class="notranslate">go to page</code>
+  are saved, even if you change the font and cancel.</li>
 
-  <li>Arabic and Hebrew: words, numbers and punctuation keep their order when a line
-  mixes languages or styles, and links and email addresses no longer disappear.</li>
+  <li>Updating from 2.6.4 or older keeps the page, bookmarks and settings of every
+  book. If an earlier update lost them, they come back for the books you have not
+  opened since.</li>
 
-  <li>Pictures no longer cover the bottom of the letters above them.</li>
+  <li>Word, Markdown, ODT and MOBI: choosing a chapter no longer opens the book''s
+  own list of contents.</li>
 
-  <li>Centered, right-aligned and justified lines with two letter sizes are placed
-  correctly.</li>
+  <li>EPUB: parts are listed before their chapters, and entries that were missing
+  or repeated in the index now appear.</li>
 
-  <li>EPUB: text inside many nested blocks no longer changes the style of the text
-  around it.</li>
+  <li>EPUB: text and bold that some styles hid by mistake are shown.</li>
 
-  <li>Word: <code class="notranslate">A</code> opens pictures in the image viewer,
-  and a heading that only holds a picture no longer centers the text after it.</li>
+  <li>EPUB: separator lines no longer cross out the text above them.</li>
 
-  <li>RTF: some files lost paragraph breaks or had words split in two.</li>
+  <li>EPUB: some books were prepared again every time.</li>
 
-  <li>ODT: comments and deleted text no longer appear in the book.</li>
+  <li>Long lines of preformatted text continue on the next line instead of being cut
+  off.</li>
 
-  <li>TXT: a few damaged characters no longer break every accent in the file.</li>
+  <li>Markdown: letters are no longer cut off at the right edge, and bold and italics
+  continue on the next page.</li>
 
-  <li>MOBI: some damaged books could freeze or close the reader.</li>
+  <li>Hebrew and Arabic: text keeps its direction after a full-page picture and in
+  preformatted text.</li>
 
-  <li>Fonts with embedded bitmaps are drawn correctly. Fonts made only of bitmaps
-  can''t be used.</li>
+  <li>Justified lines with note numbers reach the margin.</li>
 
-  <li>The last book you read opens again at startup, even after moving between folders.</li>
+  <li>TXT, RTF and MOBI: stray control characters no longer break lines or styles.</li>
 
-  <li>The library shows the page of the book you were reading.</li>
+  <li>The index opens on the chapter you are reading, even when its entries are out
+  of order.</li>
 
-  <li>Jumping to the last page no longer marks a book as finished.</li>
+  <li>The time remaining no longer counts a jump as a page you read.</li>
 
-  <li>After changing the font, the index, bookmarks, search or <code class="notranslate">go
-  to page</code> open on the first try.</li>
+  <li><code class="notranslate">clear cache</code> inside a folder also refreshes
+  the books outside it.</li>
 
-  <li>Opening settings from a picture no longer leaves the reader stuck selecting
-  links.</li>
+  <li>The <code class="notranslate">back</code> button shows its arrow instead of
+  the settings gear.</li>
 
-  <li>Books are prepared again the first time you open them after updating.</li>
+  <li>EPUB, FB2 and MOBI books are prepared again the first time you open them after
+  updating.</li>
 
   </ul>
 
@@ -127,9 +132,9 @@ update_notes: '<h2 dir="auto">3dslibris 4.2.1</h2>
   <p dir="auto">Thanks to everyone trying the builds and reporting issues. You can
   support the project with a ⭐ on GitHub or <a href="https://ko-fi.com/rigle" rel="nofollow">a
   coffee</a>.</p>'
-updated: '2026-12-28T02:39:47Z'
-version: v4.2.1
-version_title: v4.2.1
+updated: '2026-12-28T14:21:12Z'
+version: v4.2.2
+version_title: v4.2.2
 wiki: https://github.com/RigleGit/3dslibris/wiki
 ---
 ### Installation instructions

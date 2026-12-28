@@ -11,9 +11,9 @@ description: An Animal Crossing New Leaf Modding Menu Overlay to use while playi
 download_page: https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/releases
 downloads:
   Vapecord.Public.zip:
-    size: 9004608
-    size_str: 8 MiB
-    url: https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/releases/download/v3.4.1/Vapecord.Public.zip
+    size: 7183395
+    size_str: 6 MiB
+    url: https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/releases/download/v3.4.2/Vapecord.Public.zip
 github: RedShyGuy/Vapecord-ACNL-Plugin
 image: https://avatars.githubusercontent.com/u/43783060?v=4&size=128
 image_length: 12419
@@ -22,26 +22,48 @@ license: other
 license_name: Other
 llm_generation: unknown
 source: https://github.com/RedShyGuy/Vapecord-ACNL-Plugin
-stars: 190
+stars: 191
 systems:
 - 3DS
 title: Vapecord-ACNL-Plugin
-update_notes: '<h1 dir="auto">Hotfix 3.4.1 out now!</h1>
+update_notes: '<h1 dir="auto">Hotfix 3.4.2 out now!</h1>
 
-  <h2 dir="auto">This hotfix release fixes the following 2 issues:</h2>
+  <p dir="auto">This hotfix version was only created for the upcoming <a href="https://github.com/RedShyGuy/leaf-menu/releases">leaf-menu</a>
+  release! As the last Vapecord version crashed if both are used at the same time.</p>
+
+  <h2 dir="auto">Following changes were done</h2>
 
   <ul dir="auto">
 
-  <li>New HUD notifications were only showing on the left eye while playing with 3D
-  on</li>
+  <li>Removes the font heap patch and the custom game font. The patch took memory
+  from the game and could crash it.</li>
 
-  <li>Chat Translator didn''t show the translated messages of other players</li>
+  <li>Chinese, Japanese and Korean characters which the system font does not have
+  now come from Vapecord/Data/font.bin (Noto Sans, OFL).</li>
 
   </ul>
 
-  <p dir="auto">Thanks for reporting these issues. Have fun playing!</p>
+  <h1 dir="auto">Important!!!</h1>
 
-  <h2 dir="auto">Thank you all for using this plugin!</h2>
+  <p dir="auto">After the update, please delete the following files of your SD-Card:<br>
+
+  <code class="notranslate">luma/titles/0004000000086300/romfs/Font/Garden_msg_size16.bcfnt</code><br>
+
+  <code class="notranslate">luma/titles/0004000000086400/romfs/Font/Garden_msg_size16.bcfnt</code><br>
+
+  <code class="notranslate">luma/titles/0004000000086200/romfs/Font/Garden_msg_size16.bcfnt</code><br>
+
+  <code class="notranslate">luma/titles/0004000000086500/romfs/Font/Garden_msg_size16.bcfnt</code><br>
+
+  <code class="notranslate">luma/titles/0004000000198E00/romfs/Font/Garden_msg_size16.bcfnt</code><br>
+
+  <code class="notranslate">luma/titles/0004000000198F00/romfs/Font/Garden_msg_size16.bcfnt</code><br>
+
+  <code class="notranslate">luma/titles/0004000000198D00/romfs/Font/Garden_msg_size16.bcfnt</code><br>
+
+  <code class="notranslate">luma/titles/0004000000199000/romfs/Font/Garden_msg_size16.bcfnt</code><br>
+
+  Or else your game will crash!</p>
 
   <h2 dir="auto">How to use:</h2>
 
@@ -49,9 +71,9 @@ update_notes: '<h1 dir="auto">Hotfix 3.4.1 out now!</h1>
 
   If you encounter any bugs feel free to report them on the official <a href="https://discord.gg/QwqdBpKWf3"
   rel="nofollow">Vapecord Discord Server</a>.</p>'
-updated: '2026-10-04T05:48:16Z'
-version: v3.4.1
-version_title: ACNL Vapecord Public Plugin [v.3.4.1]
+updated: '2026-12-28T08:09:01Z'
+version: v3.4.2
+version_title: ACNL Vapecord Public Plugin [v.3.4.2]
 wiki: https://github.com/RedShyGuy/Vapecord-ACNL-Plugin/wiki
 ---
 ### Installation instructions
