@@ -10,9 +10,9 @@ description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
 downloads:
   PictoRelay.cia:
-    size: 7842752
-    size_str: 7 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.10/PictoRelay.cia
+    size: 9065920
+    size_str: 8 MiB
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.11/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -32,16 +32,28 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>Practice with Picti picks up where you left off</li>
+  <li>Showcase Museum (BETA) in games list</li>
 
-  <li>Practice with Picti keeps going if Wi-Fi drops</li>
+  <li>Circle Pad Pro support</li>
+
+  <li>Japanese XLs show as LL</li>
+
+  <li>New room list buttons</li>
+
+  <li>Pretendo detection fixes</li>
+
+  <li>Fixed Games button on fast taps</li>
+
+  <li>Updates are found sooner</li>
+
+  <li>Dates are right when the clock is wrong</li>
 
   <li>Bugfixes</li>
 
   </ul>'
-updated: '2026-12-25T00:00:33Z'
-version: v1.7.10
-version_title: v1.7.10
+updated: '2026-12-28T06:58:22Z'
+version: v1.7.11
+version_title: v1.7.11
 website: https://pictorelay.com/3ds
 ---
 **Features:**
