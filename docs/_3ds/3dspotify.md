@@ -11,13 +11,13 @@ description: Native Spotify client for Nintendo 3DS
 download_page: https://github.com/davidabejon/3DSpotify/releases
 downloads:
   3DSpotify.3dsx:
-    size: 969476
-    size_str: 946 KiB
-    url: https://github.com/davidabejon/3DSpotify/releases/download/v1.4.0/3DSpotify.3dsx
+    size: 982848
+    size_str: 959 KiB
+    url: https://github.com/davidabejon/3DSpotify/releases/download/v1.5.0/3DSpotify.3dsx
   3DSpotify.cia:
-    size: 1004480
-    size_str: 980 KiB
-    url: https://github.com/davidabejon/3DSpotify/releases/download/v1.4.0/3DSpotify.cia
+    size: 1012672
+    size_str: 988 KiB
+    url: https://github.com/davidabejon/3DSpotify/releases/download/v1.5.0/3DSpotify.cia
 github: davidabejon/3DSpotify
 icon: https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/icon.png
 image: https://raw.githubusercontent.com/davidabejon/3DSpotify/refs/heads/main/assets/banner.png
@@ -46,53 +46,50 @@ update_notes: '<h2 dir="auto">What''s Changed</h2>
 
   <ul dir="auto">
 
-  <li><strong>Lyrics</strong> on the top screen: press <strong>X</strong> on the Playing
-  tab. Synced lyrics slide along and highlight the line being sung; plain ones scroll
-  with the Circle Pad. They are on by default and can be turned off in <strong>Settings
-  → Playback → Lyrics</strong>. Lyrics come from <a href="https://lrclib.net" rel="nofollow">LRCLIB</a>,
-  a third party: with the setting on, the app sends it the title, artist, album and
-  length of each track you play. (<a class="issue-link js-issue-link" data-error-text="Failed
-  to load title" data-id="7333051947" data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/72"
-  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/72/hovercard"
-  href="https://github.com/davidabejon/3DSpotify/pull/72">#72</a>)</li>
+  <li><strong>Pick up where you left off</strong>: the app now keeps the queue, the
+  position in the song, the volume and the tab when you close it. Press <strong>A</strong>
+  to carry on. <strong>Settings → General → Tab on start</strong> has a new <strong>Last
+  used</strong> option. (<a class="issue-link js-issue-link" data-error-text="Failed
+  to load title" data-id="7342518613" data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/84"
+  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/84/hovercard"
+  href="https://github.com/davidabejon/3DSpotify/pull/84">#84</a>)</li>
 
-  <li><strong>Queue view</strong> on the Playing tab: tap the track position or press
-  <strong>Y</strong> to see what''s coming, jump to any song, or remove one (press
-  <strong>X</strong> twice). (<a class="issue-link js-issue-link" data-error-text="Failed
-  to load title" data-id="7331848456" data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/71"
-  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/71/hovercard"
-  href="https://github.com/davidabejon/3DSpotify/pull/71">#71</a>, <a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="7334451445" data-permission-text="Title
-  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/73" data-hovercard-type="pull_request"
-  data-hovercard-url="/davidabejon/3DSpotify/pull/73/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/73">#73</a>)</li>
+  <li><strong>Play a random song from a playlist</strong> with the new shuffle button
+  next to the download one. It also turns shuffle on. (<a class="issue-link js-issue-link"
+  data-error-text="Failed to load title" data-id="7342518613" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/84" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/84/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/84">#84</a>)</li>
 
-  <li><strong>Shuffle and repeat buttons</strong> on the player. Repeat cycles through
-  off, queue and song. (<a class="issue-link js-issue-link" data-error-text="Failed
-  to load title" data-id="7331848456" data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/71"
-  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/71/hovercard"
-  href="https://github.com/davidabejon/3DSpotify/pull/71">#71</a>)</li>
+  <li><strong>Full albums</strong>: albums are no longer cut off at 24 songs, either
+  on their page or in the queue. (<a class="issue-link js-issue-link" data-error-text="Failed
+  to load title" data-id="7342518613" data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/84"
+  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/84/hovercard"
+  href="https://github.com/davidabejon/3DSpotify/pull/84">#84</a>)</li>
 
-  <li><strong>Update check</strong>: a new <strong>Updates</strong> page in Settings
-  shows your installed version and the latest one, with its release notes. The app
-  can also check on start and tell you when there is a new version. (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="7329622066" data-permission-text="Title
-  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/66" data-hovercard-type="pull_request"
-  data-hovercard-url="/davidabejon/3DSpotify/pull/66/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/66">#66</a>)</li>
+  <li><strong>The song playing is highlighted</strong> in albums, playlists and search
+  results. (<a class="issue-link js-issue-link" data-error-text="Failed to load title"
+  data-id="7342518613" data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/84"
+  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/84/hovercard"
+  href="https://github.com/davidabejon/3DSpotify/pull/84">#84</a>)</li>
 
-  <li><strong>UI polish</strong> (<a class="issue-link js-issue-link" data-error-text="Failed
-  to load title" data-id="7330680378" data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/70"
-  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/70/hovercard"
-  href="https://github.com/davidabejon/3DSpotify/pull/70">#70</a>):
+  <li><strong>Better playback controls</strong> (<a class="issue-link js-issue-link"
+  data-error-text="Failed to load title" data-id="7342518613" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/84" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/84/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/84">#84</a>):
 
   <ul dir="auto">
 
-  <li>Swipe sideways on the search results to change their type.</li>
+  <li><strong>Previous</strong> starts the song over if it is more than 3 seconds
+  in, once the track has fully loaded.</li>
 
-  <li>Lists keep gliding after you drag them.</li>
+  <li>You can skip while a song loads or after it fails.</li>
 
-  <li>Bigger player icons, and long titles and artist names now scroll.</li>
+  <li>Online, a song that fails is skipped on its own. It stops after three failures
+  in a row.</li>
 
-  <li>Better contrast, with darker surfaces and more readable disabled text.</li>
+  <li>Unplugging the headphones pauses the music.</li>
+
+  <li><strong>B</strong> on the Playing tab goes back to the tab you came from.</li>
 
   </ul>
 
@@ -100,27 +97,76 @@ update_notes: '<h2 dir="auto">What''s Changed</h2>
 
   </ul>
 
+  <h3 dir="auto">Improvements</h3>
+
+  <ul dir="auto">
+
+  <li><strong>Smoother audio</strong>: sound is now decoded on its own thread, so
+  a busy interface no longer cuts it. (<a class="issue-link js-issue-link" data-error-text="Failed
+  to load title" data-id="7365313211" data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/85"
+  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/85/hovercard"
+  href="https://github.com/davidabejon/3DSpotify/pull/85">#85</a>)</li>
+
+  <li><strong>New 3DS</strong>: the <code class="notranslate">.3dsx</code> now runs
+  at 804 MHz, like the <code class="notranslate">.cia</code>. (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7340701887" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/83" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/83/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/83">#83</a>)</li>
+
+  <li><strong>START</strong> asks for a second press before closing the app. (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7340055211" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/82" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/82/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/82">#82</a>)</li>
+
+  </ul>
+
   <h3 dir="auto">Fixes</h3>
 
   <ul dir="auto">
 
-  <li>Scrolling long lists repeatedly no longer lags.</li>
+  <li>Long sessions no longer need a reconnect after about an hour. (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7340701887" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/83" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/83/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/83">#83</a>)</li>
 
-  <li>The progress handle no longer shows when seeking isn''t possible.</li>
+  <li>If the Wi-Fi drops, the app goes offline without freezing on a download in progress:
+  downloaded music keeps playing and the download waits for the connection. (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7340701887" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/83" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/83/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/83">#83</a>)</li>
 
-  <li>Content on the top screen is now centred under the status bar.</li>
+  <li>A power off while the settings were being saved no longer loses the pairing.
+  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7340055211"
+  data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/82"
+  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/82/hovercard"
+  href="https://github.com/davidabejon/3DSpotify/pull/82">#82</a>)</li>
 
-  <li>The lid setting now says that music only keeps playing with headphones. (<a
-  class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7184486042"
-  data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/59"
-  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/59/hovercard"
-  href="https://github.com/davidabejon/3DSpotify/pull/59">#59</a>)</li>
+  <li>Downloads are safer: a damaged or unsaved download index no longer gets your
+  files deleted, and the app tells you about it. (<a class="issue-link js-issue-link"
+  data-error-text="Failed to load title" data-id="7340055211" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/82" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/82/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/82">#82</a>)</li>
 
-  <li>Hardened the handling of network data and saved settings after a security audit.
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7184486042"
-  data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/59"
-  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/59/hovercard"
-  href="https://github.com/davidabejon/3DSpotify/pull/59">#59</a>)</li>
+  <li>Long tracks at High quality now play, at a lower quality when they don''t fit
+  in memory. (<a class="issue-link js-issue-link" data-error-text="Failed to load
+  title" data-id="7340055211" data-permission-text="Title is private" data-url="https://github.com/davidabejon/3DSpotify/issues/82"
+  data-hovercard-type="pull_request" data-hovercard-url="/davidabejon/3DSpotify/pull/82/hovercard"
+  href="https://github.com/davidabejon/3DSpotify/pull/82">#82</a>)</li>
+
+  <li>Fixed problems that could affect connecting to Spotify. (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7340055211" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/82" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/82/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/82">#82</a>)</li>
+
+  <li>The search keyboard no longer restricts what you can type. (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7340055211" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/82" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/82/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/82">#82</a>)</li>
+
+  <li>The Circle Pad no longer skips songs while you scroll lyrics. (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7340055211" data-permission-text="Title
+  is private" data-url="https://github.com/davidabejon/3DSpotify/issues/82" data-hovercard-type="pull_request"
+  data-hovercard-url="/davidabejon/3DSpotify/pull/82/hovercard" href="https://github.com/davidabejon/3DSpotify/pull/82">#82</a>)</li>
 
   </ul>
 
@@ -132,10 +178,10 @@ update_notes: '<h2 dir="auto">What''s Changed</h2>
   The app can''t fix this. A future version will let 3DSpotify act as a remote control
   for your Spotify session on another device, and that will work with every account.</p>
 
-  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/davidabejon/3DSpotify/compare/v1.3.1...v1.4.0"><tt>v1.3.1...v1.4.0</tt></a></p>'
-updated: '2026-12-28T15:00:29Z'
-version: v1.4.0
-version_title: 3DSpotify v1.4.0
+  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/davidabejon/3DSpotify/compare/v1.4.0...v1.5.0"><tt>v1.4.0...v1.5.0</tt></a></p>'
+updated: '2026-12-29T21:12:53Z'
+version: v1.5.0
+version_title: 3DSpotify v1.5.0
 website: https://davidabejon.github.io/3DSpotify/
 ---
 **3DSpotify** is an unofficial Spotify client for the Nintendo 3DS that plays music **on the console itself**. Download songs and playlists and listen to them on the go with headphones and the console closed. (downloaded songs are encrypted as Spotify's guidelines, no plain ogg/mp3 files are stored, we do not support piracy)
