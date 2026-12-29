@@ -12,9 +12,9 @@ description: A DS/DSi homebrew application to backup and restore raw flash image
 download_page: https://github.com/tasken/Cart-Flasher/releases
 downloads:
   cart_flasher.nds:
-    size: 255488
-    size_str: 249 KiB
-    url: https://github.com/tasken/cart-flasher/releases/download/v0.8-tinkatuff/cart_flasher.nds
+    size: 260608
+    size_str: 254 KiB
+    url: https://github.com/tasken/cart-flasher/releases/download/v0.8.1-tinkatuff/cart_flasher.nds
 github: tasken/Cart-Flasher
 icon: https://raw.githubusercontent.com/tasken/Cart-Flasher/refs/heads/main/resources/icon.png
 image: https://raw.githubusercontent.com/tasken/Cart-Flasher/main/resources/logo.png
@@ -30,48 +30,23 @@ stars: 8
 systems:
 - DS
 title: cart-flasher
-update_notes: '<h3 dir="auto">Ace3DS+ support</h3>
+update_notes: '<p dir="auto"><strong>Fixed</strong><br>
 
-  <ul dir="auto">
+  Writing to some R4i Ultra carts (HW 81) got stuck at 0% and could brick them. If
+  yours got stuck, writing a good backup again should fix it.</p>
 
-  <li>Added support for the 2 MiB Tsingteng TH25Q16 Ace3DS+ variant.</li>
+  <p dir="auto">Acekard 2i and R4i Ultra writes now show an error if something goes
+  wrong, instead of getting stuck.</p>
 
-  <li><code class="notranslate">Back up DS banner</code> and <code class="notranslate">Write
-  DS banner</code> now work with its verified Deep Labyrinth <code class="notranslate">ADLE</code>
-  layout.</li>
+  <p dir="auto">Thanks to <a class="user-mention notranslate" data-hovercard-type="user"
+  data-hovercard-url="/users/MushGuyDS/hovercard" data-octo-click="hovercard-link-click"
+  data-octo-dimensions="link_type:self" href="https://github.com/MushGuyDS">@MushGuyDS</a>
+  for testing.</p>
 
-  <li>Cart information now names the known Tsingteng and Macronix 2 MiB variants.</li>
-
-  </ul>
-
-  <h3 dir="auto">Cart detection</h3>
-
-  <ul dir="auto">
-
-  <li>A nonresponsive cart no longer leaves Cart-Flasher stuck during detection or
-  reset. It returns to the detection-failure screen instead.</li>
-
-  <li>Press <code class="notranslate">&lt;SELECT&gt;</code> on the cart list to open
-  Hardware probe.</li>
-
-  </ul>
-
-  <h3 dir="auto">Ease of use</h3>
-
-  <ul dir="auto">
-
-  <li>Overall verbiage clearer and more consistent.</li>
-
-  <li>A wrong key combo immediately shows a new sequence.</li>
-
-  <li>Improved the layout of flash-backup and destructive confirmation screens.</li>
-
-  </ul>
-
-  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/tasken/cart-flasher/compare/v0.7-kirlia...v0.8-tinkatuff"><tt>v0.7-kirlia...v0.8-tinkatuff</tt></a></p>'
-updated: '2026-09-12T01:55:03Z'
-version: v0.8-tinkatuff
-version_title: v0.8-tinkatuff
+  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/tasken/cart-flasher/compare/v0.8-tinkatuff...v0.8.1-tinkatuff"><tt>v0.8-tinkatuff...v0.8.1-tinkatuff</tt></a></p>'
+updated: '2026-12-29T04:53:38Z'
+version: v0.8.1-tinkatuff
+version_title: v0.8.1-tinkatuff
 ---
 A DS/DSi homebrew application to backup and restore raw flash images to/from Slot-1 flashcarts.
 

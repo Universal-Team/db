@@ -31,7 +31,7 @@ preinstall_message: 'Note: You will need to set up your account.
 qr:
   Line_for_3DS.cia: https://db.universal-team.net/assets/images/qr/line_for_3ds-cia.png
 source: https://github.com/Core-2-Extreme/Line_for_3DS
-stars: 44
+stars: 45
 systems:
 - 3DS
 title: Line for 3DS

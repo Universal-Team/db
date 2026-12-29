@@ -22,6 +22,54 @@ icon: https://raw.githubusercontent.com/LuMariGames/TJAP_3DS/main/resource/icon.
 image: https://raw.githubusercontent.com/togetg/TJAPlayer_for_3DS/master/resource/banner.png
 layout: app
 llm_generation: unknown
+prerelease:
+  download_page: https://github.com/LuMariGames/TJAP_3DS/releases/tag/v3.0.0
+  downloads:
+    TJAP_3DS.3dsx:
+      size: 3887904
+      size_str: 3 MiB
+      url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v3.0.0/TJAP_3DS.3dsx
+    TJAP_3DS.cia:
+      size: 4064192
+      size_str: 3 MiB
+      url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v3.0.0/TJAP_3DS.cia
+  qr:
+    TJAP_3DS.cia: https://db.universal-team.net/assets/images/qr/prerelease/tjap_3ds-cia.png
+  update_notes: '<h2 dir="auto">チェンジログ</h2>
+
+    <p dir="auto">本アップデートは、とげとげ氏のTJAPlayer for 3DS(v2.0.1)をベースに再実装しています。<br>
+
+    譜面編集の再実装はもう暫くお待ち下さい。<br>
+
+    エンドレスモードはランダム選曲が実装されたのでそちらに移行しました。</p>
+
+    <h2 dir="auto">Changelog</h2>
+
+    <p dir="auto">This update is a reimplementation based on Togetoge''s TJAPlayer
+    for 3DS (v2.0.1).<br>
+
+    Please wait a little longer for the reimplementation of TJAEdit.<br>
+
+    Endless mode has been moved to the random song selection feature.</p>'
+  update_notes_md: '## チェンジログ
+
+    本アップデートは、とげとげ氏のTJAPlayer for 3DS(v2.0.1)をベースに再実装しています。
+
+    譜面編集の再実装はもう暫くお待ち下さい。
+
+    エンドレスモードはランダム選曲が実装されたのでそちらに移行しました。
+
+
+    ## Changelog
+
+    This update is a reimplementation based on Togetoge''s TJAPlayer for 3DS (v2.0.1).
+
+    Please wait a little longer for the reimplementation of TJAEdit.
+
+    Endless mode has been moved to the random song selection feature.'
+  updated: '2026-12-29T10:44:31Z'
+  version: v3.0.0
+  version_title: TJAPlayer for 3DS v3.0.0
 qr:
   TJAP_3DS.cia: https://db.universal-team.net/assets/images/qr/tjap_3ds-cia.png
 screenshots:
