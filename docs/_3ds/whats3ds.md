@@ -15,11 +15,11 @@ downloads:
     size_str: 925 Bytes
     url: https://github.com/KaykCaputo/Whats3DS/releases/download/v0.3.0/whats3ds-fbi-qr.png
   whats3ds.3dsx:
-    size: 40792584
+    size: 40785784
     size_str: 38 MiB
     url: https://github.com/KaykCaputo/Whats3DS/releases/download/v0.3.0/whats3ds.3dsx
   whats3ds.cia:
-    size: 41235392
+    size: 41227200
     size_str: 39 MiB
     url: https://github.com/KaykCaputo/Whats3DS/releases/download/v0.3.0/whats3ds.cia
 github: KaykCaputo/Whats3DS
@@ -39,7 +39,17 @@ systems:
 title: Whats3DS
 unique_ids:
 - '0xF37D2'
-update_notes: '<ul dir="auto">
+update_notes: '<p dir="auto"><strong>December 30 rebuild</strong> — Whats3DS checks
+  for updates at startup again, even when your phone is already linked.</p>
+
+  <p dir="auto">If you installed the first 0.3.0 build, scan the FBI QR code below
+  again or replace the 3DSX on your SD card. The version number is still 0.3.0, so
+  the updater won''t offer this rebuild automatically. You can keep your linked session.</p>
+
+  <p dir="auto">The CIA and 3DSX were rebuilt from <a href="https://github.com/KaykCaputo/Whats3DS/commit/5c3e3e4b59d00df11b23f937c1384a76e14073b5">5c3e3e4</a>.
+  The v0.3.0 tag points to the original build.</p>
+
+  <ul dir="auto">
 
   <li>Press <strong>Right</strong> to reply to a message. Choose a larger font in
   Settings.</li>
