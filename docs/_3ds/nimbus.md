@@ -34,7 +34,7 @@ screenshots:
 - description: Pretendo
   url: https://db.universal-team.net/assets/images/screenshots/nimbus/pretendo.png
 source: https://github.com/PretendoNetwork/nimbus
-stars: 289
+stars: 290
 systems:
 - 3DS
 title: Nimbus

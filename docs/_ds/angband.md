@@ -220,7 +220,7 @@ prerelease:
   version: 4.2.6-379-g1b77916bb
   version_title: 4.2.6-379-g1b77916bb
 source: https://github.com/angband/angband
-stars: 1599
+stars: 1600
 systems:
 - 3DS
 - DS

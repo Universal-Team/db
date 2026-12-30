@@ -27,7 +27,7 @@ preinstall_message: 'Attention: New 3DS ONLY. You need your own game files of th
 qr:
   sarecomp3ds.cia: https://db.universal-team.net/assets/images/qr/sarecomp3ds-cia.png
 source: https://github.com/EthanB100/SARecomp3DS
-stars: 26
+stars: 27
 systems:
 - 3DS
 title: Sonic Adventure 3DS

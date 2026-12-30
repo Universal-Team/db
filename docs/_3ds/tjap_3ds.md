@@ -26,18 +26,18 @@ prerelease:
   download_page: https://github.com/LuMariGames/TJAP_3DS/releases/tag/v3.0.0
   downloads:
     TJAP_3DS.3dsx:
-      size: 3887904
+      size: 3906356
       size_str: 3 MiB
       url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v3.0.0/TJAP_3DS.3dsx
     TJAP_3DS.cia:
-      size: 4064192
+      size: 4080576
       size_str: 3 MiB
       url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v3.0.0/TJAP_3DS.cia
   qr:
     TJAP_3DS.cia: https://db.universal-team.net/assets/images/qr/prerelease/tjap_3ds-cia.png
   update_notes: '<h2 dir="auto">チェンジログ</h2>
 
-    <p dir="auto">本アップデートは、とげとげ氏のTJAPlayer for 3DS(v2.0.1)をベースに再実装しています。<br>
+    <p dir="auto">本アップデートは、とげとげ氏のTJAPlayer for 3DS(v2.0.2)をベースに再実装しています。<br>
 
     譜面編集の再実装はもう暫くお待ち下さい。<br>
 
@@ -46,14 +46,14 @@ prerelease:
     <h2 dir="auto">Changelog</h2>
 
     <p dir="auto">This update is a reimplementation based on Togetoge''s TJAPlayer
-    for 3DS (v2.0.1).<br>
+    for 3DS (v2.0.2).<br>
 
     Please wait a little longer for the reimplementation of TJAEdit.<br>
 
     Endless mode has been moved to the random song selection feature.</p>'
   update_notes_md: '## チェンジログ
 
-    本アップデートは、とげとげ氏のTJAPlayer for 3DS(v2.0.1)をベースに再実装しています。
+    本アップデートは、とげとげ氏のTJAPlayer for 3DS(v2.0.2)をベースに再実装しています。
 
     譜面編集の再実装はもう暫くお待ち下さい。
 
@@ -62,7 +62,7 @@ prerelease:
 
     ## Changelog
 
-    This update is a reimplementation based on Togetoge''s TJAPlayer for 3DS (v2.0.1).
+    This update is a reimplementation based on Togetoge''s TJAPlayer for 3DS (v2.0.2).
 
     Please wait a little longer for the reimplementation of TJAEdit.
 
