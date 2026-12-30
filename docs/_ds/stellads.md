@@ -11,22 +11,26 @@ description: Atari 2600 emulator for DS (original code by AlekMaul). This is the
   on the DSi. New features such as instruction manuals and high score support included!
 download_page: https://github.com/wavemotion-dave/StellaDS/releases
 downloads:
+  ATARIVOX.md:
+    size: 15611
+    size_str: 15 KiB
+    url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.6/ATARIVOX.md
   Copyright.txt:
     size: 3708
     size_str: 3 KiB
-    url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.5/Copyright.txt
+    url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.6/Copyright.txt
   LICENSE:
     size: 17997
     size_str: 17 KiB
-    url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.5/LICENSE
+    url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.6/LICENSE
   README.md:
-    size: 49610
-    size_str: 48 KiB
-    url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.5/README.md
+    size: 53341
+    size_str: 52 KiB
+    url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.6/README.md
   StellaDS.nds:
-    size: 1702912
+    size: 1800704
     size_str: 1 MiB
-    url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.5/StellaDS.nds
+    url: https://github.com/wavemotion-dave/StellaDS/releases/download/8.6/StellaDS.nds
 github: wavemotion-dave/StellaDS
 icon: https://db.universal-team.net/assets/images/icons/stellads.png
 image: https://raw.githubusercontent.com/wavemotion-dave/StellaDS/master/arm9/gfx/bgTop.png
@@ -42,22 +46,21 @@ stars: 55
 systems:
 - DS
 title: StellaDS
-update_notes: '<p dir="auto">8.5 : 10-Dec-2026 by wavemotion-dave</p>
+update_notes: '<p dir="auto">8.6 : 29-Dec-2026 by wavemotion-dave</p>
 
   <ul dir="auto">
 
-  <li>Improved Meltdown graphics rendering so the two right-most columns are more
-  round.</li>
+  <li>AtariVox real-time speech synthesis for compatible games, with performance-enhancing
+  speech caching for certain titles.</li>
 
-  <li>Improved TIA memory fills (ARM9 pipeline optimization) for another frame of
-  improved performance.</li>
+  <li>Fixed Save/Restore state file path bug when launching .a26 roms from TwilightMenu++</li>
 
-  <li>Fix for Thumbulator add3/sub3, ror and add2 flags.</li>
+  <li>Tweaks for latest Champ Games demo: Cosmic Dungeon.</li>
 
-  <li>Minor cleanup and refactor as time permitted.</li>
+  <li>Tweaks to TIA for slight optimization to common CDFJ game rendering.</li>
 
   </ul>'
-updated: '2026-12-10T13:40:44Z'
-version: '8.5'
-version_title: Version 8.5
+updated: '2026-12-30T17:46:43Z'
+version: '8.6'
+version_title: Version 8.6
 ---

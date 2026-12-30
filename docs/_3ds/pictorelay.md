@@ -10,9 +10,9 @@ description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
 downloads:
   PictoRelay.cia:
-    size: 9065920
-    size_str: 8 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.11/PictoRelay.cia
+    size: 14263232
+    size_str: 13 MiB
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.12/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -32,28 +32,32 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>Showcase Museum (BETA) in games list</li>
+  <li>ALL CAPS messages shout in the museum</li>
 
-  <li>Circle Pad Pro support</li>
+  <li>Rainbow names in the museum</li>
 
-  <li>Japanese XLs show as LL</li>
+  <li>See how many people are in the museum</li>
 
-  <li>New room list buttons</li>
+  <li>Museum keyboard stays open after sending</li>
 
-  <li>Pretendo detection fixes</li>
+  <li>Supporters screen in the museum lobby</li>
 
-  <li>Fixed Games button on fast taps</li>
+  <li>Drawing of the Day in the museum lobby</li>
 
-  <li>Updates are found sooner</li>
+  <li>VIP Gallery in the Grand Hall</li>
 
-  <li>Dates are right when the clock is wrong</li>
+  <li>Draw together on the Grand Hall mural</li>
+
+  <li>Search the museum by artist</li>
+
+  <li>Paintings load much faster</li>
 
   <li>Bugfixes</li>
 
   </ul>'
-updated: '2026-12-28T06:58:22Z'
-version: v1.7.11
-version_title: v1.7.11
+updated: '2026-12-30T18:19:52Z'
+version: v1.7.12
+version_title: v1.7.12
 website: https://pictorelay.com/3ds
 ---
 **Features:**
