@@ -26,7 +26,7 @@ llm_generation: minor
 qr:
   PlustendoApp.cia: https://db.universal-team.net/assets/images/qr/plustendoapp-cia.png
 source: https://github.com/Plustendo/PlustendoApp
-stars: 9
+stars: 10
 systems:
 - 3DS
 title: PlustendoApp

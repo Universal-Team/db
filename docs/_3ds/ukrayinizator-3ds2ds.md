@@ -7,28 +7,9 @@ color: '#828c8a'
 color_bg: '#76807e'
 created: '2026-07-30T15:37:14Z'
 description: Українська мова для системного інтерфейсу Nintendo 3DS/2DS.
+download_filter: ^3ds-ua-installer-.*\.cia$
 download_page: https://github.com/BolgarMaxym97/3ds-ua/releases
 downloads:
-  3ds-ua-from-en-2.5.0-new3ds.zip:
-    size: 32756239
-    size_str: 31 MiB
-    url: https://github.com/BolgarMaxym97/3ds-ua/releases/download/v2.5.0/3ds-ua-from-en-2.5.0-new3ds.zip
-  3ds-ua-from-en-2.5.0-old3ds.zip:
-    size: 30909089
-    size_str: 29 MiB
-    url: https://github.com/BolgarMaxym97/3ds-ua/releases/download/v2.5.0/3ds-ua-from-en-2.5.0-old3ds.zip
-  3ds-ua-from-ru-2.5.0-new3ds.zip:
-    size: 32972108
-    size_str: 31 MiB
-    url: https://github.com/BolgarMaxym97/3ds-ua/releases/download/v2.5.0/3ds-ua-from-ru-2.5.0-new3ds.zip
-  3ds-ua-from-ru-2.5.0-old3ds.zip:
-    size: 31164238
-    size_str: 29 MiB
-    url: https://github.com/BolgarMaxym97/3ds-ua/releases/download/v2.5.0/3ds-ua-from-ru-2.5.0-old3ds.zip
-  3ds-ua-installer-2.5.0.3dsx:
-    size: 46307196
-    size_str: 44 MiB
-    url: https://github.com/BolgarMaxym97/3ds-ua/releases/download/v2.5.0/3ds-ua-installer-2.5.0.3dsx
   3ds-ua-installer-2.5.0.cia:
     size: 46666688
     size_str: 44 MiB
@@ -41,18 +22,23 @@ layout: app
 license: other
 license_name: Other
 llm_generation: 'yes'
-preinstall_message: 'Потрібна Luma3DS з увімкненим Enable game patching.
-
-  Після встановлення перемкніть мову консолі:
-
-  Налаштування системи -> Iнші налаштування -> Мова,
-
-  і перезапустіть консоль.
+preinstall_message: 'Встановиться застосунок "Українізатор 3DS".
 
 
-  Видалення перепитує про кожну папку - їх до 32.
+  Коли черга закінчить, відкрийте його в меню HOME
 
-  Universal-Updater інакше теки видаляти не вміє.'
+  і натисніть "Встановити". Застосунок сам вибере
+
+  файли для вашої консолі, увімкне потрібне в Luma
+
+  і перезавантажить консоль. Мову міняти не треба.
+
+
+  Потрібна Luma3DS v10.3 або новіша і консоль
+
+  європейського регіону (EUR). Видалити українізатор -
+
+  кнопкою "Видалити" в тому ж застосунку.'
 qr:
   3ds-ua-installer-2.5.0.cia: https://db.universal-team.net/assets/images/qr/3ds-ua-installer-2-5-0-cia.png
 source: https://github.com/BolgarMaxym97/3ds-ua
@@ -60,6 +46,8 @@ stars: 13
 systems:
 - 3DS
 title: Українізатор 3DS/2DS
+unique_ids:
+- '0xB3DA1'
 update_notes: '<h1 dir="auto">Українізатор 3DS/2DS 2.5.0 🇺🇦</h1>
 
   <p dir="auto"><strong>Українська мова для Nintendo 3DS.</strong> Українська стає
@@ -403,41 +391,6 @@ website: https://github.com/BolgarMaxym97/3ds-ua
 ---
 Перекладає системний інтерфейс Nintendo 3DS, 3DS XL, 2DS, New 3DS, New 3DS XL і New 2DS XL українською: Меню HOME, Налаштування системи, Інтернет-браузер, eShop, Камеру, Звук, Mii Maker, Журнал дій, електронні довідники та решту системних застосунків.
 
-Українська стає на місце російського або англійського мовного слота - який саме, питає під час установки. Потрібна Luma3DS з увімкненим Enable game patching і консоль європейського (EUR) регіону.
+Ставиться застосунком «Українізатор 3DS»: відкрийте його й натисніть «Встановити». Він сам вибере файли для вашої консолі, увімкне потрібне в Luma, додасть у системний шрифт справжні літери і, ї, є, ґ (шрифт читається з SD-карти, у NAND нічого не пишеться) і перезавантажить консоль. Українська стає на місце російської або англійської мови, мову консолі міняти не треба. Оновлення, зміна мови й видалення - у тому ж застосунку.
 
-### Installation instructions
-
-<div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>New 3DS / New 2DS XL - замість англійської</summary>
-<ol>
-<li>Download <code>3ds-ua-from-en-*-new3ds.zip</code></li>
-<li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>New 3DS / New 2DS XL - замість російської</summary>
-<ol>
-<li>Download <code>3ds-ua-from-ru-*-new3ds.zip</code></li>
-<li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>Old 3DS / Old 2DS - замість англійської</summary>
-<ol>
-<li>Download <code>3ds-ua-from-en-*-old3ds.zip</code></li>
-<li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>Old 3DS / Old 2DS - замість російської</summary>
-<ol>
-<li>Download <code>3ds-ua-from-ru-*-old3ds.zip</code></li>
-<li>Extract the contents of <code>/luma/</code> from the zip to <code>/luma/</code> on your SD card</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>Видалити українізатор</summary>
-<ol>
-</ol>
-</details>
-
+Потрібна Luma3DS v10.3 або новіша (для справжніх літер - v13.0) і консоль європейського (EUR) регіону.

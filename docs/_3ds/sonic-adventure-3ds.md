@@ -1,5 +1,5 @@
 ---
-author: Ethan Bar
+author: EthanB100
 avatar: https://avatars.githubusercontent.com/u/191284015?v=4
 categories:
 - game
