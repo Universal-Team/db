@@ -55,7 +55,6 @@ updated: '2026-12-28T06:58:22Z'
 version: v1.7.11
 version_title: v1.7.11
 website: https://pictorelay.com/3ds
-wiki: https://github.com/ShinMikite/PictoRelay-3DS/wiki
 ---
 **Features:**
 
