@@ -1,0 +1,16 @@
+{
+	"github": "xpxcd-14/flow3ds",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/xpxcd-14/flow3ds/main/resources/icon.png",
+	"image": "https://raw.githubusercontent.com/xpxcd-14/flow3ds/main/screenshots/old_banner.png",
+	"unique_ids": [
+		1015089
+	],
+	"long_description": "Flow Free-inspired puzzle game for the Nintendo 3DS.\n\n- **Bottom Screen:** Displays the main menu and puzzle board.\n- **Top Screen:** Displays the game title, current level, control icons, and available hints.\n- **Languages:** Interface available in English (default) and Spanish.\n- **Level Packs:** 9 packs containing a total of 1,320 puzzles.\n- **Game Modes:** The main menu includes five options: Free Play, Daily Puzzles, Weekly Puzzles, Time Trial, and Settings.\n- **Stylus:** Draw paths between matching colored dots using the touchscreen.\n\nMore information: https://github.com/xpxcd-14/flow3ds"
+}
