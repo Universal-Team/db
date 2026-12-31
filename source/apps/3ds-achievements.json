@@ -1,0 +1,102 @@
+{
+	"github": "LiamTrader43/3ds-Achievements",
+	"title": "3DS Achievements",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"utility"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/LiamTrader43/3ds-Achievements/main/app/cia/icon.png",
+	"image": "https://raw.githubusercontent.com/LiamTrader43/3ds-Achievements/main/assets/banner.png",
+	"unique_ids": [
+		705552
+	],
+	"installed_files": ["%3DSX%/3ds-achievements.3dsx"],
+	"description": "Unlock achievements on real 3DS hardware",
+	"long_description": "A background module for Luma3DS that adds achievements on real 3DS hardware. Unlocks are saved to your SD card, with a banner on the bottom screen and a gold notification light. The app lists every game and achievement, and R + A + Left shows your achievements in-game.\n\nNew achievement sets are pulled from the GitHub and added to the app over WI-FI.\n\n**Setup:** hold SELECT while turning on your 3DS and enable \"Enable loading external FIRMs and modules\" in Luma's configuration. Then open 3DS Achievements once after each boot to start the tracker.\n\nThis doesn't run in emulators. It's an unofficial fan project, not affiliated with Nintendo or RetroAchievements.",
+	"autogen_scripts": false,
+	"scripts": {
+		"3DS-Achievements.cia": [
+			{
+				"type": "downloadRelease",
+				"repo": "LiamTrader43/3ds-Achievements",
+				"file": "3ds-achievements.zip",
+				"output": "/3ds-achievements.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/3ds-achievements.zip",
+				"input": "^luma/sysmodules/0004013000AC4102\\.cxi",
+				"output": "/luma/sysmodules/0004013000AC4102.cxi"
+			},
+			{
+				"type": "extractFile",
+				"file": "/3ds-achievements.zip",
+				"input": "^achievements/",
+				"output": "/achievements/"
+			},
+			{
+				"type": "extractFile",
+				"file": "/3ds-achievements.zip",
+				"input": "^licenses/",
+				"output": "/achievements/licenses/"
+			},
+			{
+				"type": "extractFile",
+				"file": "/3ds-achievements.zip",
+				"input": "^cias/achievements\\.cia",
+				"output": "/3ds-achievements.cia"
+			},
+			{
+				"type": "installCia",
+				"file": "/3ds-achievements.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/3ds-achievements.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/3ds-achievements.zip"
+			}
+		],
+		"3DS-Achievements.3dsx": [
+			{
+				"type": "downloadRelease",
+				"repo": "LiamTrader43/3ds-Achievements",
+				"file": "3ds-achievements.zip",
+				"output": "/3ds-achievements.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/3ds-achievements.zip",
+				"input": "^luma/sysmodules/0004013000AC4102\\.cxi",
+				"output": "/luma/sysmodules/0004013000AC4102.cxi"
+			},
+			{
+				"type": "extractFile",
+				"file": "/3ds-achievements.zip",
+				"input": "^achievements/",
+				"output": "/achievements/"
+			},
+			{
+				"type": "extractFile",
+				"file": "/3ds-achievements.zip",
+				"input": "^licenses/",
+				"output": "/achievements/licenses/"
+			},
+			{
+				"type": "extractFile",
+				"file": "/3ds-achievements.zip",
+				"input": "^3ds/achievements-viewer\\.3dsx",
+				"output": "%3DSX%/3ds-achievements.3dsx"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/3ds-achievements.zip"
+			}
+		]
+	}
+}
