@@ -23,7 +23,7 @@ license: PolyForm-Noncommercial-1.0.0
 license_name: PolyForm Noncommercial License 1.0.0
 llm_generation: minor
 source: https://github.com/RedShyGuy/leaf-menu
-stars: 5
+stars: 7
 systems:
 - 3DS
 title: Leaf Menu

@@ -10,9 +10,9 @@ description: Nintendo 3DS chatting app with Miis, images, voice and video calls.
 download_page: https://github.com/jamesrhg/chatnow/releases
 downloads:
   ChatNow.cia:
-    size: 58651584
-    size_str: 55 MiB
-    url: https://github.com/jamesrhg/chatnow/releases/download/v1.0.4/ChatNow.cia
+    size: 64730048
+    size_str: 61 MiB
+    url: https://github.com/jamesrhg/chatnow/releases/download/v1.0.5/ChatNow.cia
 github: jamesrhg/chatnow
 icon: https://raw.githubusercontent.com/jamesrhg/chatnow/refs/heads/main/meta/icon.png
 image: https://raw.githubusercontent.com/jamesrhg/chatnow/refs/heads/main/meta/banner.png
@@ -28,16 +28,17 @@ systems:
 title: ChatNow
 unique_ids:
 - '0xBA436'
-update_notes: '<p dir="auto">-fixes some stuff<br>
+update_notes: '<p dir="auto">-improves framerate to 67fps<br>
 
-  -improved functionality<br>
+  -better chat quality, better everything!<br>
 
-  -profile walls added<br>
+  -improved UI, email restore password support, cool  improvements quality of lfe
+  yeah!<br>
 
-  -u can share music now</p>'
-updated: '2026-12-13T05:53:55Z'
-version: v1.0.4
-version_title: ChatNow v1.0.4
+  -miis are cooler now</p>'
+updated: '2026-12-31T20:25:15Z'
+version: v1.0.5
+version_title: ChatNow v1.0.5
 ---
 ChatNow is a really cool chat app for the Nintendo 3DS (and more devices, soon) with Miis as avatars, DMs, voice and video calls, and a fun Camera Mode to take pictures on 3D with your Miis.
 

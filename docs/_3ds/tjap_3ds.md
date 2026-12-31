@@ -26,7 +26,7 @@ prerelease:
   download_page: https://github.com/LuMariGames/TJAP_3DS/releases/tag/v3.0.0
   downloads:
     TJAP_3DS.3dsx:
-      size: 3906356
+      size: 3906412
       size_str: 3 MiB
       url: https://github.com/LuMariGames/TJAP_3DS/releases/download/v3.0.0/TJAP_3DS.3dsx
     TJAP_3DS.cia:
