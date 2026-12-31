@@ -10,9 +10,9 @@ description: 'A GameMaker: Studio game runner that runs games like UNDERTALE and
 download_page: https://github.com/Project-Sunshine-Native/cinnamon-runner/releases
 downloads:
   cinnamon.cia:
-    size: 6271936
+    size: 6276032
     size_str: 5 MiB
-    url: https://github.com/Project-Sunshine-Native/cinnamon-runner/releases/download/v1.08.1/cinnamon.cia
+    url: https://github.com/Project-Sunshine-Native/cinnamon-runner/releases/download/v1.09/cinnamon.cia
 github: Project-Sunshine-Native/cinnamon-runner
 icon: https://raw.githubusercontent.com/Project-Sunshine-Native/cinnamon-runner/refs/heads/main/resources/3ds/meta/icon.png
 image: https://raw.githubusercontent.com/Project-Sunshine-Native/cinnamon-runner/refs/heads/main/resources/3ds/meta/banner.png
@@ -33,10 +33,27 @@ systems:
 title: Cinnamon
 unique_ids:
 - '0x1929'
-update_notes: <p dir="auto">Pretty much just a fix for o3ds crashes</p>
-updated: '2026-12-31T21:30:54Z'
-version: v1.08.1
-version_title: Cinnamon Launcher v1.08.1
+update_notes: '<h1 dir="auto">Cinnamon Launcher has been updated to v1.09!</h1>
+
+  <p dir="auto"><strong>What''s changed?</strong></p>
+
+  <ul dir="auto">
+
+  <li>There is now a experimental Stereoscopic 3D mode that assigns 3D depth values
+  based off of GameMaker object depth values.<br>
+
+  <em>This may have unforseen issues with rendering, and somethings may look incorrect.
+  It may also make your game run slower because every object is rendered twice. If
+  it runs slower, try turning resolution to half.</em></li>
+
+  </ul>
+
+  <p dir="auto">Have fun!<br>
+
+  (Flowery fight looks great with it btw)</p>'
+updated: '2026-12-31T23:52:51Z'
+version: v1.09
+version_title: Cinnamon Launcher v1.09
 wiki: https://project-sunshine-native.github.io/website/
 ---
 A GameMaker: Studio game runner that runs Bytecode 8-17 games, such as UNDERTALE, DELTARUNE, UNDERTALE Yellow, Pizza Tower, AM2R (Another Metroid 2 Remake), and more for the Old 3DS and New 3DS.
