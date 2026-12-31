@@ -10,5 +10,26 @@
 	"llm_generation": "minor",
 	"icon": "https://raw.githubusercontent.com/RedShyGuy/leaf-menu/refs/heads/main/images/no_text.png",
 	"license": "PolyForm-Noncommercial-1.0.0",
-	"license_name": "PolyForm Noncommercial License 1.0.0"
+	"license_name": "PolyForm Noncommercial License 1.0.0",
+	"download_filter": "^leaf-menu-.*\\.zip$",
+	"scripts": {
+		"Leaf Menu (All Regions)": [
+			{
+				"type": "downloadRelease",
+				"repo": "RedShyGuy/leaf-menu",
+				"file": "leaf-menu-.*\\.zip",
+				"output": "/leaf-menu.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/leaf-menu.zip",
+				"input": "^luma/titles",
+				"output": "/luma/titles"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/leaf-menu.zip"
+			}
+		]
+	}
 }
