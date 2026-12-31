@@ -2,7 +2,7 @@
 author: KaykCaputo
 avatar: https://avatars.githubusercontent.com/u/49660516?v=4
 categories:
-- app
+- chat
 color: '#9dea73'
 color_bg: '#56803f'
 created: '2026-11-29T01:59:22Z'

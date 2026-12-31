@@ -2,7 +2,7 @@
 author: Jaludex
 avatar: https://avatars.githubusercontent.com/u/53153684?v=4
 categories:
-- app
+- tool
 color: '#2b5f6e'
 color_bg: '#2b5f6e'
 created: '2026-12-04T04:50:19Z'

@@ -2,7 +2,7 @@
 author: jamesrhg
 avatar: https://avatars.githubusercontent.com/u/306910809?v=4
 categories:
-- app
+- chat
 color: '#ffbdd2'
 color_bg: '#805e69'
 created: '2026-09-28T04:18:51Z'

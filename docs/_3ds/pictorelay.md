@@ -2,7 +2,7 @@
 author: HollowOwl
 avatar: https://avatars.githubusercontent.com/u/282730519?v=4
 categories:
-- app
+- fun
 color: '#b7b8ba'
 color_bg: '#7d7e80'
 created: '2026-10-13T01:53:30Z'
@@ -10,9 +10,9 @@ description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
 downloads:
   PictoRelay.cia:
-    size: 14263232
+    size: 14291904
     size_str: 13 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.12/PictoRelay.cia
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.13/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -32,32 +32,22 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>ALL CAPS messages shout in the museum</li>
+  <li>Supporter icon on room select</li>
 
-  <li>Rainbow names in the museum</li>
+  <li>Smoother mural drawing</li>
 
-  <li>See how many people are in the museum</li>
+  <li>Mural controls shown as it opens</li>
 
-  <li>Museum keyboard stays open after sending</li>
+  <li>Smoother bottom screen</li>
 
-  <li>Supporters screen in the museum lobby</li>
-
-  <li>Drawing of the Day in the museum lobby</li>
-
-  <li>VIP Gallery in the Grand Hall</li>
-
-  <li>Draw together on the Grand Hall mural</li>
-
-  <li>Search the museum by artist</li>
-
-  <li>Paintings load much faster</li>
+  <li>Fixed a crash opening the museum</li>
 
   <li>Bugfixes</li>
 
   </ul>'
-updated: '2026-12-30T18:19:52Z'
-version: v1.7.12
-version_title: v1.7.12
+updated: '2026-12-31T02:39:02Z'
+version: v1.7.13
+version_title: v1.7.13
 website: https://pictorelay.com/3ds
 ---
 **Features:**

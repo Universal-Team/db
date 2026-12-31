@@ -2,7 +2,7 @@
 author: ItsPoofy
 avatar: https://avatars.githubusercontent.com/u/90968092?v=4
 categories:
-- game
+- game-port
 color: '#d3d78b'
 color_bg: '#7d8052'
 created: '2026-10-10T12:42:31Z'

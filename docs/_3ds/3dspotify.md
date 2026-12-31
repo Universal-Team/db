@@ -2,7 +2,6 @@
 author: David Abejón
 avatar: https://avatars.githubusercontent.com/u/71383097?v=4
 categories:
-- app
 - media
 color: '#3eae6e'
 color_bg: '#2d8051'

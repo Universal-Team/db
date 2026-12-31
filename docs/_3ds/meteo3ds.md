@@ -2,7 +2,7 @@
 author: xPsycho999
 avatar: https://avatars.githubusercontent.com/u/47577362?v=4
 categories:
-- app
+- fun
 color: '#90b8d3'
 color_bg: '#576f80'
 created: '2026-06-20T04:10:22Z'

@@ -2,7 +2,7 @@
 author: googtendo
 avatar: https://avatars.githubusercontent.com/u/361321831?v=4
 categories:
-- app
+- chat
 color: '#2d8d97'
 color_bg: '#267780'
 created: '2026-06-28T21:39:10Z'

@@ -2,12 +2,12 @@
 author: cylin577
 avatar: https://avatars.githubusercontent.com/u/78150792?v=4
 categories:
-- app
+- utility
 color: '#191919'
 color_bg: '#191919'
 created: '2025-08-19T21:40:47Z'
 description: A universal 3DS screen capture and control software
-download_page: https://github.com/cylin577/3DSC2/releases
+download_page: https://github.com/cylin577/UC2/releases
 downloads:
   uc2_calib.3dsx:
     size: 50368
@@ -17,9 +17,9 @@ downloads:
     size: 290752
     size_str: 283 KiB
     url: https://github.com/cylin577/UC2/releases/download/v2.0.0/uc2_calib.cia
-github: cylin577/3DSC2
-icon: https://raw.githubusercontent.com/cylin577/3DSC2/main/resources/icon.png
-image: https://raw.githubusercontent.com/cylin577/3DSC2/main/resources/banner.png
+github: cylin577/UC2
+icon: https://raw.githubusercontent.com/cylin577/UC2/main/resources/icon.png
+image: https://raw.githubusercontent.com/cylin577/UC2/main/resources/banner.png
 image_length: 4267
 layout: app
 license: gpl-3.0
@@ -34,8 +34,8 @@ systems:
 title: UC2
 unique_ids:
 - '0x1BF52'
-update_notes: '<p><strong>First release under the UC2 name.</strong> The project was
-  renamed from 3DSC2 (the GitHub repo is now <code class="notranslate">cylin577/UC2</code>),
+update_notes: '<p dir="auto"><strong>First release under the UC2 name.</strong> The
+  project was renamed from 3DSC2 (the GitHub repo is now <code class="notranslate">cylin577/UC2</code>),
   and behind that rename sits a big architectural change: devices are now data, and
   remote control is now pluggable.<br>
 
@@ -44,33 +44,33 @@ update_notes: '<p><strong>First release under the UC2 name.</strong> The project
 
   <hr>
 
-  <h2>Highlights</h2>
+  <h2 dir="auto">Highlights</h2>
 
-  <h3>Nintendo Switch is now a supported device</h3>
+  <h3 dir="auto">Nintendo Switch is now a supported device</h3>
 
-  <p>Pick <strong>Nintendo Switch</strong> in the Device dropdown for capture, ROI
-  selection, and the AI behavior-cloning model. Per request, <strong>no calibration
+  <p dir="auto">Pick <strong>Nintendo Switch</strong> in the Device dropdown for capture,
+  ROI selection, and the AI behavior-cloning model. Per request, <strong>no calibration
   client was built for the Switch</strong> — capture-only. The UI reflects this honestly:
   the IP field, TAS record/replay, controller remapping, and Auto Calibrate are disabled,
   the ROI selector locks after one quad instead of two, and the combined view renders
   a single 1280x720 screen. Control widgets are greyed out because the wire is off,
   not because of cosmetics — a no-control device structurally cannot emit input packets.</p>
 
-  <h3>Devices are now data: <code class="notranslate">device.yaml</code></h3>
+  <h3 dir="auto">Devices are now data: <code class="notranslate">device.yaml</code></h3>
 
-  <p>Supported devices live in <code class="notranslate">device.yaml</code> at the
-  repo root: device id, friendly name, screen count, and per-screen properties (name,
-  width, height, aspect ratio). The app reads this file on startup and derives all
-  screen geometry from it. On every startup it fetches the file from GitHub, compares
+  <p dir="auto">Supported devices live in <code class="notranslate">device.yaml</code>
+  at the repo root: device id, friendly name, screen count, and per-screen properties
+  (name, width, height, aspect ratio). The app reads this file on startup and derives
+  all screen geometry from it. On every startup it fetches the file from GitHub, compares
   the SHA-256 of the remote against your local copy, and — when they differ — downloads
   and replaces it atomically. The replacement applies on the next start. Remote content
   is schema-validated before it is allowed to touch your disk, so a bad upstream push
   can never brick the app, and a bad or hand-broken local file falls back to the bundled
   copy instead of crashing.</p>
 
-  <h3>Remote control is now modular</h3>
+  <h3 dir="auto">Remote control is now modular</h3>
 
-  <p>All input transport moved out of the main app into <code class="notranslate">remote_control.py</code>,
+  <p dir="auto">All input transport moved out of the main app into <code class="notranslate">remote_control.py</code>,
   behind a small per-device backend contract: <code class="notranslate">RemoteBackend</code>
   (base), <code class="notranslate">ThreeDSBackend</code> (the original UDP + InputRedirection
   HID path), <code class="notranslate">NullBackend</code> (no-op, used by no-control
@@ -82,22 +82,22 @@ update_notes: '<p><strong>First release under the UC2 name.</strong> The project
   now routes presses to the no-op backend <em>and</em> trips the existing control
   gate.</p>
 
-  <h3>A guide for building your own device support</h3>
+  <h3 dir="auto">A guide for building your own device support</h3>
 
-  <p><code class="notranslate">docs/adding-devices.md</code> — the full contributor
-  guide: the <code class="notranslate">device.yaml</code> schema reference, the <code
-  class="notranslate">devices.py</code> load/validate/update flow, how the app consumes
-  a device, how auto-calibration actually works (the AprilTag state machine, marker-to-screen
-  quad extrapolation, the stability gate), and how to build your own calibration client
-  (devkitARM setup, Makefile targets, the tag rendering contract, what the client
-  must and must not do), plus the remote-control backend contract so the guide doubles
-  as the spec.</p>
+  <p dir="auto"><code class="notranslate">docs/adding-devices.md</code> — the full
+  contributor guide: the <code class="notranslate">device.yaml</code> schema reference,
+  the <code class="notranslate">devices.py</code> load/validate/update flow, how the
+  app consumes a device, how auto-calibration actually works (the AprilTag state machine,
+  marker-to-screen quad extrapolation, the stability gate), and how to build your
+  own calibration client (devkitARM setup, Makefile targets, the tag rendering contract,
+  what the client must and must not do), plus the remote-control backend contract
+  so the guide doubles as the spec.</p>
 
   <hr>
 
-  <h2>Upgrading from 3DSC2</h2>
+  <h2 dir="auto">Upgrading from 3DSC2</h2>
 
-  <ul>
+  <ul dir="auto">
 
   <li><strong>Your saved settings migrate automatically.</strong> The settings namespace
   changed with the rename; on first launch the app copies your old 3DSC2 settings
@@ -115,11 +115,11 @@ update_notes: '<p><strong>First release under the UC2 name.</strong> The project
 
   <hr>
 
-  <h2>Full changelog</h2>
+  <h2 dir="auto">Full changelog</h2>
 
-  <h3>Added</h3>
+  <h3 dir="auto">Added</h3>
 
-  <ul>
+  <ul dir="auto">
 
   <li><code class="notranslate">device.yaml</code> device registry at the repo root
   — id, friendly name, screen count, per-screen name/width/height/aspect-ratio — with
@@ -148,9 +148,9 @@ update_notes: '<p><strong>First release under the UC2 name.</strong> The project
 
   </ul>
 
-  <h3>Changed</h3>
+  <h3 dir="auto">Changed</h3>
 
-  <ul>
+  <ul dir="auto">
 
   <li>Project renamed <strong>3DSC2 → UC2</strong> everywhere: files (<code class="notranslate">uc2.py</code>,
   <code class="notranslate">uc2.spec</code>), the PyInstaller output name, window
@@ -172,9 +172,9 @@ update_notes: '<p><strong>First release under the UC2 name.</strong> The project
 
   </ul>
 
-  <h3>Fixed</h3>
+  <h3 dir="auto">Fixed</h3>
 
-  <ul>
+  <ul dir="auto">
 
   <li>Selecting a no-control device left the heartbeat thread firing 3DS packets at
   whatever IP was in settings — now impossible by construction</li>
@@ -195,7 +195,7 @@ update_notes: '<p><strong>First release under the UC2 name.</strong> The project
 
   <hr>
 
-  <h2>Downloads</h2>
+  <h2 dir="auto">Downloads</h2>
 
   <markdown-accessiblity-table><table role="table">
 
@@ -257,19 +257,20 @@ update_notes: '<p><strong>First release under the UC2 name.</strong> The project
 
   </table></markdown-accessiblity-table>
 
-  <p>Built automatically by CI when this release was published. The packaged desktop
-  builds ship with <code class="notranslate">device.yaml</code> bundled, so the app
-  runs even with no network; the GitHub update check refreshes it when you are online.</p>
+  <p dir="auto">Built automatically by CI when this release was published. The packaged
+  desktop builds ship with <code class="notranslate">device.yaml</code> bundled, so
+  the app runs even with no network; the GitHub update check refreshes it when you
+  are online.</p>
 
-  <h2>Verifying</h2>
+  <h2 dir="auto">Verifying</h2>
 
-  <p>CI does not generate checksums for the attached assets. Verify the download yourself,
-  e.g. <code class="notranslate">shasum -a 256 UC2-linux-x64</code> and compare against
-  a build you produce from the tagged source.</p>
+  <p dir="auto">CI does not generate checksums for the attached assets. Verify the
+  download yourself, e.g. <code class="notranslate">shasum -a 256 UC2-linux-x64</code>
+  and compare against a build you produce from the tagged source.</p>
 
-  <h2>For contributors</h2>
+  <h2 dir="auto">For contributors</h2>
 
-  <p>Start with <strong><code class="notranslate">docs/adding-devices.md</code></strong>.
+  <p dir="auto">Start with <strong><code class="notranslate">docs/adding-devices.md</code></strong>.
   To add a device you only touch two files: one entry in <code class="notranslate">device.yaml</code>,
   and — if the device has a control path — one small backend in <code class="notranslate">remote_control.py</code>.
   If your device needs a physical marker target for camera calibration, that is a
@@ -279,4 +280,4 @@ updated: '2026-10-25T15:20:10Z'
 version: v2.0.0
 version_title: UC2 v2.0.0 — first release under the UC2 name
 ---
-The calibration app for 3DSC2
+The calibration app for UC2

@@ -2,7 +2,7 @@
 author: mgeuddlyii
 avatar: https://avatars.githubusercontent.com/u/188461223?v=4
 categories:
-- app
+- ai
 color: '#72b0ba'
 color_bg: '#4e7980'
 created: '2026-10-23T11:01:05Z'

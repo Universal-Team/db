@@ -2,7 +2,7 @@
 author: oneup03
 avatar: https://avatars.githubusercontent.com/u/53631102?v=4
 categories:
-- game
+- game-port
 color: '#ea5702'
 color_bg: '#802f01'
 created: '2026-08-30T21:50:58Z'

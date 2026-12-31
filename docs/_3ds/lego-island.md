@@ -2,7 +2,7 @@
 author: isledecomp
 avatar: https://avatars.githubusercontent.com/u/93691320?v=4
 categories:
-- game
+- game-port
 color: '#868649'
 color_bg: '#808045'
 created: '2024-05-16T23:08:15Z'

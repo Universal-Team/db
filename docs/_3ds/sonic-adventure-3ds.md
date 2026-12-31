@@ -2,7 +2,7 @@
 author: EthanB100
 avatar: https://avatars.githubusercontent.com/u/191284015?v=4
 categories:
-- game
+- game-port
 color: '#9995ae'
 color_bg: '#706d80'
 created: '2026-11-22T22:12:12Z'

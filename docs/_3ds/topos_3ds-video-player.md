@@ -2,7 +2,6 @@
 author: mockmodular
 avatar: https://avatars.githubusercontent.com/u/85780766?v=4
 categories:
-- app
 - media
 color: '#425254'
 color_bg: '#425254'

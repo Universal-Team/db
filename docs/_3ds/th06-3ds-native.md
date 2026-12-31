@@ -2,7 +2,7 @@
 author: Faveing2
 avatar: https://avatars.githubusercontent.com/u/37943908?v=4
 categories:
-- game
+- game-port
 color: '#a1706e'
 color_bg: '#805957'
 created: '2026-09-15T19:19:58Z'

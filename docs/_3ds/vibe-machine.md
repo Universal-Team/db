@@ -3,7 +3,6 @@ author: Ronald Noble
 avatar: https://avatars.githubusercontent.com/u/11269012?v=4
 categories:
 - game
-- app
 - media
 color: '#7b8898'
 color_bg: '#677280'

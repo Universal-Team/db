@@ -2,7 +2,6 @@
 author: Rigle
 avatar: https://avatars.githubusercontent.com/u/8595185?v=4
 categories:
-- app
 - media
 color: '#bfa387'
 color_bg: '#806d5a'

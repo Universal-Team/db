@@ -2,7 +2,6 @@
 author: Tasken/Nimbo
 avatar: https://avatars.githubusercontent.com/u/12686734?v=4
 categories:
-- app
 - utility
 color: '#536152'
 color_bg: '#536152'

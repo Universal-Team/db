@@ -3,7 +3,7 @@ author: Raihwy3
 autogen_scripts: true
 avatar: https://avatars.githubusercontent.com/u/328761401?v=4
 categories:
-- game
+- game-port
 color: '#5c301a'
 color_bg: '#5c301a'
 created: '2026-11-13T13:20:42Z'

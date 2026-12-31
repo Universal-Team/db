@@ -2,8 +2,6 @@
 author: Pedro8b
 avatar: https://avatars.githubusercontent.com/u/75921899?v=4
 categories:
-- app
-- utility
 - media
 color: '#4e6497'
 color_bg: '#425480'
