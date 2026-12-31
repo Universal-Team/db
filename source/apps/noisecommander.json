@@ -8,12 +8,12 @@
 	"autogen_scripts": true,
 	"unique_ids": [781974],
 	"categories": [
-		"app"
+		"media"
 	],
 	"systems": [
 		"3DS"
 	],
-        "llm_generation": "no",
+	"llm_generation": "no",
 	"scripts": {
 		"Song Files": [
 			{

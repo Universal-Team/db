@@ -5,8 +5,7 @@
 		"3DS"
 	],
 	"categories": [
-		"plugin",
-		"game"
+		"plugin"
 	],
 	"description": "Adds stereoscopic 3D to Minecraft: New Nintendo 3DS Edition (USA) using a Luma3DS plugin. Developed with Claude AI, directed and hardware-tested by MattVidPro.",
 	"llm_generation": "yes",

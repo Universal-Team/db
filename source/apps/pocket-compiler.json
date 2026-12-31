@@ -4,8 +4,7 @@
 		"3DS"
 	],
 	"categories": [
-		"utility",
-		"app"
+		"creative"
 	],
 	"llm_generation": "yes",
 	"long_description": "An almost fully featured HTML/JS/CSS compiler application made for 3DS/n3DS consoles. Includes iframes, limited WebGL support, limited Canvas support, Audio Support, and a clean UI!",

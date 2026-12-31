@@ -4,7 +4,8 @@
 		"DS"
 	],
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"icon": "https://github.com/Fewnity/Counter-Strike-Nintendo-DS/raw/main/Counter-Strike-nds/icon.bmp",
 	"installed_files": ["%NDS%/counter_strike.nds"],

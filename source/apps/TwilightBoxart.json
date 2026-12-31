@@ -6,8 +6,7 @@
 		"DS"
 	],
 	"categories": [
-		"utility",
-		"app"
+		"utility"
 	],
 	"llm_generation": "minor",
 	"icon": "https://raw.githubusercontent.com/KirovAir/TwilightBoxart/master/docs/unistore-icon.png",

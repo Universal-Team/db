@@ -4,8 +4,7 @@
 		"3DS"
 	],
 	"categories": [
-		"emulator",
-		"firm"
+		"emulator"
 	],
 	"installed_files": ["%FIRM%/open_agb_firm.firm"],
 	"nightly": {

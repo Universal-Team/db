@@ -4,7 +4,7 @@
 	"title": "3DS Random Game Launcher",
 	"description": "Pick a random game from your SD card or NAND and launch it. ",
 	"systems": ["3DS"],
-	"categories": ["utility"],
+	"categories": ["fun"],
 	"unique_ids": [337020],
 	"image": "https://raw.githubusercontent.com/selloa/3DS-Random-Game-Launcher/main/meta/banner.png",
 	"icon": "https://raw.githubusercontent.com/selloa/3DS-Random-Game-Launcher/main/icon.png",

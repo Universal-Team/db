@@ -4,7 +4,8 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"llm_generation": "minor",
 	"icon": "https://raw.githubusercontent.com/KaliLugu/Minicraft3DS/refs/heads/master/icon.png",

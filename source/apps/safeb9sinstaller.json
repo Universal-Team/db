@@ -4,8 +4,7 @@
 		"3DS"
 	],
 	"categories": [
-		"utility",
-		"firm"
+		"utility"
 	],
 	"icon": "https://raw.githubusercontent.com/d0k3/SafeB9SInstaller/master/resources/BrahmaIcon.png",
 	"installed_files": ["%FIRM%/SafeB9SInstaller.firm"],

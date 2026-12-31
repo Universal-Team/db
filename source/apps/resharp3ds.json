@@ -4,10 +4,10 @@
 		"3DS"
 	],
 	"categories": [
-		"app"
+		"tool"
 	],
 	"icon": "https://raw.githubusercontent.com/saysaa/ReSharp3DS/refs/heads/docs/icon.png",
-	"image": "https://raw.githubusercontent.com/saysaa/ReSharp3DS/refs/heads/docs/banner.png",
+	"image": "https://raw.githubusercontent.com/saysaa/ReSharp3DS/refs/tags/v2.0.3/banner.png",
 	"unique_ids": [
 		144384
 	],

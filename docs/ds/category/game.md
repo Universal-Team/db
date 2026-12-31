@@ -1,7 +1,7 @@
 ---
 layout: cards
 title: DS - Games
-description: Games! Play them and have some fun
+description: Homebrew games made for the DS!
 system: ds
 category: game
 ---

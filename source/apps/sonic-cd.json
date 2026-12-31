@@ -2,7 +2,7 @@
 	"github": "Voxel9/Sonic-CD-11-3DS-Redux",
 	"title": "Sonic CD",
 	"systems": ["3DS"],
-	"categories": ["game"],
+	"categories": ["game-port"],
 	"unique_ids": [470787],
 	"image": "https://raw.githubusercontent.com/Voxel9/Sonic-CD-11-3DS-Redux/refs/heads/3ds-2025/RSDKv3.3DS/res/banner.png",
 	"icon": "https://raw.githubusercontent.com/Voxel9/Sonic-CD-11-3DS-Redux/refs/heads/3ds-2025/RSDKv3.3DS/res/icon.png",

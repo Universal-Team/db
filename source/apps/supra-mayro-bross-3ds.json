@@ -6,7 +6,8 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"llm_generation": "minor",
 	"icon": "https://raw.githubusercontent.com/Misakii-P/supra-mayro-bross-3ds/refs/heads/main/icon.png",

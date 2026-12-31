@@ -6,7 +6,7 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game-port"
 	],
 	"download_filter": "3DSX|cia",
 	"llm_generation": "minor",

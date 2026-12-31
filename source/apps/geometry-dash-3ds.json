@@ -5,7 +5,8 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"llm_generation": "minor",
 	"icon": "https://raw.githubusercontent.com/AleFunky/gd3ds/refs/heads/master/resources/icon.png",

@@ -2,7 +2,7 @@
 	"github": "Voxel9/PrBoom-Plus-3DS",
 	"title": "PrBoom+",
 	"systems": ["3DS"],
-	"categories": ["game"],
+	"categories": ["game-port"],
 	"unique_ids": [371131],
 	"image": "https://raw.githubusercontent.com/Voxel9/PrBoom-Plus-3DS/refs/heads/3ds/build/3ds/res/banner.png",
 	"icon": "https://raw.githubusercontent.com/Voxel9/PrBoom-Plus-3DS/refs/heads/3ds/build/3ds/res/icon.png",

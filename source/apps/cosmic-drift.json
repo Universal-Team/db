@@ -8,8 +8,8 @@
 	"categories": [
 		"game"
 	],
-	"icon": "https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/main/icon.png",
-	"image": "https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/main/banner.png",
+	"icon": "https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/refs/heads/main/icon.png",
+	"image": "https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/refs/heads/main/banner.png",
 	"unique_ids": [
 		1015808
 	],

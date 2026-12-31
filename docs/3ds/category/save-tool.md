@@ -1,7 +1,7 @@
 ---
 layout: cards
 title: 3DS - Save Tools
-description: Apps for editing or backing up/restoring save files
+description: Tools for editing, backing up/restoring, and syncing save files
 system: 3ds
 category: save-tool
 ---

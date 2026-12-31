@@ -4,11 +4,11 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game-port"
 	],
 	"llm_generation": "yes",
-	"icon": "https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/main/icon.jpeg",
-	"image": "https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/main/banner.png",
+	"icon": "https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/refs/heads/main/platform/3ds/assets/icon-48.png",
+	"image": "https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/refs/heads/main/platform/3ds/assets/banner.png",
 	"unique_ids": [
 		369264
 	],

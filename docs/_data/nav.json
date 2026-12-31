@@ -19,16 +19,16 @@
 				"i18n": "cat-game"
 			},
 			{
+				"title": "Game Ports",
+				"page_title":"3DS - Game Ports",
+				"url": "/3ds/category/game-port",
+				"i18n": "cat-game-port"
+			},
+			{
 				"title": "Emulators",
 				"page_title": "3DS - Emulators",
 				"url": "/3ds/category/emulator",
 				"i18n": "cat-emulator"
-			},
-			{
-				"title": "Apps",
-				"page_title": "3DS - Applications",
-				"url": "/3ds/category/app",
-				"i18n": "cat-app"
 			},
 			{
 				"title": "Utilities",
@@ -37,22 +37,16 @@
 				"i18n": "cat-utility"
 			},
 			{
-				"title": "Plugins",
-				"page_title": "3DS - Plugins",
-				"url": "/3ds/category/plugin",
-				"i18n": "cat-plugin"
+				"title": "Tools",
+				"page_title":"3DS - Tools",
+				"url": "/3ds/category/tool",
+				"i18n": "cat-tool"
 			},
 			{
-				"title": "FIRMs",
-				"page_title":"3DS - FIRMs",
-				"url": "/3ds/category/firm",
-				"i18n": "cat-firm"
-			},
-			{
-				"title": "Exploits",
-				"page_title": "3DS - Exploits",
-				"url": "/3ds/category/exploit",
-				"i18n": "cat-exploit"
+				"title": "Creative",
+				"page_title": "3DS - Creative",
+				"url": "/3ds/category/creative",
+				"i18n": "cat-creative"
 			},
 			{
 				"title": "Multimedia",
@@ -65,6 +59,42 @@
 				"page_title":"3DS - Save Tools",
 				"url": "/3ds/category/save-tool",
 				"i18n": "cat-save-tool"
+			},
+			{
+				"title": "For Fun",
+				"page_title":"3DS - For Fun",
+				"url": "/3ds/category/fun",
+				"i18n": "cat-fun"
+			},
+			{
+				"title": "Chat",
+				"page_title":"3DS - Chat",
+				"url": "/3ds/category/chat",
+				"i18n": "cat-chat"
+			},
+			{
+				"title": "AI",
+				"page_title":"3DS - AI",
+				"url": "/3ds/category/ai",
+				"i18n": "cat-ai"
+			},
+			{
+				"title": "For Fun",
+				"page_title":"3DS - For Fun",
+				"url": "/3ds/category/fun",
+				"i18n": "cat-fun"
+			},
+			{
+				"title": "Plugins",
+				"page_title": "3DS - Plugins",
+				"url": "/3ds/category/plugin",
+				"i18n": "cat-plugin"
+			},
+			{
+				"title": "Exploits",
+				"page_title": "3DS - Exploits",
+				"url": "/3ds/category/exploit",
+				"i18n": "cat-exploit"
 			}
 		]
 	},

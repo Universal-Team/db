@@ -1,7 +1,7 @@
 ---
 layout: cards
 title: 3DS - Games
-description: Games! Play them and have some fun
+description: Homebrew games made for the 3DS!
 system: 3ds
 category: game
 ---

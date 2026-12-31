@@ -1,7 +1,7 @@
 ---
 layout: cards
 title: DS - Multimedia
-description: Watch videos, listen to music, and more!
+description: Video players, music players, eBook readers, and anything for watching/reading/listening to things on the go with your DS!
 system: ds
 category: media
 ---

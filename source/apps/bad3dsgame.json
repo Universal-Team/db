@@ -4,7 +4,8 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"llm_generation": "no",
 	"icon": "https://raw.githubusercontent.com/Cracko298/Bad3DSGame/refs/heads/main/icon.png",

@@ -6,7 +6,8 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"icon": "https://raw.githubusercontent.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS/main/icon.png",
 	"archive": {

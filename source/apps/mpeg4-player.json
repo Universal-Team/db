@@ -3,7 +3,7 @@
 	"title": "MPEG4 Player",
 	"description": "MPEG4 player for DS and DSi",
 	"categories": [
-		"utility"
+		"media"
 	],
 	"website": "https://gbatemp.net/threads/mpeg4-player-for-ds-and-dsi.544095/",
 	"source": "https://github.com/Gericom/YoutubeDS/tree/mpeg4player",

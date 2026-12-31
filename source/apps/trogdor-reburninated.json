@@ -4,7 +4,8 @@
 	"title": "Trogdor: Reburninated",
 	"description": "Burninate the countryside!",
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"systems": [
 		"3DS"

@@ -6,8 +6,7 @@
 		"3DS"
 	],
 	"categories": [
-		"app",
-		"game"
+		"game-port"
 	],
 	"llm_generation": "minor",
 	"icon": "https://raw.githubusercontent.com/Taifuoguru/Postal-1-New-3DS-Port-Alpha-/main/Icon.png",

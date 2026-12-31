@@ -4,7 +4,7 @@
 		"3DS"
 	],
 	"categories": [
-		"app"
+		"fun"
 	],
 	"long_description": "This is a Homestuck 3DS reader which works by fetching data from a Homestuck Mirror then displaying said data. (YOU NEED WIFI FOR THIS TO WORK)",
 	"preinstall_message": "YOU NEED WIFI FOR THIS TO WORK"

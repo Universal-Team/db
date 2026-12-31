@@ -4,8 +4,7 @@
 		"3DS"
 	],
 	"categories": [
-		"utility",
-		"firm"
+		"utility"
 	],
 	"llm_generation": "no",
 	"autogen_scripts": true,

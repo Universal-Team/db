@@ -1,7 +1,7 @@
 ---
 layout: cards
-title: DS - Utilities
-description: Utilities to help manage your DS, from file managers to save editors
+title: DS - System Utilities
+description: Utilities for managing your modded DS
 system: ds
 category: utility
 ---

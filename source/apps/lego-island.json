@@ -3,7 +3,7 @@
 	"title": "LEGO Island",
 	"source": "https://github.com/isledecomp/isle-portable",
 	"systems": ["3DS"],
-	"categories": ["game"],
+	"categories": ["game-port"],
 	"unique_ids": [487038],
 	"image": "https://github.com/isledecomp/isle-portable/raw/master/packaging/3ds/banner.png",
 	"icon": "https://github.com/isledecomp/isle-portable/raw/master/packaging/3ds/icon.png",

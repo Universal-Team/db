@@ -5,7 +5,6 @@
 	"icon": "https://raw.githubusercontent.com/Universal-Team/pkmn-chest/master/resources/icon.png",
 	"llm_generation": "no",
 	"categories": [
-		"utility",
 		"save-tool"
 	],
 	"systems": [

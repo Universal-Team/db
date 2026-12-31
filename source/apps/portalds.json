@@ -1,7 +1,8 @@
 {
 	"github": "smealum/portalDS",
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"icon": "https://raw.githubusercontent.com/smealum/portalDS/master/logo.bmp",
 	"systems": [

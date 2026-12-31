@@ -4,7 +4,8 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"llm_generation": "yes",
 	"icon": "https://raw.githubusercontent.com/xpxcd-14/flow3ds/main/resources/icon.png",

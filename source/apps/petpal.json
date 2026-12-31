@@ -5,8 +5,7 @@
 		"3DS"
 	],
 	"categories": [
-		"game",
-		"app"
+		"game"
 	],
 	"llm_generation": "yes",
 	"icon": "https://raw.githubusercontent.com/PetPal-Team/PetPal/refs/heads/main/Pet%20Pal.png",

@@ -5,7 +5,8 @@
 		"3DS"
 	],
 	"categories": [
-		"utility"
+		"utility",
+		"fun"
 	],
 	"llm_generation": "yes",
 	"icon": "https://raw.githubusercontent.com/Bruce303lee/fsv3ds/main/forwarder/assets/icon.png",

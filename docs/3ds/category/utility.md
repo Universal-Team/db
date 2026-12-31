@@ -1,7 +1,7 @@
 ---
 layout: cards
-title: 3DS - Utilities
-description: Utilities to help manage your DS, from file managers to save editors
+title: 3DS - System Utilities
+description: Utilities for managing your modded 3DS
 system: 3ds
 category: utility
 ---

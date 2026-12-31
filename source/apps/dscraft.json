@@ -2,7 +2,8 @@
 	"title": "DScraft",
 	"github": "smealum/dscraft",
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"systems": [
 		"DS"

@@ -3,7 +3,7 @@
 	"title": "Pixel Doodle",
 	"description": "An offline pixel-art editor and animation tool for DS, DSi and 3DS.",
 	"systems": ["3DS", "DS"],
-	"categories": ["app"],
+	"categories": ["creative"],
 	"unique_ids": [845432],
 	"download_filter": "PixelDoodle\\.(3dsx|cia|nds)$",
 	"image": "https://raw.githubusercontent.com/ArmstrongThomas/PixelDoodle/main/assets/pixel-doodle-logo.png",

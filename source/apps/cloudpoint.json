@@ -6,8 +6,7 @@
 		"3DS"
 	],
 	"categories": [
-		"save-tool",
-		"utility"
+		"save-tool"
 	],
 	"llm_generation": "minor",
 	"icon": "https://media.githubusercontent.com/media/dwalker109/cloudpoint/refs/heads/main/cloudpoint_app/cia/icon.png",

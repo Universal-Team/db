@@ -3,7 +3,7 @@
 	"github": "googtendo/aurorachat-3ds",
 	"author": "googtendo",
 	"systems": ["3DS"],
-	"categories": ["app"],
+	"categories": ["chat"],
   	"unique_ids": [6850],
 	"image": "https://raw.githubusercontent.com/googtendo/aurorachat-3ds/main/meta/banner.png",
 	"icon": "https://raw.githubusercontent.com/googtendo/aurorachat-3ds/main/meta/icon.png",

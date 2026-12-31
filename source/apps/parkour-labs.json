@@ -5,7 +5,7 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game-port"
 	],
 	"llm_generation": "no",
 	"icon": "https://raw.githubusercontent.com/soykhaler/ParkourLabs_godot/main/res/3ds/icon.png",

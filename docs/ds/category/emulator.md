@@ -1,7 +1,7 @@
 ---
 layout: cards
 title: DS - Emulators
-description: Emulators, hypervisors, and anything else that helps run other apps
+description: Emulators, hypervisors, and anything else that runs apps from other devices
 system: ds
 category: emulator
 ---

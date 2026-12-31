@@ -5,7 +5,8 @@
 		"DS"
 	],
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"llm_generation": "no",
 	"website": "https://wordle.xn--rck9c.xn--tckwe",

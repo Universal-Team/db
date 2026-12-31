@@ -5,7 +5,6 @@
 	"icon": "https://raw.githubusercontent.com/Universal-Team/LeafEdit/master/3ds/app/icon.png",
 	"llm_generation": "no",
 	"categories": [
-		"utility",
 		"save-tool"
 	],
 	"systems": [

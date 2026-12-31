@@ -5,7 +5,8 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game",
+		"game-port"
 	],
 	"unique_ids": [852085],
 	"icon": "https://raw.githubusercontent.com/carmander152/Doors-3DS/main/icon.png",
