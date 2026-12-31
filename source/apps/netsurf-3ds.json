@@ -13,6 +13,5 @@
 		1037311
 	],
 	"long_description": "Netsurf 3DS\nWork in progress homebrew 3DS port of the lightweight NetSurf web browser.",
-	"license": "none",
 	"script_message": "The 'nsfb_himem.cia' file only matters for old 3DS systems. It has access to more RAM at the cost of slower open/close times."
 }
