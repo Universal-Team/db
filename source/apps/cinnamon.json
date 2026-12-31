@@ -1,0 +1,20 @@
+{
+	"github": "Project-Sunshine-Native/cinnamon-runner",
+	"title": "Cinnamon",
+	"description": "A GameMaker: Studio game runner that runs games like UNDERTALE and DELTARUNE",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game-port"
+	],
+	"llm_generation": "no",
+	"icon": "https://raw.githubusercontent.com/Project-Sunshine-Native/cinnamon-runner/refs/heads/main/resources/3ds/meta/icon.png",
+	"image": "https://raw.githubusercontent.com/Project-Sunshine-Native/cinnamon-runner/refs/heads/main/resources/3ds/meta/banner.png",
+	"unique_ids": [
+		6441
+	],
+	"long_description": "A GameMaker: Studio game runner that runs Bytecode 8-17 games, such as UNDERTALE, DELTARUNE, UNDERTALE Yellow, Pizza Tower, AM2R (Another Metroid 2 Remake), and more for the Old 3DS and New 3DS.",
+	"wiki": "https://project-sunshine-native.github.io/website/",
+	"preinstall_message": "To play your games, you must visit the preprocessor website at https://project-sunshine-native.github.io/website/patcher.html to preprocess your game assets. Then, put the 3DS folder in the zip provided on your SD root. Enjoy!"
+}
