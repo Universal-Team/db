@@ -2,7 +2,6 @@
 author: Romuald
 avatar: https://avatars.githubusercontent.com/u/20307499?v=4
 categories:
-- app
 - utility
 color: '#2b362c'
 color_bg: '#2b362c'
