@@ -10,14 +10,18 @@ description: A fork of the Scratch Version of Nate Pong, built on the Scratch Ev
   runtime. Based on Tux,the mascot for Linux,and Konqi,the mascot for KDE.
 download_page: https://github.com/git-effl/Tux-Paddle/releases
 downloads:
+  EBOOT.PBP:
+    size: 38287533
+    size_str: 36 MiB
+    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.4/EBOOT.PBP
   tuxpaddle.3dsx:
-    size: 35744124
+    size: 35744148
     size_str: 34 MiB
-    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.3dsx
+    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.4/tuxpaddle.3dsx
   tuxpaddle.cia:
     size: 34141120
     size_str: 32 MiB
-    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.3/tuxpaddle.cia
+    url: https://github.com/git-effl/Tux-Paddle/releases/download/v1.4/tuxpaddle.cia
 github: git-effl/Tux-Paddle
 icon: https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/icon.png
 image: https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/3ds/banner.png
@@ -36,9 +40,11 @@ systems:
 title: Tux Paddle!
 unique_ids:
 - '0x3258'
-update_notes: <p dir="auto">Now on PSVita!</p>
-updated: '2026-12-06T09:10:25Z'
-version: v1.3
+update_notes: '<p dir="auto">PSP Release<br>
+
+  PSVita says goodbye</p>'
+updated: '2026-12-31T13:46:44Z'
+version: v1.4
 version_title: Tux Paddle!
 ---
 Description:

@@ -28,7 +28,7 @@ preinstall_message: Requires a legally obtained The Minish Cap GBA ROM (USA or E
 qr:
   tmc-3ds-v0.5.2.cia: https://db.universal-team.net/assets/images/qr/tmc-3ds-v0-5-2-cia.png
 source: https://github.com/tinaut1986/zelda-tmc-3ds
-stars: 41
+stars: 42
 systems:
 - 3DS
 title: Minish Cap 3DS

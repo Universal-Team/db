@@ -27,7 +27,7 @@ license: gpl-3.0
 license_name: GNU General Public License v3.0
 llm_generation: 'yes'
 source: https://github.com/LiamTrader43/3ds-Achievements
-stars: 74
+stars: 76
 systems:
 - 3DS
 title: 3DS Achievements

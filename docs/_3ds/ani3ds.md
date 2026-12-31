@@ -29,7 +29,7 @@ llm_generation: 'yes'
 qr:
   ani3ds.cia: https://db.universal-team.net/assets/images/qr/ani3ds-cia.png
 source: https://github.com/affemitwaffe091/ani3ds
-stars: 25
+stars: 26
 systems:
 - 3DS
 title: ani3ds

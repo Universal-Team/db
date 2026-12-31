@@ -29,7 +29,7 @@ nightly:
   download_page: https://github.com/Universal-Team/Universal-Updater/releases/tag/git
   downloads:
     Universal-Updater.3dsx:
-      size: 3011180
+      size: 3013516
       size_str: 2 MiB
       url: https://github.com/Universal-Team/Universal-Updater/releases/download/git/Universal-Updater.3dsx
     Universal-Updater.cia:
@@ -38,11 +38,18 @@ nightly:
       url: https://github.com/Universal-Team/Universal-Updater/releases/download/git/Universal-Updater.cia
   qr:
     Universal-Updater.cia: https://db.universal-team.net/assets/images/qr/git/universal-updater-cia.png
-  update_notes: <p dir="auto">TWLBot - Automatic translation import</p>
-  update_notes_md: TWLBot - Automatic translation import
-  updated: '2026-12-01T13:56:04Z'
+  update_notes: '<p dir="auto">Pk11 - Add filtering on LLM generated content status</p>
+
+    <p dir="auto">Despite being in the filters block, it is not affected by NOT/OR/AND
+    because I doubt people filtering by LLM status will want that to be NOT/OR''d</p>'
+  update_notes_md: 'Pk11 - Add filtering on LLM generated content status
+
+
+    Despite being in the filters block, it is not affected by NOT/OR/AND because I
+    doubt people filtering by LLM status will want that to be NOT/OR''d'
+  updated: '2026-12-31T10:54:27Z'
   version: git
-  version_title: Continuous Build - 5ae9a32
+  version_title: Continuous Build - 0acd4ff
 qr:
   Universal-Updater.cia: https://db.universal-team.net/assets/images/qr/universal-updater-cia.png
 screenshots:

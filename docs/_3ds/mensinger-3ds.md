@@ -29,7 +29,7 @@ qr:
 source: https://github.com/GABXRIEL/Mensinger3DS-Backend
 stars: 5
 systems:
-- 3ds
+- 3DS
 title: Mensinger 3DS
 unique_ids:
 - '0xF8005'

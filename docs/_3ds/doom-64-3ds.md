@@ -34,6 +34,10 @@ screenshots:
   url: https://db.universal-team.net/assets/images/screenshots/doom-64-3ds/3_lvl4_menu.png
 - description: 4_lvl23_menu
   url: https://db.universal-team.net/assets/images/screenshots/doom-64-3ds/4_lvl23_menu.png
+- description: 5_lvl34
+  url: https://db.universal-team.net/assets/images/screenshots/doom-64-3ds/5_lvl34.png
+- description: 6_lvl37
+  url: https://db.universal-team.net/assets/images/screenshots/doom-64-3ds/6_lvl37.png
 source: https://github.com/Computer-Freak-2004/doom64-3ds
 stars: 4
 systems:
