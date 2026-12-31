@@ -2,7 +2,7 @@
 author: Computer-Freak-2004
 avatar: https://avatars.githubusercontent.com/u/89689115?v=4
 categories:
-- game
+- game-port
 color: '#501a00'
 color_bg: '#501a00'
 created: '2026-11-25T19:12:31Z'
