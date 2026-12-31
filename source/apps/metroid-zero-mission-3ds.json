@@ -7,7 +7,7 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game-port"
 	],
 	"llm_generation": "yes",
 	"icon": "https://raw.githubusercontent.com/tinaut1986/mzm/main/platform/3ds/assets/icon-48.png",
@@ -15,6 +15,6 @@
 	"unique_ids": [
 		6534
 	],
-	"preinstall_message": "Requires a legally obtained Metroid: Zero Mission GBA ROM (EUR, USA or JAP) in sdmc:/3ds/Metroid Zero Mission 3DS/. The sound needs your console's DSP firmware; the game offers to extract it.",
+	"preinstall_message": "Requires a legally obtained Metroid: Zero Mission GBA ROM (EUR, USA or JAP) in sdmc:/3ds/Metroid Zero Mission 3DS/.",
 	"download_filter": "^mzm-3ds-v[0-9.]+\\.cia$"
 }

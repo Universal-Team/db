@@ -7,7 +7,7 @@
 		"3DS"
 	],
 	"categories": [
-		"game"
+		"game-port"
 	],
 	"llm_generation": "yes",
 	"icon": "https://raw.githubusercontent.com/tinaut1986/zelda-tmc-3ds/main/platform/3ds/assets/icon-48.png",
@@ -15,6 +15,6 @@
 	"unique_ids": [
 		369198
 	],
-	"preinstall_message": "Requires a legally obtained The Minish Cap GBA ROM (USA or EUR) in sdmc:/3ds/Minish Cap 3DS/ and a dumped DSP firmware for sound.",
+	"preinstall_message": "Requires a legally obtained The Minish Cap GBA ROM (USA or EUR) in sdmc:/3ds/Minish Cap 3DS/.",
 	"download_filter": "^tmc-3ds-v[0-9.]+\\.cia$"
 }
