@@ -9,10 +9,10 @@ created: '2026-11-25T19:12:31Z'
 description: Doom 64 port to the 3DS
 download_page: https://github.com/Computer-Freak-2004/doom64-3ds/releases
 downloads:
-  doom64-3ds-v1.1.0.zip:
-    size: 1154560
+  doom64-3ds-v1.1.1.zip:
+    size: 1157244
     size_str: 1 MiB
-    url: https://github.com/Computer-Freak-2004/doom64-3ds/releases/download/v1.1/doom64-3ds-v1.1.0.zip
+    url: https://github.com/Computer-Freak-2004/doom64-3ds/releases/download/v1.1.1/doom64-3ds-v1.1.1.zip
 github: Computer-Freak-2004/doom64-3ds
 icon: https://raw.githubusercontent.com/Computer-Freak-2004/doom64-3ds/refs/heads/main/assets/icon.png
 image: https://raw.githubusercontent.com/Computer-Freak-2004/doom64-3ds/refs/heads/main/assets/banner.png
@@ -45,110 +45,67 @@ systems:
 title: Doom 64 3DS
 unique_ids:
 - '0xD643D'
-update_notes: '<p dir="auto">Before playing: follow the <a href="https://github.com/Computer-Freak-2004/doom64-3ds#quick-start">Quick
+update_notes: '<p dir="auto"><strong>Before playing:</strong> follow the <a href="https://github.com/Computer-Freak-2004/doom64-3ds#quick-start">Quick
   Start</a> in the README. You need to create <code class="notranslate">DOOM64.WAD</code>
   and <code class="notranslate">DOOMSND.SF2</code> with WadGen (included in the zip)
   from your own Doom 64 N64 ROM or the <code class="notranslate">DOOM64.WAD</code>
   of the 2020 Nightdive Remaster.</p>
 
-  <p dir="auto">If you already have a WAD from version 1.0, it still works, but to
-  play The Lost Levels you need to create it again with the new WadGen from the Remaster
-  files.</p>
+  <p dir="auto">If you already have a WAD from version 1.0 or 1.1, it still works,
+  you don''t need to create it again.</p>
 
   <h2 dir="auto">Changes</h2>
 
+  <h3 dir="auto">Bugfixes</h3>
+
   <ul dir="auto">
 
-  <li>Episode select and support for The Lost Levels (with the WAD from the 2020 Nightdive
-  Remaster)</li>
+  <li>The sky is drawn behind the walls in 3D (<a class="issue-link js-issue-link"
+  data-error-text="Failed to load title" data-id="7393427427" data-permission-text="Title
+  is private" data-url="https://github.com/Computer-Freak-2004/doom64-3ds/issues/3"
+  data-hovercard-type="issue" data-hovercard-url="/Computer-Freak-2004/doom64-3ds/issues/3/hovercard"
+  href="https://github.com/Computer-Freak-2004/doom64-3ds/issues/3">#3</a>)</li>
 
-  <li>Much better performance: 35-80% more fps, see the table below</li>
+  <li>A new game no longer keeps the demon keys and the backpack of a loaded save</li>
 
-  <li>Bottom screen map is drawn by the GPU: smoother and no more slowdown at far
-  zoom</li>
+  <li>The backpack works correctly after dying</li>
 
-  <li>Sprites are lit like on the N64 and light, sky and fog colors are smoother</li>
-
-  <li>Many bugfixes: crashes in Panic (MAP40), floors and walls disappearing on real
-  hardware, missing teleport sound</li>
+  <li>Fixed a crash when loading a save made while the Unmaker laser fades</li>
 
   </ul>
 
-  <h2 dir="auto">Performance (VSync off, no fps limit)</h2>
+  <h3 dir="auto">Display</h3>
 
-  <markdown-accessiblity-table><table role="table">
+  <ul dir="auto">
 
-  <thead>
+  <li>The map shows everything that needs a key in the color of the key</li>
 
-  <tr>
+  <li>Secret messages are shown in yellow on their own line, with the new "You found
+  a secret item!" (as in the Remaster)</li>
 
-  <th></th>
+  <li>Stronger lightning</li>
 
-  <th>Old 3DS 2D</th>
+  <li>The credits have a new page with the Doom64 EX fan credits and the 3DS port</li>
 
-  <th>Old 3DS 3D</th>
+  </ul>
 
-  <th>New 3DS 2D</th>
+  <h3 dir="auto">Controls</h3>
 
-  <th>New 3DS 3D</th>
+  <ul dir="auto">
 
-  </tr>
+  <li>New C-Stick deadzone slider in the controls menu (<a class="issue-link js-issue-link"
+  data-error-text="Failed to load title" data-id="7412294326" data-permission-text="Title
+  is private" data-url="https://github.com/Computer-Freak-2004/doom64-3ds/issues/4"
+  data-hovercard-type="issue" data-hovercard-url="/Computer-Freak-2004/doom64-3ds/issues/4/hovercard"
+  href="https://github.com/Computer-Freak-2004/doom64-3ds/issues/4">#4</a>)</li>
 
-  </thead>
+  </ul>
 
-  <tbody>
-
-  <tr>
-
-  <td>MAP16</td>
-
-  <td>38 -&gt; 53 (+39%)</td>
-
-  <td>23 -&gt; 41 (+78%)</td>
-
-  <td>118 -&gt; 161 (+36%)</td>
-
-  <td>75 -&gt; 122 (+63%)</td>
-
-  </tr>
-
-  <tr>
-
-  <td>MAP36</td>
-
-  <td>25 -&gt; 35 (+40%)</td>
-
-  <td>15 -&gt; 27 (+80%)</td>
-
-  <td>83 -&gt; 113 (+36%)</td>
-
-  <td>52 -&gt; 86 (+65%)</td>
-
-  </tr>
-
-  <tr>
-
-  <td>MAP37</td>
-
-  <td>31 -&gt; 44 (+42%)</td>
-
-  <td>19 -&gt; 34 (+79%)</td>
-
-  <td>100 -&gt; 139 (+39%)</td>
-
-  <td>65 -&gt; 110 (+69%)</td>
-
-  </tr>
-
-  </tbody>
-
-  </table></markdown-accessiblity-table>
-
-  <p dir="auto">Full changelog: <a href="https://github.com/Computer-Freak-2004/doom64-3ds/blob/main/CHANGELOG.md#v11---the-lost-levels-and-performance-improvements">CHANGELOG.md</a>,
-  <a class="commit-link" href="https://github.com/Computer-Freak-2004/doom64-3ds/compare/v1.0.2...v1.1"><tt>v1.0.2...v1.1</tt></a></p>'
-updated: '2026-12-30T21:52:09Z'
-version: v1.1
-version_title: v1.1 - The Lost Levels and performance improvements
+  <p dir="auto">Full changelog: <a href="https://github.com/Computer-Freak-2004/doom64-3ds/blob/main/CHANGELOG.md#v111---hotfixes-and-display-improvements">CHANGELOG.md</a>,
+  <a class="commit-link" href="https://github.com/Computer-Freak-2004/doom64-3ds/compare/v1.1...v1.1.1"><tt>v1.1...v1.1.1</tt></a></p>'
+updated: '2026-12-31T15:44:41Z'
+version: v1.1.1
+version_title: v1.1.1 - Hotfixes and display improvements
 ---
 ### Installation instructions
 

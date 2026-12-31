@@ -11,14 +11,14 @@ description: 'Open source title manager for the Nintendo 3DS: install CIAs, mana
 download_filter: ^NSA-v[0-9.]+\.(cia|3dsx)$
 download_page: https://github.com/tinaut1986/NSA/releases
 downloads:
-  NSA-v1.1.16.3dsx:
-    size: 5134592
+  NSA-v1.1.17.3dsx:
+    size: 5151908
     size_str: 4 MiB
-    url: https://github.com/tinaut1986/NSA/releases/download/v1.1.16/NSA-v1.1.16.3dsx
-  NSA-v1.1.16.cia:
-    size: 3974080
+    url: https://github.com/tinaut1986/NSA/releases/download/v1.1.17/NSA-v1.1.17.3dsx
+  NSA-v1.1.17.cia:
+    size: 3990464
     size_str: 3 MiB
-    url: https://github.com/tinaut1986/NSA/releases/download/v1.1.16/NSA-v1.1.16.cia
+    url: https://github.com/tinaut1986/NSA/releases/download/v1.1.17/NSA-v1.1.17.cia
 github: tinaut1986/NSA
 icon: https://raw.githubusercontent.com/tinaut1986/NSA/master/meta/icon_3ds.png
 image: https://raw.githubusercontent.com/tinaut1986/NSA/master/docs/images/main-menu.png
@@ -28,7 +28,7 @@ license: mit
 license_name: MIT License
 llm_generation: 'yes'
 qr:
-  NSA-v1.1.16.cia: https://db.universal-team.net/assets/images/qr/nsa-v1-1-16-cia.png
+  NSA-v1.1.17.cia: https://db.universal-team.net/assets/images/qr/nsa-v1-1-17-cia.png
 screenshots:
 - description: Files
   url: https://db.universal-team.net/assets/images/screenshots/nsa/files.png
@@ -51,26 +51,28 @@ systems:
 title: NSA
 unique_ids:
 - '0xFB1A0'
-update_notes: '<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/tinaut1986/NSA/releases/download/v1.1.16/QR-v1.1.16.png"><img
-  src="https://github.com/tinaut1986/NSA/releases/download/v1.1.16/QR-v1.1.16.png"
-  alt="QR code for the v1.1.16 CIA" style="max-width: 100%;"></a></p>
+update_notes: '<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/tinaut1986/NSA/releases/download/v1.1.17/QR-v1.1.17.png"><img
+  src="https://github.com/tinaut1986/NSA/releases/download/v1.1.17/QR-v1.1.17.png"
+  alt="QR code for the v1.1.17 CIA" style="max-width: 100%;"></a></p>
 
 
   <h2 dir="auto">What''s new</h2>
 
   <ul dir="auto">
 
-  <li>Files: "Delete contents" and "Delete folder" are no longer in the menu that
-  X opens, which acts on the folder you are in, not on the highlighted one. To delete
-  a folder, hold A on it.</li>
+  <li>Menus and lists move much more smoothly, most of all on an Old 3DS or 2DS: up
+  to twice as many frames per second or more.</li>
 
-  <li>Files: before deleting a folder, the question shows its path and how many files
-  and folders it holds.</li>
+  <li>Store: the filter has Universal-DB''s new categories, so games, tools and ports
+  show up where they belong again.</li>
 
-  <li>Button remapping: in games that support the Circle Pad Pro (such as Luigi''s
-  Mansion or Majora''s Mask 3D), rules for the C-Stick work from the start, without
-  going to HOME first. If you already use it, open Button remapping once and restart
-  the console.</li>
+  <li>Store: with 3D on, pictures no longer have a strip on each side.</li>
+
+  <li>The info button in the corner no longer repeats its sound while you hold it.</li>
+
+  <li>If the network stops answering, NSA no longer freezes: it tells you, and you
+  can still turn the FTP and web servers off, go to HOME or leave. The servers come
+  back by themselves when the network does.</li>
 
   </ul>
 
@@ -79,9 +81,9 @@ update_notes: '<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="
 
   <ul dir="auto">
 
-  <li><a href="https://github.com/tinaut1986/NSA/releases/download/v1.1.16/NSA-v1.1.16.cia">NSA-v1.1.16.cia</a></li>
+  <li><a href="https://github.com/tinaut1986/NSA/releases/download/v1.1.17/NSA-v1.1.17.cia">NSA-v1.1.17.cia</a></li>
 
-  <li><a href="https://github.com/tinaut1986/NSA/releases/download/v1.1.16/NSA-v1.1.16.3dsx">NSA-v1.1.16.3dsx</a></li>
+  <li><a href="https://github.com/tinaut1986/NSA/releases/download/v1.1.17/NSA-v1.1.17.3dsx">NSA-v1.1.17.3dsx</a></li>
 
   </ul>
 
@@ -92,54 +94,63 @@ update_notes: '<p dir="auto"><a target="_blank" rel="noopener noreferrer" href="
 
   <ul dir="auto">
 
-  <li>Release notes for v1.1.16; the folder deletes tried on the console (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="7400244671" data-permission-text="Title
-  is private" data-url="https://github.com/tinaut1986/NSA/issues/82" data-hovercard-type="issue"
-  data-hovercard-url="/tinaut1986/NSA/issues/82/hovercard" href="https://github.com/tinaut1986/NSA/issues/82">#82</a>)
-  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/701d0331886babfbd7594c8ac8a06290d07b6e04/hovercard"
-  href="https://github.com/tinaut1986/NSA/commit/701d0331886babfbd7594c8ac8a06290d07b6e04"><tt>701d033</tt></a>)</li>
+  <li>PLAN: v1.1.17, and the tests on both consoles (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/NSA/commit/e035c52cdd38fe4e2d7e8deee21b52fc9a8ec6fb/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/e035c52cdd38fe4e2d7e8deee21b52fc9a8ec6fb"><tt>e035c52</tt></a>)</li>
 
-  <li>PLAN: Tomodachi Life shows that games no longer notice the clock sync (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6616762319" data-permission-text="Title
-  is private" data-url="https://github.com/tinaut1986/NSA/issues/59" data-hovercard-type="issue"
-  data-hovercard-url="/tinaut1986/NSA/issues/59/hovercard" href="https://github.com/tinaut1986/NSA/issues/59">#59</a>)
-  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/eff5be9d3d63cf1900fe2f299789b462ee06033b/hovercard"
-  href="https://github.com/tinaut1986/NSA/commit/eff5be9d3d63cf1900fe2f299789b462ee06033b"><tt>eff5be9</tt></a>)</li>
+  <li>Release notes for v1.1.17 (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/NSA/commit/3b50d76b26f528d16893026164c69bc45c571cf9/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/3b50d76b26f528d16893026164c69bc45c571cf9"><tt>3b50d76</tt></a>)</li>
 
-  <li>PLAN: Animal Crossing does not tell apart the two ways of setting the clock
-  (<a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6616762319"
-  data-permission-text="Title is private" data-url="https://github.com/tinaut1986/NSA/issues/59"
-  data-hovercard-type="issue" data-hovercard-url="/tinaut1986/NSA/issues/59/hovercard"
-  href="https://github.com/tinaut1986/NSA/issues/59">#59</a>) (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/257802133ed163a0116b219246b07f257fda157e/hovercard"
-  href="https://github.com/tinaut1986/NSA/commit/257802133ed163a0116b219246b07f257fda157e"><tt>2578021</tt></a>)</li>
+  <li>Log why the local wireless did not start (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/NSA/commit/0784e1e5afd4e1ab987703a9bd7d8fe9cd9e7df8/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/0784e1e5afd4e1ab987703a9bd7d8fe9cd9e7df8"><tt>0784e1e</tt></a>)</li>
 
-  <li>Files: don''t delete the open folder from X, and say what a delete removes (<a
-  class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7400244671"
-  data-permission-text="Title is private" data-url="https://github.com/tinaut1986/NSA/issues/82"
-  data-hovercard-type="issue" data-hovercard-url="/tinaut1986/NSA/issues/82/hovercard"
-  href="https://github.com/tinaut1986/NSA/issues/82">#82</a>) (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/f068c3e227df161392c078341bcc54bbfcf00380/hovercard"
-  href="https://github.com/tinaut1986/NSA/commit/f068c3e227df161392c078341bcc54bbfcf00380"><tt>f068c3e</tt></a>)</li>
+  <li>A network that does not answer no longer freezes the console (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7034607028" data-permission-text="Title
+  is private" data-url="https://github.com/tinaut1986/NSA/issues/75" data-hovercard-type="issue"
+  data-hovercard-url="/tinaut1986/NSA/issues/75/hovercard" href="https://github.com/tinaut1986/NSA/issues/75">#75</a>)
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/b83218a8133540d4eac0b15cb88ac7198d9612c8/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/b83218a8133540d4eac0b15cb88ac7198d9612c8"><tt>b83218a</tt></a>)</li>
 
-  <li>Plan: C-Stick rules in Circle Pad Pro games (<a class="issue-link js-issue-link"
-  data-error-text="Failed to load title" data-id="6724945133" data-permission-text="Title
-  is private" data-url="https://github.com/tinaut1986/NSA/issues/68" data-hovercard-type="issue"
-  data-hovercard-url="/tinaut1986/NSA/issues/68/hovercard" href="https://github.com/tinaut1986/NSA/issues/68">#68</a>)
-  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/c780946c35aabe208dc1274b0ed812603affdd4c/hovercard"
-  href="https://github.com/tinaut1986/NSA/commit/c780946c35aabe208dc1274b0ed812603affdd4c"><tt>c780946</tt></a>)</li>
+  <li>Ignore button readings that stopped; log a direction held for long (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/98e7d50ec753f640d5dffa3203461a85e859cb86/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/98e7d50ec753f640d5dffa3203461a85e859cb86"><tt>98e7d50</tt></a>)</li>
 
-  <li>Button remapping: C-Stick rules and HOME in Circle Pad Pro games (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="6724945133" data-permission-text="Title
-  is private" data-url="https://github.com/tinaut1986/NSA/issues/68" data-hovercard-type="issue"
-  data-hovercard-url="/tinaut1986/NSA/issues/68/hovercard" href="https://github.com/tinaut1986/NSA/issues/68">#68</a>)
-  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/228f09699f4e5e65c48129689e80e6d296df20f9/hovercard"
-  href="https://github.com/tinaut1986/NSA/commit/228f09699f4e5e65c48129689e80e6d296df20f9"><tt>228f096</tt></a>)</li>
+  <li>PLAN: the pictures'' strip and the info button''s sound (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/3fb460bce70b5edd5a938b2f2d65c9827b5ebf8d/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/3fb460bce70b5edd5a938b2f2d65c9827b5ebf8d"><tt>3fb460b</tt></a>)</li>
+
+  <li>Store pictures: no strip at the sides in 3D; one sound for a held info button
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/ca59308cecfb595c3ed1d7d48131251c91e2ac83/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/ca59308cecfb595c3ed1d7d48131251c91e2ac83"><tt>ca59308</tt></a>)</li>
+
+  <li>Wait for the banner''s picture before reading it (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/NSA/commit/6281d212bab091895b155deeb172a6e5cfe28af5/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/6281d212bab091895b155deeb172a6e5cfe28af5"><tt>6281d21</tt></a>)</li>
+
+  <li>Prepare a frame while the GPU draws the one before (<a class="issue-link js-issue-link"
+  data-error-text="Failed to load title" data-id="7403155443" data-permission-text="Title
+  is private" data-url="https://github.com/tinaut1986/NSA/issues/83" data-hovercard-type="issue"
+  data-hovercard-url="/tinaut1986/NSA/issues/83/hovercard" href="https://github.com/tinaut1986/NSA/issues/83">#83</a>)
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/1b641b704cae52ef71565a60d1a19bc10cc44481/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/1b641b704cae52ef71565a60d1a19bc10cc44481"><tt>1b641b7</tt></a>)</li>
+
+  <li>Store: Universal-DB''s new categories (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/NSA/commit/d872fd0444b6331a297aea3e6230338d2331c569/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/d872fd0444b6331a297aea3e6230338d2331c569"><tt>d872fd0</tt></a>)</li>
+
+  <li>Draw the interface in far fewer GPU calls (<a class="issue-link js-issue-link"
+  data-error-text="Failed to load title" data-id="7403155443" data-permission-text="Title
+  is private" data-url="https://github.com/tinaut1986/NSA/issues/83" data-hovercard-type="issue"
+  data-hovercard-url="/tinaut1986/NSA/issues/83/hovercard" href="https://github.com/tinaut1986/NSA/issues/83">#83</a>)
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/NSA/commit/93784c00298412d17ef45aedc0e916a1e99ff156/hovercard"
+  href="https://github.com/tinaut1986/NSA/commit/93784c00298412d17ef45aedc0e916a1e99ff156"><tt>93784c0</tt></a>)</li>
 
   </ul>'
-updated: '2026-12-31T10:51:08Z'
-version: v1.1.16
-version_title: Release v1.1.16
+updated: '2026-12-31T14:29:25Z'
+version: v1.1.17
+version_title: Release v1.1.17
 ---
 NSA is an open source title manager for the Nintendo 3DS, based on [FBI](https://github.com/Steveice10/FBI) 2.6.1 with a new interface, new tools and its own updater. It does everything FBI does, so it can take its place, but it installs as its own app and keeps its data in `sdmc:/nsa/`.
 
