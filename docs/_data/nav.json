@@ -79,12 +79,6 @@
 				"i18n": "cat-ai"
 			},
 			{
-				"title": "For Fun",
-				"page_title":"3DS - For Fun",
-				"url": "/3ds/category/fun",
-				"i18n": "cat-fun"
-			},
-			{
 				"title": "Plugins",
 				"page_title": "3DS - Plugins",
 				"url": "/3ds/category/plugin",
@@ -114,22 +108,34 @@
 				"i18n": "cat-game"
 			},
 			{
+				"title": "Game Ports",
+				"page_title":"DS - Game Ports",
+				"url": "/ds/category/game-port",
+				"i18n": "cat-game-port"
+			},
+			{
 				"title": "Emulators",
 				"page_title": "DS - Emulators",
 				"url": "/ds/category/emulator",
 				"i18n": "cat-emulator"
 			},
 			{
-				"title": "Apps",
-				"page_title": "DS - Applications",
-				"url": "/ds/category/app",
-				"i18n": "cat-app"
-			},
-			{
 				"title": "Utilities",
 				"page_title":"DS - Utilities",
 				"url": "/ds/category/utility",
 				"i18n": "cat-utility"
+			},
+			{
+				"title": "Tools",
+				"page_title":"DS - Tools",
+				"url": "/ds/category/tool",
+				"i18n": "cat-tool"
+			},
+			{
+				"title": "Creative",
+				"page_title": "DS - Creative",
+				"url": "/ds/category/creative",
+				"i18n": "cat-creative"
 			},
 			{
 				"title": "Multimedia",
@@ -142,6 +148,12 @@
 				"page_title":"DS - Save Tools",
 				"url": "/ds/category/save-tool",
 				"i18n": "cat-save-tool"
+			},
+			{
+				"title": "For Fun",
+				"page_title":"DS - For Fun",
+				"url": "/ds/category/fun",
+				"i18n": "cat-fun"
 			}
 		]
 	},
