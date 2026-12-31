@@ -2,7 +2,7 @@
 author: Tristán Álvarez
 avatar: https://avatars.githubusercontent.com/u/76444200?v=4
 categories:
-- utility
+- creative
 color: '#701515'
 color_bg: '#701515'
 created: '2025-03-16T17:58:10Z'

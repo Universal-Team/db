@@ -2,7 +2,6 @@
 author: maximalmax90
 avatar: https://avatars.githubusercontent.com/u/75565218?v=4
 categories:
-- app
 - media
 color: '#5c5446'
 color_bg: '#5c5446'

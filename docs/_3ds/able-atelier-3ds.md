@@ -2,7 +2,6 @@
 author: Ghaztly97
 avatar: https://avatars.githubusercontent.com/u/124470932?v=4
 categories:
-- utility
 - save-tool
 color: '#607e3c'
 color_bg: '#607e3c'

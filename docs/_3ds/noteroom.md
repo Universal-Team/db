@@ -2,7 +2,7 @@
 author: SprtnDio
 avatar: https://avatars.githubusercontent.com/u/183821772?v=4
 categories:
-- utility
+- chat
 color: '#444637'
 color_bg: '#444637'
 created: '2026-03-13T00:19:39Z'

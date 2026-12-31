@@ -3,7 +3,7 @@ author: GABXRIEL
 avatar: https://avatars.githubusercontent.com/u/309208079?v=4
 banner: https://raw.githubusercontent.com/GABXRIEL/Mensinger3DS-Backend/refs/heads/main/banner.png
 category:
-- utility
+- chat
 color: '#44d08d'
 color_bg: '#2a8056'
 created: '2026-07-25T21:09:00Z'

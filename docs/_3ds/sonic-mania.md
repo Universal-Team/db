@@ -2,7 +2,7 @@
 author: Alex
 avatar: https://avatars.githubusercontent.com/u/18273084?v=4
 categories:
-- game
+- game-port
 color: '#989e7f'
 color_bg: '#7b8066'
 created: '2022-08-16T22:06:31Z'

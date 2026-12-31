@@ -2,7 +2,7 @@
 author: Bernardo Giordano
 avatar: https://avatars.githubusercontent.com/u/17624378?v=4
 categories:
-- utility
+- save-tool
 color: '#40576f'
 color_bg: '#40576f'
 created: '2017-09-06T17:20:55Z'
@@ -28,7 +28,7 @@ llm_generation: 'yes'
 qr:
   Checkpoint.cia: https://db.universal-team.net/assets/images/qr/checkpoint-cia.png
 source: https://github.com/BernardoGiordano/Checkpoint
-stars: 3167
+stars: 3168
 systems:
 - 3DS
 title: Checkpoint

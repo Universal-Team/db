@@ -2,7 +2,7 @@
 author: boomo
 avatar: https://avatars.githubusercontent.com/u/26690175?v=4
 categories:
-- game
+- game-port
 color: '#686868'
 color_bg: '#686868'
 created: '2026-10-11T15:07:09Z'

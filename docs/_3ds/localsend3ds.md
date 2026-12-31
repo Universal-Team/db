@@ -2,7 +2,6 @@
 author: Val March
 avatar: https://avatars.githubusercontent.com/u/246964079?v=4
 categories:
-- app
 - utility
 color: '#84c7c3'
 color_bg: '#55807d'

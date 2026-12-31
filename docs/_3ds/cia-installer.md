@@ -2,7 +2,6 @@
 author: Zachary-Rude
 avatar: https://avatars.githubusercontent.com/u/84681078?v=4
 categories:
-- app
 - utility
 color: '#ffffff'
 color_bg: '#808080'

@@ -2,7 +2,7 @@
 author: net
 avatar: https://avatars.githubusercontent.com/u/81213545?v=4
 categories:
-- app
+- fun
 color: '#5b7793'
 color_bg: '#4f6780'
 created: '2026-06-03T09:15:40Z'

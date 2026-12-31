@@ -2,7 +2,7 @@
 author: ingolemo
 avatar: https://avatars.githubusercontent.com/u/616859?v=4
 categories:
-- app
+- media
 color: '#e5b8b8'
 color_bg: '#806666'
 created: '2016-04-29T11:51:59Z'
@@ -40,19 +40,19 @@ version_title: Really images this time.
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>drider.3dsx</summary>
-<ol>
-<li>Download <code>drider.zip</code></li>
-<li>Extract <code>/3ds</code> from the zip to <code>/3ds</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>drider.cia</summary>
 <ol>
 <li>Download <code>drider.zip</code></li>
 <li>Extract everything from the zip to the root of your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/drider.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>drider.3dsx</summary>
+<ol>
+<li>Download <code>drider.zip</code></li>
+<li>Extract <code>/3ds</code> from the zip to <code>/3ds</code> on your SD card</li>
 </ol>
 </details>
 

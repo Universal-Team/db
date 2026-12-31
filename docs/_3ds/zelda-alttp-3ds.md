@@ -2,7 +2,7 @@
 author: estebanpdn
 avatar: https://avatars.githubusercontent.com/u/72305261?v=4
 categories:
-- game
+- game-port
 created: '2026-07-27T22:06:01Z'
 description: Nintendo 3DS dual-screen port of Zelda A Link to the Past based on zelda3
 download_filter: 3dsx|cia
@@ -125,7 +125,7 @@ prerelease:
 qr:
   zelda3-3ds-v4.1.cia: https://db.universal-team.net/assets/images/qr/zelda3-3ds-v4-1-cia.png
 source: https://github.com/EstebanPdN/zelda-alttp-3ds
-stars: 851
+stars: 855
 systems:
 - 3DS
 title: zelda-alttp-3ds

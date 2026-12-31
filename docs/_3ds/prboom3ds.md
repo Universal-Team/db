@@ -2,7 +2,7 @@
 author: elhobbs
 avatar: https://avatars.githubusercontent.com/u/8599176?v=4
 categories:
-- game
+- game-port
 color: '#6d5127'
 color_bg: '#6d5127'
 created: '2014-12-24T22:07:15Z'

@@ -2,7 +2,7 @@
 author: pyroticinsanity
 avatar: https://avatars.githubusercontent.com/u/1209016?v=4
 categories:
-- game
+- game-port
 color: '#2d2d2d'
 color_bg: '#2d2d2d'
 created: '2020-02-13T21:20:32Z'

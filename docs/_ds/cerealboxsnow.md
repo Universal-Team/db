@@ -2,7 +2,7 @@
 author: tallHouse64
 avatar: https://avatars.githubusercontent.com/u/191056276?v=4
 categories:
-- app
+- fun
 color: '#e2e2e2'
 color_bg: '#808080'
 created: '2024-12-20T21:51:25Z'

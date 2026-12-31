@@ -2,8 +2,7 @@
 author: Planet Doge
 avatar: https://avatars.githubusercontent.com/u/142177581?v=4
 categories:
-- utility
-- app
+- creative
 color: '#c8c8c8'
 color_bg: '#808080'
 created: '2026-05-20T00:17:27Z'

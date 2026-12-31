@@ -2,7 +2,7 @@
 author: Stefano Borra
 avatar: https://avatars.githubusercontent.com/u/81436798?v=4
 categories:
-- app
+- ai
 color: '#283951'
 color_bg: '#283951'
 created: '2025-11-27T17:53:43Z'

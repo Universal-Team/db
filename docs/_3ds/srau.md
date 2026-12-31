@@ -2,7 +2,6 @@
 author: Trihexagram
 avatar: https://avatars.githubusercontent.com/u/13433513?v=4
 categories:
-- utility
 - save-tool
 color: '#ddbca2'
 color_bg: '#806c5d'

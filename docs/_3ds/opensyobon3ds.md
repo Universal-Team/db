@@ -2,7 +2,7 @@
 author: nop90
 avatar: https://avatars.githubusercontent.com/u/6418965?v=4
 categories:
-- game
+- game-port
 color: '#9ca8a5'
 color_bg: '#76807d'
 created: '2016-04-23T18:50:28Z'

@@ -1,7 +1,7 @@
 ---
 author: Jens Andersson
 categories:
-- utility
+- creative
 color: '#697e93'
 color_bg: '#5b6d80'
 description: Colors! is a simplistic painting application combining ease of use and

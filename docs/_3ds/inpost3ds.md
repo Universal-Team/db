@@ -2,7 +2,7 @@
 author: TehFridge
 avatar: https://avatars.githubusercontent.com/u/85436576?v=4
 categories:
-- app
+- tool
 color: '#ffd01b'
 color_bg: '#80680d'
 created: '2026-02-09T15:36:55Z'

@@ -2,7 +2,7 @@
 author: glacialmoongames
 avatar: https://avatars.githubusercontent.com/u/231716341?v=4
 categories:
-- game
+- game-port
 color: '#4d4d4b'
 color_bg: '#4d4d4b'
 created: '2026-09-12T21:19:50Z'

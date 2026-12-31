@@ -2,7 +2,7 @@
 author: MrHuu
 avatar: https://avatars.githubusercontent.com/u/561623?v=4
 categories:
-- game
+- game-port
 color: '#b3a764'
 color_bg: '#807747'
 created: '2019-09-13T15:28:55Z'

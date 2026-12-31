@@ -2,7 +2,7 @@
 author: GROUPE ttdu08
 avatar: https://avatars.githubusercontent.com/u/180861193?v=4
 categories:
-- utility
+- fun
 color: '#74878e'
 color_bg: '#687980'
 created: '2024-09-08T16:03:41Z'

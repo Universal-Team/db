@@ -3,7 +3,6 @@ author: 2b-zipper, cooolgamer, Rep, LumaTeam
 avatar: https://avatars.githubusercontent.com/u/119087427?v=4
 categories:
 - utility
-- firm
 color: '#56a659'
 color_bg: '#428044'
 created: '2024-11-24T02:02:43Z'

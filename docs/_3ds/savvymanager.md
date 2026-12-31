@@ -2,7 +2,6 @@
 author: RocketRobz
 avatar: https://avatars.githubusercontent.com/u/16110127?v=4
 categories:
-- utility
 - save-tool
 color: '#e2afbc'
 color_bg: '#80636a'

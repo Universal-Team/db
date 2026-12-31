@@ -2,7 +2,7 @@
 author: Universal-Team
 avatar: https://avatars.githubusercontent.com/u/49733679?v=4
 categories:
-- utility
+- creative
 color: '#b7b7b7'
 color_bg: '#808080'
 created: '2019-11-03T17:35:42Z'

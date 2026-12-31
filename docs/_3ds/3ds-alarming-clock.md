@@ -2,7 +2,7 @@
 author: Jocc3D
 avatar: https://avatars.githubusercontent.com/u/291876283?v=4
 categories:
-- utility
+- tool
 color: '#6385b7'
 color_bg: '#455d80'
 created: '2026-07-21T19:42:45Z'

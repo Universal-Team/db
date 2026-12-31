@@ -2,7 +2,6 @@
 author: AtexBg :3
 avatar: https://avatars.githubusercontent.com/u/151460611?v=4
 categories:
-- utility
 - save-tool
 color: '#ecc2be'
 color_bg: '#806967'

@@ -2,7 +2,7 @@
 author: Peter Warrington
 avatar: https://avatars.githubusercontent.com/u/28735593?v=4
 categories:
-- app
+- tool
 color: '#212732'
 color_bg: '#212732'
 created: '2026-07-20T18:26:42Z'

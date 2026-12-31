@@ -2,7 +2,7 @@
 author: estebanpdn
 avatar: https://avatars.githubusercontent.com/u/72305261?v=4
 categories:
-- game
+- game-port
 color: '#938d4e'
 color_bg: '#807a44'
 created: '2026-08-01T17:14:00Z'

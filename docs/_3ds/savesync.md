@@ -2,7 +2,6 @@
 author: Cool Guy
 avatar: https://avatars.githubusercontent.com/u/46397838?v=4
 categories:
-- utility
 - save-tool
 color: '#46a2cb'
 color_bg: '#2c6680'

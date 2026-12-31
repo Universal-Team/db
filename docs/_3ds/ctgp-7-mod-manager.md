@@ -3,7 +3,6 @@ author: NitroShell and Contributors
 avatar: https://avatars.githubusercontent.com/u/228052744?v=4
 categories:
 - utility
-- app
 created: '2026-07-21T18:50:03Z'
 description: Homebrew application for managing mods from GameBanana for CTGP-7.
 download_page: https://github.com/NitroShellMKDS/CTGP-7-Mod-Manager/releases

@@ -2,7 +2,7 @@
 author: MaikelChan
 avatar: https://avatars.githubusercontent.com/u/7031754?v=4
 categories:
-- game
+- game-port
 color: '#77819a'
 color_bg: '#636b80'
 created: '2021-10-15T11:13:15Z'

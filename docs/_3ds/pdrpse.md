@@ -2,7 +2,6 @@
 author: suloku
 avatar: https://avatars.githubusercontent.com/u/10310955?v=4
 categories:
-- utility
 - save-tool
 color: '#adb1a4'
 color_bg: '#7d8076'

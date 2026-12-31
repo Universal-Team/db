@@ -2,7 +2,7 @@
 author: nop90
 avatar: https://avatars.githubusercontent.com/u/6418965?v=4
 categories:
-- game
+- game-port
 color: '#c39b4b'
 color_bg: '#806531'
 created: '2017-01-04T10:11:24Z'
@@ -42,19 +42,19 @@ version_title: Some improvements
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>Powder.3dsx</summary>
-<ol>
-<li>Download <code>Powder.v1.1.zip</code></li>
-<li>Extract <code>/Powder/Powder.3dsx</code> from the zip to <code>/3ds/Powder.3dsx</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>Powder.cia</summary>
 <ol>
 <li>Download <code>Powder.v1.1.zip</code></li>
 <li>Extract <code>/Powder.cia</code> from the zip to <code>/cias/Powder.cia</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/Powder.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>Powder.3dsx</summary>
+<ol>
+<li>Download <code>Powder.v1.1.zip</code></li>
+<li>Extract <code>/Powder/Powder.3dsx</code> from the zip to <code>/3ds/Powder.3dsx</code> on your SD card</li>
 </ol>
 </details>
 

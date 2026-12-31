@@ -2,7 +2,7 @@
 author: natsune
 avatar: https://avatars.githubusercontent.com/u/135076690?v=4
 categories:
-- app
+- creative
 color: '#c2c9ed'
 color_bg: '#686c80'
 created: '2026-02-13T02:06:57Z'

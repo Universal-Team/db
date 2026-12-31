@@ -2,8 +2,7 @@
 author: Defit
 avatar: https://avatars.githubusercontent.com/u/106403912?v=4
 categories:
-- game
-- app
+- fun
 color: '#7f8189'
 color_bg: '#767880'
 created: '2024-12-29T22:45:34Z'

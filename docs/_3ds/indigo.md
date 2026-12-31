@@ -2,7 +2,7 @@
 author: Ewan Croft
 avatar: https://avatars.githubusercontent.com/u/156911937?v=4
 categories:
-- app
+- chat
 color: '#c4dfce'
 color_bg: '#708076'
 created: '2026-10-02T22:29:06Z'

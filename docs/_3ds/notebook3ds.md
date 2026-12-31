@@ -2,7 +2,7 @@
 author: Milk-Cool
 avatar: https://avatars.githubusercontent.com/u/43724263?v=4
 categories:
-- app
+- creative
 color: '#f5ebf5'
 color_bg: '#807a80'
 created: '2024-12-13T15:37:21Z'

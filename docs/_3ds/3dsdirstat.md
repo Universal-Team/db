@@ -2,7 +2,6 @@
 author: Phibonacci
 avatar: https://avatars.githubusercontent.com/u/18203032?v=4
 categories:
-- app
 - utility
 color: '#a7b9dc'
 color_bg: '#616b80'

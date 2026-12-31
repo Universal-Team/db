@@ -2,7 +2,7 @@
 author: Tekito_256
 avatar: https://avatars.githubusercontent.com/u/84363225?v=4
 categories:
-- game
+- utility
 color: '#6babed'
 color_bg: '#3a5c80'
 created: '2025-03-14T13:34:59Z'

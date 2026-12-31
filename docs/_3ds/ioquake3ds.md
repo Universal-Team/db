@@ -2,7 +2,7 @@
 author: Felipe Izzo
 avatar: https://avatars.githubusercontent.com/u/15205297?v=4
 categories:
-- game
+- game-port
 color: '#abd9db'
 color_bg: '#647e80'
 created: '2019-02-25T01:32:17Z'

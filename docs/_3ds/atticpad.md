@@ -2,7 +2,7 @@
 author: ProPaint
 avatar: https://avatars.githubusercontent.com/u/316614385?v=4
 categories:
-- app
+- tool
 color: '#605039'
 color_bg: '#605039'
 created: '2026-08-13T14:33:00Z'

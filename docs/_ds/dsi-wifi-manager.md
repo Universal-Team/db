@@ -2,7 +2,6 @@
 author: tasken
 avatar: https://avatars.githubusercontent.com/u/12686734?v=4
 categories:
-- app
 - utility
 color: '#5e1d7e'
 color_bg: '#5e1d7e'

@@ -2,7 +2,6 @@
 author: Bailey Lissington
 avatar: https://avatars.githubusercontent.com/u/54869395?v=4
 categories:
-- utility
 - save-tool
 color: '#b14b33'
 color_bg: '#803625'

@@ -2,7 +2,6 @@
 author: Jamie Adams, regimensocial
 avatar: https://avatars.githubusercontent.com/u/57022113?v=4
 categories:
-- utility
 - save-tool
 color: '#ffde80'
 color_bg: '#806f40'

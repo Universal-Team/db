@@ -3,7 +3,6 @@ author: zoogie
 avatar: https://avatars.githubusercontent.com/u/28328903?v=4
 categories:
 - utility
-- firm
 color: '#ebcde3'
 color_bg: '#806f7b'
 created: '2022-05-24T11:33:41Z'

@@ -2,8 +2,7 @@
 author: Morris, Artendo
 avatar: https://avatars.githubusercontent.com/u/271882124?v=4
 categories:
-- app
-- utility
+- tool
 created: '2026-11-15T17:30:04Z'
 description: Search for github repositorys, download files, star repositorys and watch
   a list of 3ds homebrew related apps

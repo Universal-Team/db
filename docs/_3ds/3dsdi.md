@@ -3,7 +3,6 @@ author: Aep
 avatar: https://avatars.githubusercontent.com/u/86505664?v=4
 categories:
 - utility
-- app
 color: '#495eb4'
 color_bg: '#344380'
 created: '2025-12-16T21:47:15Z'

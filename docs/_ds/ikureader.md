@@ -2,7 +2,6 @@
 author: Vladimir Kosickij
 avatar: https://avatars.githubusercontent.com/u/45891293?v=4
 categories:
-- app
 - media
 color: '#a79a7f'
 color_bg: '#807661'

@@ -2,8 +2,8 @@
 author: Fish
 avatar: https://avatars.githubusercontent.com/u/147747767?v=4
 categories:
-- app
-- utility
+- tool
+- ai
 color: '#f8e3c6'
 color_bg: '#807566'
 created: '2026-05-01T05:16:15Z'

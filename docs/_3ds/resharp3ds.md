@@ -2,7 +2,7 @@
 author: Saiitanaa
 avatar: https://avatars.githubusercontent.com/u/112180175?v=4
 categories:
-- app
+- tool
 created: '2026-06-01T16:33:12Z'
 description: Porting nanoCLR "C#" for Nintendo 3DS
 download_page: https://github.com/saysaa/ReSharp3DS/releases
@@ -21,7 +21,7 @@ downloads:
     url: https://github.com/saiitanaa/ReSharp3DS/releases/download/v2.3.6/mscorlib.pe
 github: saysaa/ReSharp3DS
 icon: https://raw.githubusercontent.com/saysaa/ReSharp3DS/refs/heads/docs/icon.png
-image: https://raw.githubusercontent.com/saysaa/ReSharp3DS/refs/heads/docs/banner.png
+image: https://raw.githubusercontent.com/saysaa/ReSharp3DS/refs/tags/v2.0.3/banner.png
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

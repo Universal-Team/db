@@ -2,8 +2,7 @@
 author: Rib8653
 avatar: https://avatars.githubusercontent.com/u/226911341?v=4
 categories:
-- exploit
-- plugin
+- utility
 color: '#c5bea8'
 color_bg: '#807b6d'
 created: '2026-08-06T00:16:29Z'

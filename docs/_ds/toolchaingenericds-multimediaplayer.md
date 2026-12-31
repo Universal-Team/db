@@ -2,7 +2,7 @@
 author: cotodevel
 avatar: https://avatars.githubusercontent.com/u/12502589?v=4
 categories:
-- utility
+- media
 color: '#54544d'
 color_bg: '#54544d'
 created: '2025-06-05T22:01:00Z'

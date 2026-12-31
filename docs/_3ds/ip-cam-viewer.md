@@ -2,7 +2,7 @@
 author: MC-Gaming-59o
 avatar: https://avatars.githubusercontent.com/u/139686965?v=4
 categories:
-- utility
+- tool
 color: '#868686'
 color_bg: '#808080'
 created: '2025-09-14T07:48:36Z'

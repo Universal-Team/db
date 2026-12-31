@@ -2,8 +2,7 @@
 author: DisLoPik
 avatar: https://avatars.githubusercontent.com/u/173373592?v=4
 categories:
-- utility
-- app
+- tool
 color: '#8338a8'
 color_bg: '#632b80'
 created: '2026-06-04T20:26:16Z'

@@ -2,7 +2,7 @@
 author: Random
 avatar: https://avatars.githubusercontent.com/u/65575762?v=4
 categories:
-- app
+- ai
 color: '#3838f4'
 color_bg: '#1d1d80'
 created: '2026-10-29T21:06:57Z'

@@ -2,7 +2,7 @@
 author: Noj.Via.Khan
 avatar: https://avatars.githubusercontent.com/u/329322109?v=4
 categories:
-- app
+- tool
 created: '2026-09-20T22:07:45Z'
 description: A personal Nintendo 3DS homebrew remote for a Roku device on your home
   network.

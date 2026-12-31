@@ -2,7 +2,7 @@
 author: Mow
 avatar: https://avatars.githubusercontent.com/u/32942550?v=4
 categories:
-- utility
+- tool
 color: '#755c3a'
 color_bg: '#755c3a'
 created: '2026-06-08T21:46:00Z'

@@ -2,7 +2,7 @@
 author: Philipp Joram
 avatar: https://avatars.githubusercontent.com/u/10487782?v=4
 categories:
-- utility
+- tool
 color: '#a8a8a8'
 color_bg: '#808080'
 created: '2016-05-09T16:49:33Z'

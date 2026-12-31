@@ -3,7 +3,6 @@ author: PetPal Team, DisLoPik
 avatar: https://avatars.githubusercontent.com/u/293414143?v=4
 categories:
 - game
-- app
 color: '#7dd9cb'
 color_bg: '#498077'
 created: '2026-06-20T15:29:20Z'

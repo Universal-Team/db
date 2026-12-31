@@ -2,7 +2,7 @@
 author: Korbo
 avatar: https://avatars.githubusercontent.com/u/47117026?v=4
 categories:
-- utility
+- tool
 color: '#b54eb5'
 color_bg: '#803780'
 created: '2025-02-10T01:47:37Z'

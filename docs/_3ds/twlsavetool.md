@@ -2,7 +2,6 @@
 author: TuxSH
 avatar: https://avatars.githubusercontent.com/u/1922548?v=4
 categories:
-- utility
 - save-tool
 color: '#386637'
 color_bg: '#386637'

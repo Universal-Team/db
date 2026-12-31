@@ -2,7 +2,7 @@
 author: Yuxin
 avatar: https://avatars.githubusercontent.com/u/11847274?v=4
 categories:
-- app
+- tool
 color: '#7b8288'
 color_bg: '#737a80'
 created: '2025-03-18T06:48:34Z'

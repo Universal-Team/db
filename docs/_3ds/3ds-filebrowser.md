@@ -2,7 +2,7 @@
 author: ZIXT233
 avatar: https://avatars.githubusercontent.com/u/9472407?v=4
 categories:
-- app
+- utility
 color: '#dec873'
 color_bg: '#807342'
 created: '2026-02-14T19:49:21Z'

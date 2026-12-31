@@ -2,7 +2,6 @@
 author: Edoardo Lolletti
 avatar: https://avatars.githubusercontent.com/u/18705342?v=4
 categories:
-- utility
 - save-tool
 color: '#d0d0a6'
 color_bg: '#808066'

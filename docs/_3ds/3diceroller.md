@@ -2,7 +2,7 @@
 author: r4t
 avatar: https://avatars.githubusercontent.com/u/39613006?v=4
 categories:
-- app
+- fun
 color: '#8c5763'
 color_bg: '#804f5a'
 created: '2024-09-14T15:03:43Z'

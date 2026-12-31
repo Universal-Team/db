@@ -2,7 +2,7 @@
 author: Zylonity
 avatar: https://avatars.githubusercontent.com/u/70657892?v=4
 categories:
-- game
+- game-port
 color: '#c4706f'
 color_bg: '#804948'
 created: '2024-12-20T20:01:00Z'

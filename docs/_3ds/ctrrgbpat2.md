@@ -2,7 +2,7 @@
 author: CPunch & Golem64
 avatar: https://avatars.githubusercontent.com/u/65229557?v=4
 categories:
-- utility
+- fun
 color: '#4887af'
 color_bg: '#346280'
 created: '2023-05-11T08:48:45Z'

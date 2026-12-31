@@ -2,7 +2,9 @@
 author: estebanpdn
 avatar: https://avatars.githubusercontent.com/u/72305261?v=4
 categories:
-- game
+- game-port
+color: '#7b6754'
+color_bg: '#7b6754'
 created: '2026-08-04T19:39:14Z'
 description: Native Nintendo 3DS port work based on the Mario Kart 64 decompilation.
 download_filter: ^mk64-3ds-v.*\.(cia|3dsx)$
@@ -17,8 +19,9 @@ downloads:
     size_str: 44 MiB
     url: https://github.com/EstebanPdN/mario-kart-64-3ds/releases/download/v2.0/mk64-3ds-v2.0.cia
 github: EstebanPdN/mario-kart-64-3ds
-icon: https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/main/icon.jpeg
-image: https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/main/banner.png
+icon: https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/refs/heads/main/platform/3ds/assets/icon-48.png
+image: https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/refs/heads/main/platform/3ds/assets/banner.png
+image_length: 23437
 layout: app
 llm_generation: 'yes'
 preinstall_message: 'This game is mainly intended for New Nintendo 3DS systems.  After
@@ -99,7 +102,7 @@ prerelease:
 qr:
   mk64-3ds-v2.0.cia: https://db.universal-team.net/assets/images/qr/mk64-3ds-v2-0-cia.png
 source: https://github.com/EstebanPdN/mario-kart-64-3ds
-stars: 277
+stars: 278
 systems:
 - 3DS
 title: mario-kart-64-3ds

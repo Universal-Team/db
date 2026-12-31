@@ -3,7 +3,7 @@ author: gearmo3ds
 autogen_scripts: true
 avatar: https://avatars.githubusercontent.com/u/156527942?v=4
 categories:
-- app
+- media
 color: '#856d28'
 color_bg: '#806826'
 created: '2025-01-06T19:04:39Z'

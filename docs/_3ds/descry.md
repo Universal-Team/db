@@ -2,8 +2,7 @@
 author: patausx
 avatar: https://avatars.githubusercontent.com/u/95235529?v=4
 categories:
-- app
-- media
+- creative
 color: '#2d3213'
 color_bg: '#2d3213'
 created: '2026-07-06T13:48:43Z'

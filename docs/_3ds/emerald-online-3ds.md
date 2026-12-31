@@ -2,7 +2,7 @@
 author: Jake Lindsey
 avatar: https://avatars.githubusercontent.com/u/49038292?v=4
 categories:
-- game
+- game-port
 color: '#316938'
 color_bg: '#316938'
 created: '2026-08-19T01:14:54Z'

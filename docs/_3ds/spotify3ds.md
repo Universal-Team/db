@@ -2,7 +2,7 @@
 author: avncharlie
 avatar: https://avatars.githubusercontent.com/u/24058782?v=4
 categories:
-- utility
+- media
 color: '#19b14e'
 color_bg: '#128038'
 created: '2026-08-04T00:55:46Z'

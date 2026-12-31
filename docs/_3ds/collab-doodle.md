@@ -2,7 +2,7 @@
 author: Thomas Armstrong
 avatar: https://avatars.githubusercontent.com/u/12937683?v=4
 categories:
-- game
+- creative
 color: '#689290'
 color_bg: '#5b807e'
 created: '2024-12-13T18:24:03Z'

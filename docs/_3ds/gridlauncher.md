@@ -3,7 +3,6 @@ author: mashers
 autogen_scripts: true
 avatar: https://avatars.githubusercontent.com/u/247455022?v=4
 categories:
-- app
 - utility
 color: '#d0e5f3'
 color_bg: '#6d7880'

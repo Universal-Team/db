@@ -2,7 +2,6 @@
 author: StackZ
 avatar: https://avatars.githubusercontent.com/u/47382115?v=4
 categories:
-- utility
 - save-tool
 color: '#8e98a8'
 color_bg: '#6c7380'

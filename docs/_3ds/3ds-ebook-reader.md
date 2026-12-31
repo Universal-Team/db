@@ -2,7 +2,6 @@
 author: reworks
 avatar: https://avatars.githubusercontent.com/u/8564184?v=4
 categories:
-- app
 - media
 color: '#905933'
 color_bg: '#804f2d'

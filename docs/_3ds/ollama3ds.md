@@ -2,7 +2,7 @@
 author: Dzhmelyk135
 avatar: https://avatars.githubusercontent.com/u/204916344?v=4
 categories:
-- app
+- ai
 color: '#cecece'
 color_bg: '#808080'
 created: '2026-02-27T17:20:54Z'

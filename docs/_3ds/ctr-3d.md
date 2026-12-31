@@ -2,7 +2,7 @@
 author: zando95
 avatar: https://avatars.githubusercontent.com/u/28520373?v=4
 categories:
-- game
+- game-port
 color: '#905846'
 color_bg: '#804e3e'
 created: '2026-09-16T16:14:30Z'

@@ -2,7 +2,7 @@
 author: Ike Rolader
 avatar: https://avatars.githubusercontent.com/u/10735668?v=4
 categories:
-- game
+- fun
 color: '#872217'
 color_bg: '#802016'
 created: '2017-06-18T17:05:01Z'

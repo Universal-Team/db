@@ -4,7 +4,6 @@ autogen_scripts: true
 avatar: https://avatars.githubusercontent.com/u/65085206?v=4
 categories:
 - utility
-- firm
 color: '#82e5d9'
 color_bg: '#488079'
 created: '2016-02-08T02:26:12Z'
@@ -62,7 +61,7 @@ update_notes: '<p dir="auto">This release of Luma3DS brings many quality-of-life
   allowing for more precise screen color calibration</li>
 
   <li>By continuity in gamma, we now define <math-renderer class="js-inline-math"
-  style="display: inline-block" data-run-id="07564cc53b7c44277a7895e8aad7c986">$0^0
+  style="display: inline-block" data-run-id="be143aae33094e4379c762136b66914a">$0^0
   = 0$</math-renderer>, as this provides a useful result instead of turning the entire
   screen white</li>
 

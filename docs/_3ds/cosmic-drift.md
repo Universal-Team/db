@@ -18,8 +18,8 @@ downloads:
     size_str: 492 KiB
     url: https://github.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/releases/download/v1.0.0/CosmicDrift.cia
 github: lartodor/CosmicDrift-for-the-Nintendo-3DS
-icon: https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/main/icon.png
-image: https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/main/banner.png
+icon: https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/refs/heads/main/icon.png
+image: https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/refs/heads/main/banner.png
 image_length: 4324
 layout: app
 llm_generation: unknown

@@ -4,6 +4,7 @@ autogen_scripts: true
 avatar: https://avatars.githubusercontent.com/u/55950650?v=4
 categories:
 - game
+- game-port
 color: '#7a834d'
 color_bg: '#77804b'
 created: '2026-02-07T10:07:09Z'
@@ -33,7 +34,7 @@ llm_generation: minor
 qr:
   GeometryDash3DS.cia: https://db.universal-team.net/assets/images/qr/geometrydash3ds-cia.png
 source: https://github.com/AleFunky/gd3ds
-stars: 168
+stars: 167
 systems:
 - 3DS
 title: Geometry Dash 3DS

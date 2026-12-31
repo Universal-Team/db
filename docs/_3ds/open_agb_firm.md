@@ -3,7 +3,6 @@ author: profi200
 avatar: https://avatars.githubusercontent.com/u/7831477?v=4
 categories:
 - emulator
-- firm
 color: '#c2e5d8'
 color_bg: '#6c8078'
 created: '2020-04-15T21:49:42Z'

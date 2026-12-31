@@ -2,7 +2,6 @@
 author: mirusu400
 avatar: https://avatars.githubusercontent.com/u/25397908?v=4
 categories:
-- utility
 - save-tool
 color: '#1d345b'
 color_bg: '#1d345b'

@@ -2,7 +2,6 @@
 author: Canary Team
 avatar: https://avatars.githubusercontent.com/u/117493082?v=4
 categories:
-- app
 - media
 color: '#9f9225'
 color_bg: '#80751e'

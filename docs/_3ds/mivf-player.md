@@ -2,7 +2,6 @@
 author: Oldhimaster1
 avatar: https://avatars.githubusercontent.com/u/179153474?v=4
 categories:
-- app
 - media
 color: '#294c7a'
 color_bg: '#294c7a'

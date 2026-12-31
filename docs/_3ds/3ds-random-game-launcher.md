@@ -2,7 +2,7 @@
 author: selloa
 avatar: https://avatars.githubusercontent.com/u/65969186?v=4
 categories:
-- utility
+- fun
 color: '#c2c2c2'
 color_bg: '#808080'
 created: '2025-09-07T15:52:26Z'

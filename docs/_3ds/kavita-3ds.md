@@ -2,7 +2,7 @@
 author: Elliot Kempson
 avatar: https://avatars.githubusercontent.com/u/55849851?v=4
 categories:
-- app
+- media
 color: '#92cfbd'
 color_bg: '#5a8074'
 created: '2026-04-05T01:13:14Z'

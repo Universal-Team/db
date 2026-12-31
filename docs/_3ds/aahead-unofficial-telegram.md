@@ -2,7 +2,7 @@
 author: Memetrix
 avatar: https://avatars.githubusercontent.com/u/168015970?v=4
 categories:
-- app
+- chat
 color: '#652325'
 color_bg: '#652325'
 created: '2026-09-08T12:50:20Z'

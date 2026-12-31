@@ -2,7 +2,7 @@
 author: dodosiiii
 avatar: https://avatars.githubusercontent.com/u/199525822?v=4
 categories:
-- app
+- tool
 color: '#2e3d5d'
 color_bg: '#2e3d5d'
 created: '2026-10-11T11:59:39Z'

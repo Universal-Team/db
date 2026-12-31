@@ -2,7 +2,7 @@
 author: ashbit06
 avatar: https://avatars.githubusercontent.com/u/84248051?v=4
 categories:
-- game
+- game-port
 color: '#978180'
 color_bg: '#806d6c'
 created: '2025-04-15T20:42:25Z'

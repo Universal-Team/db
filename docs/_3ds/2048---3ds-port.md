@@ -2,7 +2,7 @@
 author: Carlos '0rientd' Henrique
 avatar: https://avatars.githubusercontent.com/u/10491532?v=4
 categories:
-- game
+- game-port
 color: '#eee8dd'
 color_bg: '#807c76'
 created: '2026-02-27T22:12:54Z'

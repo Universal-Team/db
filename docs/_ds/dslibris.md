@@ -2,7 +2,6 @@
 author: Ray Haleblian
 avatar: https://avatars.githubusercontent.com/u/94912?v=4
 categories:
-- app
 - media
 color: '#dedede'
 color_bg: '#808080'

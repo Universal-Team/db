@@ -2,7 +2,7 @@
 author: Dingplay
 avatar: https://avatars.githubusercontent.com/u/92917369?v=4
 categories:
-- app
+- chat
 color: '#fbb361'
 color_bg: '#805b31'
 created: '2026-09-17T20:07:56Z'

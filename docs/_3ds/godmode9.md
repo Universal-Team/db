@@ -3,7 +3,6 @@ author: d0k3
 avatar: https://avatars.githubusercontent.com/u/12467483?v=4
 categories:
 - utility
-- firm
 color: '#130000'
 color_bg: '#130000'
 created: '2016-01-22T18:00:30Z'

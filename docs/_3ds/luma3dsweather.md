@@ -2,7 +2,7 @@
 author: Dzhmelyk135
 avatar: https://avatars.githubusercontent.com/u/204916344?v=4
 categories:
-- utility
+- fun
 color: '#53758d'
 color_bg: '#4b6a80'
 created: '2026-02-25T18:14:09Z'

@@ -2,7 +2,7 @@
 author: SoyKhaler
 avatar: https://avatars.githubusercontent.com/u/74861088?v=4
 categories:
-- game
+- game-port
 color: '#125d9d'
 color_bg: '#0f4c80'
 created: '2023-07-20T12:41:14Z'

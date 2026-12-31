@@ -3,6 +3,7 @@ author: Bruce303lee
 avatar: https://avatars.githubusercontent.com/u/5742315?v=4
 categories:
 - utility
+- fun
 color: '#8b7c58'
 color_bg: '#807251'
 created: '2026-08-16T00:32:04Z'

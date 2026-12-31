@@ -2,7 +2,7 @@
 author: Pk11
 avatar: https://avatars.githubusercontent.com/u/41608708?v=4
 categories:
-- utility
+- fun
 color: '#676967'
 color_bg: '#676967'
 created: '2020-08-03T07:14:58Z'

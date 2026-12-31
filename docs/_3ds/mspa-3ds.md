@@ -2,7 +2,7 @@
 author: Lumi
 avatar: https://avatars.githubusercontent.com/u/218291951?v=4
 categories:
-- app
+- fun
 color: '#8a8a8a'
 color_bg: '#808080'
 created: '2026-05-11T18:14:46Z'

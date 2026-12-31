@@ -2,7 +2,7 @@
 author: Michele
 avatar: https://avatars.githubusercontent.com/u/292736788?v=4
 categories:
-- app
+- tool
 color: '#5e554f'
 color_bg: '#5e554f'
 created: '2026-09-02T08:34:08Z'

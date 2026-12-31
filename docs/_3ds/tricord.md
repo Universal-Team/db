@@ -2,7 +2,7 @@
 author: 2ipper
 avatar: https://avatars.githubusercontent.com/u/119087427?v=4
 categories:
-- app
+- chat
 color: '#45496a'
 color_bg: '#45496a'
 created: '2026-02-15T15:59:55Z'

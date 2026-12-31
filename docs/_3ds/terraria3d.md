@@ -3,7 +3,6 @@ author: MattVidPro
 avatar: https://avatars.githubusercontent.com/u/24990002?v=4
 categories:
 - plugin
-- game
 color: '#475652'
 color_bg: '#475652'
 created: '2026-10-28T20:27:10Z'

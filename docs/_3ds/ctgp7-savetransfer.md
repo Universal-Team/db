@@ -2,7 +2,6 @@
 author: CyberYoshi64
 avatar: https://avatars.githubusercontent.com/u/35138367?v=4
 categories:
-- utility
 - save-tool
 color: '#633f3e'
 color_bg: '#633f3e'

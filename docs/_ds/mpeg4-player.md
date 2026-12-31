@@ -2,7 +2,7 @@
 author: Gericom
 avatar: https://avatars.githubusercontent.com/u/5251038?v=4
 categories:
-- utility
+- media
 color: '#7e694a'
 color_bg: '#7e694a'
 created: '2016-04-19T18:19:53Z'

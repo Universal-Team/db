@@ -2,13 +2,13 @@
 author: Wheat
 avatar: https://avatars.githubusercontent.com/u/102208097?v=4
 categories:
-- utility
+- chat
 color: '#0fb740'
 color_bg: '#0a802d'
 created: '2026-08-26T02:16:26Z'
-description: '任天堂 3DS 第三方电子邮件 homebrew 客户端：多账户、IMAP 收件、中文邮件解码、SD 卡本地缓存，非官方项目。 \n  A
-  third-party email homebrew client for the hacked Nintendo 3DS: multi-account, IMAP,
-  Chinese mail decoding & SD-card cache. Unofficial.'
+description: "任天堂 3DS 第三方电子邮件 homebrew 客户端：多账户、IMAP 收件、中文邮件解码、SD 卡本地缓存，非官方项目。 \nA\
+  \ third-party email homebrew client for the hacked Nintendo 3DS: multi-account,\
+  \ IMAP, Chinese mail decoding & SD-card cache. Unofficial."
 download_page: https://github.com/BladeWheat/Mail3DS/releases
 downloads:
   Mail3DS.3dsx:

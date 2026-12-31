@@ -2,7 +2,6 @@
 author: Universal-Team
 avatar: https://avatars.githubusercontent.com/u/49733679?v=4
 categories:
-- utility
 - save-tool
 color: '#964644'
 color_bg: '#803c3a'

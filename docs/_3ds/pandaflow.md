@@ -2,7 +2,7 @@
 author: Sergio Cubelli
 avatar: https://avatars.githubusercontent.com/u/168790740?v=4
 categories:
-- app
+- media
 color: '#201c2c'
 color_bg: '#201c2c'
 created: '2026-06-11T02:28:08Z'

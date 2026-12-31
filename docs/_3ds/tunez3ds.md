@@ -2,7 +2,7 @@
 author: nbz
 avatar: https://avatars.githubusercontent.com/u/278255537?v=4
 categories:
-- utility
+- media
 color: '#555566'
 color_bg: '#555566'
 created: '2026-05-03T15:30:14Z'

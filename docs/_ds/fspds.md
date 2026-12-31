@@ -2,7 +2,7 @@
 author: N•I•L
 avatar: https://avatars.githubusercontent.com/u/70803115?v=4
 categories:
-- utility
+- fun
 color: '#c0a28a'
 color_bg: '#806c5c'
 created: '2021-01-27T13:49:42Z'

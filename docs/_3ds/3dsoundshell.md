@@ -2,7 +2,6 @@
 author: Adritrain09
 avatar: https://avatars.githubusercontent.com/u/234481129?v=4
 categories:
-- app
 - media
 color: '#14497f'
 color_bg: '#14497f'

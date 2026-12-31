@@ -2,7 +2,7 @@
 author: Max Parry
 avatar: https://avatars.githubusercontent.com/u/66670928?v=4
 categories:
-- app
+- fun
 color: '#313131'
 color_bg: '#313131'
 created: '2025-01-29T07:20:09Z'

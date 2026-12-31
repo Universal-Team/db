@@ -29,7 +29,7 @@ llm_generation: 'yes'
 qr:
   flowfree3ds.cia: https://db.universal-team.net/assets/images/qr/flowfree3ds-cia.png
 source: https://github.com/xpxcd-14/flow3ds
-stars: 1
+stars: 2
 systems:
 - 3DS
 title: flow3ds

@@ -2,7 +2,7 @@
 author: RetroGamer02/Ryan
 avatar: https://avatars.githubusercontent.com/u/70994866?v=4
 categories:
-- game
+- game-port
 color: '#625456'
 color_bg: '#625456'
 created: '2022-09-10T22:26:05Z'

@@ -2,7 +2,6 @@
 author: JK
 avatar: https://avatars.githubusercontent.com/u/39171744?v=4
 categories:
-- utility
 - save-tool
 color: '#868581'
 color_bg: '#807f7b'

@@ -2,8 +2,7 @@
 author: TeamAuroraOS
 avatar: https://avatars.githubusercontent.com/u/320617281?v=4
 categories:
-- app
-- utility
+- fun
 color: '#678cbb'
 color_bg: '#465f80'
 created: '2026-08-24T20:51:51Z'

@@ -2,9 +2,9 @@
 author: Taifu
 avatar: https://avatars.githubusercontent.com/u/297731797?v=4
 categories:
-- app
-color: '#1758ce'
-color_bg: '#0e3680'
+- fun
+color: '#1858d1'
+color_bg: '#0f3680'
 created: '2026-07-03T20:22:54Z'
 description: CyberCamera is a Nintendo 3DS homebrew camera app with a cyber/Y2K inspired
   control interface, real-time filters, photo capture, gallery browsing, timer capture,
@@ -20,9 +20,8 @@ downloads:
     size_str: 340 KiB
     url: https://github.com/Taifuoguru/CyberCamera/releases/download/1.1/CyberCamera.cia
 github: Taifuoguru/CyberCamera
-icon: https://raw.githubusercontent.com/Taifuoguru/CyberCamera/main/%C4%B0con.jpg
-image: https://raw.githubusercontent.com/Taifuoguru/CyberCamera/main/Banner.jpg
-image_length: 1591
+image: https://raw.githubusercontent.com/Taifuoguru/CyberCamera/d758dbf01e37dbaafdea4f133a1db9863c1aeb00/Banner%20(1)_256x128.png
+image_length: 25602
 layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0

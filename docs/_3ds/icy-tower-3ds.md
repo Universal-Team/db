@@ -2,7 +2,7 @@
 author: breakgimme
 avatar: https://avatars.githubusercontent.com/u/30757793?v=4
 categories:
-- game
+- game-port
 color: '#37466e'
 color_bg: '#37466e'
 created: '2026-09-28T17:25:01Z'

@@ -2,7 +2,7 @@
 author: RocketRobz
 avatar: https://avatars.githubusercontent.com/u/16110127?v=4
 categories:
-- utility
+- fun
 color: '#5f5f5f'
 color_bg: '#5f5f5f'
 created: '2017-08-04T22:17:54Z'

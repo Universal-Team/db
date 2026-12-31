@@ -2,7 +2,6 @@
 author: sheepy
 avatar: https://avatars.githubusercontent.com/u/73724119?v=4
 categories:
-- app
 - media
 color: '#8a7585'
 color_bg: '#806c7b'

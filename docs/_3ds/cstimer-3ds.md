@@ -2,7 +2,7 @@
 author: Menshion01
 avatar: https://avatars.githubusercontent.com/u/227543187?v=4
 categories:
-- app
+- fun
 color: '#a49e66'
 color_bg: '#807b4f'
 created: '2025-09-04T11:11:31Z'

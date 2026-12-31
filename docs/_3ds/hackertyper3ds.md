@@ -2,7 +2,7 @@
 author: badluma
 avatar: https://avatars.githubusercontent.com/u/226042779?v=4
 categories:
-- app
+- fun
 color: '#13d300'
 color_bg: '#0b8000'
 created: '2026-06-27T09:58:36Z'

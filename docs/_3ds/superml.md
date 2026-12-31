@@ -2,7 +2,7 @@
 author: Charles Averill
 avatar: https://avatars.githubusercontent.com/u/46544495?v=4
 categories:
-- app
+- creative
 color: '#bf6b3c'
 color_bg: '#804728'
 created: '2025-11-17T10:26:49Z'

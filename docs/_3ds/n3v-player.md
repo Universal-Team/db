@@ -2,7 +2,7 @@
 author: kingarthurthe10th-ops
 avatar: https://avatars.githubusercontent.com/u/334739857?v=4
 categories:
-- app
+- media
 color: '#445c70'
 color_bg: '#445c70'
 created: '2026-11-07T18:22:35Z'
