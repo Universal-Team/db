@@ -11,10 +11,10 @@ description: Sonic Mania port drawn by the 3DS GPU, aimed at running well on Old
 download_filter: ^sonic-mania-3ds-v[0-9.]+\.cia$
 download_page: https://github.com/tinaut1986/RSDKv5-Decompilation/releases
 downloads:
-  sonic-mania-3ds-v0.5.19.cia:
-    size: 3442624
+  sonic-mania-3ds-v0.5.20.cia:
+    size: 3446720
     size_str: 3 MiB
-    url: https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.19/sonic-mania-3ds-v0.5.19.cia
+    url: https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.20/sonic-mania-3ds-v0.5.20.cia
 github: tinaut1986/RSDKv5-Decompilation
 icon: https://raw.githubusercontent.com/tinaut1986/RSDKv5-Decompilation/main/3ds/48x48.png
 image: https://raw.githubusercontent.com/tinaut1986/RSDKv5-Decompilation/main/3ds/banner.png
@@ -26,7 +26,7 @@ llm_generation: 'yes'
 preinstall_message: Requires Data.rsdk from your own copy of Sonic Mania in sdmc:/3ds/Sonic
   Mania 3DS/.
 qr:
-  sonic-mania-3ds-v0.5.19.cia: https://db.universal-team.net/assets/images/qr/sonic-mania-3ds-v0-5-19-cia.png
+  sonic-mania-3ds-v0.5.20.cia: https://db.universal-team.net/assets/images/qr/sonic-mania-3ds-v0-5-20-cia.png
 source: https://github.com/tinaut1986/RSDKv5-Decompilation
 stars: 59
 systems:
@@ -36,34 +36,32 @@ unique_ids:
 - '0x5A230'
 update_notes: '<p dir="auto"><strong>Platforms:</strong> 3DS + PS Vita</p>
 
-  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.19/QR-v0.5.19.png"><img
-  src="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.19/QR-v0.5.19.png"
-  alt="QR code for the v0.5.19 CIA" style="max-width: 100%;"></a></p>
+  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.20/QR-v0.5.20.png"><img
+  src="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.20/QR-v0.5.20.png"
+  alt="QR code for the v0.5.20 CIA" style="max-width: 100%;"></a></p>
 
 
   <h2 dir="auto">What''s new</h2>
 
   <ul dir="auto">
 
-  <li>Both: two-player online in the new ONLINE tab, races or co-op, by xxlplay37:
-  same Wi-Fi, the internet with a room code, or local wireless between 3DS consoles.
-  A 3DS and a Vita can play together. Both players need this version and the same
-  Data.rsdk. It''s new and has only had short tests, above all over the internet:
-  please tell us how it goes.</li>
+  <li>Vita: the SELECT menu follows the game''s language: Spanish, French, Italian,
+  German and Japanese.</li>
 
-  <li>3DS: smoother on the first 3DS and 2DS. Mixing the sound no longer stops the
-  game for up to 10 ms, Green Hill''s background costs much less to draw, and the
-  menus repeat fewer frames.</li>
+  <li>Both: new EXTRAS &gt; HIDDEN MONITORS shows the monitors hidden near the goal,
+  half transparent.</li>
 
-  <li>3DS: fixed one cause of stutter while the FPS counter still says 60: after some
-  loads the game ran slightly out of step with the screen.</li>
+  <li>Both: the arena of Press Garden 2''s boss no longer leaves you stuck. Online,
+  Studiopolis 2''s boss waits for player 1.</li>
 
-  <li>3DS: the menus have depth with the 3D slider up.</li>
+  <li>3DS: the OPTIONS tab no longer stops the game for a moment every 5 seconds.</li>
 
-  <li>Both: with EXTRAS &gt; IMMORTAL on, the invincibility music ends when it should,
-  and jumping to another stage stops the last one''s music.</li>
+  <li>3DS: the Super icon shows with TOP HUD on AUTO, and in the GAME tab. Leaving
+  the game after it restarted to free memory no longer hangs the console.</li>
 
-  <li>Both: jumping to another stage during a video no longer leaves the picture frozen.</li>
+  <li>Vita: AIR JUMP''s help names the right button: Square.</li>
+
+  <li>Both: the battery icon is animated while charging.</li>
 
   </ul>
 
@@ -72,10 +70,10 @@ update_notes: '<p dir="auto"><strong>Platforms:</strong> 3DS + PS Vita</p>
 
   <ul dir="auto">
 
-  <li><a href="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.19/sonic-mania-3ds-v0.5.19.cia">sonic-mania-3ds-v0.5.19.cia</a>:
+  <li><a href="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.20/sonic-mania-3ds-v0.5.20.cia">sonic-mania-3ds-v0.5.20.cia</a>:
   Nintendo 3DS, install with FBI</li>
 
-  <li><a href="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.19/sonic-mania-3ds-video-converter-v0.5.19.zip">sonic-mania-3ds-video-converter-v0.5.19.zip</a>:<br>
+  <li><a href="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.20/sonic-mania-3ds-video-converter-v0.5.20.zip">sonic-mania-3ds-video-converter-v0.5.20.zip</a>:<br>
 
   the PC tool that converts the game''s videos so they play smoothly on an Old 3DS.
   Unzip it and<br>
@@ -83,7 +81,7 @@ update_notes: '<p dir="auto"><strong>Platforms:</strong> 3DS + PS Vita</p>
   double-click <code class="notranslate">convert-videos.bat</code> (Windows) or run
   <code class="notranslate">convert-videos.sh</code> (Linux, macOS); see the README.</li>
 
-  <li><a href="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.19/sonic-mania-vita-v0.5.19.vpk">sonic-mania-vita-v0.5.19.vpk</a>:
+  <li><a href="https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.20/sonic-mania-vita-v0.5.20.vpk">sonic-mania-vita-v0.5.20.vpk</a>:
   PS Vita, install with VitaShell</li>
 
   </ul>
@@ -103,136 +101,80 @@ update_notes: '<p dir="auto"><strong>Platforms:</strong> 3DS + PS Vita</p>
 
   <ul dir="auto">
 
-  <li>3DS: the ONLINE tab follows the link by itself (<a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/6cf8313dcbccfdffa3a4165f7f1ea07da8fdfac6/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/6cf8313dcbccfdffa3a4165f7f1ea07da8fdfac6"><tt>6cf8313</tt></a>)</li>
+  <li>docs: shorter release notes for v0.5.20 (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/96ecf91de9fc2e7737709779e4bc21bd62e95cfc/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/96ecf91de9fc2e7737709779e4bc21bd62e95cfc"><tt>96ecf91</tt></a>)</li>
 
-  <li>Release notes for v0.5.19, and what has been tried of the netplay (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/3be689e0d2d65b429662d4ae8288e9d6316daa4b/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/3be689e0d2d65b429662d4ae8288e9d6316daa4b"><tt>3be689e</tt></a>)</li>
+  <li>docs: release notes for v0.5.20 (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/e1b3c7109eb4e0df055e220d60feb58ad5fa5fa0/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/e1b3c7109eb4e0df055e220d60feb58ad5fa5fa0"><tt>e1b3c71</tt></a>)</li>
 
-  <li>IMMORTAL: the invincibility music ends; a jump to a scene stops the sound (<a
-  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/1379069afe3aa7346659c54f95b9d93a709ee79c/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/1379069afe3aa7346659c54f95b9d93a709ee79c"><tt>1379069</tt></a>)</li>
+  <li>Vita: AIR JUMP''s help names the square button, not triangle (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/8790fbbb87a8eec45f5e40500735524c88bbcd0f/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/8790fbbb87a8eec45f5e40500735524c88bbcd0f"><tt>8790fbb</tt></a>)</li>
 
-  <li>3DS: the sound mixer no longer stops the game for 10 ms (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="7229994699" data-permission-text="Title
-  is private" data-url="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44"
-  data-hovercard-type="issue" data-hovercard-url="/tinaut1986/RSDKv5-Decompilation/issues/44/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44">#44</a>) (<a
-  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/890a03756d0f35a29200e190ef02afaba41d5323/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/890a03756d0f35a29200e190ef02afaba41d5323"><tt>890a037</tt></a>)</li>
+  <li>docs: INTERNET mode played between two consoles on two networks (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/50e942be362f00c8e45fa36c402ca9bb7522daef/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/50e942be362f00c8e45fa36c402ca9bb7522daef"><tt>50e942b</tt></a>)</li>
 
-  <li>3DS: parallax backgrounds drawn by way of the wave texture (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="7229994699" data-permission-text="Title
-  is private" data-url="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44"
-  data-hovercard-type="issue" data-hovercard-url="/tinaut1986/RSDKv5-Decompilation/issues/44/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44">#44</a>) (<a
-  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/025a204d52dac34dca732cfd0c335c4d1de4e0e6/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/025a204d52dac34dca732cfd0c335c4d1de4e0e6"><tt>025a204</tt></a>)</li>
+  <li>Bottom screen: OPTIONS no longer stops the game every 5 seconds (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7373812234" data-permission-text="Title
+  is private" data-url="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/55"
+  data-hovercard-type="issue" data-hovercard-url="/tinaut1986/RSDKv5-Decompilation/issues/55/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/55">#55</a>) (<a
+  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/b8b9ba92d21fb2865dde2bc37ab6e79044bc03bc/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/b8b9ba92d21fb2865dde2bc37ab6e79044bc03bc"><tt>b8b9ba9</tt></a>)</li>
 
-  <li>3DS: less CPU work for the second eye, and for the FPS counter (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/83727816f1afb26628cf75503e57aa8cd0aecc9c/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/83727816f1afb26628cf75503e57aa8cd0aecc9c"><tt>8372781</tt></a>)</li>
+  <li>Vita: WIDE VIEW no longer sets the screen''s size again every frame (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/e172eeac9a0eb742847853fc0f61a595f9c6db6b/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/e172eeac9a0eb742847853fc0f61a595f9c6db6b"><tt>e172eea</tt></a>)</li>
 
-  <li>3DS: the menus have depth (<a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/81694b0c6e69e8d97857e9b508731a22b26dd247/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/81694b0c6e69e8d97857e9b508731a22b26dd247"><tt>81694b0</tt></a>)</li>
+  <li>The Vita''s menu in Japanese (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/e4e164ab13d91f319c67511abf106d50f5f6ba7d/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/e4e164ab13d91f319c67511abf106d50f5f6ba7d"><tt>e4e164a</tt></a>)</li>
 
-  <li>3DS: masked inks judge only the sprites that hold the mask colour (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/fff0579875adf582b8d013636d2b0bd085a7e6e0/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/fff0579875adf582b8d013636d2b0bd085a7e6e0"><tt>fff0579</tt></a>)</li>
+  <li>The Vita''s menu in the game''s language: Spanish, French, Italian and German
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/0a87b7a7aacaa2dc04825df6277710499a30f33c/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/0a87b7a7aacaa2dc04825df6277710499a30f33c"><tt>0a87b7a</tt></a>)</li>
 
-  <li>3DS: one eye drawn for both when a picture has no depth (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="7229994699" data-permission-text="Title
-  is private" data-url="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44"
-  data-hovercard-type="issue" data-hovercard-url="/tinaut1986/RSDKv5-Decompilation/issues/44/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44">#44</a>) (<a
-  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/97e5b9d127c7b7542f2a84fa37d6a12b7a706e57/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/97e5b9d127c7b7542f2a84fa37d6a12b7a706e57"><tt>97e5b9d</tt></a>)</li>
+  <li>EXTRAS &gt; HIDDEN MONITORS: the item boxes under the signpost shown half transparent
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/d97d93c8e5dbdcfea1d60829bd3a68ebb892f9e9/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/d97d93c8e5dbdcfea1d60829bd3a68ebb892f9e9"><tt>d97d93c</tt></a>)</li>
 
-  <li>Vita: SHOW FPS gives the logic and render times too, as the 3DS (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/ef4e7c3154201972faceec3fddf455834a5a9fc5/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/ef4e7c3154201972faceec3fddf455834a5a9fc5"><tt>ef4e7c3</tt></a>)</li>
+  <li>Studiopolis 2: the boss''s arena waits for player 1 (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/ded37bd6744fb160db6d092c73969c81301b3df0/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/ded37bd6744fb160db6d092c73969c81301b3df0"><tt>ded37bd</tt></a>)</li>
 
-  <li>ONLINE tab: the room code''s keypad on the Vita as the 3DS''s, titles readable
-  on yellow (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/953345bf770fd9baa65f5eb0cad0291a7faf5b64/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/953345bf770fd9baa65f5eb0cad0291a7faf5b64"><tt>953345b</tt></a>)</li>
+  <li>3DS: the Super icon in the GAME tab while the top HUD is hidden (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/63c558f523fd778aec2919df87cb04632a0193e9/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/63c558f523fd778aec2919df87cb04632a0193e9"><tt>63c558f</tt></a>)</li>
 
-  <li>Vita: INTERNET in the ONLINE tab (<a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/c5e017321e3e3df461271f23e9136f9e8ed9b892/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/c5e017321e3e3df461271f23e9136f9e8ed9b892"><tt>c5e0173</tt></a>)</li>
+  <li>Press Garden 2: the boss no longer leaves the player shut in (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/33a8c11aceadc30b84b18b3bc1fb6095ec29da2f/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/33a8c11aceadc30b84b18b3bc1fb6095ec29da2f"><tt>33a8c11</tt></a>)</li>
 
-  <li>A jump to a scene ends the video or image on the screen (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/f63518beb301a3d141514c52a1743d1472ad9349/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/f63518beb301a3d141514c52a1743d1472ad9349"><tt>f63518b</tt></a>)</li>
+  <li>3DS: the Super icon stays on the top screen with TOP HUD on AUTO (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/60471ff02bb79b1617b2944b288e9e356e154006/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/60471ff02bb79b1617b2944b288e9e356e154006"><tt>60471ff</tt></a>)</li>
 
-  <li>Netplay tests: no empty core dump in the repository (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/25b8dc16a3ae03f8899ae8dc184c42df615e5edc/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/25b8dc16a3ae03f8899ae8dc184c42df615e5edc"><tt>25b8dc1</tt></a>)</li>
+  <li>docs: exit after the low-memory restart checked on both consoles (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/f84b6ed62f63342ba5cafffd824badd92b6295ed/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/f84b6ed62f63342ba5cafffd824badd92b6295ed"><tt>f84b6ed</tt></a>)</li>
 
-  <li>Netplay tests: orders for the Special and bonus stages, never in a stable build
-  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/cf1c4fa8c94ce7324eb961b9c7633f5b364b532b/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/cf1c4fa8c94ce7324eb961b9c7633f5b364b532b"><tt>cf1c4fa</tt></a>)</li>
+  <li>3DS: leaving the game after the low-memory restart no longer hangs the console
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/981390a63b1744f20ac6e85b53d42f824adadf8f/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/981390a63b1744f20ac6e85b53d42f824adadf8f"><tt>981390a</tt></a>)</li>
 
-  <li>Netplay tests: an order that ends the act on both consoles (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/c8e2eae583a4b74bd684f2fb7cdddab4a6203b3c/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/c8e2eae583a4b74bd684f2fb7cdddab4a6203b3c"><tt>c8e2eae</tt></a>)</li>
+  <li>Author credit on the bottom screen, the Vita''s menu and its LiveArea (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/fc50cafc316d963922cb920105f0a17c6c16ee2d/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/fc50cafc316d963922cb920105f0a17c6c16ee2d"><tt>fc50caf</tt></a>)</li>
 
-  <li>Netplay: nothing worked out for the other player''s screen that is only drawn
-  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/c4df44a75ff28944754bc6c83068037c85a6edf8/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/c4df44a75ff28944754bc6c83068037c85a6edf8"><tt>c4df44a</tt></a>)</li>
-
-  <li>3DS: a palette cycle checks a tile''s colours by a bit mask (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/21aa7880c47831c863f2a23ce57e5550b4b9da02/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/21aa7880c47831c863f2a23ce57e5550b4b9da02"><tt>21aa788</tt></a>)</li>
-
-  <li>3DS: tiles converted two texels at a time (<a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/6ea8d8082169172e59e74738c704eefd49e59c8a/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/6ea8d8082169172e59e74738c704eefd49e59c8a"><tt>6ea8d80</tt></a>)</li>
-
-  <li>Press Garden: the paper rollers'' lines worked out once (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/95cdf1e6daa0cb79aa1bb2a7de4f217f5d682370/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/95cdf1e6daa0cb79aa1bb2a7de4f217f5d682370"><tt>95cdf1e</tt></a>)</li>
-
-  <li>Netplay: the PS Vita joins, and steady pictures on the 3DS (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/be405f23a0d1b47720a52cd7fbedd91a815f073d/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/be405f23a0d1b47720a52cd7fbedd91a815f073d"><tt>be405f2</tt></a>)</li>
-
-  <li>3DS: two-player netplay over local wireless, Wi-Fi and the internet (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/a832bc0a9c2db03b35b02d55e59795f7106541c3/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/a832bc0a9c2db03b35b02d55e59795f7106541c3"><tt>a832bc0</tt></a>)</li>
-
-  <li>Release notes for 3ds-v0.5.18 (beta) (<a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/face0a56321c39b089e39303911f5400a1a111aa/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/face0a56321c39b089e39303911f5400a1a111aa"><tt>face0a5</tt></a>)</li>
-
-  <li>Betas: no perf CSV unless asked for (SITE SET csv 1) (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/3ebd7ad7dd335fb3c983921b3123bb3a899113ef/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/3ebd7ad7dd335fb3c983921b3123bb3a899113ef"><tt>3ebd7ad</tt></a>)</li>
-
-  <li>3DS: fewer repeated pictures when moving through the menus (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="7229994699" data-permission-text="Title
-  is private" data-url="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44"
-  data-hovercard-type="issue" data-hovercard-url="/tinaut1986/RSDKv5-Decompilation/issues/44/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44">#44</a>) (<a
-  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/df9e0d1b8b8a37d1122be1a9d3d497dea38e4685/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/df9e0d1b8b8a37d1122be1a9d3d497dea38e4685"><tt>df9e0d1</tt></a>)</li>
-
-  <li>3DS: keep the frames in step with the screen''s refresh (<a class="issue-link
-  js-issue-link" data-error-text="Failed to load title" data-id="7229994699" data-permission-text="Title
-  is private" data-url="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44"
-  data-hovercard-type="issue" data-hovercard-url="/tinaut1986/RSDKv5-Decompilation/issues/44/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/issues/44">#44</a>) (<a
-  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/8bf35bb42628618f2d69b1a95bd2fbf451ce84e6/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/8bf35bb42628618f2d69b1a95bd2fbf451ce84e6"><tt>8bf35bb</tt></a>)</li>
-
-  <li>Dev tools: SITE EVAR, and GOTO''s n-th entity (<a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/4514ebb6df837ce4f9c1ad2a8d3efdf870f4869f/hovercard"
-  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/4514ebb6df837ce4f9c1ad2a8d3efdf870f4869f"><tt>4514ebb</tt></a>)</li>
+  <li>A charging battery with bubbles on the bottom screen and in the Vita''s menu
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/59c23a0741236686c0b64e0a4b500e4edb91c032/hovercard"
+  href="https://github.com/tinaut1986/RSDKv5-Decompilation/commit/59c23a0741236686c0b64e0a4b500e4edb91c032"><tt>59c23a0</tt></a>)</li>
 
   </ul>'
-updated: '2026-12-28T17:48:31Z'
-version: v0.5.19
-version_title: Sonic Mania 3DS + PS Vita v0.5.19
+updated: '2026-12-31T11:22:10Z'
+version: v0.5.20
+version_title: Sonic Mania 3DS + PS Vita v0.5.20
 ---
