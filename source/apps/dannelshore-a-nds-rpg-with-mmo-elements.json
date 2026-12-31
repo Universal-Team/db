@@ -1,0 +1,13 @@
+{
+	"github": "jasonkrz/Dannelshore-NDS",
+	"title": "Dannelshore",
+	"systems": [
+		"DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/jasonkrz/Dannelshore-NDS/refs/heads/main/icon.gif",
+	"long_description": "Sir Emberfoot, a very small bullywug in a very large helmet, accompanies you on your journey through Dannelshore: a D&D-inspired continent deeply entangled in wild magic, politics, war, and trickery.\n\nYou play as a petitioner, traveling from across the sea to plant your stake in Dannelshore's story. Go from a nobody to a local hero by completing quests, delving into dungeons, joining seasonal festivals, collecting nearly 3,000 pieces of armor, weapons, and trinkets, and slaying legendary enemies.\n\nOr settle down in your own croft. Manage your farm, raise pets, fish, mine, and craft intricate armor, jewels, and delicious dishes.\n\nBuild a roster of heroes and agents of chaos from eight classes (yes, you can play as the monster), and uncover the hidden subclasses. Then send items and gear to your friends through the mailbox!\n\nThe whole adventure plays offline on your Nintendo DS."
+}
