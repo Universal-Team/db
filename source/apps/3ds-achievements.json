@@ -13,6 +13,7 @@
 	"unique_ids": [
 		705552
 	],
+	"installed_files": ["%3DSX%/3ds-achievements.3dsx"],
 	"description": "Unlock achievements on real 3DS hardware",
 	"long_description": "A background module for Luma3DS that adds achievements on real 3DS hardware. Unlocks are saved to your SD card, with a banner on the bottom screen and a gold notification light. The app lists every game and achievement, and R + A + Left shows your achievements in-game.\n\nNew achievement sets are pulled from the GitHub and added to the app over WI-FI.\n\n**Setup:** hold SELECT while turning on your 3DS and enable \"Enable loading external FIRMs and modules\" in Luma's configuration. Then open 3DS Achievements once after each boot to start the tracker.\n\nThis doesn't run in emulators. It's an unofficial fan project, not affiliated with Nintendo or RetroAchievements.",
 	"autogen_scripts": false,
