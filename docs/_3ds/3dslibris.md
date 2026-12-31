@@ -1,5 +1,5 @@
 ---
-author: Rigle
+author: Rodrigo Iglesias
 avatar: https://avatars.githubusercontent.com/u/8595185?v=4
 categories:
 - media
@@ -56,6 +56,7 @@ systems:
 title: 3dslibris
 unique_ids:
 - '0x3D51B'
+- '0x3D51C'
 update_notes: '<h2 dir="auto">3dslibris 4.2.2</h2>
 
   <p dir="auto">Fixes for chapter lists that opened the wrong page, jumps that were
@@ -154,6 +155,24 @@ wiki: https://github.com/RigleGit/3dslibris/wiki
 <li>Extract <code>/3ds</code> from the zip to <code>/3ds</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/3dslibris.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>3dslibris-debug.3dsx</summary>
+<ol>
+<li>Download <code>3dslibris-debug.3dsx</code> to <code>/3ds/3dslibris-debug.3dsx</code> on your SD card</li>
+<li>Download <code>3dslibris-sdmc.zip</code></li>
+<li>Extract <code>/3ds</code> from the zip to <code>/3ds</code> on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>3dslibris-debug.cia</summary>
+<ol>
+<li>Download <code>3dslibris-debug.cia</code> to <code>/cias/3dslibris-debug.cia</code> on your SD card</li>
+<li>Download <code>3dslibris-sdmc.zip</code></li>
+<li>Extract <code>/3ds</code> from the zip to <code>/3ds</code> on your SD card</li>
+<li>Insert your SD card back into your 3DS and turn it on</li>
+<li>Install and delete <code>/cias/3dslibris-debug.cia</code> using FBI or GodMode9</li>
 </ol>
 </details>
 
