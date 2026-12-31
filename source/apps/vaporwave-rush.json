@@ -1,0 +1,35 @@
+{
+  "title": "Vaporwave Rush",
+  "author": "ZadenZ",
+  "description": "Endless racer/runner — dodge traffic, or grab coins and smash the opposition!",
+  "long_description": "Endless car runner inspired by the likes of Burnout 3 and F-Zero. 2 game modes to choose from. Smash Rush and Rush. Rush is your normal endless car down the highway game, avoid cars, survive as long as you can. Smash Rush introduces a twist. Collect coins to SMASH! thru your enemies for additional score. Coins earned get stored and can be used in the Smash Shop where you can buy things such as a score multiplier, a magnet or even a flight coin! This includes 3 original human created (not ai) tracks by Zaden Z. Car customization and endless fun! Disclaimer: This project was coded, created and art was generated thru the use of an LLM Muse Spark.",
+  "version": "1.0",
+  "created": "2026-10-15T00:00:00Z",
+  "updated": "2026-10-15T00:00:00Z",
+  "systems": [
+    "3DS"
+  ],
+  "categories": [
+    "game"
+  ],
+  "unique_ids": [
+    353573
+  ],
+  "llm_generation": "yes",
+  "icon": "https://db.universal-team.net/assets/images/icons/vaporwave-rush.png",
+  "image": "https://db.universal-team.net/assets/images/images/vaporwave-rush.png",
+  "website": "https://zadenz.com/savepoint/vaporwave-rush",
+  "download_page": "https://zadenz.com/savepoint/vaporwave-rush",
+  "downloads": {
+    "vaporwave_rush.cia": {
+      "url": "https://zadenz.com/downloads/vaporwave_rush.cia",
+      "size": 22325184,
+      "size_str": "21.29 MB"
+    },
+    "vaporwave_rush.3dsx": {
+      "url": "https://zadenz.com/downloads/vaporwave_rush.3dsx",
+      "size": 24835536,
+      "size_str": "23.69 MB"
+    }
+  }
+}
