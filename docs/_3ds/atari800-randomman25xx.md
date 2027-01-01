@@ -27,6 +27,8 @@ license_name: GNU General Public License v2.0
 llm_generation: unknown
 qr:
   atari800-3ds.cia: https://db.universal-team.net/assets/images/qr/atari800-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/RandomMan25XX/atari800-3ds
 stars: 2
 systems:

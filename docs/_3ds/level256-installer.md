@@ -22,6 +22,8 @@ license_name: Other
 llm_generation: unknown
 qr:
   Level256Installer.cia: https://db.universal-team.net/assets/images/qr/level256installer-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Tekito-256/level256-installer
 stars: 3
 systems:

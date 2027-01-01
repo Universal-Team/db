@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   flappy.cia: https://db.universal-team.net/assets/images/qr/flappy-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Game over
   url: https://db.universal-team.net/assets/images/screenshots/yet-another-flappy-bird/game-over.png

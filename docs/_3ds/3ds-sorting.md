@@ -25,6 +25,8 @@ layout: app
 llm_generation: unknown
 qr:
   3ds_sorting.cia: https://db.universal-team.net/assets/images/qr/3ds_sorting-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Bar view
   url: https://db.universal-team.net/assets/images/screenshots/3ds-sorting/bar-view.png

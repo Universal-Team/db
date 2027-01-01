@@ -20,6 +20,8 @@ layout: app
 license: gpl-2.0
 license_name: GNU General Public License v2.0
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/nop90/Opentyrian-3ds
 stars: 4
 systems:
@@ -39,19 +41,19 @@ version_title: Bugfix
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>Opentyrian.3dsx</summary>
-<ol>
-<li>Download <code>Opentyrian_v1.1.zip</code></li>
-<li>Extract <code>/Opentyrian/Opentyrian.3dsx</code> from the zip to <code>/3ds/Opentyrian.3dsx</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>Opentyrian.cia</summary>
 <ol>
 <li>Download <code>Opentyrian_v1.1.zip</code></li>
 <li>Extract <code>/Opentyrian.cia</code> from the zip to <code>/cias/Opentyrian.cia</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/Opentyrian.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>Opentyrian.3dsx</summary>
+<ol>
+<li>Download <code>Opentyrian_v1.1.zip</code></li>
+<li>Extract <code>/Opentyrian/Opentyrian.3dsx</code> from the zip to <code>/3ds/Opentyrian.3dsx</code> on your SD card</li>
 </ol>
 </details>
 

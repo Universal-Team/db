@@ -22,6 +22,8 @@ image: https://raw.githubusercontent.com/CrackedPixel/hackezi-3ds/refs/heads/mai
 image_length: 12482
 layout: app
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 source: https://github.com/CrackedPixel/hackezi-3ds
 stars: 0
 systems:

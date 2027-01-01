@@ -219,8 +219,10 @@ prerelease:
   updated: '2026-12-29T12:10:12Z'
   version: 4.2.6-379-g1b77916bb
   version_title: 4.2.6-379-g1b77916bb
+recent_releases: 1
+release_is_git: false
 source: https://github.com/angband/angband
-stars: 1600
+stars: 1601
 systems:
 - 3DS
 - DS

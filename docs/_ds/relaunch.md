@@ -36,6 +36,8 @@ nightly:
   updated: '2025-12-29T11:33:54Z'
   version: git
   version_title: Continuous Build - 65f1308
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Main
   url: https://db.universal-team.net/assets/images/screenshots/relaunch/main.png

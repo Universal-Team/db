@@ -20,6 +20,8 @@ image: https://raw.githubusercontent.com/Ghaztly97/Able-Atelier-3DS/main/assets/
 image_length: 3603
 layout: app
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Ghaztly97/Able-Atelier-3DS
 stars: 2
 systems:

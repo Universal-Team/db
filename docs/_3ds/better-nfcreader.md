@@ -26,6 +26,8 @@ layout: app
 llm_generation: unknown
 qr:
   Better-NFCReader.cia: https://db.universal-team.net/assets/images/qr/better-nfcreader-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/cylin577/Better-NFCReader
 stars: 0
 systems:

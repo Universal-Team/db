@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   icytower.cia: https://db.universal-team.net/assets/images/qr/icytower-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/breakgimme/icytower-3ds
 stars: 2
 systems:

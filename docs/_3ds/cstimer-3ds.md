@@ -27,6 +27,8 @@ license_name: Apache License 2.0
 llm_generation: unknown
 qr:
   cstimer.cia: https://db.universal-team.net/assets/images/qr/cstimer-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Timer
   url: https://db.universal-team.net/assets/images/screenshots/cstimer-3ds/timer.png

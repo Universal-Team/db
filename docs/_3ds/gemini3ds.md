@@ -21,6 +21,8 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Main screen
   url: https://db.universal-team.net/assets/images/screenshots/gemini3ds/main-screen.png

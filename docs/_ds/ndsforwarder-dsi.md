@@ -33,6 +33,8 @@ nightly:
 qr:
   NDSForwarder.dsi: https://db.universal-team.net/assets/images/qr/ndsforwarder-dsi.png
   NDSForwarder.nds: https://db.universal-team.net/assets/images/qr/ndsforwarder-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/lifehackerhansol/NDSForwarder-DSi
 stars: 25
 systems:

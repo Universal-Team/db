@@ -9,7 +9,6 @@ download_page: https://gbatemp.net/download/36828/
 downloads:
   Open AGB Launcher.zip:
     url: https://gbatemp.net/download/36828/download
-gbatemp: '36828'
 image: https://db.universal-team.net/assets/images/images/openagblauncher.png
 image_length: 8593
 layout: app

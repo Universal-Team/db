@@ -28,6 +28,8 @@ license_name: GNU General Public License v2.0
 llm_generation: unknown
 qr:
   3dJelly.cia: https://db.universal-team.net/assets/images/qr/3djelly-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/8-bitStudio/3d-jelly
 stars: 28
 systems:

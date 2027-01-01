@@ -20,6 +20,8 @@ image: https://db.universal-team.net/assets/images/icons/ds-forwarder-packs.png
 image_length: 630
 layout: app
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/RocketRobz/NTR_Forwarder
 stars: 120
 systems:

@@ -124,8 +124,10 @@ prerelease:
   version_title: v4.2-E2
 qr:
   zelda3-3ds-v4.1.cia: https://db.universal-team.net/assets/images/qr/zelda3-3ds-v4-1-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/EstebanPdN/zelda-alttp-3ds
-stars: 858
+stars: 859
 systems:
 - 3DS
 title: zelda-alttp-3ds

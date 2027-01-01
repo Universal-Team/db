@@ -29,6 +29,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   ipwebcv.cia: https://db.universal-team.net/assets/images/qr/ipwebcv-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/MC-Gaming-59o/Homebrew-3DS-IP-Webcam-Viewer
 stars: 2
 systems:

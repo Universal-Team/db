@@ -23,6 +23,8 @@ layout: app
 llm_generation: unknown
 qr:
   CerealBoxSnowNds1.2.0.nds: https://db.universal-team.net/assets/images/qr/cerealboxsnownds1-2-0-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Bar
   url: https://db.universal-team.net/assets/images/screenshots/cerealboxsnow/bar.png

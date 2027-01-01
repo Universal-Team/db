@@ -25,6 +25,8 @@ layout: app
 llm_generation: 'yes'
 qr:
   Tunez3DS.cia: https://db.universal-team.net/assets/images/qr/tunez3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/hatenbz/Tunez-3DS
 stars: 9
 systems:

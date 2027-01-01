@@ -33,6 +33,8 @@ layout: app
 license: mpl-2.0
 license_name: Mozilla Public License 2.0
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/crosscraft-classic/gameplay.png

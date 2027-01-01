@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: minor
 qr:
   ForestClock.cia: https://db.universal-team.net/assets/images/qr/forestclock-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Michele-3ds/ForestClock
 stars: 1
 systems:

@@ -25,6 +25,8 @@ layout: app
 license: unlicense
 license_name: The Unlicense
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/PabloMK7/kartdlphax
 stars: 82
 systems:

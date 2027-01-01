@@ -26,6 +26,8 @@ layout: app
 llm_generation: unknown
 qr:
   Button.Tester.cia: https://db.universal-team.net/assets/images/qr/button-tester-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/TheCoolesttOne/3DS-Button-Test
 stars: 0
 systems:

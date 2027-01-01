@@ -29,7 +29,7 @@ llm_generation: 'yes'
 recent_releases: 3
 release_is_git: false
 source: https://github.com/LiamTrader43/3ds-Achievements
-stars: 76
+stars: 77
 systems:
 - 3DS
 title: 3DS Achievements

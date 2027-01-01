@@ -48,6 +48,8 @@ nightly:
   version_title: Continuous Build - 20a5b1f
 qr:
   3DZwei.cia: https://db.universal-team.net/assets/images/qr/3dzwei-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Avatar selection1
   url: https://db.universal-team.net/assets/images/screenshots/3dzwei/avatar-selection1.png

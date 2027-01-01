@@ -31,6 +31,8 @@ license_name: GNU General Public License v2.0
 llm_generation: unknown
 qr:
   PrBoom-Plus.cia: https://db.universal-team.net/assets/images/qr/prboom-plus-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay 1
   url: https://db.universal-team.net/assets/images/screenshots/prboom/gameplay-1.png

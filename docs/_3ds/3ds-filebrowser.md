@@ -25,6 +25,8 @@ layout: app
 llm_generation: unknown
 qr:
   3ds-filebrowser.cia: https://db.universal-team.net/assets/images/qr/3ds-filebrowser-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/ZIXT233/3DS-FileBrowser
 stars: 34
 systems:

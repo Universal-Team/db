@@ -26,6 +26,8 @@ layout: app
 llm_generation: 'no'
 qr:
   dingplay-chat.cia: https://db.universal-team.net/assets/images/qr/dingplay-chat-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Sonalpt/Dingplay-chat-3DS
 stars: 0
 systems:

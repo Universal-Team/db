@@ -31,7 +31,7 @@ qr:
 recent_releases: 0
 release_is_git: false
 source: https://github.com/idkhan/Balatro3DS
-stars: 252
+stars: 254
 systems:
 - 3DS
 title: Balatro3DS

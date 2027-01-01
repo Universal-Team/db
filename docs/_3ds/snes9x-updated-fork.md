@@ -31,6 +31,8 @@ license_name: Other
 llm_generation: 'yes'
 qr:
   snes9x_3ds.cia: https://db.universal-team.net/assets/images/qr/snes9x_3ds-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Loading a game
   url: https://db.universal-team.net/assets/images/screenshots/snes9x-updated-fork/loading-a-game.png

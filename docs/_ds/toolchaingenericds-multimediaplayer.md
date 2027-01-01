@@ -14,6 +14,7 @@ layout: app
 license: other
 license_name: Other
 llm_generation: unknown
+recent_releases: 0
 source: https://github.com/cotodevel/toolchaingenericds-multimediaplayer
 stars: 2
 systems:

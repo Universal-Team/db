@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: minor
 qr:
   NightClock.cia: https://db.universal-team.net/assets/images/qr/nightclock-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Michele-3ds/NightClock
 stars: 10
 systems:

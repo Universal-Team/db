@@ -28,6 +28,8 @@ license_name: Other
 llm_generation: unknown
 qr:
   3ds_controller.cia: https://db.universal-team.net/assets/images/qr/3ds_controller-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Main
   url: https://db.universal-team.net/assets/images/screenshots/3ds-controller/main.png

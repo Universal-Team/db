@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   Bandolero3DS-next-2.cia: https://db.universal-team.net/assets/images/qr/bandolero3ds-next-2-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Tristanabs/bandolero3ds
 stars: 5
 systems:

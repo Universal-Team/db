@@ -29,6 +29,8 @@ license_name: zlib License
 llm_generation: 'yes'
 qr:
   blockblast.cia: https://db.universal-team.net/assets/images/qr/blockblast-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/TheFilipcom4607/BlockBlast-3DS
 stars: 6
 systems:

@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: minor
 qr:
   booru3ds.cia: https://db.universal-team.net/assets/images/qr/booru3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Misakii-P/Booru3DS
 stars: 7
 systems:

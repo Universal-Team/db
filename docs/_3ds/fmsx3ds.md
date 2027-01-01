@@ -26,6 +26,8 @@ layout: app
 license: other
 license_name: Other
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 source: https://github.com/TomiokaH01/fMSX3DS
 stars: 17
 systems:

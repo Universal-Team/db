@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: minor
 qr:
   Hackertyper3DS.cia: https://db.universal-team.net/assets/images/qr/hackertyper3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/badluma/Hackertyper3DS
 stars: 0
 systems:

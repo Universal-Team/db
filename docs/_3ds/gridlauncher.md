@@ -20,6 +20,8 @@ image: https://raw.githubusercontent.com/wiki/SuperDubious-SmallLabs/GridLaunche
 image_length: 7346
 layout: app
 llm_generation: minor
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Launcher (theme applied)
   url: https://db.universal-team.net/assets/images/screenshots/gridlauncher/launcher-(theme-applied).png

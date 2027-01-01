@@ -32,6 +32,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   Snake2DS.cia: https://db.universal-team.net/assets/images/qr/snake2ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Jacudibu/Snake2DS
 stars: 3
 systems:

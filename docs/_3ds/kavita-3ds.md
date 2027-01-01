@@ -26,6 +26,8 @@ layout: app
 llm_generation: unknown
 qr:
   kavita-3ds.cia: https://db.universal-team.net/assets/images/qr/kavita-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/ellio86/kavita-3ds
 stars: 3
 systems:

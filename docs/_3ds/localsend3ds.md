@@ -28,6 +28,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   LocalSend3DS-v1.1.0.cia: https://db.universal-team.net/assets/images/qr/localsend3ds-v1-1-0-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/thevalmarch/localsend3ds
 stars: 13
 systems:

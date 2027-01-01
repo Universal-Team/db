@@ -35,6 +35,8 @@ layout: app
 license: GPL v3
 license_name: GNU General Public License v3.0
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Omni-3DS/Omni10-3DS
 stars: 7
 systems:

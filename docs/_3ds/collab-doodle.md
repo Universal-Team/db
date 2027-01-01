@@ -27,6 +27,8 @@ layout: app
 llm_generation: unknown
 qr:
   CollabDoodle-update.cia: https://db.universal-team.net/assets/images/qr/collabdoodle-update-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Canvas
   url: https://db.universal-team.net/assets/images/screenshots/collab-doodle/canvas.png

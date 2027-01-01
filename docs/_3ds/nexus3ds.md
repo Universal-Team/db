@@ -77,6 +77,7 @@ prerelease:
   updated: '2026-09-07T18:35:33Z'
   version: 0.4.1
   version_title: Nexus3DS v0.4.1
+recent_releases: 0
 screenshots:
 - description: Config menu
   url: https://db.universal-team.net/assets/images/screenshots/nexus3ds/config-menu.png

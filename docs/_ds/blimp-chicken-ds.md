@@ -24,6 +24,8 @@ license_name: Creative Commons Zero v1.0 Universal
 llm_generation: 'yes'
 qr:
   BlimpChicken.nds: https://db.universal-team.net/assets/images/qr/blimpchicken-nds.png
+recent_releases: 0
+release_is_git: true
 source: https://github.com/My-name-is-TJ/blimp-chicken-ds
 stars: 0
 systems:

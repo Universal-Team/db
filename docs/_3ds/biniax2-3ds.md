@@ -50,6 +50,7 @@ prerelease:
   updated: '2016-07-04T07:32:48Z'
   version: V0.4alpha
   version_title: Bigger font and CIA version
+recent_releases: 0
 source: https://github.com/nop90/Biniax2-3DS
 stars: 1
 systems:

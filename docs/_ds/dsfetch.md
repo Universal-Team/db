@@ -24,6 +24,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'yes'
 qr:
   DSFetch.nds: https://db.universal-team.net/assets/images/qr/dsfetch-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/xPsycho999/DSFetch
 stars: 3
 systems:

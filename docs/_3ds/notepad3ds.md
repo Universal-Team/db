@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   Notepad3DS.cia: https://db.universal-team.net/assets/images/qr/notepad3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/MaeveMcT/Notepad3DS
 stars: 39
 systems:

@@ -26,6 +26,8 @@ layout: app
 llm_generation: unknown
 qr:
   3ds-donut.cia: https://db.universal-team.net/assets/images/qr/3ds-donut-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Donut
   url: https://db.universal-team.net/assets/images/screenshots/3ds-donut/donut.png

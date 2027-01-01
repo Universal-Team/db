@@ -60,6 +60,8 @@ qr:
   Sonic1_rev01.cia: https://db.universal-team.net/assets/images/qr/sonic1_rev01-cia.png
   Sonic2.cia: https://db.universal-team.net/assets/images/qr/sonic2-cia.png
   Sonic2_rev01.cia: https://db.universal-team.net/assets/images/qr/sonic2_rev01-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Sonic 1 green hill zone
   url: https://db.universal-team.net/assets/images/screenshots/sonic-1--2/sonic-1-green-hill-zone.png

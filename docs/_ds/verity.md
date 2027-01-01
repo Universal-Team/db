@@ -24,6 +24,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'yes'
 qr:
   verity.nds: https://db.universal-team.net/assets/images/qr/verity-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/llamington/verity
 stars: 1
 systems:

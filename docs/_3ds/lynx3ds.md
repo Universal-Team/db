@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   lynx3ds.cia: https://db.universal-team.net/assets/images/qr/lynx3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/PeterWarrington/lynx3ds
 stars: 3
 systems:

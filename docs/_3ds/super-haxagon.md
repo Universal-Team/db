@@ -27,6 +27,8 @@ layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay 1
   url: https://db.universal-team.net/assets/images/screenshots/super-haxagon/gameplay-1.png

@@ -24,6 +24,8 @@ llm_generation: unknown
 preinstall_message: 'Note: You will need the game data files from
 
   an actual copy of 3D pinball or "Full Tilt!".'
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Awaiting deployment
   url: https://db.universal-team.net/assets/images/screenshots/3d-pinball---space-cadet/awaiting-deployment.png

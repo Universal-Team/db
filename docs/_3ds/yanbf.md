@@ -40,6 +40,8 @@ preinstall_message: 'You will need to generate the actual forwarders on your com
   https://github.com/YANBForwarder/YANBF'
 qr:
   bootstrap.cia: https://db.universal-team.net/assets/images/qr/bootstrap-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/YANBForwarder/YANBF
 stars: 264
 systems:

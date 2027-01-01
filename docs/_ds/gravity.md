@@ -23,6 +23,8 @@ license_name: BSD 2-Clause "Simplified" License
 llm_generation: 'no'
 qr:
   gravity.nds: https://db.universal-team.net/assets/images/qr/gravity-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Garhoogin/Gravity
 stars: 6
 systems:

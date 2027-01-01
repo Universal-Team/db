@@ -87,6 +87,7 @@ prerelease:
   updated: '2026-06-04T18:07:45Z'
   version: v0.3.0-alpha
   version_title: v0.3.0-alpha
+recent_releases: 0
 source: https://github.com/Oliwier098PL/Quick-Burgar
 stars: 2
 systems:

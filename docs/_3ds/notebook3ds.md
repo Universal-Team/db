@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   Notebook3DS.cia: https://db.universal-team.net/assets/images/qr/notebook3ds-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Example top
   url: https://db.universal-team.net/assets/images/screenshots/notebook3ds/example-top.png

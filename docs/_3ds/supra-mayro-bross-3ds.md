@@ -23,6 +23,8 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: minor
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Misakii-P/supra-mayro-bross-3ds
 stars: 2
 systems:

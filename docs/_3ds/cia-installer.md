@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   CIA-Installer.cia: https://db.universal-team.net/assets/images/qr/cia-installer-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Error message
   url: https://db.universal-team.net/assets/images/screenshots/cia-installer/error-message.png

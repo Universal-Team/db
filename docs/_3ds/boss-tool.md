@@ -27,6 +27,7 @@ llm_generation: 'no'
 qr:
   boss-tool.cia: https://db.universal-team.net/assets/images/qr/boss-tool-cia.png
 recent_releases: 0
+release_is_git: false
 source: https://codeberg.org/Sorunome/bosstool
 stars: 1
 systems:

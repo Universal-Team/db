@@ -45,6 +45,8 @@ nightly:
   version_title: Continuous Build - ba9cbf6
 qr:
   Universal-Updater.cia: https://db.universal-team.net/assets/images/qr/universal-updater-cia.png
+recent_releases: 1
+release_is_git: false
 screenshots:
 - description: Auto update settings
   url: https://db.universal-team.net/assets/images/screenshots/universal-updater/auto-update-settings.png

@@ -23,6 +23,8 @@ preinstall_message: This is a beta version, so there may be bugs or issues. We t
   as much as possible to provide a variety of content in both English and French.
   (French content is predominant.) To contact us about adding more content, please
   visit https://www.ttdu08.online/contactus
+recent_releases: 0
+release_is_git: false
 source: https://github.com/GRP-ttdu08/nintendo-anime-channel-revival
 stars: 2
 systems:

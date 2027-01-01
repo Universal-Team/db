@@ -25,6 +25,8 @@ layout: app
 llm_generation: 'no'
 qr:
   ButtonPresser3DS.cia: https://db.universal-team.net/assets/images/qr/buttonpresser3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/trainboy2019/ButtonPresser3DS
 stars: 2
 systems:

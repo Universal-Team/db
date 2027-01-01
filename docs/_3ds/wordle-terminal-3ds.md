@@ -21,6 +21,8 @@ layout: app
 license: apache-2.0
 license_name: Apache License 2.0
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/wordle-terminal-3ds/gameplay.png

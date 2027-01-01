@@ -25,6 +25,8 @@ layout: app
 llm_generation: 'no'
 qr:
   Evolution_Sav3D_Me.cia: https://db.universal-team.net/assets/images/qr/evolution_sav3d_me-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Manurocker95/Evolution_Sav3D_Me
 stars: 1
 systems:

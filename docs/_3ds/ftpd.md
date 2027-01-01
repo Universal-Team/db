@@ -41,6 +41,8 @@ qr:
   ftpd-classic.cia: https://db.universal-team.net/assets/images/qr/ftpd-classic-cia.png
   ftpd.cia: https://db.universal-team.net/assets/images/qr/ftpd-cia.png
   ftpd.nds: https://db.universal-team.net/assets/images/qr/ftpd-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Classic
   url: https://db.universal-team.net/assets/images/screenshots/ftpd/classic.png
@@ -51,7 +53,7 @@ screenshots:
 - description: Transferring
   url: https://db.universal-team.net/assets/images/screenshots/ftpd/transferring.png
 source: https://github.com/mtheall/ftpd
-stars: 1761
+stars: 1762
 systems:
 - 3DS
 - DS

@@ -20,6 +20,8 @@ image: https://db.universal-team.net/assets/images/images/portalds.png
 image_length: 473
 layout: app
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/smealum/portalDS
 stars: 252
 systems:

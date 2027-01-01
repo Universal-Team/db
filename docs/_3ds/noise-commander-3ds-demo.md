@@ -22,6 +22,8 @@ layout: app
 llm_generation: 'no'
 qr:
   noisecmdr-v0_1_11-demo.cia: https://db.universal-team.net/assets/images/qr/noisecmdr-v0_1_11-demo-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/gearmo3ds/noisecommander3dsdemo
 stars: 5
 systems:

@@ -25,6 +25,8 @@ layout: app
 llm_generation: unknown
 qr:
   speedmaze.cia: https://db.universal-team.net/assets/images/qr/speedmaze-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/lartodor/Nintendo-3DS-SpeedMaze
 stars: 2
 systems:

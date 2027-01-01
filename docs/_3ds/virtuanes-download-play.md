@@ -21,6 +21,8 @@ image: https://raw.githubusercontent.com/b00t3r/emus3ds-download-play/main/virtu
 image_length: 32220
 layout: app
 llm_generation: 'yes'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/b00t3r/emus3ds-download-play
 stars: 4
 systems:

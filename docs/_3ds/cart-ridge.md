@@ -26,6 +26,8 @@ layout: app
 llm_generation: 'yes'
 qr:
   cart-ridge.cia: https://db.universal-team.net/assets/images/qr/cart-ridge-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/bigtuna824/cart-ridge
 stars: 0
 systems:

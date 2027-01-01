@@ -27,8 +27,10 @@ license_name: GNU General Public License v3.0
 llm_generation: unknown
 qr:
   moonlight.cia: https://db.universal-team.net/assets/images/qr/moonlight-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/zoeyjodon/moonlight-N3DS
-stars: 325
+stars: 326
 systems:
 - 3DS
 title: Moonlight Streaming Client

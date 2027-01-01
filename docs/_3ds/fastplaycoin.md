@@ -30,6 +30,8 @@ preinstall_message: 'Caution: This app conflicts with "Devils and Realist: Treas
   注意: このアプリは ｢魔界王子 devils and realist 代理王の秘宝｣ と競合しています｡ インストールすると､ もう一方のアプリが上書きされます。'
 qr:
   FastPlayCoin.cia: https://db.universal-team.net/assets/images/qr/fastplaycoin-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/CorySanin/FastPlayCoin
 stars: 45
 systems:

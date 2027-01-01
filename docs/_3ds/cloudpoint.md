@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: minor
 qr:
   cloudpoint.cia: https://db.universal-team.net/assets/images/qr/cloudpoint-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/dwalker109/cloudpoint
 stars: 106
 systems:

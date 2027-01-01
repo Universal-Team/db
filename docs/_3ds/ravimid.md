@@ -26,6 +26,8 @@ llm_generation: 'no'
 qr:
   ravimid.cia: https://db.universal-team.net/assets/images/qr/ravimid-cia.png
   ravimid_deluxe.cia: https://db.universal-team.net/assets/images/qr/ravimid_deluxe-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Hoksy/ravimid
 stars: 2
 systems:

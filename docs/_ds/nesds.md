@@ -31,6 +31,8 @@ qr:
   nesDS.cia: https://db.universal-team.net/assets/images/qr/nesds-cia.png
   nesDS.dsi: https://db.universal-team.net/assets/images/qr/nesds-dsi.png
   nesDS.nds: https://db.universal-team.net/assets/images/qr/nesds-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/DS-Homebrew/NesDS
 stars: 88
 systems:

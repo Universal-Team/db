@@ -30,6 +30,8 @@ preinstall_message: If your screenshots don't appear in the camera app, check th
   SCR2JPG, delete SCR2JPG.txt from sd:/DCIM/ !
 qr:
   SCR2JPG.cia: https://db.universal-team.net/assets/images/qr/scr2jpg-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Adrix12team/SCR2JPG
 stars: 5
 systems:

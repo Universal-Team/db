@@ -38,6 +38,8 @@ preinstall_message: 'Note: You will need to put at least one ROM in:
   Not having any ROMs will make it load a glitched menu.'
 qr:
   DaedalusX64.cia: https://db.universal-team.net/assets/images/qr/daedalusx64-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Mario kart 64
   url: https://db.universal-team.net/assets/images/screenshots/daedalusx64-3ds/mario-kart-64.png

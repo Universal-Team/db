@@ -26,6 +26,8 @@ nightly:
   downloads:
     open_agb_firm_nightly.zip:
       url: https://nightly.link/profi200/open_agb_firm/workflows/c-cpp/master/open_agb_firm_nightly.zip
+recent_releases: 0
+release_is_git: false
 source: https://github.com/profi200/open_agb_firm
 stars: 1355
 systems:

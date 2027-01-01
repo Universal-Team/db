@@ -28,6 +28,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   ArticBase.cia: https://db.universal-team.net/assets/images/qr/articbase-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/azahar-emu/ArticBaseServer
 stars: 655
 systems:

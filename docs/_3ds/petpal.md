@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   PetPal.cia: https://db.universal-team.net/assets/images/qr/petpal-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Friends
   url: https://db.universal-team.net/assets/images/screenshots/petpal/friends.png

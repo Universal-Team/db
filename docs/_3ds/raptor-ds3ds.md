@@ -32,6 +32,8 @@ preinstall_message: 'Note: You will need "FILE0002.GLB", "FILE0003.GLB",
   and "FILE0004.GLB" from the v1.2 DOS version the in
 
   the sdmc:/3ds/Raptor folder to play the game.'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/RetroGamer02/raptor-consoles
 stars: 35
 systems:

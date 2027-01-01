@@ -27,6 +27,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'no'
 qr:
   SRAU.cia: https://db.universal-team.net/assets/images/qr/srau-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/noirscape/SRAU
 stars: 20
 systems:

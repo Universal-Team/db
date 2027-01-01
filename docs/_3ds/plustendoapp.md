@@ -25,6 +25,8 @@ layout: app
 llm_generation: minor
 qr:
   PlustendoApp.cia: https://db.universal-team.net/assets/images/qr/plustendoapp-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Plustendo/PlustendoApp
 stars: 10
 systems:

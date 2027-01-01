@@ -27,6 +27,8 @@ license_name: GNU General Public License v3.0
 llm_generation: unknown
 qr:
   3DiceRoll.cia: https://db.universal-team.net/assets/images/qr/3diceroll-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Credits
   url: https://db.universal-team.net/assets/images/screenshots/3diceroller/credits.png

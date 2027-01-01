@@ -28,6 +28,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   LumaLocaleSwitcher-0.04-NIGHTLY.cia: https://db.universal-team.net/assets/images/qr/lumalocaleswitcher-0-04-nightly-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Possum/LumaLocaleSwitcher
 stars: 146
 systems:

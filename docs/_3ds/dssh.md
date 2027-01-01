@@ -30,6 +30,8 @@ license_name: Other
 llm_generation: 'yes'
 qr:
   DSSH.cia: https://db.universal-team.net/assets/images/qr/dssh-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Fishason/DSSH
 stars: 114
 systems:

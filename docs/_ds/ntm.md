@@ -23,6 +23,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'no'
 qr:
   NTM.dsi: https://db.universal-team.net/assets/images/qr/ntm-dsi.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Epicpkmn11/NTM
 stars: 95
 systems:

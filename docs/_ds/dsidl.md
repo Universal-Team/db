@@ -46,6 +46,7 @@ prerelease:
   updated: '2023-12-11T05:54:23Z'
   version: v0.1.1
   version_title: Update dsiwifi
+recent_releases: 0
 screenshots:
 - description: Main menu
   url: https://db.universal-team.net/assets/images/screenshots/dsidl/main-menu.png

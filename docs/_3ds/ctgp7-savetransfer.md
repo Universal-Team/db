@@ -27,6 +27,8 @@ license_name: GNU General Public License v3.0
 llm_generation: unknown
 qr:
   CTGP7SaveTransfer.cia: https://db.universal-team.net/assets/images/qr/ctgp7savetransfer-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: 1 main menu
   url: https://db.universal-team.net/assets/images/screenshots/ctgp7-savetransfer/1-main-menu.png

@@ -32,6 +32,8 @@ preinstall_message: 'Note: You will need "Data.rsdk" from
   "sdmc:/3ds/SonicCD" to play the game.'
 qr:
   SonicCD.cia: https://db.universal-team.net/assets/images/qr/soniccd-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay 1
   url: https://db.universal-team.net/assets/images/screenshots/sonic-cd/gameplay-1.png

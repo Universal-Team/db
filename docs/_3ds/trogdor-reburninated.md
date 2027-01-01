@@ -27,6 +27,8 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/trogdor-reburninated/gameplay.png

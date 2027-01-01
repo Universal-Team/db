@@ -27,6 +27,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'no'
 qr:
   sbfm.cia: https://db.universal-team.net/assets/images/qr/sbfm-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Trinitro21/lpp-3ds
 stars: 8
 systems:
@@ -49,18 +51,18 @@ version_title: SmileBASIC File Manager v1.7
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>sbfm.3dsx</summary>
-<ol>
-<li>Download <code>sbfm.zip</code></li>
-<li>Extract <code>/sbfm.3dsx</code> from the zip to <code>/3ds/sbfm.3dsx</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>sbfm.cia</summary>
 <ol>
 <li>Download <code>sbfm.cia</code> to <code>/cias/sbfm.cia</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/sbfm.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>sbfm.3dsx</summary>
+<ol>
+<li>Download <code>sbfm.zip</code></li>
+<li>Extract <code>/sbfm.3dsx</code> from the zip to <code>/3ds/sbfm.3dsx</code> on your SD card</li>
 </ol>
 </details>
 

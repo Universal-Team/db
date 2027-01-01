@@ -52,6 +52,7 @@ prerelease:
   updated: '2016-05-08T04:36:44Z'
   version: v1.0-beta
   version_title: Beta release (fixed)
+recent_releases: 0
 source: https://github.com/masterfeizz/EDuke3D
 stars: 56
 systems:

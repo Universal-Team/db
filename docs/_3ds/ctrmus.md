@@ -31,6 +31,8 @@ license_name: GNU General Public License v3.0
 llm_generation: unknown
 qr:
   ctrmus.cia: https://db.universal-team.net/assets/images/qr/ctrmus-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/deltabeard/ctrmus
 stars: 153
 systems:

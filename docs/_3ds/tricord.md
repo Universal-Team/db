@@ -28,6 +28,8 @@ preinstall_message: This project is developed for educational purposes only. Thi
   from the use of this software.
 qr:
   TriCord.cia: https://db.universal-team.net/assets/images/qr/tricord-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Chat
   url: https://db.universal-team.net/assets/images/screenshots/tricord/chat.png

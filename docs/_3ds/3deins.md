@@ -58,6 +58,8 @@ qr:
   3DEins.cia: https://db.universal-team.net/assets/images/qr/3deins-cia.png
   DSEins.nds: https://db.universal-team.net/assets/images/qr/dseins-nds.png
   DSEins.nds.cia: https://db.universal-team.net/assets/images/qr/dseins-nds-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Char selection
   url: https://db.universal-team.net/assets/images/screenshots/3deins/char-selection.png

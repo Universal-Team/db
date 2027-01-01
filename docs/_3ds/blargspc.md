@@ -18,6 +18,8 @@ image: https://avatars.githubusercontent.com/u/10163038?v=4&size=128
 image_length: 29061
 layout: app
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Menu
   url: https://db.universal-team.net/assets/images/screenshots/blargspc/menu.png

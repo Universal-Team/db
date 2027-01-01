@@ -30,6 +30,8 @@ license_name: GNU General Public License v2.0
 llm_generation: 'yes'
 qr:
   3dBBS.cia: https://db.universal-team.net/assets/images/qr/3dbbs-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/hmderdoc/3dBBS
 stars: 3
 systems:

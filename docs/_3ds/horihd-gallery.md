@@ -19,6 +19,8 @@ image: https://raw.githubusercontent.com/RocketRobz/HoriHD-Gallery/master/app/ba
 image_length: 10610
 layout: app
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Breath of the wild horihd
   url: https://db.universal-team.net/assets/images/screenshots/horihd-gallery/breath-of-the-wild-horihd.png

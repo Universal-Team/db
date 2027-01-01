@@ -190,6 +190,8 @@ prerelease:
   version_title: Nightly-1a7419
 qr:
   OoT3D_Randomizer.cia: https://db.universal-team.net/assets/images/qr/oot3d_randomizer-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/gamestabled/OoT3D_Randomizer
 stars: 235
 systems:

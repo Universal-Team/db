@@ -21,6 +21,8 @@ layout: app
 license: other
 license_name: Other
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Race 1
   url: https://db.universal-team.net/assets/images/screenshots/cro-mag-rally/race-1.png

@@ -33,6 +33,8 @@ preinstall_message: 'This will replace the boot.3dsx in the root of
   your SD card, replacing the Homebrew
 
   Launcher with the Pirate Launcher.'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/cooolgamer/the-pirate-launcher
 stars: 16
 systems:

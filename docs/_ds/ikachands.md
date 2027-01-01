@@ -26,6 +26,8 @@ llm_generation: unknown
 qr:
   IkachanDS.dsi: https://db.universal-team.net/assets/images/qr/ikachands-dsi.png
   IkachanDS.nds: https://db.universal-team.net/assets/images/qr/ikachands-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/ikachands/gameplay.png

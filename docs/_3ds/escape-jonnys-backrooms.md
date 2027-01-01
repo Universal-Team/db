@@ -28,6 +28,8 @@ layout: app
 llm_generation: unknown
 qr:
   Escape_Jonnys_Backrooms.cia: https://db.universal-team.net/assets/images/qr/escape_jonnys_backrooms-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS
 stars: 2
 systems:

@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   screenshot-merge1.4.cia: https://db.universal-team.net/assets/images/qr/screenshot-merge1-4-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Merging
   url: https://db.universal-team.net/assets/images/screenshots/screenshot-merge/merging.png

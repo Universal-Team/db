@@ -19,6 +19,8 @@ image: https://raw.githubusercontent.com/nop90/OpenSyobon3DS/master/resources/ba
 image_length: 24314
 layout: app
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/nop90/OpenSyobon3DS
 stars: 11
 systems:

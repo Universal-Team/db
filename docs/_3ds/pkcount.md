@@ -32,6 +32,8 @@ llm_generation: 'no'
 qr:
   PKCount.cia: https://db.universal-team.net/assets/images/qr/pkcount-cia.png
   PKCount.nds: https://db.universal-team.net/assets/images/qr/pkcount-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Encounter screen
   url: https://db.universal-team.net/assets/images/screenshots/pkcount/encounter-screen.png

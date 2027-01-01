@@ -36,6 +36,8 @@ llm_generation: 'no'
 qr:
   SFontT.cia: https://db.universal-team.net/assets/images/qr/sfontt-cia.png
   SFontT80.cia: https://db.universal-team.net/assets/images/qr/sfontt80-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/dnasdw/SharedFontTool
 stars: 239
 systems:

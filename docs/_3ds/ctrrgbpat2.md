@@ -32,6 +32,8 @@ preinstall_message: 'You will need to have "Game Patching" and "Loading external
   enabled in LumaCFW settings (hold select on boot)'
 qr:
   CtrRGBPAT2.cia: https://db.universal-team.net/assets/images/qr/ctrrgbpat2-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Custom pattern editor
   url: https://db.universal-team.net/assets/images/screenshots/ctrrgbpat2/custom-pattern-editor.png

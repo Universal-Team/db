@@ -28,6 +28,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'yes'
 qr:
   PapasPizzeria-n3DS.cia: https://db.universal-team.net/assets/images/qr/papaspizzeria-n3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/zylonity/PapasPizzeria-n3DS
 stars: 25
 systems:

@@ -21,6 +21,8 @@ layout: app
 llm_generation: 'no'
 qr:
   RGB.cia: https://db.universal-team.net/assets/images/qr/rgb-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/MechanicalDragon0687/MCU_Bricker_tinydb
 stars: 10
 systems:

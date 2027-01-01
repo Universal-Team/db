@@ -32,6 +32,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   streamu.cia: https://db.universal-team.net/assets/images/qr/streamu-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/imissuuuu/StreaMu
 stars: 11
 systems:

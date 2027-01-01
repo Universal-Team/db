@@ -23,6 +23,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'no'
 qr:
   tic-tac-ds.nds: https://db.universal-team.net/assets/images/qr/tic-tac-ds-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Choose difficulty
   url: https://db.universal-team.net/assets/images/screenshots/tic-tac-ds/choose-difficulty.png

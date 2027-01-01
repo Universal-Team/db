@@ -25,6 +25,8 @@ license_name: GNU General Public License v3.0
 llm_generation: minor
 qr:
   TwilightBoxart-DS-DSi.nds: https://db.universal-team.net/assets/images/qr/twilightboxart-ds-dsi-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/KirovAir/TwilightBoxart
 stars: 232
 systems:

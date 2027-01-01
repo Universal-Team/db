@@ -49,6 +49,8 @@ nightly:
   version_title: Continuous Build - 812d6b2
 qr:
   3DVier.cia: https://db.universal-team.net/assets/images/qr/3dvier-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Char selection
   url: https://db.universal-team.net/assets/images/screenshots/3dvier/char-selection.png

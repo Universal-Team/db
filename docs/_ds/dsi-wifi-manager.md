@@ -24,6 +24,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'yes'
 qr:
   dsi_wifi_manager.dsi: https://db.universal-team.net/assets/images/qr/dsi_wifi_manager-dsi.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/tasken/dsi-wifi-manager
 stars: 7
 systems:

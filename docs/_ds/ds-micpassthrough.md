@@ -46,6 +46,8 @@ prerelease:
   version_title: v3.0.0
 qr:
   ds-micpassthrough.nds: https://db.universal-team.net/assets/images/qr/ds-micpassthrough-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/korbosoft/ds-micpassthrough
 stars: 14
 systems:

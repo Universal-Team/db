@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: minor
 qr:
   OceanClock.cia: https://db.universal-team.net/assets/images/qr/oceanclock-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Michele-3ds/OceanClock
 stars: 2
 systems:

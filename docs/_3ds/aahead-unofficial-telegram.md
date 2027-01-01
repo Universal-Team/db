@@ -26,6 +26,8 @@ preinstall_message: Requires a New Nintendo 3DS, New 3DS XL or New 2DS XL. Origi
   3DS/2DS models are not supported.
 qr:
   Telegram-3DS.cia: https://db.universal-team.net/assets/images/qr/telegram-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Memetrix/telegram-3ds
 stars: 1
 systems:

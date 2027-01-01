@@ -26,6 +26,8 @@ license: mit
 llm_generation: 'no'
 qr:
   Aurora-Installer.cia: https://db.universal-team.net/assets/images/qr/aurora-installer-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/TeamAuroraOS/AuroraOS-Installer
 stars: 5
 systems:

@@ -23,6 +23,7 @@ preinstall_message: 'In the "sdmc:/3ds/emerald-online-3ds" folder you will need 
 
 
   https://emeraldonline3ds.com/community?guide=install-on-3ds'
+recent_releases: 0
 source: https://github.com/xlindseyj/emerald-online-3ds
 stars: 1
 systems:

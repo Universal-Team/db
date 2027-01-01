@@ -31,6 +31,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   romm3ds.cia: https://db.universal-team.net/assets/images/qr/romm3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/owenlejeune/romm3ds
 stars: 24
 systems:

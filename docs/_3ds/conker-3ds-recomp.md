@@ -30,7 +30,7 @@ qr:
 recent_releases: 0
 release_is_git: false
 source: https://github.com/Raihwy3/Conker3DSRecomp
-stars: 43
+stars: 44
 systems:
 - 3DS
 title: 'Conker: 3DS Recomp'

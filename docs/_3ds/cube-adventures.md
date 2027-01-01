@@ -20,6 +20,8 @@ layout: app
 license: apache-2.0
 license_name: Apache License 2.0
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 source: https://github.com/TheHighTide/CubeAdventures
 stars: 2
 systems:

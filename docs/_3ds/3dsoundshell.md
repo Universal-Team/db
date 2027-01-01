@@ -28,6 +28,8 @@ license_name: Apache License 2.0
 llm_generation: 'yes'
 qr:
   3DSoundShell-V0.99.cia: https://db.universal-team.net/assets/images/qr/3dsoundshell-v0-99-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Presentation
   url: https://db.universal-team.net/assets/images/screenshots/3dsoundshell/presentation.png

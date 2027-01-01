@@ -20,6 +20,8 @@ image: https://raw.githubusercontent.com/DefeatOf13/RollTheDice-3DS/refs/heads/m
 image_length: 2363
 layout: app
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 source: https://github.com/DefeatOf13/RollTheDice-3DS
 stars: 2
 systems:

@@ -21,6 +21,8 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: minor
+recent_releases: 0
+release_is_git: false
 source: https://github.com/DisLoPik/3DS-StreetPass-Light
 stars: 0
 systems:

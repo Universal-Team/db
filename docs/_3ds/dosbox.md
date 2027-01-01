@@ -25,6 +25,8 @@ layout: app
 llm_generation: unknown
 qr:
   dosbox-3ds.cia: https://db.universal-team.net/assets/images/qr/dosbox-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/MrHuu/dosbox-3ds
 stars: 61
 systems:

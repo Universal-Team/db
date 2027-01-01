@@ -37,6 +37,7 @@ prerelease:
   updated: '2026-01-29T06:49:50Z'
   version: v0.1.1-alpha
   version_title: v0.1.1 alpha
+recent_releases: 0
 source: https://github.com/ashbit06/RanGen-3DS
 stars: 2
 systems:

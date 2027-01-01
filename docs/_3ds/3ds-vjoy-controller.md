@@ -20,6 +20,8 @@ layout: app
 llm_generation: unknown
 preinstall_message: Please visit https://github.com/StringJan/3ds-vJoy-controller
   to get started
+recent_releases: 0
+release_is_git: false
 source: https://github.com/StringJan/3ds-vJoy-controller
 stars: 7
 systems:

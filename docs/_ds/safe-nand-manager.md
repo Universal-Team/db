@@ -22,6 +22,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   SafeNANDManager.nds: https://db.universal-team.net/assets/images/qr/safenandmanager-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/DS-Homebrew/SafeNANDManager
 stars: 57
 systems:

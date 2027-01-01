@@ -19,6 +19,8 @@ image: https://raw.githubusercontent.com/ConstantinZpher/Space-Invaders-3DS/refs
 image_length: 9778
 layout: app
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 source: https://github.com/ConstantinZpher/Space-Invaders-3DS
 stars: 0
 systems:

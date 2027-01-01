@@ -19,6 +19,8 @@ image: https://db.universal-team.net/assets/images/images/falling-blocks-watch-o
 image_length: 1112
 layout: app
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Spaqin/fbwo-3ds
 stars: 12
 systems:

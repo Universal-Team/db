@@ -66,6 +66,7 @@ prerelease:
   updated: '2026-07-22T01:01:54Z'
   version: v0.1.0-alpha
   version_title: v0.1.0-alpha
+recent_releases: 0
 source: https://github.com/Jocc3D/3DS-Alarming-Clock
 stars: 2
 systems:

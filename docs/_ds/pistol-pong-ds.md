@@ -23,6 +23,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'no'
 qr:
   Pistol-Pong-DS.nds: https://db.universal-team.net/assets/images/qr/pistol-pong-ds-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/pistol-pong-ds/gameplay.png

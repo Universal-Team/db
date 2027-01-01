@@ -32,6 +32,8 @@ llm_generation: unknown
 qr:
   IkuReader.dsi: https://db.universal-team.net/assets/images/qr/ikureader-dsi.png
   IkuReader.nds: https://db.universal-team.net/assets/images/qr/ikureader-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/awkitsune/IkuReader
 stars: 12
 systems:

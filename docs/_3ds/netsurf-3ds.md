@@ -30,6 +30,8 @@ llm_generation: 'no'
 qr:
   nsfb.cia: https://db.universal-team.net/assets/images/qr/nsfb-cia.png
   nsfb_himem.cia: https://db.universal-team.net/assets/images/qr/nsfb_himem-cia.png
+recent_releases: 0
+release_is_git: false
 script_message: The 'nsfb_himem.cia' file only matters for old 3DS systems. It has
   access to more RAM at the cost of slower open/close times.
 source: https://github.com/coderman64/netsurf-3ds

@@ -18,6 +18,7 @@ image: https://db.universal-team.net/assets/images/images/bullets.png
 image_length: 9666
 layout: app
 llm_generation: unknown
+recent_releases: 0
 screenshots:
 - description: Screenshot
   url: https://db.universal-team.net/assets/images/screenshots/bullets/screenshot.png

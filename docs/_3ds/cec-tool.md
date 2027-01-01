@@ -27,6 +27,8 @@ license_name: GNU General Public License v3.0 or later
 llm_generation: 'no'
 qr:
   cec-tool.cia: https://db.universal-team.net/assets/images/qr/cec-tool-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://gitlab.com/sorunome/cectool
 stars: 1
 systems:

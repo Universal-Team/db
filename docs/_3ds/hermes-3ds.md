@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   hermes3ds.cia: https://db.universal-team.net/assets/images/qr/hermes3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/rndaom/Hermes3DS
 stars: 5
 systems:

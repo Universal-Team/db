@@ -25,6 +25,8 @@ layout: app
 llm_generation: unknown
 qr:
   Pong_Pokemon.cia: https://db.universal-team.net/assets/images/qr/pong_pokemon-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/pong-pokemon/gameplay.png

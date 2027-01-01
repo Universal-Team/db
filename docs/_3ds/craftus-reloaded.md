@@ -28,6 +28,8 @@ license_name: Other
 llm_generation: 'no'
 qr:
   craftus_reloaded.cia: https://db.universal-team.net/assets/images/qr/craftus_reloaded-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/RSDuck/craftus_reloaded
 stars: 58
 systems:

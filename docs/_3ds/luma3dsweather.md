@@ -26,6 +26,8 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: 'yes'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Dzhmelyk135/Luma3DSWeather
 stars: 3
 systems:

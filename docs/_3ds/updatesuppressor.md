@@ -25,6 +25,8 @@ layout: app
 llm_generation: 'no'
 qr:
   UpdateSuppressor.cia: https://db.universal-team.net/assets/images/qr/updatesuppressor-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/GiantBlargg/UpdateSuppressor
 stars: 12
 systems:

@@ -25,6 +25,8 @@ layout: app
 llm_generation: unknown
 qr:
   CosmicDrift.cia: https://db.universal-team.net/assets/images/qr/cosmicdrift-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/lartodor/CosmicDrift-for-the-Nintendo-3DS
 stars: 3
 systems:

@@ -27,6 +27,8 @@ layout: app
 llm_generation: unknown
 qr:
   AudioSwitcher.cia: https://db.universal-team.net/assets/images/qr/audioswitcher-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Sunrase/AudioSwitcher3ds
 stars: 2
 systems:

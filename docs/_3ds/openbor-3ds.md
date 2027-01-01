@@ -28,6 +28,8 @@ license_name: BSD 3-Clause "New" or "Revised" License
 llm_generation: 'no'
 qr:
   OpenBOR.cia: https://db.universal-team.net/assets/images/qr/openbor-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/MrHuu/openbor-3ds
 stars: 16
 systems:

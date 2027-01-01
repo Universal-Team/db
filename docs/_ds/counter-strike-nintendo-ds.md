@@ -24,6 +24,8 @@ image: https://db.universal-team.net/assets/images/icons/counter-strike-nintendo
 image_length: 630
 layout: app
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Fewnity/Counter-Strike-Nintendo-DS
 stars: 243
 systems:

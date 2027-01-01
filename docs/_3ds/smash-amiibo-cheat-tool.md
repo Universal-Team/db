@@ -31,6 +31,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   SmashAmiiboCheatTool.cia: https://db.universal-team.net/assets/images/qr/smashamiibocheattool-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/SUOlivia/Smash-Amiibo-Cheat-Tool
 stars: 14
 systems:

@@ -21,6 +21,8 @@ layout: app
 llm_generation: 'no'
 qr:
   PayloadSpinner3DS.cia: https://db.universal-team.net/assets/images/qr/payloadspinner3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/SaturnSH2x2/PayloadSpinner3DS
 stars: 5
 systems:

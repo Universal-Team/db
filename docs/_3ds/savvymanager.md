@@ -28,6 +28,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   SavvyManager.cia: https://db.universal-team.net/assets/images/qr/savvymanager-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Character change menu
   url: https://db.universal-team.net/assets/images/screenshots/savvymanager/character-change-menu.png

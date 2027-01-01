@@ -30,6 +30,8 @@ preinstall_message: Install AtticPad server on your PC first, this app is a cont
   for it. github.com/atticpad/atticpad
 qr:
   atticpad-3ds.cia: https://db.universal-team.net/assets/images/qr/atticpad-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/atticpad/atticpad
 stars: 13
 systems:

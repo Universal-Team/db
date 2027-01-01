@@ -36,6 +36,8 @@ preinstall_message: You will need to copy the assets from your PC copy of the ga
   the game; you need to press START there.
 qr:
   postal1-3ds.cia: https://db.universal-team.net/assets/images/qr/postal1-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Taifuoguru/Postal-1-3DS
 stars: 11
 systems:

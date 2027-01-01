@@ -21,6 +21,8 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/reworks-org/3DS_eBook_Reader
 stars: 26
 systems:

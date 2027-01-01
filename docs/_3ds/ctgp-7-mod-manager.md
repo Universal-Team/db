@@ -25,6 +25,8 @@ license_name: GNU General Public License v3.0
 llm_generation: minor
 qr:
   CTGP-7-Mod-Manager.cia: https://db.universal-team.net/assets/images/qr/ctgp-7-mod-manager-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Team-BrewSearch/CTGP-7-Mod-Manager
 stars: 9
 systems:

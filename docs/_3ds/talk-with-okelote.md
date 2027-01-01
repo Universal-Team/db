@@ -23,6 +23,7 @@ license: wtfpl
 license_name: DO WHAT THE SEAL YOU WANT TO PUBLIC LICENSE
 llm_generation: 'no'
 recent_releases: 0
+release_is_git: true
 source: https://codeberg.org/igor360/talk-with-okelote
 stars: 0
 systems:

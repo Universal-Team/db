@@ -24,6 +24,8 @@ layout: app
 license: MIT
 license_name: MIT License
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Cracko298/Bad3DSGame
 stars: 7
 systems:

@@ -23,6 +23,7 @@ license: gpl-2.0
 license_name: GNU General Public License v2.0
 llm_generation: unknown
 recent_releases: 0
+release_is_git: false
 source: https://codeberg.org/asie/atari800-3ds
 stars: 0
 systems:

@@ -31,6 +31,8 @@ llm_generation: 'yes'
 qr:
   PixelDoodle.cia: https://db.universal-team.net/assets/images/qr/pixeldoodle-cia.png
   PixelDoodle.nds: https://db.universal-team.net/assets/images/qr/pixeldoodle-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: 01 canvas and frame strip
   url: https://db.universal-team.net/assets/images/screenshots/pixel-doodle/01-canvas-and-frame-strip.png

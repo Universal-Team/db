@@ -32,6 +32,8 @@ preinstall_message: 'Note: You will need "Data.rsdk" from
   "/3ds/SonicMania" to play the game.'
 qr:
   SonicMania.cia: https://db.universal-team.net/assets/images/qr/sonicmania-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Green hill
   url: https://db.universal-team.net/assets/images/screenshots/sonic-mania/green-hill.png

@@ -24,6 +24,7 @@ license_name: BSD 3-Clause "New" or "Revised" License
 llm_generation: 'no'
 qr:
   ParkingRampage.nds: https://db.universal-team.net/assets/images/qr/parkingrampage-nds.png
+recent_releases: 0
 source: https://github.com/DesperateProgrammer/ParkingRampage
 stars: 4
 systems:

@@ -24,6 +24,7 @@ image: https://raw.githubusercontent.com/smealum/dscraft/master/site/dscraft-log
 image_length: 2429
 layout: app
 llm_generation: 'no'
+recent_releases: 0
 source: https://github.com/smealum/dscraft
 stars: 73
 systems:

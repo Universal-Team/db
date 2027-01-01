@@ -29,6 +29,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   3ds_google_maps.cia: https://db.universal-team.net/assets/images/qr/3ds_google_maps-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Oldhimaster1/3ds-Google-Maps
 stars: 22
 systems:

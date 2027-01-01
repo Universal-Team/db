@@ -52,8 +52,9 @@ prerelease:
   updated: '2019-12-21T23:47:05Z'
   version: v0.7-alpha
   version_title: v0.7-alpha
+recent_releases: 0
 source: https://github.com/elhobbs/prboom3ds
-stars: 110
+stars: 109
 systems:
 - 3DS
 title: prboom3ds

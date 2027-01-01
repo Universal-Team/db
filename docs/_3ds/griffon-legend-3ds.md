@@ -22,6 +22,8 @@ layout: app
 license: other
 license_name: Other
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/nop90/Griffon-Legend-3DS
 stars: 10
 systems:
@@ -41,19 +43,19 @@ version_title: Final release
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>GriffonLegend.3dsx</summary>
-<ol>
-<li>Download <code>GriffonLegend.v1.0.zip</code></li>
-<li>Extract <code>/GriffonLegend.3dsx</code> from the zip to <code>/3ds/GriffonLegend.3dsx</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>GriffonLegend.cia</summary>
 <ol>
 <li>Download <code>GriffonLegend.v1.0.zip</code></li>
 <li>Extract <code>/GriffonLegend.cia</code> from the zip to <code>/cias/GriffonLegend.cia</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/GriffonLegend.cia</code> using FBI or GodMode9</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>GriffonLegend.3dsx</summary>
+<ol>
+<li>Download <code>GriffonLegend.v1.0.zip</code></li>
+<li>Extract <code>/GriffonLegend.3dsx</code> from the zip to <code>/3ds/GriffonLegend.3dsx</code> on your SD card</li>
 </ol>
 </details>
 

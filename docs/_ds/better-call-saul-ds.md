@@ -23,6 +23,8 @@ license_name: Apache License 2.0
 llm_generation: 'no'
 qr:
   bcsds.nds: https://db.universal-team.net/assets/images/qr/bcsds-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/better-call-saul-ds/gameplay.png

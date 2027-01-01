@@ -26,6 +26,8 @@ llm_generation: 'no'
 qr:
   d-Elusion-no-sound.nds: https://db.universal-team.net/assets/images/qr/d-elusion-no-sound-nds.png
   d-Elusion.nds: https://db.universal-team.net/assets/images/qr/d-elusion-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay 1
   url: https://db.universal-team.net/assets/images/screenshots/d-elusion/gameplay-1.png

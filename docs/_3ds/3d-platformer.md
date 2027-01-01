@@ -21,6 +21,8 @@ layout: app
 license: zlib
 license_name: zlib License
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Tikman420/3d-platformer
 stars: 2
 systems:

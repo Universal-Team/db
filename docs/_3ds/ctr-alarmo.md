@@ -29,6 +29,7 @@ llm_generation: unknown
 qr:
   CtrAlarmo.cia: https://db.universal-team.net/assets/images/qr/ctralarmo-cia.png
 recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Main
   url: https://db.universal-team.net/assets/images/screenshots/ctr-alarmo/main.png

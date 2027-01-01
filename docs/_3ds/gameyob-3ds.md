@@ -32,6 +32,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   GameYob.cia: https://db.universal-team.net/assets/images/qr/gameyob-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/SombrAbsol/GameYob-3DS
 stars: 6
 systems:

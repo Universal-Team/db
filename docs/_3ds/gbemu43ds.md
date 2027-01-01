@@ -28,6 +28,8 @@ license_name: GNU General Public License v3.0
 llm_generation: minor
 qr:
   gbemu-3ds.cia: https://db.universal-team.net/assets/images/qr/gbemu-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/TS-DEV-DEBUG-V2/GBEMU43DS
 stars: 4
 systems:

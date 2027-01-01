@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   Kekatsu.nds: https://db.universal-team.net/assets/images/qr/kekatsu-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Kekatsu ds 1
   url: https://db.universal-team.net/assets/images/screenshots/kekatsu/kekatsu-ds-1.png

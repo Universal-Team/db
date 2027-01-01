@@ -20,6 +20,8 @@ image: https://db.universal-team.net/assets/images/images/3dsx-play-coin-setter-
 image_length: 12032
 layout: app
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 source: https://github.com/fthomys/3ds-playcoin-tool
 stars: 0
 systems:

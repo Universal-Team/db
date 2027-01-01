@@ -20,6 +20,8 @@ image: https://db.universal-team.net/assets/images/icons/bart-bash.png
 image_length: 10305
 layout: app
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/bart-bash/gameplay.png

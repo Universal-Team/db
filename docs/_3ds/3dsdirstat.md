@@ -29,6 +29,8 @@ preinstall_message: By installing this app you agree to contribute in the destru
   of the entire planet by promoting AI investments.
 qr:
   3dsDirStat.cia: https://db.universal-team.net/assets/images/qr/3dsdirstat-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Phibonacci/3dsDirStat
 stars: 9
 systems:

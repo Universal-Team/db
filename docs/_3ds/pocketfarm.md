@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   PocketFarm.cia: https://db.universal-team.net/assets/images/qr/pocketfarm-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Factory
   url: https://db.universal-team.net/assets/images/screenshots/pocketfarm/factory.png

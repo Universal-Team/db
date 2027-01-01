@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   DrawAttack.cia: https://db.universal-team.net/assets/images/qr/drawattack-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Cruel/DrawAttack
 stars: 11
 systems:

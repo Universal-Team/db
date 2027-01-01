@@ -26,6 +26,8 @@ layout: app
 llm_generation: minor
 qr:
   EllisHouse-3DS.cia: https://db.universal-team.net/assets/images/qr/ellishouse-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/glacialmoongames/EllisHouseCpp
 stars: 0
 systems:

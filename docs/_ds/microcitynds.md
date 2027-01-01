@@ -21,6 +21,8 @@ layout: app
 llm_generation: unknown
 qr:
   MicroCityNDS.nds: https://db.universal-team.net/assets/images/qr/microcitynds-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/AzizBgBoss/MicroCityNDS
 stars: 2
 systems:

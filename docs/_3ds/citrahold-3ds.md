@@ -28,6 +28,8 @@ llm_generation: unknown
 preinstall_message: Please visit https://www.citrahold.com/ to get set-up
 qr:
   Citrahold-3DS.cia: https://db.universal-team.net/assets/images/qr/citrahold-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/regimensocial/Citrahold-3DS
 stars: 51
 systems:

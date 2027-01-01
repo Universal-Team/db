@@ -28,6 +28,8 @@ license_name: GNU Lesser General Public License v2.1
 llm_generation: 'yes'
 qr:
   fsv3ds-launcher.cia: https://db.universal-team.net/assets/images/qr/fsv3ds-launcher-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Bruce303lee/fsv3ds
 stars: 1
 systems:

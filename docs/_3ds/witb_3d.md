@@ -25,6 +25,8 @@ layout: app
 llm_generation: 'no'
 qr:
   WITB_3D.cia: https://db.universal-team.net/assets/images/qr/witb_3d-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Manurocker95/WITB_3D
 stars: 2
 systems:

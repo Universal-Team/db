@@ -41,6 +41,8 @@ preinstall_message: 'Встановиться застосунок "Україн
   кнопкою "Видалити" в тому ж застосунку.'
 qr:
   3ds-ua-installer-2.5.0.cia: https://db.universal-team.net/assets/images/qr/3ds-ua-installer-2-5-0-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/BolgarMaxym97/3ds-ua
 stars: 13
 systems:

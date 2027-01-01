@@ -23,6 +23,8 @@ license_name: Other
 llm_generation: 'no'
 qr:
   EzB9SUpdater.cia: https://db.universal-team.net/assets/images/qr/ezb9supdater-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Main menu
   url: https://db.universal-team.net/assets/images/screenshots/ezb9supdater/main-menu.png

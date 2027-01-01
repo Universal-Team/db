@@ -24,6 +24,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   daemoon-3ds-v0.1.2.cia: https://db.universal-team.net/assets/images/qr/daemoon-3ds-v0-1-2-cia.png
+recent_releases: 1
+release_is_git: false
 source: https://github.com/mirusu400/DaeMoon
 stars: 6
 systems:

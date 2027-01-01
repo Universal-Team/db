@@ -3,11 +3,13 @@ author: DS-Homebrew
 avatar: https://avatars.githubusercontent.com/u/46971470?v=4
 categories:
 - emulator
+color: '#484848'
+color_bg: '#484848'
 created: '2019-02-03T04:36:16Z'
 description: SEGA Genesis/Mega Drive emulator for the Nintendo DS(i)
 download_page: https://github.com/DS-Homebrew/PicoDriveTWL/releases
 github: DS-Homebrew/PicoDriveTWL
-icon: https://raw.githubusercontent.com/DS-Homebrew/PicoDriveTWL/master/genesis-32x32.bmp
+icon: https://raw.githubusercontent.com/DS-Homebrew/PicoDriveTWL/refs/heads/master/icon.png
 image: https://db.universal-team.net/assets/images/images/picodrivetwl.png
 image_length: 466
 layout: app
@@ -106,6 +108,7 @@ prerelease:
   updated: '2026-10-11T03:09:51Z'
   version: v2.1.0
   version_title: v2.1.0
+recent_releases: 0
 source: https://github.com/DS-Homebrew/PicoDriveTWL
 stars: 29
 systems:

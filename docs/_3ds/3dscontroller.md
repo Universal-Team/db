@@ -18,6 +18,8 @@ image: https://raw.githubusercontent.com/CTurt/3DSController/master/3DS/cxi/bann
 image_length: 4254
 layout: app
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/CTurt/3DSController
 stars: 234
 systems:

@@ -28,6 +28,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   3DS-Random-Game-Launcher-v0.2.2.cia: https://db.universal-team.net/assets/images/qr/3ds-random-game-launcher-v0-2-2-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/selloa/3DS-Random-Game-Launcher
 stars: 4
 systems:

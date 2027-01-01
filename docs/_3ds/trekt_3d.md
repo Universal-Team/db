@@ -25,6 +25,8 @@ layout: app
 llm_generation: 'no'
 qr:
   TRekt_3D.cia: https://db.universal-team.net/assets/images/qr/trekt_3d-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Manurocker95/TRekt_3D
 stars: 3
 systems:

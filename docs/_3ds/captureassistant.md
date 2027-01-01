@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   CaptureAssistant.cia: https://db.universal-team.net/assets/images/qr/captureassistant-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/StonedModder/CaptureAssistant
 stars: 2
 systems:

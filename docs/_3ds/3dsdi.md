@@ -21,6 +21,8 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Aeplet/3DSDI
 stars: 2
 systems:

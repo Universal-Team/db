@@ -25,6 +25,8 @@ license_name: Apache License 2.0
 llm_generation: 'no'
 qr:
   Punch-A-Rooney.nds: https://db.universal-team.net/assets/images/qr/punch-a-rooney-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Cornerman
   url: https://db.universal-team.net/assets/images/screenshots/punch-a-rooney/cornerman.png

@@ -21,6 +21,8 @@ layout: app
 llm_generation: 'no'
 qr:
   Videogame.nds: https://db.universal-team.net/assets/images/qr/videogame-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/babro1/Videogame
 stars: 0
 systems:

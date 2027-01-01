@@ -26,6 +26,8 @@ preinstall_message: Place encoded .mivf videos in sdmc:/mivf/ or sdmc:/3ds/mivf_
   PC video encoding requires the separate encode_mivf tool from the GitHub release.
 qr:
   mivf_player_3ds.cia: https://db.universal-team.net/assets/images/qr/mivf_player_3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Oldhimaster1/MIVF
 stars: 3
 systems:

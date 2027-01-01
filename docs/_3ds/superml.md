@@ -36,6 +36,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   SuperML.cia: https://db.universal-team.net/assets/images/qr/superml-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Script code
   url: https://db.universal-team.net/assets/images/screenshots/superml/script-code.png

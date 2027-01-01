@@ -26,6 +26,8 @@ layout: app
 llm_generation: minor
 qr:
   CyberPlayer3DS.cia: https://db.universal-team.net/assets/images/qr/cyberplayer3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Taifuoguru/CyberPlayer3DS
 stars: 5
 systems:

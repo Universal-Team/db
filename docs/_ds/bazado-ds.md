@@ -21,6 +21,8 @@ layout: app
 llm_generation: 'yes'
 qr:
   Bazado-DS.nds: https://db.universal-team.net/assets/images/qr/bazado-ds-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/zdextiny/Bazado-DS
 stars: 1
 systems:

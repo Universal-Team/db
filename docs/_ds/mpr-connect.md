@@ -28,6 +28,8 @@ llm_generation: 'no'
 qr:
   mpr-connect.cia: https://db.universal-team.net/assets/images/qr/mpr-connect-cia.png
   mpr-connect.nds: https://db.universal-team.net/assets/images/qr/mpr-connect-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/taxicat1/mpr-connect
 stars: 15
 systems:

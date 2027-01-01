@@ -49,6 +49,8 @@ nightly:
   version_title: Continuous Build - 4ffbec4
 qr:
   LeafEdit.cia: https://db.universal-team.net/assets/images/qr/leafedit-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Acre editor nl
   url: https://db.universal-team.net/assets/images/screenshots/leafedit/acre-editor-nl.png

@@ -42,6 +42,8 @@ llm_generation: 'no'
 qr:
   OpenArena.cia: https://db.universal-team.net/assets/images/qr/openarena-cia.png
   Quake3DS.cia: https://db.universal-team.net/assets/images/qr/quake3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/masterfeizz/ioQuake3DS
 stars: 61
 systems:

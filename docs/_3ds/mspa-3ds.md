@@ -20,6 +20,8 @@ image_length: 763
 layout: app
 llm_generation: unknown
 preinstall_message: YOU NEED WIFI FOR THIS TO WORK
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Animalino5/MSPA-3DS
 stars: 10
 systems:

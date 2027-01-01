@@ -31,6 +31,8 @@ preinstall_message: 'You will need a "kick.rom" file in sdmc:/3ds/uae3DS.
   and be the 512KB overdumped version.'
 qr:
   uae3DS.cia: https://db.universal-team.net/assets/images/qr/uae3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/badda71/uae3DS
 stars: 48
 systems:

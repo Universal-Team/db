@@ -22,6 +22,8 @@ layout: app
 llm_generation: 'no'
 qr:
   CookieClicker.cia: https://db.universal-team.net/assets/images/qr/cookieclicker-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Creckeryop/3dsCookieClicker
 stars: 29
 systems:

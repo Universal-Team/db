@@ -77,6 +77,8 @@ prerelease:
   version_title: 3DShell-next v1.00
 qr:
   3DShell.cia: https://db.universal-team.net/assets/images/qr/3dshell-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Settings
   url: https://db.universal-team.net/assets/images/screenshots/3dshell/settings.png

@@ -45,6 +45,7 @@ prerelease:
   updated: '2026-05-11T23:42:44Z'
   version: Beta-v0.8.1
   version_title: Doors 3DS Beta v0.8.1
+recent_releases: 0
 source: https://github.com/Doors-3ds-Development-Team/Doors-3DS
 stars: 17
 systems:

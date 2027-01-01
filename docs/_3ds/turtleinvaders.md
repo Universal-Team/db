@@ -21,6 +21,8 @@ layout: app
 license: other
 license_name: Other
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/TurtleP/TurtleInvaders
 stars: 9
 systems:

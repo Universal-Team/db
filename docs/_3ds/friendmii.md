@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: 'no'
 qr:
   FriendMii.cia: https://db.universal-team.net/assets/images/qr/friendmii-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/joel16/FriendMii
 stars: 31
 systems:

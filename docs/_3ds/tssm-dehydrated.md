@@ -88,7 +88,7 @@ qr:
 recent_releases: 0
 release_is_git: false
 source: https://github.com/aidp2/tssm-ports
-stars: 30
+stars: 31
 systems:
 - 3DS
 title: TSSM Dehydrated

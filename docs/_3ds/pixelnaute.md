@@ -31,6 +31,8 @@ license_name: Pixelnaute Attribution License (custom)
 llm_generation: minor
 qr:
   N3DSWeb.cia: https://db.universal-team.net/assets/images/qr/n3dsweb-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/dodosiiii/Pixelnaute
 stars: 3
 systems:

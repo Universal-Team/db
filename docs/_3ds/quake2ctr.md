@@ -28,6 +28,8 @@ preinstall_message: 'Note: You will need the "baseq2" folder
   "sdmc:/3ds/quake2" to play the game.'
 qr:
   Quake2CTR.cia: https://db.universal-team.net/assets/images/qr/quake2ctr-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay 1
   url: https://db.universal-team.net/assets/images/screenshots/quake2ctr/gameplay-1.png

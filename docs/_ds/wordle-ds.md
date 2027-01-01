@@ -36,6 +36,8 @@ qr:
   WordleDS.cia: https://db.universal-team.net/assets/images/qr/wordleds-cia.png
   WordleDS.dsi: https://db.universal-team.net/assets/images/qr/wordleds-dsi.png
   WordleDS.nds: https://db.universal-team.net/assets/images/qr/wordleds-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: How to play
   url: https://db.universal-team.net/assets/images/screenshots/wordle-ds/how-to-play.png

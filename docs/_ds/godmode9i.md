@@ -39,6 +39,8 @@ qr:
   GodMode9i.cia: https://db.universal-team.net/assets/images/qr/godmode9i-cia.png
   GodMode9i.dsi: https://db.universal-team.net/assets/images/qr/godmode9i-dsi.png
   GodMode9i.nds: https://db.universal-team.net/assets/images/qr/godmode9i-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/DS-Homebrew/GodMode9i
 stars: 676
 systems:

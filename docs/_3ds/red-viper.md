@@ -25,6 +25,8 @@ layout: app
 llm_generation: unknown
 qr:
   red-viper.cia: https://db.universal-team.net/assets/images/qr/red-viper-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Jack bros
   url: https://db.universal-team.net/assets/images/screenshots/red-viper/jack-bros.png

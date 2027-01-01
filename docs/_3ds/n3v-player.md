@@ -29,6 +29,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   N3VPlayer.cia: https://db.universal-team.net/assets/images/qr/n3vplayer-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Choose your pc
   url: https://db.universal-team.net/assets/images/screenshots/n3v-player/choose-your-pc.png

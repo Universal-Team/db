@@ -24,6 +24,8 @@ license_name: Other
 llm_generation: unknown
 qr:
   TerrariaDS.nds: https://db.universal-team.net/assets/images/qr/terrariads-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/AzizBgBoss/TerrariaDS
 stars: 57
 systems:

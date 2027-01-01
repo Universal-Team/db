@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   Mars3D.cia: https://db.universal-team.net/assets/images/qr/mars3d-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/BotRandomness/Mars3DS
 stars: 3
 systems:

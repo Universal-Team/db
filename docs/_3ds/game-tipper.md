@@ -20,6 +20,8 @@ image: https://db.universal-team.net/assets/images/icons/game-tipper.png
 image_length: 413
 layout: app
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 source: https://github.com/TheHighTide/GameTipper3DS
 stars: 6
 systems:

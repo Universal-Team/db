@@ -20,6 +20,8 @@ image: https://raw.githubusercontent.com/classyham/3DS_DeadPixelChecker/refs/hea
 image_length: 2970
 layout: app
 llm_generation: unknown
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: _11.03.25_19.21.21.247
   url: https://db.universal-team.net/assets/images/screenshots/dead-pixel-checker/_11.03.25_19.21.21.247.png

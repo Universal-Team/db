@@ -48,6 +48,8 @@ nightly:
   version_title: Continuous Build - 53df1c7
 qr:
   Universal-Edit.cia: https://db.universal-team.net/assets/images/qr/universal-edit-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Universal-Team/Universal-Edit
 stars: 15
 systems:

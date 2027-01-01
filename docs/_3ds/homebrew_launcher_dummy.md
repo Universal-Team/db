@@ -21,6 +21,8 @@ layout: app
 llm_generation: 'no'
 qr:
   Homebrew_Launcher.cia: https://db.universal-team.net/assets/images/qr/homebrew_launcher-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/PabloMK7/homebrew_launcher_dummy
 stars: 396
 systems:

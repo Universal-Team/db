@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   hrt3ds.cia: https://db.universal-team.net/assets/images/qr/hrt3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/vinegar77/hrt-3ds
 stars: 8
 systems:

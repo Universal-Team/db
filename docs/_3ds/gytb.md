@@ -26,6 +26,8 @@ layout: app
 llm_generation: 'no'
 qr:
   GYTB.cia: https://db.universal-team.net/assets/images/qr/gytb-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: While running
   url: https://db.universal-team.net/assets/images/screenshots/gytb/while-running.png

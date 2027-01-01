@@ -22,6 +22,8 @@ layout: app
 license: mit
 license_name: MIT License
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/MechanicalDragon0687/TWLFix-CFW
 stars: 72
 systems:

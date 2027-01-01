@@ -26,6 +26,8 @@ layout: app
 llm_generation: 'no'
 qr:
   Antibounce.cia: https://db.universal-team.net/assets/images/qr/antibounce-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/antibounce/gameplay.png

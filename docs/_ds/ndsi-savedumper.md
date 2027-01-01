@@ -22,6 +22,8 @@ license_name: GNU General Public License v3.0
 llm_generation: 'no'
 qr:
   savedumper.nds: https://db.universal-team.net/assets/images/qr/savedumper-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/edo9300/ndsi-savedumper
 stars: 40
 systems:

@@ -35,6 +35,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   BlockamokRemix-v1.2-3ds.cia: https://db.universal-team.net/assets/images/qr/blockamokremix-v1-2-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Mode8fx/blockamok
 stars: 16
 systems:

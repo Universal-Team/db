@@ -27,6 +27,8 @@ license_name: Other
 llm_generation: 'yes'
 qr:
   NoteRoom.cia: https://db.universal-team.net/assets/images/qr/noteroom-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/SprtnDio/NoteRoom
 stars: 7
 systems:

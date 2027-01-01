@@ -29,6 +29,8 @@ preinstall_message: Put your Pokémon Blue/Red save file at "SD:/3ds/bedit/SAVE.
   (case-sensitive) before launching the app.
 qr:
   bred-editor.cia: https://db.universal-team.net/assets/images/qr/bred-editor-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/AtexBg/bred-editor
 stars: 1
 systems:

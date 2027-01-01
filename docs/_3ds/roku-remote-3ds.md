@@ -42,6 +42,8 @@ license_name: Other
 llm_generation: 'no'
 qr:
   RokuRemote3DS-v1.4.cia: https://db.universal-team.net/assets/images/qr/rokuremote3ds-v1-4-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/nohsaidnottoplay-blip/Roku-Remote-3DS
 stars: 4
 systems:

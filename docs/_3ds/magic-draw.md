@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   magic-draw.cia: https://db.universal-team.net/assets/images/qr/magic-draw-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Color palette
   url: https://db.universal-team.net/assets/images/screenshots/magic-draw/color-palette.png

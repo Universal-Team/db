@@ -29,6 +29,8 @@ llm_generation: unknown
 preinstall_message: Don't forget to read the "Help" section upon launching the program
 qr:
   fbge-installer.cia: https://db.universal-team.net/assets/images/qr/fbge-installer-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/AtexBg/fbge-installer
 stars: 2
 systems:

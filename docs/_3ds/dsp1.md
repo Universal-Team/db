@@ -32,6 +32,8 @@ llm_generation: 'no'
 qr:
   DSP1.cia: https://db.universal-team.net/assets/images/qr/dsp1-cia.png
   DSP2.cia: https://db.universal-team.net/assets/images/qr/dsp2-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/zoogie/DSP1
 stars: 226
 systems:

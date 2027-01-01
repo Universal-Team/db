@@ -41,6 +41,8 @@ prerelease:
   version_title: FSPDS V1.0.90343508R- Minipatch filenames
 qr:
   FSPDS-V1.0.79212842R.nds: https://db.universal-team.net/assets/images/qr/fspds-v1-0-79212842r-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: File list
   url: https://db.universal-team.net/assets/images/screenshots/fspds/file-list.png

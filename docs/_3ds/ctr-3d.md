@@ -34,6 +34,8 @@ preinstall_message: This download does not include any game files. In order to p
   (PS1). Place this in your SD card at /3ds/ctr_native/assets/ctr-u.bin
 qr:
   ctr_native-beta-1.1.cia: https://db.universal-team.net/assets/images/qr/ctr_native-beta-1-1-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/zando95/CTR-3D
 stars: 23
 systems:

@@ -28,6 +28,8 @@ license_name: Other
 llm_generation: unknown
 qr:
   ClassiCube-3ds.cia: https://db.universal-team.net/assets/images/qr/classicube-3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/ClassiCube/ClassiCube
 stars: 2129
 systems:

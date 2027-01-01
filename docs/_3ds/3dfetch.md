@@ -21,6 +21,8 @@ layout: app
 llm_generation: 'no'
 qr:
   3dfetch.cia: https://db.universal-team.net/assets/images/qr/3dfetch-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Main screen
   url: https://db.universal-team.net/assets/images/screenshots/3dfetch/main-screen.png

@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   pomegranate.cia: https://db.universal-team.net/assets/images/qr/pomegranate-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Menu
   url: https://db.universal-team.net/assets/images/screenshots/pomegranate/menu.png

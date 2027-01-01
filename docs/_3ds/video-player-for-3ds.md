@@ -32,6 +32,8 @@ llm_generation: unknown
 qr:
   Video_player_for_3DS.cia: https://db.universal-team.net/assets/images/qr/video_player_for_3ds-cia.png
   Video_player_for_3DS_high_ram.cia: https://db.universal-team.net/assets/images/qr/video_player_for_3ds_high_ram-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Big buck bunny
   url: https://db.universal-team.net/assets/images/screenshots/video-player-for-3ds/big-buck-bunny.png

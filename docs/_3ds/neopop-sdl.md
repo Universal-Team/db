@@ -30,6 +30,7 @@ prerelease:
   updated: '2017-06-14T18:53:35Z'
   version: v0.4
   version_title: Menu completed
+recent_releases: 0
 source: https://github.com/nop90/Neopop-SDL
 stars: 16
 systems:

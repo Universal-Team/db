@@ -26,6 +26,8 @@ layout: app
 llm_generation: unknown
 qr:
   vconv.cia: https://db.universal-team.net/assets/images/qr/vconv-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Preview
   url: https://db.universal-team.net/assets/images/screenshots/vconv/preview.png

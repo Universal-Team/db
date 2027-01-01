@@ -21,6 +21,8 @@ layout: app
 llm_generation: unknown
 qr:
   WHITE-SPACE-DS.nds: https://db.universal-team.net/assets/images/qr/white-space-ds-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: White space ds 1
   url: https://db.universal-team.net/assets/images/screenshots/white-space-ds/white-space-ds-1.png

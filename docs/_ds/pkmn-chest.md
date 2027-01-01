@@ -56,6 +56,8 @@ nightly:
 qr:
   pkmn-chest.cia: https://db.universal-team.net/assets/images/qr/pkmn-chest-cia.png
   pkmn-chest.nds: https://db.universal-team.net/assets/images/qr/pkmn-chest-nds.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Bag
   url: https://db.universal-team.net/assets/images/screenshots/pkmn-chest/bag.png

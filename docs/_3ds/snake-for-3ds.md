@@ -27,6 +27,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   snake.cia: https://db.universal-team.net/assets/images/qr/snake-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Zachary-Rude/Snake-for-3DS
 stars: 0
 systems:

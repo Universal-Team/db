@@ -29,6 +29,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   Mail3DS.cia: https://db.universal-team.net/assets/images/qr/mail3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/BladeWheat/Mail3DS
 stars: 5
 systems:

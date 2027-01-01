@@ -28,6 +28,8 @@ license_name: GNU General Public License v2.0
 llm_generation: unknown
 qr:
   TWLSaveTool.cia: https://db.universal-team.net/assets/images/qr/twlsavetool-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/TuxSH/TWLSaveTool
 stars: 195
 systems:

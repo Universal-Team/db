@@ -27,6 +27,8 @@ license_name: GNU General Public License v3.0 or later
 llm_generation: 'no'
 qr:
   netpass.cia: https://db.universal-team.net/assets/images/qr/netpass-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://gitlab.com/3ds-netpass/netpass
 stars: 84
 systems:

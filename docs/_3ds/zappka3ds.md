@@ -27,6 +27,8 @@ license_name: GNU General Public License v3.0
 llm_generation: unknown
 qr:
   Zappka3DS.cia: https://db.universal-team.net/assets/images/qr/zappka3ds-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Screenshot
   url: https://db.universal-team.net/assets/images/screenshots/zappka3ds/screenshot.png

@@ -41,6 +41,8 @@ prerelease:
   updated: '2025-08-16T20:05:36Z'
   version: v1.6.0
   version_title: 1.6.0
+recent_releases: 0
+release_is_git: false
 source: https://github.com/rhaleblian/dslibris
 stars: 145
 systems:

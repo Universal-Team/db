@@ -14,6 +14,7 @@ image: https://raw.githubusercontent.com/jasonkrz/Dannelshore-NDS/refs/heads/mai
 image_length: 2353
 layout: app
 llm_generation: 'yes'
+recent_releases: 0
 source: https://github.com/jasonkrz/Dannelshore-NDS
 stars: 0
 systems:

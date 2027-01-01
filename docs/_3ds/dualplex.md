@@ -31,6 +31,8 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   DualPlex.cia: https://db.universal-team.net/assets/images/qr/dualplex-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/thoughts3rased/DualPlex
 stars: 7
 systems:

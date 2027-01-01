@@ -30,6 +30,8 @@ preinstall_message: Remember to create a folder named “ReSharp3DS” at the ro
   your SD card
 qr:
   ReSharp3DS.cia: https://db.universal-team.net/assets/images/qr/resharp3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/saiitanaa/ReSharp3DS
 stars: 38
 systems:

@@ -27,6 +27,8 @@ llm_generation: 'no'
 qr:
   kirikou.nds: https://db.universal-team.net/assets/images/qr/kirikou-nds.png
   kirikou2.nds: https://db.universal-team.net/assets/images/qr/kirikou2-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/rayasticot/kirikou
 stars: 1
 systems:

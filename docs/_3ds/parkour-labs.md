@@ -22,6 +22,8 @@ layout: app
 llm_generation: 'no'
 qr:
   ParkourLabs.cia: https://db.universal-team.net/assets/images/qr/parkourlabs-cia.png
+recent_releases: 0
+release_is_git: true
 source: https://github.com/soykhaler/ParkourLabs_godot
 stars: 3
 systems:

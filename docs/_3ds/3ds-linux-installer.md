@@ -15,6 +15,8 @@ image: https://avatars.githubusercontent.com/u/226911341?v=4&size=128
 image_length: 3680
 layout: app
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Rib8653/3DS-linux-installer
 stars: 2
 systems:

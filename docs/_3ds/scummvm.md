@@ -34,8 +34,10 @@ nightly:
       url: https://buildbot.scummvm.org/dailybuilds/master/3ds-master-latest.zip
     nds-master-latest.zip:
       url: https://buildbot.scummvm.org/dailybuilds/master/nds-master-latest.zip
+recent_releases: 0
+release_is_git: false
 source: https://github.com/scummvm/scummvm
-stars: 2954
+stars: 2955
 systems:
 - 3DS
 - DS

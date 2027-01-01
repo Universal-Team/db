@@ -23,6 +23,8 @@ layout: app
 llm_generation: 'yes'
 qr:
   3DSLink.cia: https://db.universal-team.net/assets/images/qr/3dslink-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/s4ammy/3DSLink
 stars: 4
 systems:

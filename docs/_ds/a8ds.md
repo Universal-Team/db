@@ -37,6 +37,8 @@ llm_generation: unknown
 qr:
   A8DS.nds: https://db.universal-team.net/assets/images/qr/a8ds-nds.png
   A8DSi.nds: https://db.universal-team.net/assets/images/qr/a8dsi-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/wavemotion-dave/A8DS
 stars: 39
 systems:

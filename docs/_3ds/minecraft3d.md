@@ -71,6 +71,8 @@ prerelease:
   updated: '2026-11-23T01:15:52Z'
   version: v0.3.4
   version_title: Minecraft3D v0.3.4
+recent_releases: 0
+release_is_git: false
 source: https://github.com/mattvideoproductions/Minecraft3D
 stars: 16
 systems:

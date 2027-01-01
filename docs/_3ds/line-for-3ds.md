@@ -30,6 +30,8 @@ preinstall_message: 'Note: You will need to set up your account.
   How to set up: https://gbatemp.net/threads/539530'
 qr:
   Line_for_3DS.cia: https://db.universal-team.net/assets/images/qr/line_for_3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Core-2-Extreme/Line_for_3DS
 stars: 45
 systems:

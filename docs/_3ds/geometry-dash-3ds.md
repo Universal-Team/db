@@ -33,6 +33,8 @@ license_name: Creative Commons Attribution Share Alike 4.0 International
 llm_generation: minor
 qr:
   GeometryDash3DS.cia: https://db.universal-team.net/assets/images/qr/geometrydash3ds-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/AleFunky/gd3ds
 stars: 167
 systems:

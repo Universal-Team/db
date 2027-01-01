@@ -25,6 +25,8 @@ layout: app
 llm_generation: unknown
 qr:
   Touch-Keys.cia: https://db.universal-team.net/assets/images/qr/touch-keys-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Gameplay
   url: https://db.universal-team.net/assets/images/screenshots/touch-keys/gameplay.png

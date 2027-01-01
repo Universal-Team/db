@@ -27,6 +27,8 @@ layout: app
 llm_generation: 'yes'
 qr:
   3DS-DNS-Switcher.cia: https://db.universal-team.net/assets/images/qr/3ds-dns-switcher-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/quatric/3DS-DNS-Switcher
 stars: 3
 systems:

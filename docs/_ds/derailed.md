@@ -23,6 +23,8 @@ license_name: Other
 llm_generation: unknown
 qr:
   derailed.nds: https://db.universal-team.net/assets/images/qr/derailed-nds.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/AzizBgBoss/derailed
 stars: 11
 systems:

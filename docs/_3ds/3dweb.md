@@ -51,6 +51,8 @@ prerelease:
   version_title: v1.0.2.1b
 qr:
   3DWEB.cia: https://db.universal-team.net/assets/images/qr/3dweb-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/WLHQ/3DWEB
 stars: 10
 systems:

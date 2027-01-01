@@ -25,6 +25,8 @@ layout: app
 llm_generation: unknown
 qr:
   3DSoundboard.cia: https://db.universal-team.net/assets/images/qr/3dsoundboard-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Menu 1
   url: https://db.universal-team.net/assets/images/screenshots/3dsoundboard/menu-1.png

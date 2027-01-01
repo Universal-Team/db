@@ -22,6 +22,8 @@ layout: app
 license: other
 license_name: Other
 llm_generation: minor
+recent_releases: 0
+release_is_git: false
 source: https://github.com/KaliLugu/Minicraft3DS
 stars: 9
 systems:

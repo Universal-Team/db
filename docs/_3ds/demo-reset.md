@@ -25,6 +25,8 @@ layout: app
 llm_generation: 'no'
 qr:
   Demo-Reset.cia: https://db.universal-team.net/assets/images/qr/demo-reset-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/NPXTobi/Demo-Reset
 stars: 2
 systems:

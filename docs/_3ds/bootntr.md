@@ -35,6 +35,8 @@ llm_generation: 'no'
 qr:
   BootNTRSelector.cia: https://db.universal-team.net/assets/images/qr/bootntrselector-cia.png
   BootNTRSelector_Mode3.cia: https://db.universal-team.net/assets/images/qr/bootntrselector_mode3-cia.png
+recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Auto updater
   url: https://db.universal-team.net/assets/images/screenshots/bootntr/auto-updater.png

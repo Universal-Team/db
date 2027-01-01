@@ -21,6 +21,8 @@ layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
 llm_generation: 'no'
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Ryuzaki-MrL/RomFS-Explorer
 stars: 8
 systems:

@@ -27,6 +27,8 @@ license_name: GNU General Public License v3.0 or later
 llm_generation: unknown
 qr:
   SaveSync.cia: https://db.universal-team.net/assets/images/qr/savesync-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/coolguy1842/SaveSync
 stars: 11
 systems:

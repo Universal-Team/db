@@ -25,6 +25,8 @@ layout: app
 llm_generation: 'no'
 qr:
   ZeldaOLB_v1.1.cia: https://db.universal-team.net/assets/images/qr/zeldaolb_v1-1-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/nop90/ZeldaOLB
 stars: 9
 systems:

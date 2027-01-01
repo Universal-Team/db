@@ -28,6 +28,8 @@ license_name: MIT License
 llm_generation: unknown
 qr:
   WifiManager.cia: https://db.universal-team.net/assets/images/qr/wifimanager-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/Zakary2841/WifiManager
 stars: 0
 systems:

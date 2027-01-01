@@ -27,6 +27,8 @@ llm_generation: unknown
 qr:
   BootNTRSelector-Mode3-PabloMK7-Banner.cia: https://db.universal-team.net/assets/images/qr/bootntrselector-mode3-pablomk7-banner-cia.png
   BootNTRSelector-PabloMK7-Banner.cia: https://db.universal-team.net/assets/images/qr/bootntrselector-pablomk7-banner-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/xzn/ntr-hr
 stars: 223
 systems:

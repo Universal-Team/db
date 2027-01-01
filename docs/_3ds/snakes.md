@@ -25,6 +25,8 @@ layout: app
 llm_generation: 'no'
 qr:
   snakes.cia: https://db.universal-team.net/assets/images/qr/snakes-cia.png
+recent_releases: 0
+release_is_git: false
 source: https://github.com/DDews/Snakes
 stars: 13
 systems:

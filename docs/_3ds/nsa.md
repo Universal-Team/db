@@ -47,7 +47,7 @@ screenshots:
 - description: Utilities
   url: https://db.universal-team.net/assets/images/screenshots/nsa/utilities.png
 source: https://github.com/tinaut1986/NSA
-stars: 70
+stars: 71
 systems:
 - 3DS
 title: NSA
