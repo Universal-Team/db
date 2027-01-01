@@ -9,7 +9,6 @@
   "title": "SUPERHOT 3DS",
   "author": "SUPERHOT TEAM and Team Rocket",
   "description": "A port of the PC game SUPERHOT for 3DS",
-  "icon": "https://raw.githubusercontent.com/Gizmo564/superhot-3ds/refs/heads/main/branding/icon-48.png",
-  "image": "https://raw.githubusercontent.com/Gizmo564/superhot-3ds/refs/heads/main/branding/banner-256x128.png",
-  "unique_ids": []
+  "icon": "https://raw.githubusercontent.com/Gizmo564/superhot-3ds/main/branding/icon-48.png",
+  "image": "https://raw.githubusercontent.com/Gizmo564/superhot-3ds/main/branding/banner-256x128.png"
 }
