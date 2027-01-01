@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import json
-import re
 from typing import Optional
 
 import pathlib
@@ -275,7 +274,7 @@ class StoreEntry:
 			scriptName = f"[{releaseType}] {scriptName}"
 
 		if size:
-			if type(script) == dict:  # Already made into dict by release type
+			if isinstance(script, dict):  # Already made into dict by release type
 				script["size"] = size
 			else:
 				script = {

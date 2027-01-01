@@ -18,18 +18,17 @@ import numpy
 import qrcode
 import requests
 import yaml
-from bs4 import BeautifulSoup
 from datetime import datetime, timezone
 from dateutil import parser
 from markdownify import markdownify
-from PIL import Image, ImageDraw, ImageFile
-from PIL.PngImagePlugin import PngImageFile
+from PIL import Image, ImageDraw
 from requests.utils import requote_uri
 
 from img2tdx import img2tdx
 from unistore import StoreEntry, UniStore, ICONS_PER_SHEET
-from utils import (format_to_web_name, format_traceback, get_matching_app,
-                   to_friendly_bytes, was_recently_updated, create_installation_instructions)
+from utils import (
+	format_to_web_name, format_traceback, get_matching_app,
+	to_friendly_bytes, was_recently_updated, create_installation_instructions)
 
 DOWNLOAD_BLACKLIST = r"(\.3ds$|\.apk|\.appimage|\.flatpak|\.dmg|\.dol|\.exe|\.ipa|\.love|\.nro|\.opk|\.pkg|\.smdh|\.vpk|\.xz|armhf|elf|linux|macos|osx|PS3|PSP|switch|ubuntu|vita|wii|win|x86_64|xbox)"
 DOCS_DIR: Optional[pathlib.Path] = None
@@ -51,8 +50,9 @@ def tid_check(unique_id: int) -> str | None:
 	return None
 
 
-def saveIcon(img: Image.Image, index: int, ds: bool,
-			 *, location: Optional[str] = None) -> Tuple[Image.Image, str]:
+def saveIcon(
+		img: Image.Image, index: int, ds: bool,
+		*, location: Optional[str] = None) -> Tuple[Image.Image, str]:
 	location = location or str(TEMP_DIR)
 	loc_path = pathlib.Path(location)
 	if not loc_path.exists():
@@ -129,7 +129,9 @@ def retroarchUniStore() -> None:
 		img = requests.get(f"https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/{name[:-9]}.png")
 		if img.status_code == 200:
 			iconIndexRA += 1
-			saveIcon(Image.open(BytesIO(img.content)), iconIndexRA, False, location=str(TEMP_DIR.joinpath("ra")))
+			saveIcon(
+				Image.open(BytesIO(img.content)), iconIndexRA,
+				False, location=str(TEMP_DIR.joinpath("ra")))
 
 		notes = ""
 		if "description" in info and len(info["description"]) > 200:
@@ -150,8 +152,12 @@ def retroarchUniStore() -> None:
 			iconIndex=iconIndexRA if img.status_code == 200 else -1
 		)
 
-		entry.addDownloadScript(f"{name}.3dsx", f"{name}.zip", href, archive=(f"{name}.3dsx",))
-		entry.addDownloadScript(f"{name}.cia", f"{name}.zip", href.replace("3dsx", "cia"), archive=(f"{name}.cia",), retroarch=True)
+		entry.addDownloadScript(
+			f"{name}.3dsx", f"{name}.zip", href,
+			archive=(f"{name}.3dsx",))
+		entry.addDownloadScript(
+			f"{name}.cia", f"{name}.zip", href.replace("3dsx", "cia"),
+			archive=(f"{name}.cia",), retroarch=True)
 
 		unistoreRA.append(entry)
 
@@ -298,9 +304,11 @@ def handle_github_app(api_session: GitAPI, app: Dict[str, Any]):
 
 			if "update_notes" not in app["prerelease"] and prerelease["body"] != "" and prerelease["body"] is not None:
 				app["prerelease"]["update_notes_md"] = prerelease["body"].replace("\r\n", "\n")
-				app["prerelease"]["update_notes"] = api_session.format_markdown(prerelease["body"], mode="gfm",
-															   context=app["github"])
-				app["prerelease"]["update_notes"] = re.sub(r'<a target="_blank" rel="noopener noreferrer" href="https:\/\/private-user-images.githubusercontent\.com.*?<\/a>', "", app["prerelease"]["update_notes"])
+				app["prerelease"]["update_notes"] = api_session.format_markdown(
+					prerelease["body"], mode="gfm",
+					context=app["github"])
+				pattern = r'<a target="_blank" rel="noopener noreferrer" href="https:\/\/private-user-images.githubusercontent\.com.*?<\/a>'
+				app["prerelease"]["update_notes"] = re.sub(pattern, "", app["prerelease"]["update_notes"])
 
 				if "update_notes" not in app:
 					app["update_notes_md"] = app["prerelease"]["update_notes_md"]
@@ -311,7 +319,7 @@ def handle_github_app(api_session: GitAPI, app: Dict[str, Any]):
 			if "updated" not in app["prerelease"]:
 				app["prerelease"]["updated"] = prerelease["published_at"]
 
-			if not "nightly" in app and re.match(r"^[a-zA-Z]+$", app["prerelease"]["version"]):
+			if "nightly" not in app and re.match(r"^[a-zA-Z]+$", app["prerelease"]["version"]):
 				app["nightly"] = app["prerelease"]
 				app.pop("prerelease")
 		else:
@@ -355,7 +363,6 @@ def handle_gitlab_app(api_session: GitAPI, app: Dict[str, Any]):
 		if "license_name" not in app:
 			app["license_name"] = repo["license"]["name"]
 	app["stars"] += repo["star_count"]
-
 
 	if release:
 		if "download_page" not in app:
@@ -527,7 +534,7 @@ def handle_forgejo_app(api_session: GitAPI, app: Dict[str, Any]):
 			if "updated" not in app["prerelease"]:
 				app["prerelease"]["updated"] = parser.parse(prerelease["published_at"]).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-			if not "nightly" in app and re.match(r"^[a-zA-Z]+$", app["prerelease"]["version"]):
+			if "nightly" not in app and re.match(r"^[a-zA-Z]+$", app["prerelease"]["version"]):
 				app["nightly"] = app["prerelease"]
 				app.pop("prerelease")
 		else:
@@ -643,8 +650,9 @@ class FetchAppDataError(Exception):
 		self.inner = inner
 
 
-def process_app_entry(app: Dict[str, Any], fp: str, icon_idx: int, api_session: GitAPI, old_data,
-					  *, webhook=None) -> Optional[Tuple[Dict[str, Any], int]]:
+def process_app_entry(
+		app: Dict[str, Any], fp: str, icon_idx: int, api_session: GitAPI, old_data,
+		*, webhook=None) -> Optional[Tuple[Dict[str, Any], int]]:
 	iconIndex = icon_idx
 	app["stars"] = 0
 	oldData = old_data
@@ -668,24 +676,25 @@ def process_app_entry(app: Dict[str, Any], fp: str, icon_idx: int, api_session: 
 
 	# Process format strings in downloads if needed
 	if "eval_downloads" in app and app["eval_downloads"]:
-		if "download_page" in app and type(app["download_page"]) == str:
+		if "download_page" in app and isinstance(app["download_page"], str):
 			app["download_page"] = eval(app["download_page"])
 		if "downloads" in app:
 			for item in app["downloads"]:
-				if type(app["downloads"][item]["url"]) == str:
+				if isinstance(app["downloads"][item]["url"], str):
 					app["downloads"][item]["url"] = eval(app["downloads"][item]["url"])
 	if "eval_scripts" in app and app["eval_scripts"]:
 		if "scripts" in app:
 			for script in app["scripts"]:
 				for function in app["scripts"][script]:
-					if function["type"] == "downloadFile" and type(function["file"]) == str:
+					if function["type"] == "downloadFile" and isinstance(function["file"], str):
 						function["file"] = eval(function["file"])
 	if "eval_notes_md" in app and app["eval_notes_md"]:
 		if "update_notes_md" in app:
 			app["update_notes_md"] = eval(app["update_notes_md"])
 			if "update_notes" not in app:
-				app["update_notes"] = api_session.format_markdown(app["update_notes_md"], mode="gfm" if "github" in app else "markdown",
-													 			  context=app["github"] if "github" in app else None)
+				app["update_notes"] = api_session.format_markdown(
+					app["update_notes_md"], mode="gfm" if "github" in app else "markdown",
+					context=app["github"] if "github" in app else None)
 
 	# If no markdown notes, generate from HTML
 	if "update_notes_md" not in app and "update_notes" in app:
@@ -698,9 +707,9 @@ def process_app_entry(app: Dict[str, Any], fp: str, icon_idx: int, api_session: 
 
 	# Format update notes with GitHub's API
 	if "update_notes_md" in app and "update_notes" not in app:
-		app["update_notes"] = github_api.format_markdown(app["update_notes_md"],
-												   		 mode="gfm" if "github" in app else "markdown",
-												   		 context=app["github"] if "github" in app else None)
+		app["update_notes"] = api_session.format_markdown(
+			app["update_notes_md"], mode="gfm" if "github" in app else "markdown",
+			context=app["github"] if "github" in app else None)
 
 	# Set LLM usage
 	if "llm_generation" not in app:
@@ -800,7 +809,6 @@ def process_app_entry(app: Dict[str, Any], fp: str, icon_idx: int, api_session: 
 
 			iconIndex += 1
 
-
 	# Darken color to a maximum of 50% brightness
 	if "color_bg" not in app and "color" in app:
 		hsv = list(rgb_to_hsv(*[int(x, 16) / 255 for x in re.findall("#(..)(..)(..)", app["color"])[0]]))
@@ -887,15 +895,16 @@ class GitAPI:
 		self.github = requests.Session()
 		self.codeberg = requests.Session()
 
-		github_headers = {"Accept": "application/vnd.github+json",
-					  	  "X-GitHub-Api-Version": "2022-11-28"}
+		github_headers = {
+			"Accept": "application/vnd.github+json",
+			"X-GitHub-Api-Version": "2022-11-28"
+		}
 		if github_token:
 			github_headers["Authorization"] = f"Bearer {github_token}"
 		self.github.headers.update(github_headers)
 
 		if codeberg_token:
 			self.codeberg.headers.update({"Authorization": codeberg_token})
-
 
 	@functools.cache
 	def get_username(self, username: str):
@@ -1145,7 +1154,6 @@ def process_from_folder(sourceFolder: pathlib.Path, ghToken: str, cbToken: str, 
 				if sheet == 0 and BG_IMAGE:
 					file.write(f'"{BG_IMAGE}"\n')
 
-
 				start = max(sheet * ICONS_PER_SHEET, 1 if BG_IMAGE else 0)
 				end = min((sheet + 1) * ICONS_PER_SHEET, iconIndex)
 				for i in range(start, end):
@@ -1155,7 +1163,9 @@ def process_from_folder(sourceFolder: pathlib.Path, ghToken: str, cbToken: str, 
 			system(f"tex3ds -i {infile} -o {outfile}")
 
 	# Write UniStore and metadata
-	unistore.save(DOCS_DIR.joinpath("unistore", "universal-db.unistore"), DOCS_DIR.joinpath("unistore", "universal-db-info.json"))
+	unistore.save(
+		DOCS_DIR.joinpath("unistore", "universal-db.unistore"),
+		DOCS_DIR.joinpath("unistore", "universal-db-info.json"))
 
 	# Write output file
 	with DOCS_DIR.joinpath("data", "full.json").open("w", encoding="utf8") as file:
@@ -1166,8 +1176,9 @@ def check_for_docs_dir(path: str) -> pathlib.Path:
 	docs_path = pathlib.Path(path)
 	exists = docs_path.exists()
 	if not exists:
-		docs_path = click.prompt(text="Unable to find the docs directory, please type a directory in.\nControl-C to cancel this!",
-								 type=click.Path(exists=True, file_okay=False))
+		docs_path = click.prompt(
+			text="Unable to find the docs directory, please type a directory in.\nControl-C to cancel this!",
+			type=click.Path(exists=True, file_okay=False))
 
 	return docs_path
 
@@ -1188,14 +1199,18 @@ def main_entry_group():
 
 
 @main_entry_group.command(name="all")
-@click.argument("source", default=str(SCRIPT_DIR / ("apps")), type=click.Path(exists=True, file_okay=False)) #  help="The folder to find apps in")
-@click.argument("docs", default=str(SCRIPT_DIR.parent / "docs"), type=click.Path(file_okay=False)) #  help="The location to output documentation to")
+@click.argument("source", default=str(SCRIPT_DIR / ("apps")), type=click.Path(exists=True, file_okay=False))  # help="The folder to find apps in")
+@click.argument("docs", default=str(SCRIPT_DIR.parent / "docs"), type=click.Path(file_okay=False))  # help="The location to output documentation to")
 @click.option("--background", "-b", type=click.Path(exists=True, resolve_path=True), help="Background image for UU")
 @click.option("--github-token", "-t", help="A GitHub API token", envvar="TOKEN")
 @click.option("--codeberg-token", "-c", help="A Codeberg API token", envvar="CODEBERG_TOKEN")
-@click.option("--priority", "-p", is_flag=True, default=False, help="Skips apps that are not updated within the last 30 days")
+@click.option(
+	"--priority", "-p", is_flag=True, default=False,
+	help="Skips apps that are not updated within the last 30 days")
 @click.option("--error-webhook", "-er", type=str, envvar="WEBHOOK_URL", default=None)
-def all_command(source: str, docs: str, background: str, github_token: str, codeberg_token: str, priority: bool, error_webhook: str):
+def all_command(
+		source: str, docs: str, background: str, github_token: str,
+		codeberg_token: str, priority: bool, error_webhook: str):
 	"""Processes every app in a given directory"""
 	docs_path = check_for_docs_dir(docs)
 	global DOCS_DIR
@@ -1258,7 +1273,10 @@ def app_test(apps: TextIO, github_token: Optional[str], codeberg_token: Optional
 			for unique_id in content["unique_ids"]:
 				conflict = tid_check(unique_id)
 				if conflict:
-					click.secho(f"Warning: Unique ID 0x{unique_id:05X} conflicts with {conflict}!!", fg="red")
+					click.secho(
+						f"Warning: Unique ID 0x{unique_id:05X} conflicts with {conflict}!!",
+						fg="red")
+
 
 if __name__ == "__main__":
 	main_entry_group()

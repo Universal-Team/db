@@ -64,6 +64,7 @@ def to_friendly_bytes(bytes: int) -> str:
 	else:
 		return f"{bytes // (1 << 30)} GiB"
 
+
 def format_source_path(path):
 	"""Formats a source path for installation instructions"""
 
@@ -77,6 +78,7 @@ def format_source_path(path):
 		source = f"<code>{source}</code>"
 
 	return source
+
 
 def format_destination_path(path):
 	"""Formats a destination path for installation instructions"""
@@ -93,6 +95,7 @@ def format_destination_path(path):
 		dest = f"<code>{dest}</code> on your SD card"
 
 	return dest
+
 
 def create_installation_instructions(script):
 	"""Creates HTML installation instructions based on a Universal-Updater script"""
@@ -119,7 +122,7 @@ def create_installation_instructions(script):
 				instructions += f"<li>Download <code>{file}</code> to {format_destination_path(output)}</li>\n"
 
 		elif step["type"] == "exit":
-			instructions += f"<li>You're done!</li>\n"
+			instructions += "<li>You're done!</li>\n"
 
 		elif step["type"] == "extractFile":
 			file = step["file"].replace("/", "")
@@ -160,7 +163,7 @@ def create_installation_instructions(script):
 
 	if len(deferedSteps) > 0:
 		i += 1
-		instructions += f"<li>Insert your SD card back into your 3DS and turn it on</li>\n"
+		instructions += "<li>Insert your SD card back into your 3DS and turn it on</li>\n"
 
 		for step in deferedSteps:
 			i += 1

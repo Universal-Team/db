@@ -32,7 +32,7 @@ def img2tdx(tds, tdx, header=None, imgPath="."):
 
 	gritArgs = "-ftr -fh!"
 
-	if type(tds) == TextIOWrapper:
+	if isinstance(tds, TextIOWrapper):
 		paths = tds.read().split("\n")
 		tdsPath = path.dirname(tds.name)
 	else:
