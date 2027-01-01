@@ -12,7 +12,7 @@ download_filter: 3ds
 download_page: https://github.com/nzp-team/nzportable/releases
 downloads:
   nzportable-3ds.zip:
-    size: 73315772
+    size: 73304210
     size_str: 69 MiB
     url: https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-3ds.zip
 github: nzp-team/nzportable
@@ -47,8 +47,6 @@ update_notes: '<p dir="auto">This is a nightly generated automagically. Nightlie
   Changes in the following areas have been made since the last nightly:</p>
 
   <ul dir="auto">
-
-  <li>QuakeC (Game Code)</li>
 
   <li>Vril (Engine)</li>
 
@@ -141,9 +139,9 @@ update_notes: '<p dir="auto">This is a nightly generated automagically. Nightlie
   </li>
 
   </ul>'
-updated: '2026-12-24T14:47:20Z'
+updated: '2027-01-01T02:09:28Z'
 version: nightly
-version_title: 2.0.0-indev+20261224144452
+version_title: 2.0.0-indev+20270101020649
 website: https://github.com/nzp-team/nzportable
 ---
 A Quake-based "demake" of the 'Nazi Zombies' mode from Call of Duty: World at War.
