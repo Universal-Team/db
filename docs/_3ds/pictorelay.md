@@ -10,9 +10,9 @@ description: Real online PictoChat between DS, 3DS, PC and Mobile
 download_page: https://github.com/ShinMikite/PictoRelay-3DS/releases
 downloads:
   PictoRelay.cia:
-    size: 14291904
+    size: 14312384
     size_str: 13 MiB
-    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.13/PictoRelay.cia
+    url: https://github.com/ShinMikite/PictoRelay-3DS/releases/download/v1.7.14/PictoRelay.cia
 github: ShinMikite/PictoRelay-3DS
 icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
@@ -21,7 +21,7 @@ layout: app
 llm_generation: 'yes'
 qr:
   PictoRelay.cia: https://db.universal-team.net/assets/images/qr/pictorelay-cia.png
-recent_releases: 4
+recent_releases: 5
 release_is_git: false
 source: https://github.com/ShinMikite/PictoRelay-3DS
 stars: 6
@@ -34,22 +34,22 @@ update_notes: '<p dir="auto"><strong>What''s New?</strong></p>
 
   <ul dir="auto">
 
-  <li>Supporter icon on room select</li>
+  <li>Mural timelapse</li>
 
-  <li>Smoother mural drawing</li>
+  <li>Museum keyboard Send and Clear buttons</li>
 
-  <li>Mural controls shown as it opens</li>
+  <li>Museum keys respond to touch</li>
 
-  <li>Smoother bottom screen</li>
+  <li>Button to reopen the announcement</li>
 
-  <li>Fixed a crash opening the museum</li>
+  <li>Polls</li>
 
   <li>Bugfixes</li>
 
   </ul>'
-updated: '2026-12-31T02:39:02Z'
-version: v1.7.13
-version_title: v1.7.13
+updated: '2027-01-01T21:22:25Z'
+version: v1.7.14
+version_title: v1.7.14
 website: https://pictorelay.com/3ds
 ---
 **Features:**
