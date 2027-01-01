@@ -234,10 +234,10 @@ def handle_gbatemp_app(r, app: Dict[str, Any]):
 	return app
 
 
-def handle_github_app(github: GitHubAPI, app: Dict[str, Any]):
-	api = github.session.get(f"https://api.github.com/repos/{app['github']}").json()
+def handle_github_app(api_session: GitAPI, app: Dict[str, Any]):
+	api = api_session.github.get(f"https://api.github.com/repos/{app['github']}").json()
 	assert "message" not in api, app["github"] + " API Error: " + api["message"]
-	releases = github.session.get(f"https://api.github.com/repos/{app['github']}/releases").json()
+	releases = api_session.github.get(f"https://api.github.com/repos/{app['github']}/releases").json()
 	assert "message" not in releases, app["github"] + " API Error: " + releases["message"]
 	release = None
 	prerelease = None
@@ -256,7 +256,7 @@ def handle_github_app(github: GitHubAPI, app: Dict[str, Any]):
 
 	# If no actual release found on page 1, try /latest
 	if not release:
-		release = github.session.get(f"https://api.github.com/repos/{app['github']}/releases/latest").json()
+		release = api_session.github.get(f"https://api.github.com/repos/{app['github']}/releases/latest").json()
 		if "message" in release and release["message"] == "Not Found":
 			release = None
 
@@ -264,7 +264,7 @@ def handle_github_app(github: GitHubAPI, app: Dict[str, Any]):
 		app["title"] = api["name"]
 
 	if "author" not in app:
-		username = github.get_username(api['owner']['login'])
+		username = api_session.get_username(api['owner']['login'])
 		app["author"] = username
 
 	if "description" not in app and api["description"] != "" and api["description"] is not None:
@@ -310,7 +310,7 @@ def handle_github_app(github: GitHubAPI, app: Dict[str, Any]):
 
 		if "update_notes" not in app and release["body"] != "" and release["body"] is not None:
 			app["update_notes_md"] = release["body"].replace("\r\n", "\n")
-			app["update_notes"] = github.format_markdown(release["body"], mode="gfm", context=app["github"])
+			app["update_notes"] = api_session.format_markdown(release["body"], mode="gfm", context=app["github"])
 			app["update_notes"] = re.sub(r'https:\/\/private-user-images.githubusercontent.com\/\d+\/\d+-([\da-f\-]{36})[^"]*', r'https://github.com/user-attachments/assets/\1', app["update_notes"])
 
 		if "updated" not in app:
@@ -358,7 +358,7 @@ def handle_github_app(github: GitHubAPI, app: Dict[str, Any]):
 
 			if "update_notes" not in app["prerelease"] and prerelease["body"] != "" and prerelease["body"] is not None:
 				app["prerelease"]["update_notes_md"] = prerelease["body"].replace("\r\n", "\n")
-				app["prerelease"]["update_notes"] = github.format_markdown(prerelease["body"], mode="gfm",
+				app["prerelease"]["update_notes"] = api_session.format_markdown(prerelease["body"], mode="gfm",
 															   context=app["github"])
 				app["prerelease"]["update_notes"] = re.sub(r'<a target="_blank" rel="noopener noreferrer" href="https:\/\/private-user-images.githubusercontent\.com.*?<\/a>', "", app["prerelease"]["update_notes"])
 
@@ -380,7 +380,7 @@ def handle_github_app(github: GitHubAPI, app: Dict[str, Any]):
 	return app
 
 
-def handle_gitlab_app(github: GitHubAPI, app: Dict[str, Any]):
+def handle_gitlab_app(api_session: GitAPI, app: Dict[str, Any]):
 	gitlab_id = app["gitlab"].replace('/', '%2F')
 	host = "https://" + app.get("gitlab_host", "gitlab.com")
 	repo = requests.get(f"{host}/api/v4/projects/{gitlab_id}?license=true").json()
@@ -423,7 +423,7 @@ def handle_gitlab_app(github: GitHubAPI, app: Dict[str, Any]):
 			if "description_html" in release:
 				app["update_notes"] = release["description_html"].replace("\r\n", "\n")
 			else:
-				app["update_notes"] = github.format_markdown(release["description"], mode="markdown")
+				app["update_notes"] = api_session.format_markdown(release["description"], mode="markdown")
 
 		if "updated" not in app:
 			app["updated"] = release["released_at"]
@@ -439,10 +439,12 @@ def handle_gitlab_app(github: GitHubAPI, app: Dict[str, Any]):
 	return app
 
 
-def handle_forgejo_app(github: GitHubAPI, app: Dict[str, Any]):
+def handle_forgejo_app(api_session: GitAPI, app: Dict[str, Any]):
+	get = api_session.codeberg.get if app["forgejo_host"] == "codeberg.org" else requests.get
+
 	host = "https://" + app["forgejo_host"]
-	repo = requests.get(f"{host}/api/v1/repos/{app['forgejo']}").json()
-	releases = requests.get(f"{host}/api/v1/repos/{app['forgejo']}/releases").json()
+	repo = get(f"{host}/api/v1/repos/{app['forgejo']}").json()
+	releases = get(f"{host}/api/v1/repos/{app['forgejo']}/releases").json()
 
 	release = None
 	prerelease = None
@@ -461,7 +463,7 @@ def handle_forgejo_app(github: GitHubAPI, app: Dict[str, Any]):
 
 	# If no actual release found on page 1, try /latest
 	if not release:
-		release = requests.get(f"{host}/api/v1/repos/{app['forgejo']}/releases/latest").json()
+		release = get(f"{host}/api/v1/repos/{app['forgejo']}/releases/latest").json()
 		if "message" in release and release["message"] == "not found":
 			release = None
 
@@ -507,7 +509,7 @@ def handle_forgejo_app(github: GitHubAPI, app: Dict[str, Any]):
 
 		if "update_notes" not in app and release["body"] != "" and release["body"] is not None:
 			app["update_notes_md"] = release["body"].replace("\r\n", "\n")
-			app["update_notes"] = github.format_markdown(release["body"], mode="markdown")
+			app["update_notes"] = api_session.format_markdown(release["body"], mode="markdown")
 
 		if "updated" not in app:
 			app["updated"] = parser.parse(release["published_at"]).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -555,7 +557,7 @@ def handle_forgejo_app(github: GitHubAPI, app: Dict[str, Any]):
 
 			if "update_notes" not in app["prerelease"] and prerelease["body"]:
 				app["prerelease"]["update_notes_md"] = prerelease["body"].replace("\r\n", "\n")
-				app["prerelease"]["update_notes"] = github.format_markdown(prerelease["body"], mode="markdown")
+				app["prerelease"]["update_notes"] = api_session.format_markdown(prerelease["body"], mode="markdown")
 
 				if "update_notes" not in app:
 					app["update_notes_md"] = app["prerelease"]["update_notes_md"]
@@ -660,7 +662,7 @@ def create_error_report(e, app_name, webhook: discord.SyncWebhook):
 	webhook.send(embeds=[embed])
 
 
-def fetch_app_data(app: Dict[str, Any], github_session: GitHubAPI):
+def fetch_app_data(app: Dict[str, Any], api_session: GitAPI):
 	# GBATemp is deprecated.
 	# if "gbatemp" in app:
 	# click.echo("GBAtemp Download Center")
@@ -677,15 +679,15 @@ def fetch_app_data(app: Dict[str, Any], github_session: GitHubAPI):
 
 	if "github" in app:
 		click.echo(f'GitHub -- {app["github"]}')
-		app = handle_github_app(github_session, app)
+		app = handle_github_app(api_session, app)
 
 	if "gitlab" in app:
 		click.echo(f'GitLab -- {app["gitlab"]}')
-		app = handle_gitlab_app(github_session, app)
+		app = handle_gitlab_app(api_session, app)
 
 	if "forgejo" in app:
 		click.echo(f'Forgejo -- {app["forgejo"]}')
-		app = handle_forgejo_app(github_session, app)
+		app = handle_forgejo_app(api_session, app)
 
 	return app
 
@@ -696,14 +698,14 @@ class FetchAppDataError(Exception):
 		self.inner = inner
 
 
-def process_app_entry(app: Dict[str, Any], fp: str, icon_idx: int, github_api: GitHubAPI, old_data,
+def process_app_entry(app: Dict[str, Any], fp: str, icon_idx: int, api_session: GitAPI, old_data,
 					  *, webhook=None) -> Optional[Tuple[Dict[str, Any], int]]:
 	iconIndex = icon_idx
 	app["stars"] = 0
 	oldData = old_data
 
 	try:
-		app = fetch_app_data(app, github_api)
+		app = fetch_app_data(app, api_session)
 	except Exception as e:
 		trace = format_traceback(e)
 		if webhook:
@@ -737,8 +739,8 @@ def process_app_entry(app: Dict[str, Any], fp: str, icon_idx: int, github_api: G
 		if "update_notes_md" in app:
 			app["update_notes_md"] = eval(app["update_notes_md"])
 			if "update_notes" not in app:
-				app["update_notes"] = github_api.format_markdown(app["update_notes_md"], mode="gfm" if "github" in app else "markdown",
-													 			 context=app["github"] if "github" in app else None)
+				app["update_notes"] = api_session.format_markdown(app["update_notes_md"], mode="gfm" if "github" in app else "markdown",
+													 			  context=app["github"] if "github" in app else None)
 
 	# If no markdown notes, generate from HTML
 	if "update_notes_md" not in app and "update_notes" in app:
@@ -935,19 +937,24 @@ def process_app_entry(app: Dict[str, Any], fp: str, icon_idx: int, github_api: G
 	return app, iconIndex
 
 
-class GitHubAPI:
-	def __init__(self, *, token=None):
-		self.session = requests.Session()
+class GitAPI:
+	def __init__(self, *, github_token=None, codeberg_token=None):
+		self.github = requests.Session()
+		self.codeberg = requests.Session()
 
 		github_headers = {"Accept": "application/vnd.github+json",
 					  	  "X-GitHub-Api-Version": "2022-11-28"}
-		if token:
-			github_headers["Authorization"] = f"Bearer {token}"
-		self.session.headers.update(github_headers)
+		if github_token:
+			github_headers["Authorization"] = f"Bearer {github_token}"
+		self.github.headers.update(github_headers)
+
+		if codeberg_token:
+			self.codeberg.headers.update({"Authorization": codeberg_token})
+
 
 	@functools.cache
 	def get_username(self, username: str):
-		resp = self.session.get(f"https://api.github.com/users/{username}")
+		resp = self.github.get(f"https://api.github.com/users/{username}")
 		if resp.status_code != 200:
 			resp.raise_for_status()
 			return
@@ -961,14 +968,14 @@ class GitHubAPI:
 		if context:
 			data['context'] = context
 
-		resp = self.session.post("https://api.github.com/markdown", json=data)
+		resp = self.github.post("https://api.github.com/markdown", json=data)
 		if resp.status_code != 200:
 			resp.raise_for_status()
 
 		return resp.text
 
 
-def process_from_folder(sourceFolder: pathlib.Path, ghToken: str, webhook_url: str) -> None:
+def process_from_folder(sourceFolder: pathlib.Path, ghToken: str, cbToken: str, webhook_url: str) -> None:
 	# Load app list json
 	source: List[Tuple[str, Dict[str, Any]]] = []
 	for item in sourceFolder.iterdir():
@@ -983,7 +990,7 @@ def process_from_folder(sourceFolder: pathlib.Path, ghToken: str, webhook_url: s
 
 	output = []
 	iconIndex = 1 if BG_IMAGE else 0
-	github = GitHubAPI(token=ghToken)
+	api_session = GitAPI(github_token=ghToken, codeberg_token=cbToken)
 
 	unistore = UniStore(
 		"Universal-DB",
@@ -1017,7 +1024,7 @@ def process_from_folder(sourceFolder: pathlib.Path, ghToken: str, webhook_url: s
 
 		if doUpdate:
 			try:
-				app, iconIndex = process_app_entry(app, fp, iconIndex, github, oldData, webhook=webhook)
+				app, iconIndex = process_app_entry(app, fp, iconIndex, api_session, oldData, webhook=webhook)
 			except FetchAppDataError:
 				continue
 			except Exception as e:
@@ -1240,9 +1247,10 @@ def main_entry_group():
 @click.argument("docs", default=str(SCRIPT_DIR.parent / "docs"), type=click.Path(file_okay=False)) #  help="The location to output documentation to")
 @click.option("--background", "-b", type=click.Path(exists=True, resolve_path=True), help="Background image for UU")
 @click.option("--github-token", "-t", help="A GitHub API token", envvar="TOKEN")
+@click.option("--codeberg-token", "-c", help="A Codeberg API token", envvar="CODEBERG_TOKEN")
 @click.option("--priority", "-p", is_flag=True, default=False, help="Skips apps that are not updated within the last 30 days")
 @click.option("--error-webhook", "-er", type=str, envvar="WEBHOOK_URL", default=None)
-def all_command(source: str, docs: str, background: str, github_token: str, priority: bool, error_webhook: str):
+def all_command(source: str, docs: str, background: str, github_token: str, codeberg_token: str, priority: bool, error_webhook: str):
 	"""Processes every app in a given directory"""
 	docs_path = check_for_docs_dir(docs)
 	global DOCS_DIR
@@ -1260,7 +1268,7 @@ def all_command(source: str, docs: str, background: str, github_token: str, prio
 	click.echo(f"Docs: {docs_path.resolve()}")
 	click.echo(f"Background image: {BG_IMAGE}")
 	click.echo(f"Priority Mode: {PRIORITY_MODE}")
-	process_from_folder(source_path, github_token, error_webhook)
+	process_from_folder(source_path, github_token, codeberg_token, error_webhook)
 
 
 @main_entry_group.command()
@@ -1277,10 +1285,11 @@ def gen_retroarch(docs):
 @main_entry_group.command()
 @click.argument("apps", type=click.File(mode="r"), nargs=-1)
 @click.option("--github-token", "-t", help="A GitHub API token", envvar="TOKEN")
+@click.option("--codeberg-token", "-c", help="A Codeberg API token", envvar="CODEBERG_TOKEN")
 @click.option("--docs", default=str(SCRIPT_DIR.parent / "docs"), type=click.Path(file_okay=False))
-def app_test(apps: TextIO, github_token: Optional[str], docs: str):
+def app_test(apps: TextIO, github_token: Optional[str], codeberg_token: Optional[str], docs: str):
 	"""Tests individual apps if it is fetchable and workable with for UDB"""
-	api = GitHubAPI(token=github_token)
+	api = GitAPI(github_token=github_token, codeberg_token=codeberg_token)
 	docs_path = check_for_docs_dir(docs)
 	global DOCS_DIR
 	DOCS_DIR = docs_path
