@@ -27,6 +27,7 @@ preinstall_message: 'Requires a legally obtained Metroid: Zero Mission GBA ROM (
   USA or JAP) in sdmc:/3ds/Metroid Zero Mission 3DS/.'
 qr:
   mzm-3ds-v0.9.2.cia: https://db.universal-team.net/assets/images/qr/mzm-3ds-v0-9-2-cia.png
+recent_releases: 0
 screenshots:
 - description: Bottom map
   url: https://db.universal-team.net/assets/images/screenshots/metroid-zero-mission-3ds/bottom-map.png

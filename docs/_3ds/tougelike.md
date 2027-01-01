@@ -28,6 +28,7 @@ license_name: Other
 llm_generation: 'yes'
 qr:
   tougelike.cia: https://db.universal-team.net/assets/images/qr/tougelike-cia.png
+recent_releases: 1
 screenshots:
 - description: 01_title screen
   url: https://db.universal-team.net/assets/images/screenshots/tougelike/01_title-screen.png

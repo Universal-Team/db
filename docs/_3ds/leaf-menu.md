@@ -22,6 +22,7 @@ layout: app
 license: PolyForm-Noncommercial-1.0.0
 license_name: PolyForm Noncommercial License 1.0.0
 llm_generation: minor
+recent_releases: 3
 source: https://github.com/RedShyGuy/leaf-menu
 stars: 7
 systems:

@@ -20,6 +20,7 @@ layout: app
 license: gpl-2.0
 license_name: GNU General Public License v2.0
 llm_generation: 'yes'
+recent_releases: 4
 source: https://github.com/xPsycho999/freeciv3ds
 stars: 3
 systems:

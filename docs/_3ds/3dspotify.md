@@ -27,6 +27,7 @@ license_name: Apache License 2.0
 llm_generation: 'yes'
 qr:
   3DSpotify.cia: https://db.universal-team.net/assets/images/qr/3dspotify-cia.png
+recent_releases: 2
 screenshots:
 - description: Playing
   url: https://db.universal-team.net/assets/images/screenshots/3dspotify/playing.png

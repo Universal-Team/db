@@ -26,6 +26,7 @@ preinstall_message: 'Attention: New 3DS ONLY. You need your own game files of th
   needs the file dspfirm.cdc which goes into the 3ds folder itself.'
 qr:
   sarecomp3ds.cia: https://db.universal-team.net/assets/images/qr/sarecomp3ds-cia.png
+recent_releases: 3
 source: https://github.com/EthanB100/SARecomp3DS
 stars: 28
 systems:

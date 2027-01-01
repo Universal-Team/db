@@ -25,6 +25,7 @@ layout: app
 llm_generation: unknown
 qr:
   aurorachat.cia: https://db.universal-team.net/assets/images/qr/aurorachat-cia.png
+recent_releases: 0
 source: https://github.com/googtendo/aurorachat-3ds
 stars: 1
 systems:

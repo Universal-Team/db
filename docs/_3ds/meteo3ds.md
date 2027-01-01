@@ -29,6 +29,7 @@ license_name: GNU General Public License v3.0
 llm_generation: 'yes'
 qr:
   Meteo3DS.cia: https://db.universal-team.net/assets/images/qr/meteo3ds-cia.png
+recent_releases: 0
 source: https://github.com/xPsycho999/Meteo3DS
 stars: 6
 systems:

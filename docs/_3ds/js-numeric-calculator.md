@@ -36,6 +36,7 @@ license_name: MIT License
 llm_generation: minor
 qr:
   3ds-Jnumcalc-1.1.0-3ds.cia: https://db.universal-team.net/assets/images/qr/3ds-jnumcalc-1-1-0-3ds-cia.png
+recent_releases: 0
 source: https://github.com/Jaludex/3ds-Jnumcalc
 stars: 2
 systems:

@@ -27,6 +27,7 @@ preinstall_message: Requires Data.rsdk from your own copy of Sonic Mania in sdmc
   Mania 3DS/.
 qr:
   sonic-mania-3ds-v0.5.21.cia: https://db.universal-team.net/assets/images/qr/sonic-mania-3ds-v0-5-21-cia.png
+recent_releases: 5
 source: https://github.com/tinaut1986/RSDKv5-Decompilation
 stars: 59
 systems:

@@ -25,6 +25,7 @@ license_name: GNU General Public License v3.0
 llm_generation: 'yes'
 qr:
   topos.cia: https://db.universal-team.net/assets/images/qr/topos-cia.png
+recent_releases: 0
 source: https://github.com/mockmodular/topos_3ds-video-player
 stars: 27
 systems:

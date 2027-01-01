@@ -29,6 +29,7 @@ license_name: GNU General Public License v2.0
 llm_generation: 'yes'
 qr:
   BreadBox.cia: https://db.universal-team.net/assets/images/qr/breadbox-cia.png
+recent_releases: 1
 source: https://github.com/BreadChaser/BreadBox
 stars: 46
 systems:

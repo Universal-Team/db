@@ -36,6 +36,7 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   sysmon-3ds.cia: https://db.universal-team.net/assets/images/qr/sysmon-3ds-cia.png
+recent_releases: 1
 screenshots:
 - description: Sysmon
   url: https://db.universal-team.net/assets/images/screenshots/sysmon/sysmon.png

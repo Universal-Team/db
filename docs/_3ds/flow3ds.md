@@ -28,6 +28,7 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   flowfree3ds.cia: https://db.universal-team.net/assets/images/qr/flowfree3ds-cia.png
+recent_releases: 0
 source: https://github.com/xpxcd-14/flow3ds
 stars: 2
 systems:

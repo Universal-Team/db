@@ -25,6 +25,7 @@ layout: app
 llm_generation: 'yes'
 qr:
   3ds-ua-hub-1.6.0.cia: https://db.universal-team.net/assets/images/qr/3ds-ua-hub-1-6-0-cia.png
+recent_releases: 5
 source: https://github.com/BolgarMaxym97/3ds-ua-hub
 stars: 5
 systems:

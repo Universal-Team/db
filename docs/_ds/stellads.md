@@ -41,6 +41,7 @@ license_name: GNU General Public License v2.0
 llm_generation: unknown
 qr:
   StellaDS.nds: https://db.universal-team.net/assets/images/qr/stellads-nds.png
+recent_releases: 1
 source: https://github.com/wavemotion-dave/StellaDS
 stars: 55
 systems:

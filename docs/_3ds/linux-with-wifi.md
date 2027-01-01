@@ -24,6 +24,7 @@ license_name: GNU General Public License v2.0
 llm_generation: 'yes'
 preinstall_message: before first boot launch godmode, press home button, go to lua
   scripts and select WifiFirmwareForLinux
+recent_releases: 1
 source: https://github.com/KrisTheDog/3ds-linux-wifi
 stars: 1
 systems:

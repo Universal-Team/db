@@ -36,6 +36,7 @@ nightly:
   downloads:
     thextech-3ds-main.zip:
       url: https://builds.wohlsoft.ru/3ds/thextech-3ds-main.zip
+recent_releases: 0
 screenshots:
 - description: Editor
   url: https://db.universal-team.net/assets/images/screenshots/thextech/editor.png

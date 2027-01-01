@@ -20,6 +20,7 @@ image: https://raw.githubusercontent.com/FluBBaOfWard/NitroSwan/main/logo.png
 image_length: 38554
 layout: app
 llm_generation: unknown
+recent_releases: 0
 source: https://github.com/FluBBaOfWard/NitroSwan
 stars: 78
 systems:

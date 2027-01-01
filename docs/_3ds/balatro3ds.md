@@ -28,6 +28,7 @@ license_name: GNU General Public License v3.0
 llm_generation: unknown
 qr:
   Balatro.cia: https://db.universal-team.net/assets/images/qr/balatro-cia.png
+recent_releases: 0
 source: https://github.com/idkhan/Balatro3DS
 stars: 252
 systems:

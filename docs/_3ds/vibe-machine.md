@@ -37,6 +37,7 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   vibe-machine.cia: https://db.universal-team.net/assets/images/qr/vibe-machine-cia.png
+recent_releases: 2
 source: https://github.com/noble1911/vibe-machine
 stars: 3
 systems:

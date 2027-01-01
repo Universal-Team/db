@@ -24,6 +24,7 @@ license_name: GNU General Public License v3.0
 llm_generation: 'yes'
 qr:
   cart_flasher.nds: https://db.universal-team.net/assets/images/qr/cart_flasher-nds.png
+recent_releases: 1
 source: https://github.com/tasken/cart-flasher
 stars: 8
 systems:

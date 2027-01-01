@@ -26,6 +26,7 @@ layout: app
 license: gpl-3.0
 license_name: GNU General Public License v3.0
 llm_generation: 'yes'
+recent_releases: 3
 source: https://github.com/LiamTrader43/3ds-Achievements
 stars: 76
 systems:

@@ -30,6 +30,7 @@ preinstall_message: 'Потрібна Pretendo Network через Nimbus
   натисніть "Оновити базу", потім "Додати друзів".'
 qr:
   FriendAutoAddTool-1.1.0.cia: https://db.universal-team.net/assets/images/qr/friendautoaddtool-1-1-0-cia.png
+recent_releases: 1
 screenshots:
 - description: Adding friends
   url: https://db.universal-team.net/assets/images/screenshots/friend-auto-add-tool/adding-friends.png

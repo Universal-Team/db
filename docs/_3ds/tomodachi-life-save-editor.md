@@ -26,6 +26,7 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   TomodachiLife_3DS_SaveEditor.cia: https://db.universal-team.net/assets/images/qr/tomodachilife_3ds_saveeditor-cia.png
+recent_releases: 0
 source: https://github.com/kiyoshithekidd/TomodachiLife_3DS_SaveEditor
 stars: 11
 systems:

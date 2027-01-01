@@ -38,6 +38,7 @@ preinstall_message: Before launching, please put your converted game files in sd
   You can find the converter at https://github.com/ItsPoofy/th06-3ds.
 qr:
   th06.cia: https://db.universal-team.net/assets/images/qr/th06-cia.png
+recent_releases: 1
 source: https://github.com/ItsPoofy/th06-3ds
 stars: 20
 systems:

@@ -27,6 +27,7 @@ preinstall_message: You must provide your own legal dump of the US retail ROM (o
   the Uncensored ROM) at sdmc:/3ds/ConkerRecomp/CBFD.z64
 qr:
   conker-3ds-recomp-v0.3.2-r3.cia: https://db.universal-team.net/assets/images/qr/conker-3ds-recomp-v0-3-2-r3-cia.png
+recent_releases: 0
 source: https://github.com/Raihwy3/Conker3DSRecomp
 stars: 43
 systems:

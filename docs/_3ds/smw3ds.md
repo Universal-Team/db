@@ -28,6 +28,7 @@ license_name: Other
 llm_generation: 'yes'
 qr:
   smw3ds.cia: https://db.universal-team.net/assets/images/qr/smw3ds-cia.png
+recent_releases: 0
 screenshots:
 - description: Main map
   url: https://db.universal-team.net/assets/images/screenshots/smw3ds/main-map.png

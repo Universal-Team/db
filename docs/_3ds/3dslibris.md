@@ -44,6 +44,7 @@ llm_generation: 'yes'
 qr:
   3dslibris-debug.cia: https://db.universal-team.net/assets/images/qr/3dslibris-debug-cia.png
   3dslibris.cia: https://db.universal-team.net/assets/images/qr/3dslibris-cia.png
+recent_releases: 4
 screenshots:
 - description: Menu
   url: https://db.universal-team.net/assets/images/screenshots/3dslibris/menu.png

@@ -28,6 +28,7 @@ license_name: GNU General Public License v3.0
 llm_generation: 'yes'
 qr:
   VN3DS.cia: https://db.universal-team.net/assets/images/qr/vn3ds-cia.png
+recent_releases: 1
 source: https://github.com/Pedro8b/VN3DS
 stars: 4
 systems:

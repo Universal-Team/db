@@ -30,6 +30,7 @@ preinstall_message: You will need to provide your own copy of Touhou 6 (v1.02h) 
   place it in sd:/th06/ (See github for more detailed instructions)
 qr:
   th06-3ds-native.cia: https://db.universal-team.net/assets/images/qr/th06-3ds-native-cia.png
+recent_releases: 0
 source: https://github.com/Faveing2/th06-3ds-native
 stars: 10
 systems:

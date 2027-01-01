@@ -26,6 +26,7 @@ layout: app
 llm_generation: 'yes'
 qr:
   Themora.cia: https://db.universal-team.net/assets/images/qr/themora-cia.png
+recent_releases: 0
 source: https://github.com/ronokopl/Themora-3DS
 stars: 3
 systems:

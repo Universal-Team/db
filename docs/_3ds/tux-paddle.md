@@ -33,6 +33,7 @@ license_name: 'Main App: GNU Lesser General Public License v3.0 / MIT License / 
 llm_generation: 'no'
 qr:
   tuxpaddle.cia: https://db.universal-team.net/assets/images/qr/tuxpaddle-cia.png
+recent_releases: 1
 source: https://github.com/git-effl/Tux-Paddle
 stars: 0
 systems:

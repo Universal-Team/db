@@ -38,6 +38,7 @@ license_name: MIT License
 llm_generation: 'yes'
 qr:
   3ds-recorder.cia: https://db.universal-team.net/assets/images/qr/3ds-recorder-cia.png
+recent_releases: 1
 screenshots:
 - description: Download to a phone
   url: https://db.universal-team.net/assets/images/screenshots/3ds-recorder/download-to-a-phone.png

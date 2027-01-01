@@ -30,6 +30,7 @@ preinstall_message: Requires your own Super Metroid SNES ROM (Japan/USA; PAL and
   ROMs are rejected) in sdmc:/3ds/Super Metroid 3DS/.
 qr:
   sm-3ds.cia: https://db.universal-team.net/assets/images/qr/sm-3ds-cia.png
+recent_releases: 1
 screenshots:
 - description: Bottom items tracker
   url: https://db.universal-team.net/assets/images/screenshots/super-metroid-3ds/bottom-items-tracker.png

@@ -21,6 +21,7 @@ layout: app
 llm_generation: minor
 qr:
   ChatNow.cia: https://db.universal-team.net/assets/images/qr/chatnow-cia.png
+recent_releases: 1
 source: https://github.com/jamesrhg/chatnow
 stars: 4
 systems:

@@ -25,6 +25,7 @@ preinstall_message: 'The Doom 64 game files need to be generated with the WadGen
   before playing. Refer to the Quick Start section in the README for details:
 
   github.com/Computer-Freak-2004/doom64-3ds'
+recent_releases: 4
 screenshots:
 - description: 1_lvl1
   url: https://db.universal-team.net/assets/images/screenshots/doom-64-3ds/1_lvl1.png

@@ -32,6 +32,7 @@ license_name: Mozilla Public License 2.0
 llm_generation: minor
 qr:
   whats3ds.cia: https://db.universal-team.net/assets/images/qr/whats3ds-cia.png
+recent_releases: 1
 source: https://github.com/KaykCaputo/Whats3DS
 stars: 39
 systems:
