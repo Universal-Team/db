@@ -23,6 +23,7 @@ jobs:
     - name: Run generate.py
       env:
         TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        CODEBERG_TOKEN: ${{ secrets.CODEBERG_TOKEN }}
         WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
       run: |
         export PATH=$PATH:/opt/devkitpro/tools/bin
