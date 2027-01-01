@@ -11,7 +11,7 @@ layout: compress
 		<description>{{ site.description }}</description>
 		<lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
 		<language>en-us</language>
-		{% assign apps = site["3ds"] | uniq | sort: "updated" | reverse | where_exp: "item", "item.recent_releases < 3" %}
+		{% assign apps = site["3ds"] | uniq | sort: "updated" | reverse | where_exp: "item", "item.recent_releases < 3 and item.release_is_git != true" %}
 		{% for app in apps limit: 8 %}
 			<item>
 				{% if app.version == nil or app.version == "v1.0.0" %}

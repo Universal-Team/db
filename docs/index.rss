@@ -21,7 +21,7 @@ layout: compress
 				{% assign apps = apps | concat: t %}
 			{% endunless %}
 		{% endfor %}
-		{% assign apps = apps | sort: "updated" | reverse | where_exp: "item", "item.recent_releases < 3" %}
+		{% assign apps = apps | sort: "updated" | reverse | where_exp: "item", "item.recent_releases < 3 and item.release_is_git != true" %}
 		{% for app in apps limit: 8 %}
 			<item>
 				{% if app.version == nil or app.version == "v1.0.0" %}

@@ -312,6 +312,7 @@ def handle_github_app(api_session: GitAPI, app: Dict[str, Any]):
 
 		if "version" not in app:
 			app["version"] = release["tag_name"]
+			app["release_is_git"] = bool(re.match(r"^[a-zA-Z]+$", app["version"]))
 
 		if "version_title" not in app and release["name"] != "" and release["name"] is not None:
 			app["version_title"] = release["name"]
@@ -431,6 +432,7 @@ def handle_gitlab_app(api_session: GitAPI, app: Dict[str, Any]):
 
 		if "version" not in app:
 			app["version"] = release["tag_name"]
+			app["release_is_git"] = bool(re.match(r"^[a-zA-Z]+$", app["version"]))
 
 		if "version_title" not in app and release["name"] != "" and release["name"] is not None:
 			app["version_title"] = release["name"]
@@ -528,6 +530,7 @@ def handle_forgejo_app(api_session: GitAPI, app: Dict[str, Any]):
 
 		if "version" not in app:
 			app["version"] = release["tag_name"]
+			app["release_is_git"] = bool(re.match(r"^[a-zA-Z]+$", app["version"]))
 
 		if "version_title" not in app and release["name"]:
 			app["version_title"] = release["name"]
