@@ -1,0 +1,15 @@
+{
+  "github": "Gizmo564/superhot-3ds",
+  "systems": [
+    "3DS"
+  ],
+  "categories": [
+    "game"
+  ],
+  "title": "SUPERHOT 3DS",
+  "author": "SUPERHOT TEAM and Team Rocket",
+  "description": "A port of the PC game SUPERHOT for 3DS",
+  "icon": "https://raw.githubusercontent.com/Gizmo564/superhot-3ds/main/icon.png",
+  "image": "https://raw.githubusercontent.com/Gizmo564/superhot-3ds/main/banner.png",
+  "unique_ids": []
+}
