@@ -31,3 +31,4 @@ gem "csv", "~> 3.3.5"
 gem 'base64', '~> 0.1.0'
 gem 'erb', '~> 6.0'
 gem 'logger', '~> 1.7'
+gem 'bigdecimal', '~> 4.1.4'

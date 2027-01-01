@@ -19,7 +19,7 @@ import qrcode
 import requests
 import yaml
 from bs4 import BeautifulSoup
-from datetime import timezone
+from datetime import datetime, timezone
 from dateutil import parser
 from markdownify import markdownify
 from PIL import Image, ImageDraw, ImageFile
@@ -254,6 +254,14 @@ def handle_github_app(api_session: GitAPI, app: Dict[str, Any]):
 			if release:
 				break
 
+	# Check how many recent releases there are
+	app["recent_releases"] = 0
+	for r in releases:
+		publish_date = parser.parse(r["published_at"])
+		delta = datetime.now(timezone.utc) - publish_date
+		if delta.days < 8:
+			app["recent_releases"] += 1
+
 	# If no actual release found on page 1, try /latest
 	if not release:
 		release = api_session.github.get(f"https://api.github.com/repos/{app['github']}/releases/latest").json()
@@ -386,6 +394,15 @@ def handle_gitlab_app(api_session: GitAPI, app: Dict[str, Any]):
 	repo = requests.get(f"{host}/api/v4/projects/{gitlab_id}?license=true").json()
 	releases = requests.get(f"{host}/api/v4/projects/{gitlab_id}/releases?include_html_description=true").json()
 	release = releases[0]
+
+	# Check how many recent releases there are
+	app["recent_releases"] = 0
+	for r in releases:
+		publish_date = parser.parse(r["released_at"])
+		delta = datetime.now(timezone.utc) - publish_date
+		if delta.days < 8:
+			app["recent_releases"] += 1
+
 	if "title" not in app:
 		app["title"] = repo["name"]
 	if "author" not in app:
@@ -445,6 +462,14 @@ def handle_forgejo_app(api_session: GitAPI, app: Dict[str, Any]):
 	host = "https://" + app["forgejo_host"]
 	repo = get(f"{host}/api/v1/repos/{app['forgejo']}").json()
 	releases = get(f"{host}/api/v1/repos/{app['forgejo']}/releases").json()
+
+	# Check how many recent releases there are
+	app["recent_releases"] = 0
+	for r in releases:
+		publish_date = parser.parse(r["published_at"])
+		delta = datetime.now(timezone.utc) - publish_date
+		if delta.days < 8:
+			app["recent_releases"] += 1
 
 	release = None
 	prerelease = None
