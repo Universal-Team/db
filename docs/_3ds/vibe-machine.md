@@ -14,19 +14,19 @@ downloads:
   LICENSE:
     size: 1081
     size_str: 1 KiB
-    url: https://github.com/noble1911/vibe-machine/releases/download/v0.6.0/LICENSE
+    url: https://github.com/noble1911/vibe-machine/releases/download/v0.6.1/LICENSE
   LICENSE-AMY.txt:
     size: 1090
     size_str: 1 KiB
-    url: https://github.com/noble1911/vibe-machine/releases/download/v0.6.0/LICENSE-AMY.txt
+    url: https://github.com/noble1911/vibe-machine/releases/download/v0.6.1/LICENSE-AMY.txt
   vibe-machine.3dsx:
-    size: 5415388
+    size: 5427080
     size_str: 5 MiB
-    url: https://github.com/noble1911/vibe-machine/releases/download/v0.6.0/vibe-machine.3dsx
+    url: https://github.com/noble1911/vibe-machine/releases/download/v0.6.1/vibe-machine.3dsx
   vibe-machine.cia:
-    size: 5436352
+    size: 5444544
     size_str: 5 MiB
-    url: https://github.com/noble1911/vibe-machine/releases/download/v0.6.0/vibe-machine.cia
+    url: https://github.com/noble1911/vibe-machine/releases/download/v0.6.1/vibe-machine.cia
 github: noble1911/vibe-machine
 icon: https://raw.githubusercontent.com/noble1911/vibe-machine/main/cia/icon.png
 image: https://raw.githubusercontent.com/noble1911/vibe-machine/main/docs/images/banner.png
@@ -42,61 +42,44 @@ stars: 3
 systems:
 - 3DS
 title: vibe-machine
-update_notes: '<p dir="auto"><strong>Build a synth on your 3DS, then play it while
-  the beat runs.</strong> Open <strong>MY SYNTHS</strong> on the main menu, or pick
-  a part and go to <strong>SYNTH → page 2 → MINE → EDIT</strong>. Save your song first
-  if you want to keep its current sound. If no part uses a custom patch yet, the main
-  menu shortcut switches the current part to MINE.</p>
+update_notes: '<p dir="auto"><strong>Change octave with a tap, or put it on the 3DS
+  button you already reach for.</strong></p>
 
-  <p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/noble1911/vibe-machine/v0.6.0/docs/images/3ds-studio.png"><img
-  src="https://raw.githubusercontent.com/noble1911/vibe-machine/v0.6.0/docs/images/3ds-studio.png"
-  alt="NEON GROWL in the new 3DS editor" style="max-width: 100%;"></a></p>
+  <p dir="auto">On <strong>SOUND</strong>, use <strong>OCT +</strong> and <strong>OCT
+  −</strong> above MENU. The number between them shows your current shift from −3
+  to +3. The Circle Pad still works, and the arpeggiator keeps its own octave range.</p>
 
-  <h3 dir="auto">Try it</h3>
+  <p dir="auto"><a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/noble1911/vibe-machine/v0.6.1/docs/images/3ds-controls.png"><img
+  src="https://raw.githubusercontent.com/noble1911/vibe-machine/v0.6.1/docs/images/3ds-controls.png"
+  alt="The button guide on 3DS" style="max-width: 100%;"></a></p>
 
-  <ul dir="auto">
+  <h3 dir="auto">Try the new controls</h3>
 
-  <li>Pick one of 11 starting patches or hit <strong>DICE</strong>. Drag between sockets
-  to connect the creatures. <strong>UNDO</strong> lets you experiment.</li>
+  <ol dir="auto">
 
-  <li>Play with the D-pad and Y, B, A, X. Hold L for chords and sweep the large <strong>XY
-  PAD</strong> with the stylus.</li>
+  <li>Open <strong>MENU → CONTROLS</strong>. Press any of the 16 inputs to see its
+  job on the top screen. <strong>PLAY</strong>, <strong>SEQ</strong> and <strong>SAMPLE</strong>
+  show shortcuts for your layout.</li>
 
-  <li>Save your synth to the library, then save your song to keep it in the arrangement.
-  The 3DS and Android apps share the same <code class="notranslate">.vsy</code> synth
-  and <code class="notranslate">.vms</code> song formats.</li>
+  <li>Tap <strong>OCT +</strong>, then press <strong>A</strong>. Review both assignments
+  and tap <strong>SWAP</strong>. With the default layout, A now shifts up one octave
+  and Circle Pad Up plays key 7.</li>
 
-  </ul>
+  <li>Choose <strong>RESET</strong> to restore all the original bindings. The layout
+  is saved across songs. If you move PLAY, hold the new button to quit.</li>
 
-  <p dir="auto"><a href="https://noble1911.github.io/vibe-machine/manual.html#my-synths-on-3ds"
-  rel="nofollow">Build your first playable filter</a></p>
+  </ol>
 
-  <h3 dir="auto">More 3DS changes</h3>
+  <p dir="auto"><a href="https://noble1911.github.io/vibe-machine/manual.html#remap-3ds-controls"
+  rel="nofollow">See the controls guide</a></p>
 
-  <ul dir="auto">
+  <h3 dir="auto">Updating</h3>
 
-  <li>Hold L and tap the bar counter to zoom into half a bar. Use L or R to target
-  the synth or drums for dice and clear.</li>
-
-  <li>Move a selected SONG row left or right with the Circle Pad. Push up or down
-  to change its length.</li>
-
-  <li>Press L + R + SELECT to toggle the top-screen visualiser.</li>
-
-  <li>Faster DX7 rendering and improved audio buffering help keep chords and live
-  edits responsive. The <a href="https://github.com/noble1911/vibe-machine/tree/v0.6.0/tests/baselines/2026-12-31-3ds-studio7">original
-  3DS test</a> covered three screens with and without a backing track. The audio queue
-  stayed supplied across 23,421 blocks. Busy patches can still slow the visuals.</li>
-
-  </ul>
-
-  <p dir="auto">The 3DS now mixes and exports at 24,546 Hz. Bright sounds can be softer
-  in the high end. Android stays at 48 kHz.</p>
-
-  <h3 dir="auto">Install or update</h3>
+  <p dir="auto">This update focuses on the 3DS. Android retains its touch layout.
+  Existing songs and custom synths work without conversion.</p>
 
   <p dir="auto">Back up <code class="notranslate">sdmc:/3ds/vibe-machine/</code> before
-  updating. Existing saves work without conversion.</p>
+  updating.</p>
 
   <ul dir="auto">
 
@@ -112,14 +95,14 @@ update_notes: '<p dir="auto"><strong>Build a synth on your 3DS, then play it whi
 
   </ul>
 
-  <p dir="auto">On a 3DS, run <strong>DSP1</strong> once if you haven''t already done
+  <p dir="auto">On 3DS, run <strong>DSP1</strong> once if you haven''t already done
   so for sound.</p>
 
-  <p dir="auto"><a href="https://github.com/noble1911/vibe-machine/compare/v0.5.3...v0.6.0">Full
+  <p dir="auto"><a href="https://github.com/noble1911/vibe-machine/compare/v0.6.0...v0.6.1">Full
   change list</a></p>'
-updated: '2026-12-31T15:36:52Z'
-version: v0.6.0
-version_title: v0.6.0 - MY SYNTHS on 3DS
+updated: '2027-01-01T15:51:31Z'
+version: v0.6.1
+version_title: v0.6.1 - 3DS button guide, remapping and octave controls
 website: https://noble1911.github.io/vibe-machine/
 wiki: https://noble1911.github.io/vibe-machine/
 ---
