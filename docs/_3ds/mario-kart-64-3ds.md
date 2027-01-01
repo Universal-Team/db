@@ -102,7 +102,7 @@ prerelease:
 qr:
   mk64-3ds-v2.0.cia: https://db.universal-team.net/assets/images/qr/mk64-3ds-v2-0-cia.png
 source: https://github.com/EstebanPdN/mario-kart-64-3ds
-stars: 278
+stars: 279
 systems:
 - 3DS
 title: mario-kart-64-3ds
