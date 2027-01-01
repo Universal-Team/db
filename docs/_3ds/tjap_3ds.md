@@ -25,6 +25,7 @@ llm_generation: unknown
 qr:
   TJAP_3DS.cia: https://db.universal-team.net/assets/images/qr/tjap_3ds-cia.png
 recent_releases: 2
+release_is_git: false
 screenshots:
 - description: Gameplay 1
   url: https://db.universal-team.net/assets/images/screenshots/tjap_3ds/gameplay-1.png

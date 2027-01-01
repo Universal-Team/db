@@ -29,6 +29,7 @@ llm_generation: 'yes'
 qr:
   ani3ds.cia: https://db.universal-team.net/assets/images/qr/ani3ds-cia.png
 recent_releases: 0
+release_is_git: false
 source: https://github.com/affemitwaffe091/ani3ds
 stars: 26
 systems:

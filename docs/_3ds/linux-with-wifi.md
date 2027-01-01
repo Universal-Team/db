@@ -25,6 +25,7 @@ llm_generation: 'yes'
 preinstall_message: before first boot launch godmode, press home button, go to lua
   scripts and select WifiFirmwareForLinux
 recent_releases: 1
+release_is_git: false
 source: https://github.com/KrisTheDog/3ds-linux-wifi
 stars: 1
 systems:

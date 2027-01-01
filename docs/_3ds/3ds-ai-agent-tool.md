@@ -31,6 +31,7 @@ llm_generation: 'yes'
 qr:
   AIConsole-0.99.11.cia: https://db.universal-team.net/assets/images/qr/aiconsole-0-99-11-cia.png
 recent_releases: 1
+release_is_git: false
 source: https://github.com/mgeuddlyii/3ds-ai-agent-tool
 stars: 1
 systems:

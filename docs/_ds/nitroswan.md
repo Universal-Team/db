@@ -21,6 +21,7 @@ image_length: 38554
 layout: app
 llm_generation: unknown
 recent_releases: 0
+release_is_git: false
 source: https://github.com/FluBBaOfWard/NitroSwan
 stars: 78
 systems:

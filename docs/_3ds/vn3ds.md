@@ -29,6 +29,7 @@ llm_generation: 'yes'
 qr:
   VN3DS.cia: https://db.universal-team.net/assets/images/qr/vn3ds-cia.png
 recent_releases: 1
+release_is_git: false
 source: https://github.com/Pedro8b/VN3DS
 stars: 4
 systems:

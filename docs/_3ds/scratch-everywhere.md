@@ -35,6 +35,7 @@ qr:
   scratch-3ds.cia: https://db.universal-team.net/assets/images/qr/scratch-3ds-cia.png
   scratch-ds.nds: https://db.universal-team.net/assets/images/qr/scratch-ds-nds.png
 recent_releases: 1
+release_is_git: false
 source: https://github.com/ScratchEverywhere/ScratchEverywhere
 stars: 556
 systems:

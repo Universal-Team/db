@@ -11,10 +11,10 @@ description: 'Native 3DS port of Metroid: Zero Mission from the decompilation: 6
 download_filter: ^mzm-3ds-v[0-9.]+\.cia$
 download_page: https://github.com/tinaut1986/mzm/releases
 downloads:
-  mzm-3ds-v0.9.2.cia:
-    size: 3605440
+  mzm-3ds-v0.9.3.cia:
+    size: 3699648
     size_str: 3 MiB
-    url: https://github.com/tinaut1986/mzm/releases/download/v0.9.2/mzm-3ds-v0.9.2.cia
+    url: https://github.com/tinaut1986/mzm/releases/download/v0.9.3/mzm-3ds-v0.9.3.cia
 github: tinaut1986/mzm
 icon: https://raw.githubusercontent.com/tinaut1986/mzm/main/platform/3ds/assets/icon-48.png
 image: https://raw.githubusercontent.com/tinaut1986/mzm/main/platform/3ds/assets/banner.png
@@ -26,8 +26,9 @@ llm_generation: 'yes'
 preinstall_message: 'Requires a legally obtained Metroid: Zero Mission GBA ROM (EUR,
   USA or JAP) in sdmc:/3ds/Metroid Zero Mission 3DS/.'
 qr:
-  mzm-3ds-v0.9.2.cia: https://db.universal-team.net/assets/images/qr/mzm-3ds-v0-9-2-cia.png
-recent_releases: 0
+  mzm-3ds-v0.9.3.cia: https://db.universal-team.net/assets/images/qr/mzm-3ds-v0-9-3-cia.png
+recent_releases: 1
+release_is_git: false
 screenshots:
 - description: Bottom map
   url: https://db.universal-team.net/assets/images/screenshots/metroid-zero-mission-3ds/bottom-map.png
@@ -52,19 +53,40 @@ update_notes: '
 
   <ul dir="auto">
 
-  <li>Switch abilities on and off: press SELECT on an item in the pause status screen,
-  or hold it for half a second in the STATUS tab of the second screen. Items stay
-  collected.</li>
+  <li>Web guide, on 3DS, PS Vita and Wii U (new on Wii U and not yet tried on a real
+  one). Turn on OPTIONS &gt; WEB GUIDE and open the address it shows in a browser
+  on the same Wi-Fi: a live map with Samus, the rooms, items, bosses, your percentage
+  and the equipment you have or still need, and where it is.</li>
 
-  <li>New CLASSIC theme for the second screen, in the style of the game''s own menus.
-  Choose it in the OPTIONS tab; MODERN is still the default.</li>
+  <li>Wii U: save states, in the third tab of the GamePad. New, and so far only tried
+  in an emulator: keep a copy of your save.</li>
 
-  <li>WIDE: the empty blocks at the border of some rooms are filled in, and Samus''s
-  death is centred.</li>
+  <li>Wii U: fixed the wrong colours of the game on the TV (reds shown as green or
+  pink), there since v0.9.0. If they still look wrong on your console, please report
+  it.</li>
 
-  <li>PS Vita: the scaling filters work, and the HUD is right in PIXEL PERFECT 1:1.</li>
+  <li>Wii U: RetroAchievements, in the fourth tab of the GamePad: sign in with the
+  console''s keyboard, see the list, and get the unlock notice on the TV or the GamePad.
+  New, and so far only tried in an emulator.</li>
 
-  <li>PS Vita: fixed the console name and the language of the notifications.</li>
+  <li>Wii U: OPTIONS &gt; CONTROLS now works: button mapping, the right stick as C-stick,
+  automatic bomb jump and automatic space jump. X, Y, ZL and ZR have actions too.</li>
+
+  <li>3DS: in OPTIONS &gt; CONTROLS, the list of actions closes after choosing one,
+  and CANCEL works.</li>
+
+  <li>Save state messages follow the language of the second screen.</li>
+
+  <li>Fixed save states made during the Ridley fight, or in a close-up scene, that
+  could fail after an update. Ridley states made before this version may still fail.</li>
+
+  <li>The battery is shown in percent, with an animation while it charges.</li>
+
+  <li>PS Vita: RetroAchievements that depend on story events could never unlock. Fixed.</li>
+
+  <li>3DS: fixed RetroAchievements failing when a download was cut half way.</li>
+
+  <li>3DS: closing the game right after saving could crash, or lose that save. Fixed.</li>
 
   </ul>
 
@@ -73,13 +95,13 @@ update_notes: '
 
   <h3 dir="auto">3DS</h3>
 
-  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/tinaut1986/mzm/releases/download/v0.9.2/QR-v0.9.2.png"><img
-  src="https://github.com/tinaut1986/mzm/releases/download/v0.9.2/QR-v0.9.2.png" alt="QR
-  code for the v0.9.2 CIA" style="max-width: 100%;"></a></p>
+  <p dir="auto"><a target="_blank" rel="noopener noreferrer" href="https://github.com/tinaut1986/mzm/releases/download/v0.9.3/QR-v0.9.3.png"><img
+  src="https://github.com/tinaut1986/mzm/releases/download/v0.9.3/QR-v0.9.3.png" alt="QR
+  code for the v0.9.3 CIA" style="max-width: 100%;"></a></p>
 
   <ul dir="auto">
 
-  <li><a href="https://github.com/tinaut1986/mzm/releases/download/v0.9.2/mzm-3ds-v0.9.2.cia">mzm-3ds-v0.9.2.cia</a></li>
+  <li><a href="https://github.com/tinaut1986/mzm/releases/download/v0.9.3/mzm-3ds-v0.9.3.cia">mzm-3ds-v0.9.3.cia</a></li>
 
   </ul>
 
@@ -98,7 +120,7 @@ update_notes: '
 
   <ul dir="auto">
 
-  <li><a href="https://github.com/tinaut1986/mzm/releases/download/v0.9.2/mzm-wiiu-v0.9.2.wuhb">mzm-wiiu-v0.9.2.wuhb</a></li>
+  <li><a href="https://github.com/tinaut1986/mzm/releases/download/v0.9.3/mzm-wiiu-v0.9.3.wuhb">mzm-wiiu-v0.9.3.wuhb</a></li>
 
   </ul>
 
@@ -113,7 +135,7 @@ update_notes: '
 
   <ul dir="auto">
 
-  <li><a href="https://github.com/tinaut1986/mzm/releases/download/v0.9.2/mzm-vita-v0.9.2.vpk">mzm-vita-v0.9.2.vpk</a></li>
+  <li><a href="https://github.com/tinaut1986/mzm/releases/download/v0.9.3/mzm-vita-v0.9.3.vpk">mzm-vita-v0.9.3.vpk</a></li>
 
   </ul>
 
@@ -131,66 +153,132 @@ update_notes: '
 
   <ul dir="auto">
 
-  <li>Bottom screen: CLASSIC theme, the look of the game''s pause screens (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/4dbf86dc364f2ed27914bce2352073888c0e7a0f/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/4dbf86dc364f2ed27914bce2352073888c0e7a0f"><tt>4dbf86d</tt></a>)</li>
+  <li>Wii U: RetroAchievements (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/0d68f88612f0048b89535337a313e6cd0ddc9c56/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/0d68f88612f0048b89535337a313e6cd0ddc9c56"><tt>0d68f88</tt></a>)</li>
 
-  <li>feat(pc): PIXEL PERFECT X2 and X1; Samus''s death centred in WIDE (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/5d876f727a211750ba423f5d0f5c762ad99162dc/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/5d876f727a211750ba423f5d0f5c762ad99162dc"><tt>5d876f7</tt></a>)</li>
+  <li>Wii U: fix the game''s colours on the TV (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/c5c52caee8f1f57fc69d1eb3d3321791d27fd8dd/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/c5c52caee8f1f57fc69d1eb3d3321791d27fd8dd"><tt>c5c52ca</tt></a>)</li>
 
-  <li>feat(pc): save states, RetroAchievements and updates on Linux / Steam Deck (<a
-  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/af6cf38add926de4cee9d76196eb55a36b5da829/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/af6cf38add926de4cee9d76196eb55a36b5da829"><tt>af6cf38</tt></a>)</li>
+  <li>Release notes for v0.9.3 (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/19ae02e4cfc20b065495b5c6224ce4d9801bbd81/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/19ae02e4cfc20b065495b5c6224ce4d9801bbd81"><tt>19ae02e</tt></a>)</li>
 
-  <li>PC: the options overlay, the button mapping and mzm-pc.ini (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/6f43711b0b57aab6fda311ae12a4457f4078b843/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/6f43711b0b57aab6fda311ae12a4457f4078b843"><tt>6f43711</tt></a>)</li>
+  <li>Web guide: lifts marked in their shaft in the real rooms, Crateria''s to Brinstar
+  in its room (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/78809f9ffb7654a13ad4732d4d94ebc1410ab280/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/78809f9ffb7654a13ad4732d4d94ebc1410ab280"><tt>78809f9</tt></a>)</li>
 
-  <li>Steam Deck: add the game to Steam with library art (<a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/58ecb6510c4bda202858f424a188a8ce872391f1/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/58ecb6510c4bda202858f424a188a8ce872391f1"><tt>58ecb65</tt></a>)</li>
+  <li>Web guide: the game''s own icons, without a box behind, and Samus''s ship in
+  its place (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/41e61f306be9ecaf1ba91a3fa4a9f4d23f0c1295/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/41e61f306be9ecaf1ba91a3fa4a9f4d23f0c1295"><tt>41e61f3</tt></a>)</li>
 
-  <li>PC: Ridley in space''s WIDE ship ghost, no WIDE margins while the PPU draws
-  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/03bea652814dd1ccf2a5dd31be3b5b133c1c8452/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/03bea652814dd1ccf2a5dd31be3b5b133c1c8452"><tt>03bea65</tt></a>)</li>
+  <li>Web guide: a tab for the equipment, had and missing, that leads to each piece
+  on the map (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/7ce6d77ff9eae66d2ccea1ea52389f937aa0f1a3/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/7ce6d77ff9eae66d2ccea1ea52389f937aa0f1a3"><tt>7ce6d77</tt></a>)</li>
 
-  <li>PC: a Steam Deck folder (launcher + the i386 libraries SteamOS lacks) (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/63e0a48e5159635224e1e0a067950cabe69398a8/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/63e0a48e5159635224e1e0a067950cabe69398a8"><tt>63e0a48</tt></a>)</li>
+  <li>3DS: finish the save and the web guide before closing (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/6f19fa7dc282cea640c55b019a0937d02f118191/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/6f19fa7dc282cea640c55b019a0937d02f118191"><tt>6f19fa7</tt></a>)</li>
 
-  <li>docs: the PC''s GPU renderer checked on a Steam Deck (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/ae9afd32bbcd771753e32e23793464ffc6fa55aa/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/ae9afd32bbcd771753e32e23793464ffc6fa55aa"><tt>ae9afd3</tt></a>)</li>
+  <li>Web guide on the PS Vita and the Wii U (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/dfc015fd99ecafe0bb2d8dfdcdbc8edd4f57fa42/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/dfc015fd99ecafe0bb2d8dfdcdbc8edd4f57fa42"><tt>dfc015f</tt></a>)</li>
 
-  <li>PC: GPU renderer through OpenGL 3.3, with the WIDE view (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/a4cf8c7bc1bf85ba00b5f78d7fee8c1dfbd8b7a7/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/a4cf8c7bc1bf85ba00b5f78d7fee8c1dfbd8b7a7"><tt>a4cf8c7</tt></a>)</li>
+  <li>Docs: the web guide in the notes of v0.9.3 (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/8baeac4dabfd7ba0aa442489797db89163b2500b/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/8baeac4dabfd7ba0aa442489797db89163b2500b"><tt>8baeac4</tt></a>)</li>
 
-  <li>WIDE: fill a room''s empty border blocks from the next block in (<a class="commit-link"
-  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/11562e8456128752a808201263c5d0b911fb4e76/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/11562e8456128752a808201263c5d0b911fb4e76"><tt>11562e8</tt></a>)</li>
+  <li>PS Vita: a replay no longer hangs on the RetroAchievements lock (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/8bb737099b31a43c475d11bd5c2d584bddfd4430/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/8bb737099b31a43c475d11bd5c2d584bddfd4430"><tt>8bb7370</tt></a>)</li>
 
-  <li>Vita: PIXEL PERFECT 1:1 draws the HUD and banners at X2 only in WIDE / WIDE
-  + AI (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/b58a110dd8862f3af8e4fc4f4559b79b6e7a3acf/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/b58a110dd8862f3af8e4fc4f4559b79b6e7a3acf"><tt>b58a110</tt></a>)</li>
+  <li>Release notes for v0.9.3 (draft) (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/6d114ab2ada516752d2e93fc3b4c23c3176daf27/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/6d114ab2ada516752d2e93fc3b4c23c3176daf27"><tt>6d114ab</tt></a>)</li>
 
-  <li>fix: Vita scaling filters, ORIGINAL 1:1 HUD line, console name, toast language,
-  punctuation (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/8df668d9af9dccbc22a91966efaa90be3e474690/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/8df668d9af9dccbc22a91966efaa90be3e474690"><tt>8df668d</tt></a>)</li>
+  <li>Wii U: OPTIONS &gt; CONTROLS reaches the game (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/ac5e27887830a5f9b012b32b89a950056d5b700d/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/ac5e27887830a5f9b012b32b89a950056d5b700d"><tt>ac5e278</tt></a>)</li>
 
-  <li>docs: PS Vita screenshots in the README (<a class="commit-link" data-hovercard-type="commit"
-  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/8abc8fb1f526743923e6a641f8ba92ba67b7d6da/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/8abc8fb1f526743923e6a641f8ba92ba67b7d6da"><tt>8abc8fb</tt></a>)</li>
+  <li>CONTROLS: the action picker closes on the 3DS, and opens on Cemu (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/b42d9e8012fbaea35fa52cbc6c172686b53bb4d4/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/b42d9e8012fbaea35fa52cbc6c172686b53bb4d4"><tt>b42d9e8</tt></a>)</li>
 
-  <li>feat: switch collected abilities on and off (pause SELECT, STATUS long press)
-  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/2c9d206c96b6a7995e26045bc1251fe103c8fe66/hovercard"
-  href="https://github.com/tinaut1986/mzm/commit/2c9d206c96b6a7995e26045bc1251fe103c8fe66"><tt>2c9d206</tt></a>)</li>
+  <li>Save states: relocate gSubSpriteData2 (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/064b86464a5d48073c42c96b8d70422c730a4baf/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/064b86464a5d48073c42c96b8d70422c730a4baf"><tt>064b864</tt></a>)</li>
+
+  <li>Wii U: save states (<a class="issue-link js-issue-link" data-error-text="Failed
+  to load title" data-id="6903981029" data-permission-text="Title is private" data-url="https://github.com/tinaut1986/mzm/issues/43"
+  data-hovercard-type="issue" data-hovercard-url="/tinaut1986/mzm/issues/43/hovercard"
+  href="https://github.com/tinaut1986/mzm/issues/43">#43</a>) (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/e3a4e57ec62fc0a0a4e0aab3c36b1781c60f75e5/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/e3a4e57ec62fc0a0a4e0aab3c36b1781c60f75e5"><tt>e3a4e57</tt></a>)</li>
+
+  <li>Save states: relocate gSubSpriteData2, read the game modes at their size (<a
+  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/1c13264c55d63611a30967521e7bf8456bf6b009/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/1c13264c55d63611a30967521e7bf8456bf6b009"><tt>1c13264</tt></a>)</li>
+
+  <li>fix: save state messages follow the interface''s language (<a class="issue-link
+  js-issue-link" data-error-text="Failed to load title" data-id="7424714521" data-permission-text="Title
+  is private" data-url="https://github.com/tinaut1986/mzm/issues/45" data-hovercard-type="issue"
+  data-hovercard-url="/tinaut1986/mzm/issues/45/hovercard" href="https://github.com/tinaut1986/mzm/issues/45">#45</a>)
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/c0d89c4ac3cbc554172c311b8d7ed6c92a6320cc/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/c0d89c4ac3cbc554172c311b8d7ed6c92a6320cc"><tt>c0d89c4</tt></a>)</li>
+
+  <li>Docs: the cost of loading rooms, the in game cutscene in save states (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/3577bd7182aa2910fab84aa83cc069ccb36ed71a/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/3577bd7182aa2910fab84aa83cc069ccb36ed71a"><tt>3577bd7</tt></a>)</li>
+
+  <li>Save states: the in game cutscene''s function is not the saved address (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/66ab83bc4eec8ae33205dc5738d5a89cb3e38f4e/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/66ab83bc4eec8ae33205dc5738d5a89cb3e38f4e"><tt>66ab83b</tt></a>)</li>
+
+  <li>Web guide: the icons follow the zoom (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/64e8960a97d972255bd0c2faa31bc7bd88de6882/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/64e8960a97d972255bd0c2faa31bc7bd88de6882"><tt>64e8960</tt></a>)</li>
+
+  <li>Web guide: the real rooms, drawn with the ROM''s graphics (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/a074f600c8dfdad7ebc5f31963a64b05a5ddf7ad/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/a074f600c8dfdad7ebc5f31963a64b05a5ddf7ad"><tt>a074f60</tt></a>)</li>
+
+  <li>Web guide button: no accent, the capital is not in the font (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/d0f1f4fe243d6b641c5930eb2cc064c245eef621/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/d0f1f4fe243d6b641c5930eb2cc064c245eef621"><tt>d0f1f4f</tt></a>)</li>
+
+  <li>Web guide: keep the spoiler option before a game is loaded; measured cost (<a
+  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/2b11642b8bf6525783024125d2d607fa89416c70/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/2b11642b8bf6525783024125d2d607fa89416c70"><tt>2b11642</tt></a>)</li>
+
+  <li>docs: how the web guide works (<a class="commit-link" data-hovercard-type="commit"
+  data-hovercard-url="https://github.com/tinaut1986/mzm/commit/7ebd4a28a38a0d4e9371d1cd4f0f323de15059a2/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/7ebd4a28a38a0d4e9371d1cd4f0f323de15059a2"><tt>7ebd4a2</tt></a>)</li>
+
+  <li>Web guide: a live map of the game in a browser of the local network (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/f89630dd9e5d8331254173bb2b01b7944119bfba/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/f89630dd9e5d8331254173bb2b01b7944119bfba"><tt>f89630d</tt></a>)</li>
+
+  <li>feat(3ds): RetroAchievements answers are downloaded compressed (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/cdf2358bab68685c8d51beb81814d815feb23637/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/cdf2358bab68685c8d51beb81814d815feb23637"><tt>cdf2358</tt></a>)</li>
+
+  <li>Author credit: Tinaut1986 in the publisher and at the foot of OPTIONS (<a class="commit-link"
+  data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/d78e0b1aeccac3bbf408fb5bb699f37825f41c7d/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/d78e0b1aeccac3bbf408fb5bb699f37825f41c7d"><tt>d78e0b1</tt></a>)</li>
+
+  <li>Bottom screen: the battery in percent, with energy gathering while it charges
+  (<a class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/76f4cf39a35f0be4309d4e79acdb5c5885980178/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/76f4cf39a35f0be4309d4e79acdb5c5885980178"><tt>76f4cf3</tt></a>)</li>
+
+  <li>fix(3ds): a RetroAchievements download cut half way is a failed transfer (<a
+  class="commit-link" data-hovercard-type="commit" data-hovercard-url="https://github.com/tinaut1986/mzm/commit/0e249ed0c2d963a4416f8ced0807587a1a92d3aa/hovercard"
+  href="https://github.com/tinaut1986/mzm/commit/0e249ed0c2d963a4416f8ced0807587a1a92d3aa"><tt>0e249ed</tt></a>)</li>
 
   </ul>
 
-  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/tinaut1986/mzm/compare/v0.9.1...v0.9.2"><tt>v0.9.1...v0.9.2</tt></a></p>'
-updated: '2026-12-23T23:18:08Z'
-version: v0.9.2
-version_title: Release v0.9.2 (3DS + Wii U + PS Vita)
+  <p dir="auto"><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/tinaut1986/mzm/compare/v0.9.2...v0.9.3"><tt>v0.9.2...v0.9.3</tt></a></p>'
+updated: '2027-01-01T19:59:14Z'
+version: v0.9.3
+version_title: Release v0.9.3 (3DS + Wii U + PS Vita)
 ---

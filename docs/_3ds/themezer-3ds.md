@@ -28,6 +28,7 @@ llm_generation: 'yes'
 qr:
   themezer-3ds.cia: https://db.universal-team.net/assets/images/qr/themezer-3ds-cia.png
 recent_releases: 0
+release_is_git: false
 screenshots:
 - description: Badges
   url: https://db.universal-team.net/assets/images/screenshots/themezer-3ds/badges.png

@@ -26,6 +26,7 @@ llm_generation: 'yes'
 qr:
   topos.cia: https://db.universal-team.net/assets/images/qr/topos-cia.png
 recent_releases: 0
+release_is_git: false
 source: https://github.com/mockmodular/topos_3ds-video-player
 stars: 27
 systems:

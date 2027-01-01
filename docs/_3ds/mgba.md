@@ -28,6 +28,7 @@ nightly:
     mGBA-build-latest-3ds.7z:
       url: https://s3.amazonaws.com/mgba/mGBA-build-latest-3ds.7z
 recent_releases: 0
+release_is_git: false
 screenshots:
 - description: File list
   url: https://db.universal-team.net/assets/images/screenshots/mgba/file-list.png

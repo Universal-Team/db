@@ -31,6 +31,7 @@ preinstall_message: You will need to provide your own copy of Touhou 6 (v1.02h) 
 qr:
   th06-3ds-native.cia: https://db.universal-team.net/assets/images/qr/th06-3ds-native-cia.png
 recent_releases: 0
+release_is_git: false
 source: https://github.com/Faveing2/th06-3ds-native
 stars: 10
 systems:

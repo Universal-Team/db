@@ -31,6 +31,7 @@ preinstall_message: 'You must provide your own dump of the US v1.0 of the game a
 qr:
   BanjoRecompiled3D-3ds.cia: https://db.universal-team.net/assets/images/qr/banjorecompiled3d-3ds-cia.png
 recent_releases: 0
+release_is_git: true
 source: https://github.com/oneup03/BanjoRecomp3D
 stars: 44
 systems:

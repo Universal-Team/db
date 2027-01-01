@@ -29,6 +29,7 @@ llm_generation: unknown
 qr:
   Balatro.cia: https://db.universal-team.net/assets/images/qr/balatro-cia.png
 recent_releases: 0
+release_is_git: false
 source: https://github.com/idkhan/Balatro3DS
 stars: 252
 systems:

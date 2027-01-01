@@ -42,6 +42,7 @@ llm_generation: unknown
 qr:
   StellaDS.nds: https://db.universal-team.net/assets/images/qr/stellads-nds.png
 recent_releases: 1
+release_is_git: false
 source: https://github.com/wavemotion-dave/StellaDS
 stars: 55
 systems:

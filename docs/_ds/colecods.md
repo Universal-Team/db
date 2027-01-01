@@ -32,6 +32,7 @@ llm_generation: unknown
 qr:
   ColecoDS.nds: https://db.universal-team.net/assets/images/qr/colecods-nds.png
 recent_releases: 0
+release_is_git: false
 source: https://github.com/wavemotion-dave/ColecoDS
 stars: 62
 systems:

@@ -20,6 +20,7 @@ image_length: 630
 layout: app
 llm_generation: unknown
 recent_releases: 0
+release_is_git: false
 source: https://github.com/FluBBaOfWard/S8DS
 stars: 42
 systems:

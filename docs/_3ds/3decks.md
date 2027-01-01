@@ -37,6 +37,7 @@ preinstall_message: 'Requires the 3Decks desktop application for Windows or macO
 qr:
   deck3ds.cia: https://db.universal-team.net/assets/images/qr/deck3ds-cia.png
 recent_releases: 0
+release_is_git: false
 source: https://github.com/RomualdYT/3Decks
 stars: 21
 systems:

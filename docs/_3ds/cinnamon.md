@@ -27,6 +27,7 @@ preinstall_message: To play your games, you must visit the preprocessor website 
 qr:
   cinnamon.cia: https://db.universal-team.net/assets/images/qr/cinnamon-cia.png
 recent_releases: 2
+release_is_git: false
 source: https://github.com/Project-Sunshine-Native/cinnamon-runner
 stars: 71
 systems:

@@ -86,6 +86,7 @@ preinstall_message: 'Requires a New 3DS, New 3DS XL, or New 2DS XL running Luma3
 qr:
   TSSM-Dehydrated-0.9.10-3DS.cia: https://db.universal-team.net/assets/images/qr/tssm-dehydrated-0-9-10-3ds-cia.png
 recent_releases: 0
+release_is_git: false
 source: https://github.com/aidp2/tssm-ports
 stars: 30
 systems:

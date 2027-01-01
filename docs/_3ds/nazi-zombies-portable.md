@@ -22,6 +22,7 @@ image_length: 66499
 layout: app
 llm_generation: unknown
 recent_releases: 1
+release_is_git: true
 screenshots:
 - description: Gameplay 1
   url: https://db.universal-team.net/assets/images/screenshots/nazi-zombies-portable/gameplay-1.png

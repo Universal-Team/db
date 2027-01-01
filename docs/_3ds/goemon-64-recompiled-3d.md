@@ -31,6 +31,7 @@ preinstall_message: 'You must provide your own dump of the US version of the gam
 qr:
   Goemon64Recompiled3D-3ds.cia: https://db.universal-team.net/assets/images/qr/goemon64recompiled3d-3ds-cia.png
 recent_releases: 0
+release_is_git: true
 source: https://github.com/oneup03/Goemon64Recomp3D
 stars: 21
 systems:

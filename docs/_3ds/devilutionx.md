@@ -43,6 +43,7 @@ preinstall_message: 'You need the game files from your CD/GOG in
 qr:
   devilutionx-3ds.cia: https://db.universal-team.net/assets/images/qr/devilutionx-3ds-cia.png
 recent_releases: 1
+release_is_git: false
 source: https://github.com/diasurgical/DevilutionX
 stars: 10159
 systems:

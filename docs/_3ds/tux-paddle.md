@@ -34,6 +34,7 @@ llm_generation: 'no'
 qr:
   tuxpaddle.cia: https://db.universal-team.net/assets/images/qr/tuxpaddle-cia.png
 recent_releases: 1
+release_is_git: false
 source: https://github.com/git-effl/Tux-Paddle
 stars: 0
 systems:

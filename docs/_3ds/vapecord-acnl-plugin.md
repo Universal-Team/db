@@ -22,6 +22,7 @@ license: other
 license_name: Other
 llm_generation: unknown
 recent_releases: 1
+release_is_git: false
 source: https://github.com/RedShyGuy/Vapecord-ACNL-Plugin
 stars: 192
 systems:

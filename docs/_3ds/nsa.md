@@ -30,6 +30,7 @@ llm_generation: 'yes'
 qr:
   NSA-v1.1.18.cia: https://db.universal-team.net/assets/images/qr/nsa-v1-1-18-cia.png
 recent_releases: 5
+release_is_git: false
 screenshots:
 - description: Files
   url: https://db.universal-team.net/assets/images/screenshots/nsa/files.png

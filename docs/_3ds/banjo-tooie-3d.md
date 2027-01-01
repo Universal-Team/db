@@ -35,6 +35,7 @@ preinstall_message: 'You must provide your own dump of the US version of the gam
 qr:
   Tooie3D-3ds.cia: https://db.universal-team.net/assets/images/qr/tooie3d-3ds-cia.png
 recent_releases: 0
+release_is_git: true
 source: https://github.com/oneup03/Tooie3D
 stars: 14
 systems:

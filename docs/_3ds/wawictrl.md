@@ -32,6 +32,7 @@ preinstall_message: Don't forget to install a receiver for your Android, Windows
 qr:
   WAWIctrl.cia: https://db.universal-team.net/assets/images/qr/wawictrl-cia.png
 recent_releases: 0
+release_is_git: false
 source: https://github.com/soka575-wawa/WAWIctrl
 stars: 3
 systems:

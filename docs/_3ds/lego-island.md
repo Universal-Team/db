@@ -32,6 +32,7 @@ preinstall_message: 'An existing copy of LEGO Island is required to use this pro
 qr:
   isle.cia: https://db.universal-team.net/assets/images/qr/isle-cia.png
 recent_releases: 1
+release_is_git: true
 source: https://github.com/isledecomp/isle-portable
 stars: 1126
 systems:

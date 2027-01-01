@@ -30,6 +30,7 @@ llm_generation: 'yes'
 qr:
   Meteo3DS.cia: https://db.universal-team.net/assets/images/qr/meteo3ds-cia.png
 recent_releases: 0
+release_is_git: false
 source: https://github.com/xPsycho999/Meteo3DS
 stars: 6
 systems:

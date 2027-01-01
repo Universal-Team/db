@@ -30,6 +30,7 @@ llm_generation: 'yes'
 qr:
   BreadBox.cia: https://db.universal-team.net/assets/images/qr/breadbox-cia.png
 recent_releases: 1
+release_is_git: false
 source: https://github.com/BreadChaser/BreadBox
 stars: 46
 systems:

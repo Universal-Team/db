@@ -39,6 +39,7 @@ preinstall_message: Before launching, please put your converted game files in sd
 qr:
   th06.cia: https://db.universal-team.net/assets/images/qr/th06-cia.png
 recent_releases: 1
+release_is_git: false
 source: https://github.com/ItsPoofy/th06-3ds
 stars: 20
 systems:
