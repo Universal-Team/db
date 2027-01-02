@@ -18,6 +18,7 @@ icon: https://db.universal-team.net/assets/images/icons/s8ds.png
 image: https://db.universal-team.net/assets/images/icons/s8ds.png
 image_length: 630
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

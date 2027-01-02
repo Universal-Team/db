@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/EthanB100/universal-db-images/main/icon%
 image: https://raw.githubusercontent.com/EthanB100/universal-db-images/main/banner%20256x128.png
 image_length: 35256
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'yes'
 preinstall_message: 'Attention: New 3DS ONLY. You need your own game files of the
   Dreamcast (.gdi), PAL version of the game and put them into 3ds/sarecomp. Sound

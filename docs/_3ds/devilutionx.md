@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/diasurgical/devilutionX/master/Packaging
 image: https://raw.githubusercontent.com/diasurgical/devilutionX/master/Packaging/ctr/banner.png
 image_length: 37280
 layout: app
-license: other
-license_name: Other
+license: Sustainable Use
 llm_generation: unknown
 preinstall_message: 'You need the game files from your CD/GOG in
 

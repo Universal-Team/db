@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/icon.png
 image: https://raw.githubusercontent.com/ShinMikite/PictoRelay-3DS/main/banner.png
 image_length: 24701
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   PictoRelay.cia: https://db.universal-team.net/assets/images/qr/pictorelay-cia.png

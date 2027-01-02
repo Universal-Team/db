@@ -22,6 +22,7 @@ icon: https://raw.githubusercontent.com/BolgarMaxym97/3ds-ua-hub/main/assets/ico
 image: https://raw.githubusercontent.com/BolgarMaxym97/3ds-ua-hub/main/assets/banner.png
 image_length: 12593
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   3ds-ua-hub-1.6.0.cia: https://db.universal-team.net/assets/images/qr/3ds-ua-hub-1-6-0-cia.png

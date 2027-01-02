@@ -23,6 +23,7 @@ icon: https://raw.githubusercontent.com/ronokopl/Themora-3DS/main/assets/icon.pn
 image: https://raw.githubusercontent.com/ronokopl/Themora-3DS/main/assets/banner.png
 image_length: 21984
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   Themora.cia: https://db.universal-team.net/assets/images/qr/themora-cia.png

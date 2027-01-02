@@ -20,8 +20,7 @@ icon: https://raw.githubusercontent.com/tinaut1986/zelda-tmc-3ds/main/platform/3
 image: https://raw.githubusercontent.com/tinaut1986/zelda-tmc-3ds/main/platform/3ds/assets/banner.png
 image_length: 39962
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 preinstall_message: Requires a legally obtained The Minish Cap GBA ROM (USA or EUR)
   in sdmc:/3ds/Minish Cap 3DS/.

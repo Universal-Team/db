@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/RedShyGuy/leaf-menu/refs/heads/main/imag
 image: https://raw.githubusercontent.com/RedShyGuy/leaf-menu/refs/heads/main/images/no_text.png
 image_length: 87357
 layout: app
-license: PolyForm-Noncommercial-1.0.0
-license_name: PolyForm Noncommercial License 1.0.0
+license: PolyForm Noncommercial 1.0.0
 llm_generation: minor
 recent_releases: 3
 release_is_git: false

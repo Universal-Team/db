@@ -24,6 +24,7 @@ icon: https://raw.githubusercontent.com/SecondaryLifer/StarHaven/main/port/3ds/c
 image: https://raw.githubusercontent.com/SecondaryLifer/StarHaven/main/port/3ds/cia/banner.png
 image_length: 26482
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 preinstall_message: After installing, put your own Paper Mario ROM (EU or US, .z64/.n64/.v64)
   on the SD card as sd:/3ds/StarHaven/baserom.z64. Full speed on New 3DS / New 2DS

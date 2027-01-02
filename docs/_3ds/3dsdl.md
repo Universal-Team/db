@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/ankushKun/3dsDL/main/resources/icon-3dsd
 image: https://raw.githubusercontent.com/ankushKun/3dsDL/main/resources/banner-3dsdl.png
 image_length: 17478
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 qr:
   3dsDL.cia: https://db.universal-team.net/assets/images/qr/3dsdl-cia.png

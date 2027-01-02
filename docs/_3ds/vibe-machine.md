@@ -36,8 +36,7 @@ icon: https://raw.githubusercontent.com/noble1911/vibe-machine/main/cia/icon.png
 image: https://raw.githubusercontent.com/noble1911/vibe-machine/main/docs/images/banner.png
 image_length: 1051584
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   vibe-machine.cia: https://db.universal-team.net/assets/images/qr/vibe-machine-cia.png

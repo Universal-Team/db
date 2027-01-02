@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/tinaut1986/sm-3ds/main/resources/icon.pn
 image: https://raw.githubusercontent.com/tinaut1986/sm-3ds/main/resources/banner.png
 image_length: 72138
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 preinstall_message: Requires your own Super Metroid SNES ROM (Japan/USA; PAL and patched
   ROMs are rejected) in sdmc:/3ds/Super Metroid 3DS/.

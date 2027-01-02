@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/xpxcd-14/flow3ds/main/resources/icon.png
 image: https://raw.githubusercontent.com/xpxcd-14/flow3ds/main/screenshots/old_banner.png
 image_length: 10820
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   flowfree3ds.cia: https://db.universal-team.net/assets/images/qr/flowfree3ds-cia.png

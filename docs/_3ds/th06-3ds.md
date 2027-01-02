@@ -31,8 +31,7 @@ icon: https://raw.githubusercontent.com/ItsPoofy/th06-3ds/main/assets/icon.png
 image: https://raw.githubusercontent.com/ItsPoofy/th06-3ds/main/assets/udb-banner.png
 image_length: 56940
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 preinstall_message: Before launching, please put your converted game files in sd:/3ds/th06/assets/.
   You can find the converter at https://github.com/ItsPoofy/th06-3ds.

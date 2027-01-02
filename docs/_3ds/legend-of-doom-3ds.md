@@ -20,8 +20,7 @@ icon: https://raw.githubusercontent.com/tinaut1986/legend-of-doom-3ds/main/platf
 image: https://raw.githubusercontent.com/tinaut1986/legend-of-doom-3ds/main/platform/3ds/assets/banner.png
 image_length: 24010
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 qr:
   legend-of-doom-3ds-v0.4.0.cia: https://db.universal-team.net/assets/images/qr/legend-of-doom-3ds-v0-4-0-cia.png

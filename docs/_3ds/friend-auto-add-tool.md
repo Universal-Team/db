@@ -19,6 +19,7 @@ icon: https://raw.githubusercontent.com/BolgarMaxym97/friend-auto-add-tool-3ds/m
 image: https://raw.githubusercontent.com/BolgarMaxym97/friend-auto-add-tool-3ds/main/app/art/icon.png
 image_length: 2122
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 preinstall_message: 'Потрібна Pretendo Network через Nimbus
 

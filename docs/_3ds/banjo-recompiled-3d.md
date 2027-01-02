@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/oneup03/BanjoRecomp3D/main/platform/3ds/
 image: https://raw.githubusercontent.com/oneup03/BanjoRecomp3D/main/platform/3ds/icon.png
 image_length: 4761
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 preinstall_message: 'You must provide your own dump of the US v1.0 of the game at:
   sdmc:/3ds/BanjoRecomp/BK.z64'

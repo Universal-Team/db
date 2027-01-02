@@ -19,8 +19,7 @@ icon: https://db.universal-team.net/assets/images/icons/linux-with-wifi.png
 image: https://db.universal-team.net/assets/images/icons/linux-with-wifi.png
 image_length: 4707
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'yes'
 preinstall_message: before first boot launch godmode, press home button, go to lua
   scripts and select WifiFirmwareForLinux

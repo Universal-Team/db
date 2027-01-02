@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/Computer-Freak-2004/doom64-3ds/refs/head
 image: https://raw.githubusercontent.com/Computer-Freak-2004/doom64-3ds/refs/heads/main/assets/banner.png
 image_length: 55958
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'yes'
 preinstall_message: 'The Doom 64 game files need to be generated with the WadGen tool
   before playing. Refer to the Quick Start section in the README for details:

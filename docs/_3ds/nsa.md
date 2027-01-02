@@ -21,11 +21,10 @@ downloads:
     url: https://github.com/tinaut1986/NSA/releases/download/v1.1.19/NSA-v1.1.19.cia
 github: tinaut1986/NSA
 icon: https://raw.githubusercontent.com/tinaut1986/NSA/master/meta/icon_3ds.png
-image: https://raw.githubusercontent.com/tinaut1986/NSA/master/docs/images/main-menu.png
-image_length: 20369
+image: https://raw.githubusercontent.com/tinaut1986/NSA/refs/heads/master/meta/banner_3ds.png
+image_length: 934
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   NSA-v1.1.19.cia: https://db.universal-team.net/assets/images/qr/nsa-v1-1-19-cia.png

@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/oneup03/Tooie3D/main/platform/3ds/icon.p
 image: https://raw.githubusercontent.com/oneup03/Tooie3D/main/platform/3ds/icon.png
 image_length: 6217
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 preinstall_message: 'You must provide your own dump of the US version of the game
   at: sdmc:/3ds/Tooie3D/BanjoTooie.z64

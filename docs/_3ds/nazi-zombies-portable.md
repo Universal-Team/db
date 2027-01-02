@@ -20,6 +20,7 @@ icon: https://raw.githubusercontent.com/nzp-team/vril-engine/main/source/platfor
 image: https://raw.githubusercontent.com/nzp-team/vril-engine/main/source/platform/ctr/art/banner.png
 image_length: 66499
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 1
 release_is_git: true

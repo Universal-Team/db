@@ -28,8 +28,7 @@ icon: https://github.com/ScratchEverywhere/ScratchEverywhere/raw/refs/heads/main
 image: https://github.com/ScratchEverywhere/ScratchEverywhere/raw/refs/heads/main/gfx/3ds/banner.png
 image_length: 40269
 layout: app
-license: lgpl-3.0
-license_name: GNU Lesser General Public License v3.0
+license: LGPL 3.0
 llm_generation: unknown
 qr:
   scratch-3ds.cia: https://db.universal-team.net/assets/images/qr/scratch-3ds-cia.png

@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/ico
 image: https://raw.githubusercontent.com/njlent/tougelike-3ds-pub/main/assets/banner.png
 image_length: 70297
 layout: app
-license: other
-license_name: Other
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   tougelike.cia: https://db.universal-team.net/assets/images/qr/tougelike-cia.png

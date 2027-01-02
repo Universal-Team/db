@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/mgba-emu/mgba/master/res/mgba-48.png
 image: https://raw.githubusercontent.com/mgba-emu/mgba/master/res/mgba-256.png
 image_length: 43839
 layout: app
-license: mpl-2.0
-license_name: Mozilla Public License 2.0
+license: MPL 2.0
 llm_generation: unknown
 nightly:
   download_page: https://mgba.io/downloads.html#development-downloads

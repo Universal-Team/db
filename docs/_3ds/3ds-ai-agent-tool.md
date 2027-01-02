@@ -25,8 +25,7 @@ icon: https://raw.githubusercontent.com/mgeuddlyii/3ds-ai-agent-tool/main/icon.p
 image: https://raw.githubusercontent.com/mgeuddlyii/3ds-ai-agent-tool/main/icon.png
 image_length: 2068
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   AIConsole-0.99.11.cia: https://db.universal-team.net/assets/images/qr/aiconsole-0-99-11-cia.png

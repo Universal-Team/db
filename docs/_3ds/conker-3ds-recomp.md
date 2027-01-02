@@ -20,8 +20,7 @@ icon: https://raw.githubusercontent.com/Raihwy3/Conker3DSRecomp/main/game/platfo
 image: https://raw.githubusercontent.com/Raihwy3/Conker3DSRecomp/main/game/platform/3ds/icon-c-logo.png
 image_length: 3338
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 preinstall_message: You must provide your own legal dump of the US retail ROM (or
   the Uncensored ROM) at sdmc:/3ds/ConkerRecomp/CBFD.z64

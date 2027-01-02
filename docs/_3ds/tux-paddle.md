@@ -27,9 +27,7 @@ icon: https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gf
 image: https://raw.githubusercontent.com/git-effl/Tux-Paddle/refs/heads/master/gfx/3ds/banner.png
 image_length: 19775
 layout: app
-license: 'Main App: lgpl-3.0 / mit /fonts: cc by-sa 3.0 / sil ofl '
-license_name: 'Main App: GNU Lesser General Public License v3.0 / MIT License / Fonts:
-  CC BY-SA 3.0 / SIL Open Font License '
+license: LGPL 3.0, MIT, CC BY-SA 3.0, OFL
 llm_generation: 'no'
 qr:
   tuxpaddle.cia: https://db.universal-team.net/assets/images/qr/tuxpaddle-cia.png

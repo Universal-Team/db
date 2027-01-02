@@ -38,8 +38,7 @@ icon: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/asset
 image: https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/banner.png
 image_length: 48063
 layout: app
-license: other
-license_name: Other
+license: GPL 2.0 or later, AGPL 3.0 or later
 llm_generation: 'yes'
 qr:
   3dslibris-debug.cia: https://db.universal-team.net/assets/images/qr/3dslibris-debug-cia.png

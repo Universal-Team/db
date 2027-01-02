@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/ThemezerNX/Themezer-3DS/master/meta/icon
 image: https://raw.githubusercontent.com/ThemezerNX/Themezer-3DS/master/meta/icon.png
 image_length: 3186
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 qr:
   themezer-3ds.cia: https://db.universal-team.net/assets/images/qr/themezer-3ds-cia.png

@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/VibeMonkey999/smw3ds/main/docs/images/ic
 image: https://raw.githubusercontent.com/VibeMonkey999/smw3ds/main/docs/images/banner.png
 image_length: 1783
 layout: app
-license: other
-license_name: Other
+license: MIT
 llm_generation: 'yes'
 qr:
   smw3ds.cia: https://db.universal-team.net/assets/images/qr/smw3ds-cia.png

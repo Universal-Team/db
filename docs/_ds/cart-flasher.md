@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/tasken/Cart-Flasher/refs/heads/main/reso
 image: https://raw.githubusercontent.com/tasken/Cart-Flasher/main/resources/logo.png
 image_length: 317497
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 qr:
   cart_flasher.nds: https://db.universal-team.net/assets/images/qr/cart_flasher-nds.png

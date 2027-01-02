@@ -17,8 +17,7 @@ icon: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon.pn
 image: https://raw.githubusercontent.com/xPsycho999/freeciv3ds/main/icons/icon-big.png
 image_length: 24271
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'yes'
 recent_releases: 3
 release_is_git: false

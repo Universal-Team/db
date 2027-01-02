@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/RomualdYT/3Decks/main/apps/console/packa
 image: https://raw.githubusercontent.com/RomualdYT/3Decks/main/apps/console/packaging/banner.png
 image_length: 11648
 layout: app
-license: other
-license_name: Other
+license: GPL 3.0 or later
 llm_generation: 'yes'
 preinstall_message: 'Requires the 3Decks desktop application for Windows or macOS
   and a shared local network.

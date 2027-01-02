@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/jamesrhg/chatnow/refs/heads/main/meta/ic
 image: https://raw.githubusercontent.com/jamesrhg/chatnow/refs/heads/main/meta/banner.png
 image_length: 8757
 layout: app
+license: All Rights Reserved
 llm_generation: minor
 qr:
   ChatNow.cia: https://db.universal-team.net/assets/images/qr/chatnow-cia.png

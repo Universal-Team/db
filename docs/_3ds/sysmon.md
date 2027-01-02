@@ -31,8 +31,7 @@ icon: https://raw.githubusercontent.com/Just-a-Spider/SysMon/refs/heads/main/sys
 image: https://raw.githubusercontent.com/Just-a-Spider/SysMon/refs/heads/main/sysmon-3ds/banner.png
 image_length: 14209
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   sysmon-3ds.cia: https://db.universal-team.net/assets/images/qr/sysmon-3ds-cia.png

@@ -20,8 +20,7 @@ icon: https://raw.githubusercontent.com/tinaut1986/RSDKv5-Decompilation/main/3ds
 image: https://raw.githubusercontent.com/tinaut1986/RSDKv5-Decompilation/main/3ds/banner.png
 image_length: 61351
 layout: app
-license: other
-license_name: Other
+license: RSDKv5 decompilation v2.1, noncommercial
 llm_generation: 'yes'
 preinstall_message: Requires Data.rsdk from your own copy of Sonic Mania in sdmc:/3ds/Sonic
   Mania 3DS/.

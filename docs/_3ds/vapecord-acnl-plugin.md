@@ -18,8 +18,7 @@ github: RedShyGuy/Vapecord-ACNL-Plugin
 image: https://avatars.githubusercontent.com/u/43783060?v=4&size=128
 image_length: 12419
 layout: app
-license: other
-license_name: Other
+license: PolyForm Noncommercial 1.0.0
 llm_generation: unknown
 recent_releases: 1
 release_is_git: false

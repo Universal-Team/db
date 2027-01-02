@@ -23,10 +23,9 @@ icon: https://raw.githubusercontent.com/LiamTrader43/3ds-Achievements/main/app/c
 image: https://raw.githubusercontent.com/LiamTrader43/3ds-Achievements/main/assets/banner.png
 image_length: 18068
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
-recent_releases: 4
+recent_releases: 3
 release_is_git: false
 source: https://github.com/LiamTrader43/3ds-Achievements
 stars: 77

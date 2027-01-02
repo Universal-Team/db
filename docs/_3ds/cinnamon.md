@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/Project-Sunshine-Native/cinnamon-runner/
 image: https://raw.githubusercontent.com/Project-Sunshine-Native/cinnamon-runner/refs/heads/main/resources/3ds/meta/banner.png
 image_length: 17996
 layout: app
-license: agpl-3.0
-license_name: GNU Affero General Public License v3.0
+license: AGPL 3.0
 llm_generation: 'no'
 preinstall_message: To play your games, you must visit the preprocessor website at
   https://project-sunshine-native.github.io/website/patcher.html to preprocess your

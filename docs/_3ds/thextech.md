@@ -29,8 +29,7 @@ icon: https://raw.githubusercontent.com/TheXTech/TheXTech/main/resources/icon/th
 image: https://raw.githubusercontent.com/TheXTech/TheXTech/main/resources/wiiu/wuhb-splash.png
 image_length: 121515
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 nightly:
   downloads:

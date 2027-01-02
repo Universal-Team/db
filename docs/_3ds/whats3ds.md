@@ -27,8 +27,7 @@ icon: https://raw.githubusercontent.com/KaykCaputo/Whats3DS/master/assets/icon.p
 image: https://raw.githubusercontent.com/KaykCaputo/Whats3DS/master/assets/home-menu-banner.png
 image_length: 7032
 layout: app
-license: mpl-2.0
-license_name: Mozilla Public License 2.0
+license: MPL 2.0
 llm_generation: minor
 qr:
   whats3ds.cia: https://db.universal-team.net/assets/images/qr/whats3ds-cia.png

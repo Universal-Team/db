@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/xPsycho999/3ds-fastfetch/main/icons/icon
 image: https://raw.githubusercontent.com/xPsycho999/3ds-fastfetch/main/icons/iconA_device_big.png
 image_length: 5587
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

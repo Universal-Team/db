@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/BreadChaser/BreadBox/v0.9.1/apps/breadbo
 image: https://raw.githubusercontent.com/BreadChaser/BreadBox/v0.9.1/apps/breadbox/banner.png
 image_length: 7636
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'yes'
 qr:
   BreadBox.cia: https://db.universal-team.net/assets/images/qr/breadbox-cia.png

@@ -21,8 +21,7 @@ icon: https://raw.githubusercontent.com/kiyoshithekidd/TomodachiLife_3DS_SaveEdi
 image: https://raw.githubusercontent.com/kiyoshithekidd/TomodachiLife_3DS_SaveEditior/main/gfx/banner.png
 image_length: 49711
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   TomodachiLife_3DS_SaveEditor.cia: https://db.universal-team.net/assets/images/qr/tomodachilife_3ds_saveeditor-cia.png

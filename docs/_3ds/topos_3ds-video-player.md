@@ -20,8 +20,7 @@ icon: https://raw.githubusercontent.com/mockmodular/topos_3ds-video-player/main/
 image: https://raw.githubusercontent.com/mockmodular/topos_3ds-video-player/main/resource/icon.png
 image_length: 5767
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 qr:
   topos.cia: https://db.universal-team.net/assets/images/qr/topos-cia.png
