@@ -104,19 +104,19 @@ version_title: ControlMole for 3DS 1.3.0
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
+<details class="alert alert-secondary"><summary>ControlMole.3dsx</summary>
+<ol>
+<li>Download <code>ControlMole.3dsx</code> to <code>/3ds/ControlMole.3dsx</code> on your SD card</li>
+<li>Download <code>ControlMole.3gx</code> to <code>/luma/plugins/default.3gx</code> on your SD card</li>
+</ol>
+</details>
+
 <details class="alert alert-secondary"><summary>ControlMole.cia</summary>
 <ol>
 <li>Download <code>ControlMole.cia</code> to <code>/cias/ControlMole.cia</code> on your SD card</li>
 <li>Download <code>ControlMole.3gx</code> to <code>/luma/plugins/default.3gx</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/ControlMole.cia</code> using FBI or GodMode9</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>ControlMole.3dsx</summary>
-<ol>
-<li>Download <code>ControlMole.3dsx</code> to <code>/3ds/ControlMole.3dsx</code> on your SD card</li>
-<li>Download <code>ControlMole.3gx</code> to <code>/luma/plugins/default.3gx</code> on your SD card</li>
 </ol>
 </details>
 
