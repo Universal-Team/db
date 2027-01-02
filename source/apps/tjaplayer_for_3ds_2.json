@@ -1,0 +1,17 @@
+{
+	"github": "togetg/TJAPlayer_for_3DS_2",
+	"title": "TJAPlayer for 3DS 2",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/togetg/TJAPlayer_for_3DS_2/master/resource/icon.png",
+	"image": "https://raw.githubusercontent.com/togetg/TJAPlayer_for_3DS_2/master/docs/images/logo.png",
+	"unique_ids": [
+		554688
+	],
+	"long_description": "# Screenshots\n\n| Song select | Gameplay | Results |\n| :---: | :---: | :---: |\n| <img src=\"docs/images/select.png\" width=\"260\"> | <img src=\"docs/images/play.png\" width=\"260\"> | <img src=\"docs/images/result.png\" width=\"260\"> |\n\n| Dan-i Dojo | Taiko Tower | Practice mode |\n| :---: | :---: | :---: |\n| <img src=\"docs/images/dan.png\" width=\"260\"> | <img src=\"docs/images/tower.png\" width=\"260\"> | <img src=\"docs/images/practice.png\" width=\"260\"> |\n# Adding Charts\n\n1. Create a folder named `tjafiles` in the root of the SD card.\n2. Create a folder for each song and put the TJA file and the audio file in it. Folders can be nested as deeply as you like.\n\n```\nSD card\n└ tjafiles\n   └ Song name\n      ├ Song name.tja\n      └ Song name.ogg\n```\n\n- Supported audio formats are Ogg Vorbis, MP3, WAV, AIFF and FLAC.\n- The first launch takes a while because the songs have to be read, but songs are added to the list as they are found and you can play while loading continues. From the second launch on, the list appears right away.\n- Added or changed songs are picked up automatically at launch.\n\nFor further details, please refer to the README.md on GitHub.\nhttps://github.com/togetg/TJAPlayer_for_3DS_2"
+}
