@@ -1,0 +1,17 @@
+{
+	"github": "occiedaocelot/OcciesNextbots",
+	"title": "Occie’s Nextbots",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/occiedaocelot/OcciesNextbots/main/icon.png",
+	"image": "https://raw.githubusercontent.com/occiedaocelot/OcciesNextbots/main/banner.png",
+	"unique_ids": [
+		986309
+	],
+	"long_description": "Occie's Nextbots is a nextbot game heavily inspired by popular Roblox game \"Nico's Nextbots.\" The game is open world with six connected areas: the mall, occie city, flatgrass, the backrooms, the poolrooms, and abandoned hospital. The game includes power ups like: speed, ghost, and freeze. Local multiplayer is also included, with up to 4 players. Credit goes to Nico's Nextbots for music, and FNAF for jumpscare."
+}
