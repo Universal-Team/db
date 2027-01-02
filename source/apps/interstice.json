@@ -1,0 +1,20 @@
+{
+	"github": "gReeD034/interstice-3ds",
+	"title": "Interstice",
+	"description": "Interstice : real-time strategy game for the New Nintendo 3DS (homebrew).",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"unique_ids": [
+		1011762
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/gReeD034/interstice-3ds/main/icon.png",
+	"image": "https://raw.githubusercontent.com/gReeD034/interstice-3ds/main/banner.png",
+	"long_description": "\n**A grimdark real-time strategy game for the New Nintendo 3DS** (homebrew, unofficial). Factory-style production chains without conveyor belts, two very different factions, 80 units per side, 3D battlefield on the top screen and a full command interface on the touch screen.",
+	"license": "© gReeD034, CC BY-NC-ND 4.0",
+	"preinstall_message": "New 3DS recommended, mature content"
+}
