@@ -17,8 +17,7 @@ github: TheHighTide/CubeAdventures
 image: https://avatars.githubusercontent.com/u/84487860?v=4&size=128
 image_length: 37544
 layout: app
-license: apache-2.0
-license_name: Apache License 2.0
+license: Apache 2.0
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

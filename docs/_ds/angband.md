@@ -15,8 +15,7 @@ icon: https://github.com/angband.png?size=48
 image: https://github.com/angband.png
 image_length: 3824
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: unknown
 prerelease:
   download_page: https://github.com/angband/angband/releases/tag/4.2.6-379-g1b77916bb
@@ -222,7 +221,7 @@ prerelease:
 recent_releases: 1
 release_is_git: false
 source: https://github.com/angband/angband
-stars: 1602
+stars: 1603
 systems:
 - 3DS
 - DS

@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Misakii-P/Booru3DS/refs/heads/master/ass
 image: https://raw.githubusercontent.com/Misakii-P/Booru3DS/refs/heads/master/assets/ciabanner.png
 image_length: 44957
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: minor
 qr:
   booru3ds.cia: https://db.universal-team.net/assets/images/qr/booru3ds-cia.png

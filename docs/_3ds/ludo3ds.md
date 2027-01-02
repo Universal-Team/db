@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/SuperSaiyajinStackZ/Ludo3DS/main/3ds/app
 image: https://raw.githubusercontent.com/SuperSaiyajinStackZ/Ludo3DS/main/3ds/app/Banner.png
 image_length: 12316
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 qr:
   Ludo3DS.cia: https://db.universal-team.net/assets/images/qr/ludo3ds-cia.png

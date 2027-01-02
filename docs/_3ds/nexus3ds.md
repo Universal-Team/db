@@ -13,8 +13,7 @@ icon: https://github.com/2b-zipper/Nexus3DS/raw/master/img/logo_icon.png
 image: https://github.com/2b-zipper/Nexus3DS/raw/master/img/logo_1.png
 image_length: 102768
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: minor
 preinstall_message: 'This is a fork of Luma3DS. Using alternate forks of Luma3DS can
   cause system instability and other unexpected issues.

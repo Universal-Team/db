@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/deltabeard/ctrmus/master/meta/icon.png
 image: https://raw.githubusercontent.com/deltabeard/ctrmus/master/meta/banner.png
 image_length: 11483
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 qr:
   ctrmus.cia: https://db.universal-team.net/assets/images/qr/ctrmus-cia.png

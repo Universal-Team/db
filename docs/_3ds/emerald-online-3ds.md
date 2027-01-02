@@ -12,8 +12,7 @@ icon: https://raw.githubusercontent.com/xlindseyj/emerald-online-3ds/main/assets
 image: https://raw.githubusercontent.com/xlindseyj/emerald-online-3ds/main/assets/emerald-online-3ds-banner-720.png
 image_length: 593653
 layout: app
-license: other
-license_name: Other
+license: GPL 2.0 only
 llm_generation: 'yes'
 preinstall_message: 'In the "sdmc:/3ds/emerald-online-3ds" folder you will need a
   US ROM of Pokémon Emerald named "emerald.gba" and an "online.cfg".

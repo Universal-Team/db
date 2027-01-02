@@ -27,8 +27,7 @@ icon: https://raw.githubusercontent.com/masterfeizz/DaedalusX64-3DS/master/Sourc
 image: https://raw.githubusercontent.com/masterfeizz/DaedalusX64-3DS/master/Source/SysCTR/Resources/banner.png
 image_length: 15215
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'no'
 preinstall_message: 'Note: You will need to put at least one ROM in:
 

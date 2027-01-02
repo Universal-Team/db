@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/AtexBg/bred-editor/refs/heads/main/icon.
 image: https://raw.githubusercontent.com/AtexBg/bred-editor/refs/heads/main/cia/banner.png
 image_length: 8727
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 preinstall_message: Put your Pokémon Blue/Red save file at "SD:/3ds/bedit/SAVE.sav"
   (case-sensitive) before launching the app.

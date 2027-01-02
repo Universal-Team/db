@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/nh-server/FBI-NH/master/meta/icon_3ds.pn
 image: https://raw.githubusercontent.com/nh-server/FBI-NH/master/romfs/logo.png
 image_length: 573
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   FBI.cia: https://db.universal-team.net/assets/images/qr/fbi-cia.png

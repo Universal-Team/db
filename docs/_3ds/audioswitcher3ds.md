@@ -24,6 +24,7 @@ icon: https://raw.githubusercontent.com/Sunrase/AudioSwitcher3ds/refs/heads/main
 image: https://raw.githubusercontent.com/Sunrase/AudioSwitcher3ds/refs/heads/main/banner.png
 image_length: 8562
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 qr:
   AudioSwitcher.cia: https://db.universal-team.net/assets/images/qr/audioswitcher-cia.png

@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Zachary-Rude/Snake-for-3DS/master/icon.p
 image: https://raw.githubusercontent.com/Zachary-Rude/Snake-for-3DS/master/banner.png
 image_length: 2179
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   snake.cia: https://db.universal-team.net/assets/images/qr/snake-cia.png

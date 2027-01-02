@@ -22,6 +22,7 @@ icon: https://raw.githubusercontent.com/CorySanin/FastPlayCoin/master/resource/i
 image: https://raw.githubusercontent.com/CorySanin/FastPlayCoin/master/resource/banner.png
 image_length: 19045
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 preinstall_message: 'Caution: This app conflicts with "Devils and Realist: Treasure
   of the Substitute King", installing will overwrite the other.

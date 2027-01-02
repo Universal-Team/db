@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/thoughts3rased/DualPlex/main/icon.png
 image: https://raw.githubusercontent.com/thoughts3rased/DualPlex/main/Banner.png
 image_length: 5534
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   DualPlex.cia: https://db.universal-team.net/assets/images/qr/dualplex-cia.png

@@ -23,8 +23,7 @@ github: saysaa/ReSharp3DS
 icon: https://raw.githubusercontent.com/saysaa/ReSharp3DS/refs/heads/docs/icon.png
 image: https://raw.githubusercontent.com/saysaa/ReSharp3DS/refs/tags/v2.0.3/banner.png
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 preinstall_message: Remember to create a folder named “ReSharp3DS” at the root of
   your SD card

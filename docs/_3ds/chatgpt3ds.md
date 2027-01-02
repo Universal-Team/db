@@ -19,8 +19,7 @@ icon: https://db.universal-team.net/assets/images/icons/chatgpt3ds.png
 image: https://db.universal-team.net/assets/images/images/chatgpt3ds.png
 image_length: 10907
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

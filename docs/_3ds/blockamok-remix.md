@@ -30,8 +30,7 @@ icon: https://github.com/Mode8fx/blockamok/raw/main/release-resources/logo_icon_
 image: https://github.com/Mode8fx/blockamok/raw/main/release-resources/banner_3ds.png
 image_length: 72113
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   BlockamokRemix-v1.2-3ds.cia: https://db.universal-team.net/assets/images/qr/blockamokremix-v1-2-3ds-cia.png

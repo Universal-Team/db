@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/Universal-Team/pkmn-chest/master/resourc
 image: https://raw.githubusercontent.com/Universal-Team/pkmn-chest/master/resources/icon.png
 image_length: 381
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 nightly:
   download_page: https://github.com/Universal-Team/pkmn-chest/releases/tag/git

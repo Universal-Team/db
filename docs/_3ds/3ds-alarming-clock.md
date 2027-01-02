@@ -14,8 +14,7 @@ icon: https://raw.githubusercontent.com/Jocc3D/3DS-Alarming-Clock/main/menu/icon
 image: https://raw.githubusercontent.com/Jocc3D/3DS-Alarming-Clock/main/menu/banner.png
 image_length: 115217
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 prerelease:
   download_page: https://github.com/Jocc3D/3DS-Alarming-Clock/releases/tag/v0.1.0-alpha

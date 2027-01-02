@@ -20,6 +20,7 @@ icon: https://raw.githubusercontent.com/s4ammy/3DSLink/main/meta/icon.png
 image: https://raw.githubusercontent.com/s4ammy/3DSLink/main/meta/banner.png
 image_length: 5373
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   3DSLink.cia: https://db.universal-team.net/assets/images/qr/3dslink-cia.png

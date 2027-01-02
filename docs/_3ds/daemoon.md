@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/mirusu400/DaeMoon/main/platform/3ds/asse
 image: https://raw.githubusercontent.com/mirusu400/DaeMoon/main/platform/3ds/assets/banner.png
 image_length: 8438
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   daemoon-3ds-v0.1.2.cia: https://db.universal-team.net/assets/images/qr/daemoon-3ds-v0-1-2-cia.png

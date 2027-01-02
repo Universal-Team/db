@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/breakgimme/icytower-3ds/refs/heads/maste
 image: https://raw.githubusercontent.com/breakgimme/icytower-3ds/refs/heads/master/banner.png
 image_length: 807
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   icytower.cia: https://db.universal-team.net/assets/images/qr/icytower-cia.png

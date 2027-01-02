@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/babro1/Videogame/refs/heads/main/logo.pn
 image: https://raw.githubusercontent.com/babro1/Videogame/refs/heads/main/logo.png
 image_length: 207
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 qr:
   Videogame.nds: https://db.universal-team.net/assets/images/qr/videogame-nds.png

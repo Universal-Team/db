@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/DotNetttt/BareCTR/refs/heads/main/data/i
 image: https://raw.githubusercontent.com/DotNetttt/BareCTR/refs/heads/main/data/icon.png
 image_length: 4875
 layout: app
+license: All Rights Reserved
 llm_generation: minor
 recent_releases: 0
 release_is_git: false

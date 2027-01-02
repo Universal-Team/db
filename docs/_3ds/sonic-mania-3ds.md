@@ -166,7 +166,7 @@ prerelease:
   version_title: Sonic Mania 3DS + PS Vita v0.5.22 (beta)
 qr:
   sonic-mania-3ds-v0.5.21.cia: https://db.universal-team.net/assets/images/qr/sonic-mania-3ds-v0-5-21-cia.png
-recent_releases: 6
+recent_releases: 5
 release_is_git: false
 source: https://github.com/tinaut1986/RSDKv5-Decompilation
 stars: 61

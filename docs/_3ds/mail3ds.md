@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/BladeWheat/Mail3DS/master/icon.png
 image: https://raw.githubusercontent.com/BladeWheat/Mail3DS/master/cia_build/banner_256x128.png
 image_length: 14454
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   Mail3DS.cia: https://db.universal-team.net/assets/images/qr/mail3ds-cia.png

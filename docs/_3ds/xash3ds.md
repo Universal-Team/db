@@ -31,8 +31,7 @@ icon: https://raw.githubusercontent.com/masterfeizz/Xash3DS/master/icon.png
 image: https://raw.githubusercontent.com/masterfeizz/Xash3DS/master/banner.png
 image_length: 11586
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 preinstall_message: 'You will need to copy the "valve" directory from
 
@@ -94,16 +93,16 @@ Xash3D Engine is a custom Gold Source engine rewritten from scratch. Xash3D is c
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
+<details class="alert alert-secondary"><summary>[full game] extras.pak</summary>
+<ol>
+<li>Download <code>extras.pak</code> to <code>/xash3d/extras.pak</code> on your SD card</li>
+</ol>
+</details>
+
 <details class="alert alert-secondary"><summary>[demo] uplink_data.zip</summary>
 <ol>
 <li>Download <code>uplink_data.zip</code></li>
 <li>Extract everything from the zip to the root of your SD card</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>[full game] extras.pak</summary>
-<ol>
-<li>Download <code>extras.pak</code> to <code>/xash3d/extras.pak</code> on your SD card</li>
 </ol>
 </details>
 

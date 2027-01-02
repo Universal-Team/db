@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Michele-3ds/ForestClock/main/icon.png
 image: https://raw.githubusercontent.com/Michele-3ds/ForestClock/main/icon.png
 image_length: 6242
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: minor
 qr:
   ForestClock.cia: https://db.universal-team.net/assets/images/qr/forestclock-cia.png

@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/fordcars/Bugdom/refs/heads/3ds-new-port/
 image: https://raw.githubusercontent.com/fordcars/Bugdom/refs/heads/3ds-new-port/docs/3ds/lawn_top_screen.png
 image_length: 148308
 layout: app
-license: other
-license_name: Other
+license: CC BY-NC-SA 4.0
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

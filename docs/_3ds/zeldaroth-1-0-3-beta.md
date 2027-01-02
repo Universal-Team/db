@@ -31,6 +31,7 @@ icon: https://raw.githubusercontent.com/vargaviktor/ZeldaROTH/master/resources/i
 image: https://raw.githubusercontent.com/vargaviktor/ZeldaROTH/master/resources/banner.png
 image_length: 7049
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 qr:
   ZeldaROTH.cia: https://db.universal-team.net/assets/images/qr/zeldaroth-cia.png
@@ -89,17 +90,17 @@ Beta, because, its playable, but until now, it was not found yet, why it gives g
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
+<details class="alert alert-secondary"><summary>qrcode.png</summary>
+<ol>
+<li>Download <code>qrcode.png</code> to <code>/qrcode.png</code> on your SD card</li>
+</ol>
+</details>
+
 <details class="alert alert-secondary"><summary>ZeldaROTH.cia</summary>
 <ol>
 <li>Download <code>ZeldaROTH.cia</code> to <code>/cias/ZeldaROTH.cia</code> on your SD card</li>
 <li>Insert your SD card back into your 3DS and turn it on</li>
 <li>Install and delete <code>/cias/ZeldaROTH.cia</code> using FBI or GodMode9</li>
-</ol>
-</details>
-
-<details class="alert alert-secondary"><summary>qrcode.png</summary>
-<ol>
-<li>Download <code>qrcode.png</code> to <code>/qrcode.png</code> on your SD card</li>
 </ol>
 </details>
 

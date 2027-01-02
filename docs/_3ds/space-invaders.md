@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/ConstantinZpher/Space-Invaders-3DS/refs/
 image: https://raw.githubusercontent.com/ConstantinZpher/Space-Invaders-3DS/refs/heads/master/icon.png
 image_length: 9778
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

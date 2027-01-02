@@ -23,8 +23,7 @@ icon: https://codeberg.org/FelixHomebrew/CtrAlarmo/raw/branch/main/exefs/icon_48
 image: https://codeberg.org/FelixHomebrew/CtrAlarmo/raw/branch/main/exefs/banner.png
 image_length: 6751
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   CtrAlarmo.cia: https://db.universal-team.net/assets/images/qr/ctralarmo-cia.png

@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Tristanabs/bandolero3ds/refs/heads/main/
 image: https://raw.githubusercontent.com/Tristanabs/bandolero3ds/refs/heads/main/icon.png
 image_length: 2256
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   Bandolero3DS-next-2.cia: https://db.universal-team.net/assets/images/qr/bandolero3ds-next-2-cia.png

@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/asiekierka/uxnds/main/misc/uxn48.png
 image: https://raw.githubusercontent.com/asiekierka/uxnds/main/misc/uxn48.png
 image_length: 224
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

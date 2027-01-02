@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/rndaom/Hermes3DS/main/app/meta/icon.png
 image: https://raw.githubusercontent.com/rndaom/Hermes3DS/main/app/meta/banner.png
 image_length: 3801
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   hermes3ds.cia: https://db.universal-team.net/assets/images/qr/hermes3ds-cia.png

@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/mariohackandglitch/YAMKC_3DS/main/icon.p
 image: https://db.universal-team.net/assets/images/images/yet-another-mario-kart-clone-3ds.png
 image_length: 41664
 layout: app
-license: other
-license_name: Other
+license: BSD 3 Clause
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

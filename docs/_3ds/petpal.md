@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/PetPal-Team/PetPal/refs/heads/main/Pet%2
 image: https://raw.githubusercontent.com/PetPal-Team/PetPal/refs/heads/main/banner.png
 image_length: 25573
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   PetPal.cia: https://db.universal-team.net/assets/images/qr/petpal-cia.png

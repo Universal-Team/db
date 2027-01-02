@@ -23,6 +23,7 @@ icon: https://raw.githubusercontent.com/bigtuna824/cart-ridge/master/gfx/icon.pn
 image: https://raw.githubusercontent.com/bigtuna824/cart-ridge/master/gfx/title.png
 image_length: 548675
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   cart-ridge.cia: https://db.universal-team.net/assets/images/qr/cart-ridge-cia.png

@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/Voxel9/PrBoom-Plus-3DS/refs/heads/3ds/bu
 image: https://raw.githubusercontent.com/Voxel9/PrBoom-Plus-3DS/refs/heads/3ds/build/3ds/res/banner.png
 image_length: 37543
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: unknown
 qr:
   PrBoom-Plus.cia: https://db.universal-team.net/assets/images/qr/prboom-plus-cia.png

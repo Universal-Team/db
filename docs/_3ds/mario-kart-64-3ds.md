@@ -23,6 +23,7 @@ icon: https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/refs/heads/
 image: https://raw.githubusercontent.com/EstebanPdN/mario-kart-64-3ds/refs/heads/main/platform/3ds/assets/banner.png
 image_length: 23437
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 preinstall_message: 'This game is mainly intended for New Nintendo 3DS systems.  After
   installation, place your Mario Kart 64 ROM in: sd:/3ds/MK64/  For a faster setup,

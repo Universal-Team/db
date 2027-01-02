@@ -25,6 +25,7 @@ icon: https://raw.githubusercontent.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS/m
 image: https://raw.githubusercontent.com/Pixel6763/Escape-Jonny-s-Backrooms-3DS/main/icon.png
 image_length: 3375
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 qr:
   Escape_Jonnys_Backrooms.cia: https://db.universal-team.net/assets/images/qr/escape_jonnys_backrooms-cia.png

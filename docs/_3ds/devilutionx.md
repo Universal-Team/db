@@ -44,7 +44,7 @@ qr:
 recent_releases: 1
 release_is_git: false
 source: https://github.com/diasurgical/DevilutionX
-stars: 10162
+stars: 10163
 systems:
 - 3DS
 title: DevilutionX

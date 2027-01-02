@@ -21,8 +21,7 @@ github: xzn/ntr-hr
 image: https://avatars.githubusercontent.com/u/1617680?v=4&size=128
 image_length: 3226
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: unknown
 qr:
   BootNTRSelector-Mode3-PabloMK7-Banner.cia: https://db.universal-team.net/assets/images/qr/bootntrselector-mode3-pablomk7-banner-cia.png

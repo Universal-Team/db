@@ -18,6 +18,7 @@ github: PretendoNetwork/HokakuCTR
 image: https://avatars.githubusercontent.com/u/36684034?v=4&size=128
 image_length: 3274
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/SuperSaiyajinStackZ/PKCount/master/3DS/a
 image: https://raw.githubusercontent.com/SuperSaiyajinStackZ/PKCount/master/3DS/app/banner.png
 image_length: 9935
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 qr:
   PKCount.cia: https://db.universal-team.net/assets/images/qr/pkcount-cia.png

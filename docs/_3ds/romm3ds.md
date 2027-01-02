@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/owenlejeune/romm3ds/main/icon.png
 image: https://raw.githubusercontent.com/owenlejeune/romm3ds/refs/heads/main/cia/banner.png
 image_length: 20087
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   romm3ds.cia: https://db.universal-team.net/assets/images/qr/romm3ds-cia.png

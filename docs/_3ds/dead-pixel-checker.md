@@ -19,6 +19,7 @@ icon: https://raw.githubusercontent.com/classyham/3DS_DeadPixelChecker/refs/head
 image: https://raw.githubusercontent.com/classyham/3DS_DeadPixelChecker/refs/heads/main/icon.png
 image_length: 2970
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

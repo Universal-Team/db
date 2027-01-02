@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/AzizBgBoss/derailed/refs/heads/main/medi
 image: https://raw.githubusercontent.com/AzizBgBoss/derailed/refs/heads/main/media/banner.png
 image_length: 7175
 layout: app
-license: other
-license_name: Other
+license: Custom noncommercial
 llm_generation: unknown
 qr:
   derailed.nds: https://db.universal-team.net/assets/images/qr/derailed-nds.png

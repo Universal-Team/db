@@ -11,8 +11,7 @@ icon: https://db.universal-team.net/assets/images/icons/snemulds.png
 image: https://db.universal-team.net/assets/images/images/snemulds.png
 image_length: 342
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: unknown
 recent_releases: 0
 source: https://github.com/cotodevel/snemulds

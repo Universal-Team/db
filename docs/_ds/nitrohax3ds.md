@@ -23,8 +23,7 @@ icon: https://db.universal-team.net/assets/images/icons/nitrohax3ds.png
 image: https://db.universal-team.net/assets/images/images/nitrohax3ds.png
 image_length: 241
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 qr:
   NitroHax-usrcheat.cia: https://db.universal-team.net/assets/images/qr/nitrohax-usrcheat-cia.png

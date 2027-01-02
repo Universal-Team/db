@@ -18,8 +18,7 @@ icon: https://db.universal-team.net/assets/images/icons/turtleinvaders.png
 image: https://db.universal-team.net/assets/images/images/turtleinvaders.png
 image_length: 1778
 layout: app
-license: other
-license_name: Other
+license: CC BY-NC-SA 4.0
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

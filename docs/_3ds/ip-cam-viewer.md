@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/MC-Gaming-59o/Homebrew-3DS-IP-Webcam-Vie
 image: https://raw.githubusercontent.com/MC-Gaming-59o/Homebrew-3DS-IP-Webcam-Viewer/main/icon.png
 image_length: 3574
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   ipwebcv.cia: https://db.universal-team.net/assets/images/qr/ipwebcv-cia.png

@@ -22,6 +22,7 @@ icon: https://raw.githubusercontent.com/Sunrase/Pong-Pokemon-3ds/main/icon.png
 image: https://raw.githubusercontent.com/Sunrase/Pong-Pokemon-3ds/main/banner.png
 image_length: 57509
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 qr:
   Pong_Pokemon.cia: https://db.universal-team.net/assets/images/qr/pong_pokemon-cia.png

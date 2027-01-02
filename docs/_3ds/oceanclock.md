@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Michele-3ds/OceanClock/main/icon.png
 image: https://raw.githubusercontent.com/Michele-3ds/OceanClock/main/icon.png
 image_length: 3962
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: minor
 qr:
   OceanClock.cia: https://db.universal-team.net/assets/images/qr/oceanclock-cia.png

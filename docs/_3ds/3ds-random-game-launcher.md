@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/selloa/3DS-Random-Game-Launcher/main/ico
 image: https://raw.githubusercontent.com/selloa/3DS-Random-Game-Launcher/main/meta/banner.png
 image_length: 6126
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   3DS-Random-Game-Launcher-v0.2.2.cia: https://db.universal-team.net/assets/images/qr/3ds-random-game-launcher-v0-2-2-cia.png

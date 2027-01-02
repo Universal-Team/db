@@ -27,6 +27,7 @@ icon: https://raw.githubusercontent.com/Alexyo21/the-pirate-launcher/master/icon
 image: https://raw.githubusercontent.com/Alexyo21/the-pirate-launcher/master/icon.png
 image_length: 2130
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 preinstall_message: 'This will replace the boot.3dsx in the root of
 

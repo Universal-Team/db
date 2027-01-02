@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/Ryuzaki-MrL/Cthulhu/master/meta/icon.png
 image: https://raw.githubusercontent.com/Ryuzaki-MrL/Cthulhu/master/meta/banner.png
 image_length: 13689
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

@@ -19,6 +19,7 @@ icon: https://raw.githubusercontent.com/Ghaztly97/Able-Atelier-3DS/main/assets/i
 image: https://raw.githubusercontent.com/Ghaztly97/Able-Atelier-3DS/main/assets/images/AABanner.png
 image_length: 3603
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

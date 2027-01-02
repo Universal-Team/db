@@ -21,6 +21,7 @@ icon: https://raw.githubusercontent.com/CrackedPixel/hackezi-3ds/refs/heads/main
 image: https://raw.githubusercontent.com/CrackedPixel/hackezi-3ds/refs/heads/main/hackezi_banner.png
 image_length: 12482
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

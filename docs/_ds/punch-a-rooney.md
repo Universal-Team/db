@@ -20,8 +20,7 @@ icon: https://raw.githubusercontent.com/seaners42/Punch-A-Rooney/main/icon.png
 image: https://raw.githubusercontent.com/seaners42/Punch-A-Rooney/main/banner.png
 image_length: 131593
 layout: app
-license: apache-2.0
-license_name: Apache License 2.0
+license: Apache 2.0
 llm_generation: 'no'
 qr:
   Punch-A-Rooney.nds: https://db.universal-team.net/assets/images/qr/punch-a-rooney-nds.png

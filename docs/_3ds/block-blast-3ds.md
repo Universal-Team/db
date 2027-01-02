@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/TheFilipcom4607/BlockBlast-3DS/main/icon
 image: https://raw.githubusercontent.com/TheFilipcom4607/BlockBlast-3DS/main/meta/banner.png
 image_length: 12230
 layout: app
-license: zlib
-license_name: zlib License
+license: Zlib
 llm_generation: 'yes'
 qr:
   blockblast.cia: https://db.universal-team.net/assets/images/qr/blockblast-cia.png

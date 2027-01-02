@@ -29,7 +29,7 @@ qr:
 recent_releases: 3
 release_is_git: false
 source: https://github.com/tinaut1986/zelda-tmc-3ds
-stars: 42
+stars: 43
 systems:
 - 3DS
 title: Minish Cap 3DS

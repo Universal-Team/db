@@ -22,6 +22,7 @@ icon: https://raw.githubusercontent.com/randomerz/Slider3DS/main/slider3ds.png
 image: https://raw.githubusercontent.com/randomerz/Slider3DS/main/tools/cia/banner.png
 image_length: 42348
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   slider3ds.cia: https://db.universal-team.net/assets/images/qr/slider3ds-cia.png

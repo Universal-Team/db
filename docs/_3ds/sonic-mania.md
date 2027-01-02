@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/SaturnSH2x2/RSDKv5-Decompilation/3ds-mai
 image: https://raw.githubusercontent.com/SaturnSH2x2/RSDKv5-Decompilation/3ds-main/3ds/banner.png
 image_length: 61351
 layout: app
-license: other
-license_name: Other
+license: RSDKv5 decompilation v2.1, noncommercial
 llm_generation: unknown
 preinstall_message: 'Note: You will need "Data.rsdk" from
 

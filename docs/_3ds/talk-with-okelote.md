@@ -19,8 +19,7 @@ icon: https://codeberg.org/igor360/talk-with-okelote/raw/branch/main/icon.png
 image: https://codeberg.org/igor360/talk-with-okelote/raw/branch/main/icon.png
 image_length: 770
 layout: app
-license: wtfpl
-license_name: DO WHAT THE SEAL YOU WANT TO PUBLIC LICENSE
+license: DO WHAT THE SEAL YOU WANT TO PUBLIC LICENSE
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: true

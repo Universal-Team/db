@@ -20,8 +20,7 @@ icon: https://raw.githubusercontent.com/KirovAir/TwilightBoxart/master/docs/unis
 image: https://raw.githubusercontent.com/KirovAir/TwilightBoxart/master/docs/unistore-banner.png
 image_length: 62176
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: minor
 qr:
   TwilightBoxart-DS-DSi.nds: https://db.universal-team.net/assets/images/qr/twilightboxart-ds-dsi-nds.png

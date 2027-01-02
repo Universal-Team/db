@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/Universal-Team/LeafEdit/master/3ds/app/i
 image: https://raw.githubusercontent.com/Universal-Team/LeafEdit/master/3ds/app/banner.png
 image_length: 34569
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 nightly:
   download_page: https://github.com/Universal-Team/LeafEdit/releases/tag/git

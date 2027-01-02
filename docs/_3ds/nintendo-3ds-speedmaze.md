@@ -22,6 +22,7 @@ icon: https://raw.githubusercontent.com/lartodor/Nintendo-3DS-SpeedMaze/V1.1/ico
 image: https://raw.githubusercontent.com/lartodor/Nintendo-3DS-SpeedMaze/V1.1/banner.png
 image_length: 71395
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 qr:
   speedmaze.cia: https://db.universal-team.net/assets/images/qr/speedmaze-cia.png

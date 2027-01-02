@@ -47,8 +47,7 @@ icon: https://raw.githubusercontent.com/JeffRuLz/Sonic-1-2-2013-Decompilation/ma
 image: https://raw.githubusercontent.com/JeffRuLz/Sonic-1-2-2013-Decompilation/main/Sonic1Decomp.3DS/banner/banner.png
 image_length: 35081
 layout: app
-license: other
-license_name: Other
+license: RSDKv3/v4 decompilation v1, noncommercial
 llm_generation: 'no'
 preinstall_message: 'Note: You will need "Data.rsdk" from
 

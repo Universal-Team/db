@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/PandaAkiraNakai/PandaFlow/main/meta/icon
 image: https://raw.githubusercontent.com/PandaAkiraNakai/PandaFlow/main/meta/icon.png
 image_length: 7074
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'yes'
 recent_releases: 0
 release_is_git: false

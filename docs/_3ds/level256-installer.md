@@ -17,8 +17,7 @@ icon: https://raw.githubusercontent.com/Tekito-256/level256-installer/refs/heads
 image: https://raw.githubusercontent.com/Tekito-256/level256-installer/refs/heads/main/assets/meta/banner.png
 image_length: 7273
 layout: app
-license: other
-license_name: Other
+license: MIT, CC0 1.0/BSD 2 Clause, MPL 2.0
 llm_generation: unknown
 qr:
   Level256Installer.cia: https://db.universal-team.net/assets/images/qr/level256installer-cia.png

@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/TomiokaH01/fMSX3DS/main/icon.png
 image: https://raw.githubusercontent.com/TomiokaH01/fMSX3DS/main/icon.png
 image_length: 10104
 layout: app
-license: other
-license_name: Other
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

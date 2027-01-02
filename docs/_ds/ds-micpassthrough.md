@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/korbosoft/ds-micpassthrough/main/icon.pn
 image: https://raw.githubusercontent.com/korbosoft/ds-micpassthrough/main/icon.png
 image_length: 394
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 prerelease:
   download_page: https://github.com/korbosoft/ds-micpassthrough/releases/tag/v3.0.0

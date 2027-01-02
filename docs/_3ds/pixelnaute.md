@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/dodosiiii/Pixelnaute/main/assets/icon.pn
 image: https://raw.githubusercontent.com/dodosiiii/Pixelnaute/main/assets/icon.png
 image_length: 2125
 layout: app
-license: other
-license_name: Pixelnaute Attribution License (custom)
+license: Pixelnaute Attribution License (custom)
 llm_generation: minor
 qr:
   N3DSWeb.cia: https://db.universal-team.net/assets/images/qr/n3dsweb-cia.png

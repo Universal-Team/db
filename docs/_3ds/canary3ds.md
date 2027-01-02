@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/narayanx/Canary3DS/main/assets/icon.png
 image: https://raw.githubusercontent.com/narayanx/Canary3DS/main/assets/banner.png
 image_length: 1562
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: minor
 qr:
   Canary.cia: https://db.universal-team.net/assets/images/qr/canary-cia.png

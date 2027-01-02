@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/mattvideoproductions/Terraria3D/main/met
 image: https://raw.githubusercontent.com/mattvideoproductions/Terraria3D/main/meta/banner.png
 image_length: 10481
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 recent_releases: 0
 release_is_git: false

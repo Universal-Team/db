@@ -16,6 +16,7 @@ icon: https://raw.githubusercontent.com/carmander152/Doors-3DS/main/icon.png
 image: https://raw.githubusercontent.com/carmander152/Doors-3DS/main/banner.png
 image_length: 38377
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 prerelease:
   download_page: https://github.com/Doors-3ds-Development-Team/Doors-3DS/releases/tag/Beta-v0.8.1

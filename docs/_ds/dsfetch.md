@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/xPsycho999/DSFetch/main/icons/icon.png
 image: https://raw.githubusercontent.com/xPsycho999/DSFetch/main/icons/banner.png
 image_length: 2820
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 qr:
   DSFetch.nds: https://db.universal-team.net/assets/images/qr/dsfetch-nds.png

@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Voxel9/Sonic-CD-11-3DS-Redux/refs/heads/
 image: https://raw.githubusercontent.com/Voxel9/Sonic-CD-11-3DS-Redux/refs/heads/3ds-2025/RSDKv3.3DS/res/banner.png
 image_length: 61771
 layout: app
-license: other
-license_name: Other
+license: RSDKv3/v4 decompilation v2, noncommercial
 llm_generation: unknown
 preinstall_message: 'Note: You will need "Data.rsdk" from
 

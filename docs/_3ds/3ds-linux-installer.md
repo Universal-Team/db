@@ -14,6 +14,7 @@ github: Rib8653/3DS-linux-installer
 image: https://avatars.githubusercontent.com/u/226911341?v=4&size=128
 image_length: 3680
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

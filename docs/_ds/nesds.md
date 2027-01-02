@@ -26,6 +26,7 @@ icon: https://db.universal-team.net/assets/images/icons/nesds.png
 image: https://db.universal-team.net/assets/images/images/nesds.png
 image_length: 177
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 qr:
   nesDS.cia: https://db.universal-team.net/assets/images/qr/nesds-cia.png

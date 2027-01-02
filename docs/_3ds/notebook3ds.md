@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Milk-Cool/Notebook3DS/refs/tags/release-
 image: https://raw.githubusercontent.com/Milk-Cool/Notebook3DS/refs/tags/release-1.0.0/res/banner.png
 image_length: 16398
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   Notebook3DS.cia: https://db.universal-team.net/assets/images/qr/notebook3ds-cia.png

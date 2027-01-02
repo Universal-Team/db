@@ -18,6 +18,7 @@ icon: https://db.universal-team.net/assets/images/icons/mspa-3ds.png
 image: https://db.universal-team.net/assets/images/icons/mspa-3ds.png
 image_length: 763
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 preinstall_message: YOU NEED WIFI FOR THIS TO WORK
 recent_releases: 0

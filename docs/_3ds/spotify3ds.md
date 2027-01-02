@@ -22,6 +22,7 @@ icon: https://raw.githubusercontent.com/avncharlie/spotify3ds/refs/heads/main/as
 image: https://raw.githubusercontent.com/avncharlie/spotify3ds/refs/heads/main/assets/banner.png
 image_length: 6009
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   Spotify3DS.cia: https://db.universal-team.net/assets/images/qr/spotify3ds-cia.png

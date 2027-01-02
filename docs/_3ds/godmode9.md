@@ -18,8 +18,7 @@ github: d0k3/GodMode9
 image: https://raw.githubusercontent.com/d0k3/GodMode9/master/resources/logo.png
 image_length: 9316
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

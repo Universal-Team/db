@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/Omega-Numworks/Omega/omega-master/ion/sr
 image: https://raw.githubusercontent.com/Omega-Numworks/Omega/omega-master/ion/src/simulator/3ds/assets/banner.png
 image_length: 9865
 layout: app
-license: other
-license_name: Other
+license: CC BY-NC-SA 4.0
 llm_generation: 'no'
 qr:
   simulator.cia: https://db.universal-team.net/assets/images/qr/simulator-cia.png

@@ -17,8 +17,7 @@ github: DS-Homebrew/SafeNANDManager
 image: https://avatars.githubusercontent.com/u/46971470?v=4&size=128
 image_length: 4509
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   SafeNANDManager.nds: https://db.universal-team.net/assets/images/qr/safenandmanager-nds.png

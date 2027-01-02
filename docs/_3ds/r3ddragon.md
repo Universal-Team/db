@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/mrdanielps/r3Ddragon/master/icon.png
 image: https://raw.githubusercontent.com/mrdanielps/r3Ddragon/master/resources/banner.png
 image_length: 5927
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

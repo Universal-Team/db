@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/suloku/pdrpse/master/icon.png
 image: https://db.universal-team.net/assets/images/images/pdrpse.png
 image_length: 11567
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

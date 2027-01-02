@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/DisLoPik/3DS-StreetPass-Light/refs/heads
 image: https://raw.githubusercontent.com/DisLoPik/3DS-StreetPass-Light/refs/heads/master/icon.png
 image_length: 3737
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: minor
 recent_releases: 0
 release_is_git: false

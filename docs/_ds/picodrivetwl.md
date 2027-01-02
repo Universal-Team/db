@@ -13,6 +13,7 @@ icon: https://raw.githubusercontent.com/DS-Homebrew/PicoDriveTWL/refs/heads/mast
 image: https://db.universal-team.net/assets/images/images/picodrivetwl.png
 image_length: 466
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 prerelease:
   download_page: https://github.com/DS-Homebrew/PicoDriveTWL/releases/tag/v2.1.0

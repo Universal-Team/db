@@ -22,6 +22,7 @@ icon: https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3D
 image: https://raw.githubusercontent.com/lartodor/CosmicDrift-for-the-Nintendo-3DS/refs/heads/main/banner.png
 image_length: 4324
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 qr:
   CosmicDrift.cia: https://db.universal-team.net/assets/images/qr/cosmicdrift-cia.png

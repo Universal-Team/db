@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Project-Rose/Roseverse3DSPatcher/refs/he
 image: https://raw.githubusercontent.com/Project-Rose/Roseverse3DSPatcher/refs/heads/main/meta/icon.png
 image_length: 4534
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 qr:
   Roseverse3DSPatcher.cia: https://db.universal-team.net/assets/images/qr/roseverse3dspatcher-cia.png

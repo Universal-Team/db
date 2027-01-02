@@ -13,6 +13,7 @@ icon_static: https://db.universal-team.net/assets/images/icons/dannelshore.png
 image: https://raw.githubusercontent.com/jasonkrz/Dannelshore-NDS/refs/heads/main/icon.gif
 image_length: 2353
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 recent_releases: 0
 source: https://github.com/jasonkrz/Dannelshore-NDS

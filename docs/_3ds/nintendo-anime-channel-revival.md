@@ -18,6 +18,7 @@ icon: https://avatars.githubusercontent.com/u/180861193?s=48&v=4
 image: https://db.universal-team.net/assets/images/images/nintendo-anime-channel-revival.png
 image_length: 40536
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 preinstall_message: This is a beta version, so there may be bugs or issues. We try
   as much as possible to provide a variety of content in both English and French.

@@ -24,6 +24,7 @@ icon: https://db.universal-team.net/assets/images/icons/nintellivision.png
 image: https://raw.githubusercontent.com/wavemotion-dave/NINTV-DS/main/arm9/gfx/bgTop.png
 image_length: 40888
 layout: app
+license: Custom permissive
 llm_generation: unknown
 preinstall_message: 'You need "grom.bin", "exec.bin",
 

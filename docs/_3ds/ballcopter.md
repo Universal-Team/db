@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/impi5h/Ballcopter3DS/main/meta/icon.png
 image: https://raw.githubusercontent.com/impi5h/Ballcopter3DS/main/meta/logo.png
 image_length: 2458
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: true

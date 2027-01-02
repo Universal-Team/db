@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/nop90/OpenSyobon3DS/master/resources/ico
 image: https://raw.githubusercontent.com/nop90/OpenSyobon3DS/master/resources/banner.png
 image_length: 24314
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

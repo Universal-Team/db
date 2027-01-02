@@ -24,6 +24,7 @@ icon: https://raw.githubusercontent.com/quatric/3DS-DNS-Switcher/main/standalone
 image: https://raw.githubusercontent.com/quatric/3DS-DNS-Switcher/main/standalone/assets/icon-v2.png
 image_length: 3562
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   3DS-DNS-Switcher.cia: https://db.universal-team.net/assets/images/qr/3ds-dns-switcher-cia.png

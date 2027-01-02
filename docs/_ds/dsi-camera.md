@@ -22,8 +22,7 @@ icon: https://db.universal-team.net/assets/images/icons/dsi-camera.png
 image: https://db.universal-team.net/assets/images/icons/dsi-camera.png
 image_length: 630
 layout: app
-license: unlicense
-license_name: The Unlicense
+license: Unlicense
 llm_generation: 'no'
 qr:
   dsi-camera.cia: https://db.universal-team.net/assets/images/qr/dsi-camera-cia.png

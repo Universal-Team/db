@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/d0k3/SafeB9SInstaller/master/resources/B
 image: https://db.universal-team.net/assets/images/images/safeb9sinstaller.png
 image_length: 10252
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

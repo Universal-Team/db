@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/mariohackandglitch/homebrew_launcher_dum
 image: https://db.universal-team.net/assets/images/images/homebrew_launcher_dummy.png
 image_length: 3633
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 qr:
   Homebrew_Launcher.cia: https://db.universal-team.net/assets/images/qr/homebrew_launcher-cia.png

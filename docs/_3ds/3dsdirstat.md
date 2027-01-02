@@ -23,7 +23,6 @@ image: https://raw.githubusercontent.com/Phibonacci/3dsDirStat/refs/heads/main/a
 image_length: 13374
 layout: app
 license: MIT
-license_name: MIT License
 llm_generation: 'yes'
 preinstall_message: By installing this app you agree to contribute in the destruction
   of the entire planet by promoting AI investments.

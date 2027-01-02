@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/Dangerbites/BreakupSimulator3DS/main/bre
 image: https://raw.githubusercontent.com/Dangerbites/BreakupSimulator3DS/main/breakup-banner.png
 image_length: 58937
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: true

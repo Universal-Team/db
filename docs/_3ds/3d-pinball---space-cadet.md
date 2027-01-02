@@ -18,8 +18,7 @@ icon: https://github.com/MaikelChan/SpaceCadetPinball/raw/3ds/ctr/icon.png
 image: https://github.com/MaikelChan/SpaceCadetPinball/raw/3ds/ctr/banner.png
 image_length: 17484
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 preinstall_message: 'Note: You will need the game data files from
 

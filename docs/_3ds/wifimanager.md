@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/Zakary2841/WifiManager/refs/heads/master
 image: https://raw.githubusercontent.com/Zakary2841/WifiManager/refs/heads/master/meta/banner.png
 image_length: 6073
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   WifiManager.cia: https://db.universal-team.net/assets/images/qr/wifimanager-cia.png

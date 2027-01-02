@@ -24,6 +24,7 @@ icon: https://raw.githubusercontent.com/ArmstrongThomas/Doodle/refs/heads/main/i
 image: https://raw.githubusercontent.com/ArmstrongThomas/Doodle/refs/heads/main/icon.png
 image_length: 431
 layout: app
+license: MIT
 llm_generation: unknown
 qr:
   CollabDoodle-update.cia: https://db.universal-team.net/assets/images/qr/collabdoodle-update-cia.png

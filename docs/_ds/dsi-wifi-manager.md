@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/tasken/DSi-WiFi-Manager/HEAD/resources/i
 image: https://raw.githubusercontent.com/tasken/DSi-WiFi-Manager/HEAD/resources/logo.png
 image_length: 2888
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 qr:
   dsi_wifi_manager.dsi: https://db.universal-team.net/assets/images/qr/dsi_wifi_manager-dsi.png

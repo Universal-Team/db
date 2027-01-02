@@ -19,8 +19,7 @@ icon: https://db.universal-team.net/assets/images/icons/apotris.png
 image: https://db.universal-team.net/assets/images/images/apotris.png
 image_length: 2552
 layout: app
-license: AGPL-3.0-only
-license_name: GNU Affero General Public License v3.0 only
+license: AGPL 3.0 only
 llm_generation: unknown
 recent_releases: 0
 screenshots:

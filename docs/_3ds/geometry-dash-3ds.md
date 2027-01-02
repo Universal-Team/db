@@ -29,14 +29,13 @@ image: https://raw.githubusercontent.com/AleFunky/gd3ds/refs/heads/master/resour
 image_length: 5535
 layout: app
 license: cc-by-sa-4.0
-license_name: Creative Commons Attribution Share Alike 4.0 International
 llm_generation: minor
 qr:
   GeometryDash3DS.cia: https://db.universal-team.net/assets/images/qr/geometrydash3ds-cia.png
 recent_releases: 0
 release_is_git: false
 source: https://github.com/AleFunky/gd3ds
-stars: 167
+stars: 168
 systems:
 - 3DS
 title: Geometry Dash 3DS

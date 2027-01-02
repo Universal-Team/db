@@ -19,6 +19,7 @@ icon: https://raw.githubusercontent.com/gearmo3ds/noisecommander3dsdemo/master/i
 image: https://raw.githubusercontent.com/gearmo3ds/noisecommander3dsdemo/master/banner.png
 image_length: 40664
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 qr:
   noisecmdr-v0_1_11-demo.cia: https://db.universal-team.net/assets/images/qr/noisecmdr-v0_1_11-demo-cia.png

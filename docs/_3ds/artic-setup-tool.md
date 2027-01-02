@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/azahar-emu/ArticSetupTool/refs/heads/mai
 image: https://raw.githubusercontent.com/azahar-emu/ArticSetupTool/refs/heads/main/app/resources/banner.png
 image_length: 30801
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   AzaharArticSetup.cia: https://db.universal-team.net/assets/images/qr/azahararticsetup-cia.png

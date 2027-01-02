@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/AtexBg/fbge-installer/refs/heads/main/ic
 image: https://raw.githubusercontent.com/AtexBg/fbge-installer/refs/heads/main/pictures/banner_upscaled.png
 image_length: 16838
 layout: app
-license: agpl-3.0
-license_name: GNU Affero General Public License v3.0
+license: AGPL 3.0
 llm_generation: unknown
 preinstall_message: Don't forget to read the "Help" section upon launching the program
 qr:

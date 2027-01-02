@@ -17,6 +17,7 @@ icon: https://raw.githubusercontent.com/CTurt/3DSController/master/3DS/cxi/icon4
 image: https://raw.githubusercontent.com/CTurt/3DSController/master/3DS/cxi/banner.png
 image_length: 4254
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

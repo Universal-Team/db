@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/blitzdoughnuts/AnarchDEVKIT/refs/heads/m
 image: https://raw.githubusercontent.com/blitzdoughnuts/AnarchDEVKIT/refs/heads/master/3DS/banner/banner.png
 image_length: 19403
 layout: app
-license: cc0-1.0
-license_name: Creative Commons Zero v1.0 Universal
+license: CC0 1.0
 llm_generation: unknown
 recent_releases: 0
 screenshots:

@@ -22,8 +22,7 @@ icon: https://db.universal-team.net/assets/images/icons/atari800-randomman25xx.p
 image: https://db.universal-team.net/assets/images/images/atari800-randomman25xx.png
 image_length: 12011
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: unknown
 qr:
   atari800-3ds.cia: https://db.universal-team.net/assets/images/qr/atari800-3ds-cia.png

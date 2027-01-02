@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/LiquidFenrir/CalculaThreeDS/main/icon.pn
 image: https://raw.githubusercontent.com/LiquidFenrir/CalculaThreeDS/main/icon.png
 image_length: 1211
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

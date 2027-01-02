@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/coolguy1842/SaveSync/master/assets/icon.
 image: https://raw.githubusercontent.com/coolguy1842/SaveSync/master/assets/banner.png
 image_length: 8620
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0 or later
+license: GPL 3.0 or later
 llm_generation: unknown
 qr:
   SaveSync.cia: https://db.universal-team.net/assets/images/qr/savesync-cia.png

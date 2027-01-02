@@ -22,7 +22,6 @@ image: https://raw.githubusercontent.com/Cracko298/Bad3DSGame/refs/heads/main/ic
 image_length: 2760
 layout: app
 license: MIT
-license_name: MIT License
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

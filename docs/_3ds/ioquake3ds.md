@@ -36,8 +36,7 @@ github: masterfeizz/ioQuake3DS
 image: https://avatars.githubusercontent.com/u/15205297?v=4&size=128
 image_length: 3331
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'no'
 qr:
   OpenArena.cia: https://db.universal-team.net/assets/images/qr/openarena-cia.png

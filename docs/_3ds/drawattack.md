@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Cruel/DrawAttack/master/res/app/icon.png
 image: https://raw.githubusercontent.com/Cruel/DrawAttack/master/res/app/banner.png
 image_length: 3773
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   DrawAttack.cia: https://db.universal-team.net/assets/images/qr/drawattack-cia.png

@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/regimensocial/Citrahold-3DS/main/assets/
 image: https://raw.githubusercontent.com/regimensocial/Citrahold-3DS/main/assets/banner.png
 image_length: 14039
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 preinstall_message: Please visit https://www.citrahold.com/ to get set-up
 qr:

@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/Golem642/CtrRGBPAT2/master/resources/ico
 image: https://raw.githubusercontent.com/Golem642/CtrRGBPAT2/master/resources/banner.png
 image_length: 12658
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 preinstall_message: 'You will need to have "Game Patching" and "Loading external FIRMs
   and modules"

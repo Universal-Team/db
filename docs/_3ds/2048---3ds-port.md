@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/0rientd/2048-port-3ds/main/2048-3ds-port
 image: https://raw.githubusercontent.com/0rientd/2048-port-3ds/main/2048-3ds-port-icon.png
 image_length: 2770
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/Asellus/3DS_Quick_Reboot/master/resource
 image: https://raw.githubusercontent.com/Asellus/3DS_Quick_Reboot/master/resources/banner.png
 image_length: 7777
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

@@ -22,8 +22,7 @@ icon: https://github.com/cavv-dev/Kekatsu-DS/raw/main/icon.png
 image: https://github.com/cavv-dev/Kekatsu-DS/raw/main/icon.png
 image_length: 265
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   Kekatsu.nds: https://db.universal-team.net/assets/images/qr/kekatsu-nds.png

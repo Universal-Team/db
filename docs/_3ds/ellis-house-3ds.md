@@ -23,6 +23,7 @@ github: glacialmoongames/EllisHouseCpp
 image: https://avatars.githubusercontent.com/u/231716341?v=4&size=128
 image_length: 4605
 layout: app
+license: All Rights Reserved
 llm_generation: minor
 qr:
   EllisHouse-3DS.cia: https://db.universal-team.net/assets/images/qr/ellishouse-3ds-cia.png

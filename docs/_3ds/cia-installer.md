@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Zachary-Rude/CIA-Installer/refs/heads/ma
 image: https://raw.githubusercontent.com/Zachary-Rude/CIA-Installer/refs/heads/main/app/banner.png
 image_length: 3243
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   CIA-Installer.cia: https://db.universal-team.net/assets/images/qr/cia-installer-cia.png

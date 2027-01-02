@@ -30,7 +30,7 @@ qr:
 recent_releases: 0
 release_is_git: false
 source: https://github.com/gReeD034/interstice-3ds
-stars: 5
+stars: 6
 systems:
 - 3DS
 title: Interstice

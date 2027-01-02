@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/Memetrix/telegram-3ds/main/resources/ico
 image: https://raw.githubusercontent.com/Memetrix/telegram-3ds/main/docs/images/aahead-banner.png
 image_length: 20470
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 preinstall_message: Requires a New Nintendo 3DS, New 3DS XL or New 2DS XL. Original
   3DS/2DS models are not supported.

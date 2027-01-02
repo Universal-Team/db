@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/stefanoborra20/Gemini3DS/main/icon.png
 image: https://raw.githubusercontent.com/stefanoborra20/Gemini3DS/main/icon.png
 image_length: 3675
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

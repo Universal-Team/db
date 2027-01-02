@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/BotRandomness/Mars3DS/master/icon.png
 image: https://raw.githubusercontent.com/BotRandomness/Mars3DS/master/git-res/logo.png
 image_length: 7534
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   Mars3D.cia: https://db.universal-team.net/assets/images/qr/mars3d-cia.png

@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/2b-zipper/TriCord/refs/heads/main/resour
 image: https://raw.githubusercontent.com/2b-zipper/TriCord/refs/heads/main/resources/banner.png
 image_length: 3664
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 preinstall_message: This project is developed for educational purposes only. This
   is an unofficial Discord client and is not affiliated with or endorsed by Discord

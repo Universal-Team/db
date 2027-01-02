@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/RedTopper/Super-Haxagon/master/media/ico
 image: https://raw.githubusercontent.com/RedTopper/Super-Haxagon/master/media/banner.png
 image_length: 114192
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

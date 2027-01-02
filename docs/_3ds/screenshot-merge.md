@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/ihaveamac/screenshot-merge/master/resour
 image: https://raw.githubusercontent.com/ihaveamac/screenshot-merge/master/resources/banner.png
 image_length: 14368
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   screenshot-merge1.4.cia: https://db.universal-team.net/assets/images/qr/screenshot-merge1-4-cia.png

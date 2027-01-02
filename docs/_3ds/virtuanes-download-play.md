@@ -20,6 +20,7 @@ icon: https://raw.githubusercontent.com/b00t3r/emus3ds-download-play/main/virtua
 image: https://raw.githubusercontent.com/b00t3r/emus3ds-download-play/main/virtuanes_3ds_top.png
 image_length: 32220
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 recent_releases: 0
 release_is_git: false

@@ -19,6 +19,7 @@ icon: https://db.universal-team.net/assets/images/icons/portalds.png
 image: https://db.universal-team.net/assets/images/images/portalds.png
 image_length: 473
 layout: app
+license: Custom noncommercial
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

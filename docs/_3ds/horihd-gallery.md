@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/RocketRobz/HoriHD-Gallery/master/app/ico
 image: https://raw.githubusercontent.com/RocketRobz/HoriHD-Gallery/master/app/banner.png
 image_length: 10610
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

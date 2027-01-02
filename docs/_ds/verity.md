@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/llamington/verity/main/assets/logo/mark-
 image: https://raw.githubusercontent.com/llamington/verity/main/assets/logo/mark-512.png
 image_length: 2650
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 qr:
   verity.nds: https://db.universal-team.net/assets/images/qr/verity-nds.png

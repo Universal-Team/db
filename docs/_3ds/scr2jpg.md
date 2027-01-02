@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/Adrix12team/SCR2JPG/refs/heads/main/icon
 image: https://raw.githubusercontent.com/Adrix12team/SCR2JPG/refs/heads/main/bannerhq.png
 image_length: 325098
 layout: app
-license: other
-license_name: Other
+license: All Rights Reserved
 llm_generation: unknown
 preinstall_message: If your screenshots don't appear in the camera app, check the
   README from the GitHub (github.com/Adrix12team/SCR2JPG). If you already had installed

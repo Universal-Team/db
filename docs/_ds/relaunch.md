@@ -18,8 +18,7 @@ icon: https://db.universal-team.net/assets/images/icons/relaunch.png
 image: https://raw.githubusercontent.com/Universal-Team/Relaunch/master/logo.png
 image_length: 510792
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 nightly:
   download_page: https://github.com/Universal-Team/Relaunch/releases/tag/git

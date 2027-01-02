@@ -23,6 +23,7 @@ icon: https://db.universal-team.net/assets/images/icons/dscraft.png
 image: https://raw.githubusercontent.com/smealum/dscraft/master/site/dscraft-logo.png
 image_length: 2429
 layout: app
+license: Custom noncommercial
 llm_generation: 'no'
 recent_releases: 0
 source: https://github.com/smealum/dscraft

@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/RetroGamer02/raptor-consoles/multi-sys/r
 image: https://raw.githubusercontent.com/RetroGamer02/raptor-consoles/multi-sys/rsrc/raptor3dsbanner.png
 image_length: 48397
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: unknown
 preinstall_message: 'Note: You will need "FILE0002.GLB", "FILE0003.GLB",
 

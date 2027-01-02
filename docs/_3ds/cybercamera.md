@@ -23,8 +23,7 @@ github: Taifuoguru/CyberCamera
 image: https://raw.githubusercontent.com/Taifuoguru/CyberCamera/d758dbf01e37dbaafdea4f133a1db9863c1aeb00/Banner%20(1)_256x128.png
 image_length: 25602
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: minor
 qr:
   CyberCamera.cia: https://db.universal-team.net/assets/images/qr/cybercamera-cia.png

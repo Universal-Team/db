@@ -27,8 +27,7 @@ icon: https://raw.githubusercontent.com/imissuuuu/StreaMu/main/assets/icon_48.pn
 image: https://raw.githubusercontent.com/imissuuuu/StreaMu/main/assets/banner_256.png
 image_length: 3392
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   streamu.cia: https://db.universal-team.net/assets/images/qr/streamu-cia.png

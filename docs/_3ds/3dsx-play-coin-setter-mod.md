@@ -19,6 +19,7 @@ github: fthomys/3ds-playcoin-tool
 image: https://db.universal-team.net/assets/images/images/3dsx-play-coin-setter-mod.png
 image_length: 12032
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

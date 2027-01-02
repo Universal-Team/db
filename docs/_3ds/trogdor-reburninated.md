@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/Mode8fx/Trogdor-Reburninated/main/Trogdo
 image: https://raw.githubusercontent.com/Mode8fx/Trogdor-Reburninated/main/Trogdor-Reburninated/release-resources/background_psp.png
 image_length: 14597
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

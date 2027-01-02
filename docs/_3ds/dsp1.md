@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/zoogie/DSP1/master/cia/icon.png
 image: https://raw.githubusercontent.com/zoogie/DSP1/master/cia/banner.png
 image_length: 89291
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   DSP1.cia: https://db.universal-team.net/assets/images/qr/dsp1-cia.png

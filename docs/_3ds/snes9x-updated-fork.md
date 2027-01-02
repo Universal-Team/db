@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/matbo87/snes9x_3ds/master/resources/icon
 image: https://raw.githubusercontent.com/matbo87/snes9x_3ds/master/resources/icon.png
 image_length: 3285
 layout: app
-license: other
-license_name: Other
+license: Snes9x, noncommercial
 llm_generation: 'yes'
 qr:
   snes9x_3ds.cia: https://db.universal-team.net/assets/images/qr/snes9x_3ds-cia.png
@@ -41,7 +40,7 @@ screenshots:
 - description: Playing a game
   url: https://db.universal-team.net/assets/images/screenshots/snes9x-updated-fork/playing-a-game.png
 source: https://github.com/matbo87/snes9x_3ds
-stars: 102
+stars: 103
 systems:
 - 3DS
 title: Snes9x (updated fork)

@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/vinegar77/hrt-3ds/main/resources/icon.pn
 image: https://raw.githubusercontent.com/vinegar77/hrt-3ds/main/resources/hrtbanner.png
 image_length: 57119
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   hrt3ds.cia: https://db.universal-team.net/assets/images/qr/hrt3ds-cia.png

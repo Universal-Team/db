@@ -27,8 +27,7 @@ icon: https://raw.githubusercontent.com/Jacudibu/Snake2DS/master/icon_large.png
 image: https://db.universal-team.net/assets/images/images/snake2ds.png
 image_length: 1209
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   Snake2DS.cia: https://db.universal-team.net/assets/images/qr/snake2ds-cia.png

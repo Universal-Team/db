@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/Oldhimaster1/3ds-Google-Maps/refs/heads/
 image: https://raw.githubusercontent.com/Oldhimaster1/3ds-Google-Maps/refs/heads/main/banner.png
 image_length: 42667
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   3ds_google_maps.cia: https://db.universal-team.net/assets/images/qr/3ds_google_maps-cia.png

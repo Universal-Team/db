@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/PyJulian/termiclicker3ds/refs/heads/main
 image: https://raw.githubusercontent.com/PyJulian/termiclicker3ds/refs/heads/main/TerminalClicker/icon.png
 image_length: 545
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

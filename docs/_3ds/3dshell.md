@@ -23,6 +23,7 @@ icon: https://raw.githubusercontent.com/joel16/3DShell/master/res/ic_launcher_fi
 image: https://raw.githubusercontent.com/joel16/3DShell/master/res/banner.png
 image_length: 10753
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 prerelease:
   download_page: https://github.com/joel16/3DShell/releases/tag/next-v1.00

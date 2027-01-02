@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/amedeo463/pie3ds/main/icon.png
 image: https://raw.githubusercontent.com/amedeo463/pie3ds/main/icon.png
 image_length: 390
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: true

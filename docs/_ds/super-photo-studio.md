@@ -27,8 +27,7 @@ icon: https://raw.githubusercontent.com/RocketRobz/SuperPhotoStudio/master/3ds/a
 image: https://raw.githubusercontent.com/RocketRobz/SuperPhotoStudio/master/3ds/app/banner.png
 image_length: 31440
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   SuperPhotoStudio.cia: https://db.universal-team.net/assets/images/qr/superphotostudio-cia.png

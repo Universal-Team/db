@@ -25,8 +25,7 @@ icon: https://raw.githubusercontent.com/Fishason/DSSH/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/Fishason/DSSH/refs/heads/main/icon.png
 image_length: 1188
 layout: app
-license: other
-license_name: Other
+license: MIT
 llm_generation: 'yes'
 qr:
   DSSH.cia: https://db.universal-team.net/assets/images/qr/dssh-cia.png

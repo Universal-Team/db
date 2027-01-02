@@ -23,7 +23,6 @@ image: https://raw.githubusercontent.com/PeterWarrington/lynx3ds/refs/heads/main
 image_length: 14722
 layout: app
 license: MIT
-license_name: MIT License
 llm_generation: 'yes'
 qr:
   lynx3ds.cia: https://db.universal-team.net/assets/images/qr/lynx3ds-cia.png

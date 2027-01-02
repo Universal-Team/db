@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/thevalmarch/localsend3ds/main/icon.png
 image: https://raw.githubusercontent.com/thevalmarch/localsend3ds/main/icon.png
 image_length: 2731
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   LocalSend3DS-v1.1.0.cia: https://db.universal-team.net/assets/images/qr/localsend3ds-v1-1-0-cia.png

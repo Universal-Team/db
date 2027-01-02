@@ -28,7 +28,7 @@ qr:
 recent_releases: 2
 release_is_git: false
 source: https://github.com/Project-Sunshine-Native/cinnamon-runner
-stars: 71
+stars: 72
 systems:
 - 3DS
 title: Cinnamon

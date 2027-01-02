@@ -23,6 +23,7 @@ icon: https://db.universal-team.net/assets/images/icons/kirikou.png
 image: https://db.universal-team.net/assets/images/icons/kirikou.png
 image_length: 632
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 qr:
   kirikou.nds: https://db.universal-team.net/assets/images/qr/kirikou-nds.png

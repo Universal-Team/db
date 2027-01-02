@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/atticpad/atticpad/main/clients/3ds/meta/
 image: https://raw.githubusercontent.com/atticpad/atticpad/main/clients/3ds/meta/banner3d/preview.png
 image_length: 62032
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 preinstall_message: Install AtticPad server on your PC first, this app is a controller
   for it. github.com/atticpad/atticpad

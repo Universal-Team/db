@@ -34,7 +34,7 @@ qr:
 recent_releases: 1
 release_is_git: false
 source: https://github.com/KaykCaputo/Whats3DS
-stars: 40
+stars: 41
 systems:
 - 3DS
 title: Whats3DS

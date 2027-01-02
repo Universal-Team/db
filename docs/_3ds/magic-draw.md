@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/natsuneco/magic-draw/refs/heads/main/met
 image: https://raw.githubusercontent.com/natsuneco/magic-draw/refs/heads/main/meta/banner.png
 image_length: 20069
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   magic-draw.cia: https://db.universal-team.net/assets/images/qr/magic-draw-cia.png

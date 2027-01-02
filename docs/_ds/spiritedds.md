@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/KahnerC/SpiritedDS/main/icon.png
 image: https://raw.githubusercontent.com/KahnerC/SpiritedDS/main/banner.png
 image_length: 117506
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 qr:
   spirited_ds.nds: https://db.universal-team.net/assets/images/qr/spirited_ds-nds.png

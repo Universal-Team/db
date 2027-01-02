@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/zoogie/seedminer/master/seedstarter/reso
 image: https://raw.githubusercontent.com/zoogie/seedminer/master/seedstarter/resources/banner.png
 image_length: 4023
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

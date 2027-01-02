@@ -23,6 +23,7 @@ icon: https://raw.githubusercontent.com/Taifuoguru/CyberPlayer3DS/main/icon.png
 image: https://raw.githubusercontent.com/Taifuoguru/CyberPlayer3DS/main/Banner.png
 image_length: 70725
 layout: app
+license: All Rights Reserved
 llm_generation: minor
 qr:
   CyberPlayer3DS.cia: https://db.universal-team.net/assets/images/qr/cyberplayer3ds-cia.png

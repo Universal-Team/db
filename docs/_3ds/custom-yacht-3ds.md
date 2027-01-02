@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/chalenged/custom-yacht-3ds/refs/heads/ma
 image: https://raw.githubusercontent.com/chalenged/custom-yacht-3ds/refs/heads/main/yachticon.png
 image_length: 895
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

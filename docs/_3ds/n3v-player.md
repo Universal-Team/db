@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/kingarthurthe10th-ops/n3v-player/main/ic
 image: https://raw.githubusercontent.com/kingarthurthe10th-ops/n3v-player/main/meta/banner.png
 image_length: 3462
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   N3VPlayer.cia: https://db.universal-team.net/assets/images/qr/n3vplayer-cia.png

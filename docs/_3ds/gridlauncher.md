@@ -19,6 +19,7 @@ icon: https://raw.githubusercontent.com/SuperDubious-SmallLabs/GridLauncher/refs
 image: https://raw.githubusercontent.com/wiki/SuperDubious-SmallLabs/GridLauncher/images/logodefault.png
 image_length: 7346
 layout: app
+license: All Rights Reserved
 llm_generation: minor
 recent_releases: 0
 release_is_git: false

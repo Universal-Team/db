@@ -19,6 +19,7 @@ icon: https://db.universal-team.net/assets/images/icons/game-tipper.png
 image: https://db.universal-team.net/assets/images/icons/game-tipper.png
 image_length: 413
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

@@ -18,6 +18,7 @@ icon: https://raw.githubusercontent.com/mainexploit/mk7-tt-revamp/main/icon_smal
 image: https://raw.githubusercontent.com/mainexploit/mk7-tt-revamp/main/banner_small.png
 image_length: 6953
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: true
@@ -103,15 +104,15 @@ This a CTRPluginFramework for the Mario Kart 7 Time Trials Community
 ### Installation instructions
 
 <div class="alert alert-info">These installation instructions have been automatically generated based on Universal-Updater's installation scripts</div>
-<details class="alert alert-secondary"><summary>EUR</summary>
-<ol>
-<li>Download <code>mk7-tt-revamp.3gx</code> to <code>/luma/plugins/0004000000030700/mk7-tt-revamp.3gx</code> on your SD card</li>
-</ol>
-</details>
-
 <details class="alert alert-secondary"><summary>JPN</summary>
 <ol>
 <li>Download <code>mk7-tt-revamp.3gx</code> to <code>/luma/plugins/0004000000030600/mk7-tt-revamp.3gx</code> on your SD card</li>
+</ol>
+</details>
+
+<details class="alert alert-secondary"><summary>EUR</summary>
+<ol>
+<li>Download <code>mk7-tt-revamp.3gx</code> to <code>/luma/plugins/0004000000030700/mk7-tt-revamp.3gx</code> on your SD card</li>
 </ol>
 </details>
 

@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/PabloMK7/EzB9SUpdater/main/resources/ico
 image: https://raw.githubusercontent.com/PabloMK7/EzB9SUpdater/main/resources/banner.png
 image_length: 27384
 layout: app
-license: other
-license_name: Other
+license: MIT
 llm_generation: 'no'
 qr:
   EzB9SUpdater.cia: https://db.universal-team.net/assets/images/qr/ezb9supdater-cia.png

@@ -37,8 +37,7 @@ icon: https://raw.githubusercontent.com/nohsaidnottoplay-blip/Roku-Remote-3DS/re
 image: https://raw.githubusercontent.com/nohsaidnottoplay-blip/Roku-Remote-3DS/refs/heads/main/banner.png
 image_length: 5181
 layout: app
-license: other
-license_name: Other
+license: MIT
 llm_generation: 'no'
 qr:
   RokuRemote3DS-v1.4.cia: https://db.universal-team.net/assets/images/qr/rokuremote3ds-v1-4-cia.png

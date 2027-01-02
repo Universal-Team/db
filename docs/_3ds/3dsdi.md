@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/Aeplet/3DSDI/refs/heads/main/icon.png
 image: https://raw.githubusercontent.com/Aeplet/3DSDI/refs/heads/main/banner.png
 image_length: 2744
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

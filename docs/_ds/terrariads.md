@@ -19,15 +19,14 @@ icon: https://raw.githubusercontent.com/AzizBgBoss/TerrariaDS/refs/heads/main/me
 image: https://raw.githubusercontent.com/AzizBgBoss/TerrariaDS/refs/heads/main/media/logo.png
 image_length: 7982
 layout: app
-license: other
-license_name: Other
+license: Custom noncommercial
 llm_generation: unknown
 qr:
   TerrariaDS.nds: https://db.universal-team.net/assets/images/qr/terrariads-nds.png
 recent_releases: 0
 release_is_git: false
 source: https://github.com/AzizBgBoss/TerrariaDS
-stars: 57
+stars: 58
 systems:
 - DS
 title: TerrariaDS

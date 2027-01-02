@@ -19,8 +19,7 @@ icon: https://db.universal-team.net/assets/images/icons/parkinrampage.png
 image: https://raw.githubusercontent.com/DesperateProgrammer/ParkingRampage/main/gfx/title.png
 image_length: 23442
 layout: app
-license: bsd-3-clause
-license_name: BSD 3-Clause "New" or "Revised" License
+license: BSD 3 Clase
 llm_generation: 'no'
 qr:
   ParkingRampage.nds: https://db.universal-team.net/assets/images/qr/parkingrampage-nds.png

@@ -31,8 +31,7 @@ icon: https://db.universal-team.net/assets/images/icons/a8ds.png
 image: https://raw.githubusercontent.com/wavemotion-dave/A8DS/main/arm9/gfx/bgTop.png
 image_length: 35186
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: unknown
 qr:
   A8DS.nds: https://db.universal-team.net/assets/images/qr/a8ds-nds.png

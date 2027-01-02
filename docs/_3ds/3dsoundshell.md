@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/Adritrain09/3DSoundShell/main/3DSoundShe
 image: https://raw.githubusercontent.com/Adritrain09/3DSoundShell/main/romfs/gfx/banner.png
 image_length: 11989
 layout: app
-license: apache-2.0
-license_name: Apache License 2.0
+license: Apache 2.0
 llm_generation: 'yes'
 qr:
   3DSoundShell-V0.99.cia: https://db.universal-team.net/assets/images/qr/3dsoundshell-v0-99-cia.png

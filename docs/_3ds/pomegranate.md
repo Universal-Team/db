@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/sheepy0125/pomegranate/main/app/icon.png
 image: https://raw.githubusercontent.com/sheepy0125/pomegranate/main/app/banner.png
 image_length: 32108
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   pomegranate.cia: https://db.universal-team.net/assets/images/qr/pomegranate-cia.png

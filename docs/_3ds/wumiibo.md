@@ -18,15 +18,14 @@ github: hax0kartik/wumiibo
 image: https://raw.githubusercontent.com/hax0kartik/wumiibo/master/wumiibohelper/gfx/icon.png
 image_length: 4386
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 qr:
   wumiibohelper.cia: https://db.universal-team.net/assets/images/qr/wumiibohelper-cia.png
 recent_releases: 0
 release_is_git: false
 source: https://github.com/hax0kartik/wumiibo
-stars: 508
+stars: 509
 systems:
 - 3DS
 title: wumiibo

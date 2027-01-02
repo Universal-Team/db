@@ -22,6 +22,7 @@ icon: https://raw.githubusercontent.com/badda71/TinyVNC/master/meta/icon.png
 image: https://raw.githubusercontent.com/badda71/TinyVNC/master/meta/banner.png
 image_length: 36242
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 qr:
   TinyVNC.cia: https://db.universal-team.net/assets/images/qr/tinyvnc-cia.png

@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/ClassiCube/ClassiCube/master/misc/3ds/ic
 image: https://raw.githubusercontent.com/ClassiCube/ClassiCube/master/misc/3ds/banner.png
 image_length: 10600
 layout: app
-license: other
-license_name: Other
+license: All Rights Reserved
 llm_generation: unknown
 qr:
   ClassiCube-3ds.cia: https://db.universal-team.net/assets/images/qr/classicube-3ds-cia.png

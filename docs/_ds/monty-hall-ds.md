@@ -18,8 +18,7 @@ icon: https://db.universal-team.net/assets/images/icons/monty-hall-ds.png
 image: https://db.universal-team.net/assets/images/icons/monty-hall-ds.png
 image_length: 223
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

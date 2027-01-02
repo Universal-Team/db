@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/mattvideoproductions/Minecraft3D/main/me
 image: https://raw.githubusercontent.com/mattvideoproductions/Minecraft3D/main/meta/banner.png
 image_length: 11918
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 prerelease:
   download_page: https://github.com/mattvideoproductions/Minecraft3D/releases/tag/v0.3.4

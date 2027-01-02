@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/jonatasfernandespimenta/PocketFarm3DS/ma
 image: https://raw.githubusercontent.com/jonatasfernandespimenta/PocketFarm3DS/main/meta/banner.png
 image_length: 4992
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   PocketFarm.cia: https://db.universal-team.net/assets/images/qr/pocketfarm-cia.png

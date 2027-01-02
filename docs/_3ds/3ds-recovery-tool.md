@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/joel16/3DS-Recovery-Tool/master/res/ic_l
 image: https://raw.githubusercontent.com/joel16/3DS-Recovery-Tool/master/res/banner.png
 image_length: 16291
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   3DS_Recovery_Tool.cia: https://db.universal-team.net/assets/images/qr/3ds_recovery_tool-cia.png

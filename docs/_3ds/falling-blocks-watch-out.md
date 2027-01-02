@@ -18,6 +18,7 @@ icon: https://db.universal-team.net/assets/images/icons/falling-blocks-watch-out
 image: https://db.universal-team.net/assets/images/images/falling-blocks-watch-out.png
 image_length: 1112
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

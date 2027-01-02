@@ -30,8 +30,7 @@ github: CrossCraft/CrossCraft-Classic
 image: https://db.universal-team.net/assets/images/images/crosscraft-classic.png
 image_length: 11793
 layout: app
-license: mpl-2.0
-license_name: Mozilla Public License 2.0
+license: MPL 2.0
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

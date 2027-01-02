@@ -19,6 +19,7 @@ icon: https://raw.githubusercontent.com/soykhaler/ParkourLabs_godot/main/res/3ds
 image: https://raw.githubusercontent.com/soykhaler/ParkourLabs_godot/main/res/3ds/banner.png
 image_length: 29887
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 qr:
   ParkourLabs.cia: https://db.universal-team.net/assets/images/qr/parkourlabs-cia.png

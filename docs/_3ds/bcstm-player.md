@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/npid7/BCSTM-Player/main/app/icon.png
 image: https://raw.githubusercontent.com/npid7/BCSTM-Player/main/app/banner.png
 image_length: 2829
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 qr:
   BCSTM-Player.cia: https://db.universal-team.net/assets/images/qr/bcstm-player-cia.png

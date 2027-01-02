@@ -23,6 +23,7 @@ icon: https://raw.githubusercontent.com/GABXRIEL/Mensinger3DS-Backend/refs/heads
 image: https://raw.githubusercontent.com/GABXRIEL/Mensinger3DS-Backend/refs/heads/main/icon.png
 image_length: 3628
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 qr:
   Mensinger3DS.cia: https://db.universal-team.net/assets/images/qr/mensinger3ds-cia.png

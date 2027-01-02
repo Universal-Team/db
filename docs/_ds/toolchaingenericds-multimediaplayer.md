@@ -11,8 +11,7 @@ icon: https://db.universal-team.net/assets/images/icons/toolchaingenericds-multi
 image: https://db.universal-team.net/assets/images/icons/toolchaingenericds-multimediaplayer.png
 image_length: 630
 layout: app
-license: other
-license_name: Other
+license: BSD 3 Clause, NCSA, GPL v2, Freetype
 llm_generation: unknown
 recent_releases: 0
 source: https://github.com/cotodevel/toolchaingenericds-multimediaplayer

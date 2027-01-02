@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/PainDe0Mie/PotatoStream/n3ds-main/3ds/re
 image: https://raw.githubusercontent.com/PainDe0Mie/PotatoStream/n3ds-main/3ds/res/banner.png
 image_length: 11016
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: unknown
 qr:
   streampotato.cia: https://db.universal-team.net/assets/images/qr/streampotato-cia.png

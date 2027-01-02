@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/My-name-is-TJ/blimp-chicken-ds/main/icon
 image: https://raw.githubusercontent.com/My-name-is-TJ/blimp-chicken-ds/main/Blimp%20Chicken%20DS%20banner.png
 image_length: 46221
 layout: app
-license: cc0-1.0
-license_name: Creative Commons Zero v1.0 Universal
+license: CC0 1.0
 llm_generation: 'yes'
 qr:
   BlimpChicken.nds: https://db.universal-team.net/assets/images/qr/blimpchicken-nds.png

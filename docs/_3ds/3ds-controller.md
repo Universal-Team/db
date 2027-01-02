@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/icicle1133/3ds-Controller/refs/heads/mai
 image: https://raw.githubusercontent.com/icicle1133/3ds-Controller/refs/heads/main/icon.png
 image_length: 318
 layout: app
-license: other
-license_name: Other
+license: PolyForm Noncommercial 1.0.0
 llm_generation: unknown
 qr:
   3ds_controller.cia: https://db.universal-team.net/assets/images/qr/3ds_controller-cia.png

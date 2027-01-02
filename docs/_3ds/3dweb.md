@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/WLHQ/3DWEB/main/resources/icon.png
 image: https://raw.githubusercontent.com/WLHQ/3DWEB/main/resources/banner.png
 image_length: 12457
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 prerelease:
   download_page: https://github.com/WLHQ/3DWEB/releases/tag/v1.0.2.1b

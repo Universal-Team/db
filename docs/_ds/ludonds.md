@@ -18,8 +18,7 @@ icon: https://db.universal-team.net/assets/images/icons/ludonds.png
 image: https://raw.githubusercontent.com/SuperSaiyajinStackZ/LudoNDS/main/Cover_ReadMe.png
 image_length: 65046
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'no'
 qr:
   LudoNDS.nds: https://db.universal-team.net/assets/images/qr/ludonds-nds.png

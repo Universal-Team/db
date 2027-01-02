@@ -20,8 +20,7 @@ icon: https://raw.githubusercontent.com/Misakii-P/supra-mayro-bross-3ds/refs/hea
 image: https://raw.githubusercontent.com/Misakii-P/supra-mayro-bross-3ds/refs/heads/main/banner.png
 image_length: 24210
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: minor
 recent_releases: 0
 release_is_git: false

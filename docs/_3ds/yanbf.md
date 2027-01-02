@@ -29,8 +29,7 @@ github: YANBForwarder/YANBF
 image: https://avatars.githubusercontent.com/u/103953989?v=4&size=128
 image_length: 3290
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'no'
 preinstall_message: 'You will need to generate the actual forwarders on your computer.
 

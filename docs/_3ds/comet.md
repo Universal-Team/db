@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/verypedro/Comet/main/icon.png
 image: https://raw.githubusercontent.com/verypedro/Comet/main/meta/banner.png
 image_length: 45799
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'yes'
 qr:
   Comet.cia: https://db.universal-team.net/assets/images/qr/comet-cia.png

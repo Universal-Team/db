@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/joel16/FriendMii/master/res/ic_launcher_
 image: https://raw.githubusercontent.com/joel16/FriendMii/master/res/banner.png
 image_length: 4215
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   FriendMii.cia: https://db.universal-team.net/assets/images/qr/friendmii-cia.png

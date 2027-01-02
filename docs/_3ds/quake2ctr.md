@@ -18,8 +18,7 @@ icon: https://db.universal-team.net/assets/images/icons/quake2ctr.png
 image: https://db.universal-team.net/assets/images/images/quake2ctr.png
 image_length: 6044
 layout: app
-license: gpl-2.0
-license_name: GNU General Public License v2.0
+license: GPL 2.0
 llm_generation: 'no'
 preinstall_message: 'Note: You will need the "baseq2" folder
 

@@ -22,8 +22,7 @@ github: PabloMK7/kartdlphax
 image: https://db.universal-team.net/assets/images/images/kartdlphax.png
 image_length: 57059
 layout: app
-license: unlicense
-license_name: The Unlicense
+license: Unlicense
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

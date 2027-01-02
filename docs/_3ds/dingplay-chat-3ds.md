@@ -23,6 +23,7 @@ icon: https://raw.githubusercontent.com/Sonalpt/Dingplay-chat-3DS/main/meta/icon
 image: https://raw.githubusercontent.com/Sonalpt/Dingplay-chat-3DS/main/meta/banner.png
 image_length: 9209
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 qr:
   dingplay-chat.cia: https://db.universal-team.net/assets/images/qr/dingplay-chat-cia.png

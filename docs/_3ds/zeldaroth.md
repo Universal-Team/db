@@ -22,6 +22,7 @@ icon: https://raw.githubusercontent.com/nop90/ZeldaROTH/master/resources/icon.pn
 image: https://raw.githubusercontent.com/nop90/ZeldaROTH/master/resources/banner.png
 image_length: 7049
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

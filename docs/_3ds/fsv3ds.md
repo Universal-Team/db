@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/Bruce303lee/fsv3ds/main/forwarder/assets
 image: https://raw.githubusercontent.com/Bruce303lee/fsv3ds/main/forwarder/assets/banner.png
 image_length: 1121
 layout: app
-license: lgpl-2.1
-license_name: GNU Lesser General Public License v2.1
+license: LGPL 2.1
 llm_generation: 'yes'
 qr:
   fsv3ds-launcher.cia: https://db.universal-team.net/assets/images/qr/fsv3ds-launcher-cia.png

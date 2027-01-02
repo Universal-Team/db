@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/BolgarMaxym97/3ds-ua/main/assets/unistor
 image: https://raw.githubusercontent.com/BolgarMaxym97/3ds-ua/main/assets/unistore-icon.png
 image_length: 2095
 layout: app
-license: other
-license_name: Other
+license: MIT
 llm_generation: 'yes'
 preinstall_message: 'Встановиться застосунок "Українізатор 3DS".
 

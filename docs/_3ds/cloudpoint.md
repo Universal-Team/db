@@ -22,8 +22,7 @@ icon: https://media.githubusercontent.com/media/dwalker109/cloudpoint/refs/heads
 image: https://media.githubusercontent.com/media/dwalker109/cloudpoint/refs/heads/main/cloudpoint_app/cia/banner.png
 image_length: 7381
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: minor
 qr:
   cloudpoint.cia: https://db.universal-team.net/assets/images/qr/cloudpoint-cia.png

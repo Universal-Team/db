@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/fordcars/CroMagRally/3ds-support/packagi
 image: https://raw.githubusercontent.com/fordcars/CroMagRally/3ds-support/docs/3ds_race.png
 image_length: 174044
 layout: app
-license: other
-license_name: Other
+license: CC BY-NC-SA 4.0
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

@@ -17,6 +17,7 @@ github: MechanicalDragon0687/3DS-ParentalUnlock
 image: https://avatars.githubusercontent.com/u/43786828?v=4&size=128
 image_length: 10281
 layout: app
+license: All Rights Reserved
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

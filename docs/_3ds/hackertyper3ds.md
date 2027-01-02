@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/badluma/Hackertyper3DS/main/assets/icon.
 image: https://raw.githubusercontent.com/badluma/Hackertyper3DS/main/assets/banner.png
 image_length: 9817
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: minor
 qr:
   Hackertyper3DS.cia: https://db.universal-team.net/assets/images/qr/hackertyper3ds-cia.png

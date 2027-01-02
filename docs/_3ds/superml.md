@@ -31,8 +31,7 @@ icon: https://raw.githubusercontent.com/CharlesAverill/SuperML/refs/heads/main/r
 image: https://raw.githubusercontent.com/CharlesAverill/SuperML/refs/heads/main/resources/banner/banner.png
 image_length: 15042
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: unknown
 qr:
   SuperML.cia: https://db.universal-team.net/assets/images/qr/superml-cia.png

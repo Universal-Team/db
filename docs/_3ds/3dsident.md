@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/joel16/3DSident/master/console/res/icon.
 image: https://raw.githubusercontent.com/joel16/3DSident/master/console/res/banner.png
 image_length: 21034
 layout: app
-license: zlib
-license_name: zlib License
+license: Zlib
 llm_generation: unknown
 qr:
   3DSident.cia: https://db.universal-team.net/assets/images/qr/3dsident-cia.png

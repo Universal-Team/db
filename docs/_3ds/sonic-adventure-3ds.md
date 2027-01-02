@@ -28,7 +28,7 @@ qr:
 recent_releases: 2
 release_is_git: false
 source: https://github.com/EthanB100/SARecomp3DS
-stars: 29
+stars: 30
 systems:
 - 3DS
 title: Sonic Adventure 3DS

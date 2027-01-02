@@ -20,8 +20,7 @@ icon: https://raw.githubusercontent.com/NitroShellMKDS/CTGP-7-Mod-Manager/refs/h
 image: https://raw.githubusercontent.com/NitroShellMKDS/CTGP-7-Mod-Manager/refs/heads/main/assets/logo.png
 image_length: 278797
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: minor
 qr:
   CTGP-7-Mod-Manager.cia: https://db.universal-team.net/assets/images/qr/ctgp-7-mod-manager-cia.png

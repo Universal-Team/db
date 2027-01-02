@@ -18,6 +18,7 @@ icon: https://db.universal-team.net/assets/images/icons/bazado-ds.png
 image: https://raw.githubusercontent.com/zdextiny/Bazado-DS/main/gfx/banner.png
 image_length: 6383
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   Bazado-DS.nds: https://db.universal-team.net/assets/images/qr/bazado-ds-nds.png

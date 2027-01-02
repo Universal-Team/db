@@ -24,8 +24,7 @@ icon: https://raw.githubusercontent.com/patausx/seance/main/assets/icon.png
 image: https://raw.githubusercontent.com/patausx/seance/main/assets/branding/banner.png
 image_length: 19207
 layout: app
-license: gpl-3.0
-license_name: GNU General Public License v3.0
+license: GPL 3.0
 llm_generation: 'yes'
 qr:
   seance.cia: https://db.universal-team.net/assets/images/qr/seance-cia.png

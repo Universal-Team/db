@@ -31,7 +31,7 @@ qr:
 recent_releases: 1
 release_is_git: false
 source: https://github.com/BreadChaser/BreadBox
-stars: 46
+stars: 47
 systems:
 - 3DS
 title: BreadBox

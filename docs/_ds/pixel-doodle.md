@@ -27,6 +27,7 @@ icon: https://raw.githubusercontent.com/ArmstrongThomas/PixelDoodle/main/assets/
 image: https://raw.githubusercontent.com/ArmstrongThomas/PixelDoodle/main/assets/pixel-doodle-logo.png
 image_length: 1468
 layout: app
+license: All Rights Reserved
 llm_generation: 'yes'
 qr:
   PixelDoodle.cia: https://db.universal-team.net/assets/images/qr/pixeldoodle-cia.png

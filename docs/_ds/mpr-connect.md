@@ -10,25 +10,29 @@ description: 'Connect Pokémon Diamond, Pearl, or Platinum to My Pokémon Ranch 
 download_page: https://github.com/taxicat1/mpr-connect/releases
 downloads:
   mpr-connect.cia:
-    size: 116480
-    size_str: 113 KiB
-    url: https://github.com/taxicat1/mpr-connect/releases/download/1.1/mpr-connect.cia
+    size: 112384
+    size_str: 109 KiB
+    url: https://github.com/taxicat1/mpr-connect/releases/download/1.2/mpr-connect.cia
+  mpr-connect.dsi:
+    size: 97792
+    size_str: 95 KiB
+    url: https://github.com/taxicat1/mpr-connect/releases/download/1.2/mpr-connect.dsi
   mpr-connect.nds:
-    size: 101888
-    size_str: 99 KiB
-    url: https://github.com/taxicat1/mpr-connect/releases/download/1.1/mpr-connect.nds
+    size: 97792
+    size_str: 95 KiB
+    url: https://github.com/taxicat1/mpr-connect/releases/download/1.2/mpr-connect.nds
 github: taxicat1/mpr-connect
 icon: https://raw.githubusercontent.com/taxicat1/mpr-connect/main/resource/icon48.png
 image: https://raw.githubusercontent.com/taxicat1/mpr-connect/main/resource/icon48.png
 image_length: 4910
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   mpr-connect.cia: https://db.universal-team.net/assets/images/qr/mpr-connect-cia.png
+  mpr-connect.dsi: https://db.universal-team.net/assets/images/qr/mpr-connect-dsi.png
   mpr-connect.nds: https://db.universal-team.net/assets/images/qr/mpr-connect-nds.png
-recent_releases: 0
+recent_releases: 1
 release_is_git: false
 source: https://github.com/taxicat1/mpr-connect
 stars: 15
@@ -37,12 +41,12 @@ systems:
 title: MPR Connect
 update_notes: '<ul dir="auto">
 
-  <li>Fix bug preventing German language Pearl from being recognized</li>
+  <li>Read Blowfish init from ARM7 BIOS</li>
 
-  <li>Support .cia for home menu installation</li>
+  <li>Improve FIFO comunication</li>
 
   </ul>'
-updated: '2026-07-09T22:30:44Z'
-version: '1.1'
-version_title: Release 1.1
+updated: '2027-01-02T07:57:42Z'
+version: '1.2'
+version_title: Release 1.2
 ---

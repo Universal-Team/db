@@ -18,8 +18,7 @@ github: RedShyGuy/Vapecord-ACHHD-Plugin
 image: https://avatars.githubusercontent.com/u/43783060?v=4&size=128
 image_length: 12419
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

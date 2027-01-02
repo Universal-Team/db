@@ -22,8 +22,7 @@ icon: https://raw.githubusercontent.com/ItsDeidara/CaptureAssistant/master/asset
 image: https://raw.githubusercontent.com/ItsDeidara/CaptureAssistant/master/assets/banner.png
 image_length: 26023
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   CaptureAssistant.cia: https://db.universal-team.net/assets/images/qr/captureassistant-cia.png

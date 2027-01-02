@@ -18,8 +18,7 @@ icon: https://raw.githubusercontent.com/Tikman420/3d-platformer/master/icon.png
 image: https://raw.githubusercontent.com/Tikman420/3d-platformer/master/icon.png
 image_length: 5139
 layout: app
-license: zlib
-license_name: zlib License
+license: Zlib
 llm_generation: 'no'
 recent_releases: 0
 release_is_git: false

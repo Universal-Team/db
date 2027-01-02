@@ -23,8 +23,7 @@ icon: https://raw.githubusercontent.com/gamestabled/OoT3D_Randomizer/refs/heads/
 image: https://raw.githubusercontent.com/gamestabled/OoT3D_Randomizer/refs/heads/main/banner.png
 image_length: 92320
 layout: app
-license: other
-license_name: Other
+license: MIT
 llm_generation: unknown
 prerelease:
   download_page: https://github.com/gamestabled/OoT3D_Randomizer/releases/tag/Nightly-1a7419

@@ -19,6 +19,7 @@ icon: https://raw.githubusercontent.com/DefeatOf13/RollTheDice-3DS/refs/heads/ma
 image: https://raw.githubusercontent.com/DefeatOf13/RollTheDice-3DS/refs/heads/main/icon.png
 image_length: 2363
 layout: app
+license: All Rights Reserved
 llm_generation: unknown
 recent_releases: 0
 release_is_git: false

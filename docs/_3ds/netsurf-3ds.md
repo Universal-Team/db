@@ -26,6 +26,7 @@ icon: https://raw.githubusercontent.com/coderman64/netsurf-3ds/9934ab977eb9edf51
 image: https://raw.githubusercontent.com/coderman64/netsurf-3ds/refs/heads/main/netsurf/banner_image.png
 image_length: 17224
 layout: app
+license: GPL 2.0
 llm_generation: 'no'
 qr:
   nsfb.cia: https://db.universal-team.net/assets/images/qr/nsfb-cia.png

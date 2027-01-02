@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/Oldhimaster1/MIVF/refs/heads/main/meta/i
 image: https://raw.githubusercontent.com/Oldhimaster1/MIVF/refs/heads/main/meta/banner.png
 image_length: 4907
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: minor
 preinstall_message: Place encoded .mivf videos in sdmc:/mivf/ or sdmc:/3ds/mivf_player_3ds/.
   PC video encoding requires the separate encode_mivf tool from the GitHub release.

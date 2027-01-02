@@ -19,8 +19,7 @@ icon: https://db.universal-team.net/assets/images/icons/pocket-compiler.png
 image: https://db.universal-team.net/assets/images/images/pocket-compiler.png
 image_length: 14156
 layout: app
-license: apache-2.0
-license_name: Apache License 2.0
+license: Apache 2.0
 llm_generation: 'yes'
 recent_releases: 0
 release_is_git: false

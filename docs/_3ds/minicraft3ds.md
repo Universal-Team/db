@@ -19,8 +19,7 @@ icon: https://raw.githubusercontent.com/KaliLugu/Minicraft3DS/refs/heads/master/
 image: https://raw.githubusercontent.com/KaliLugu/Minicraft3DS/refs/heads/master/icon.png
 image_length: 415
 layout: app
-license: other
-license_name: Other
+license: PolyForm Noncommercial 1.0.0
 llm_generation: minor
 recent_releases: 0
 release_is_git: false

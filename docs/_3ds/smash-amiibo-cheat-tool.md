@@ -26,8 +26,7 @@ icon: https://raw.githubusercontent.com/Ordim3n/Smash-Amiibo-Cheat-Tool/master/m
 image: https://raw.githubusercontent.com/Ordim3n/Smash-Amiibo-Cheat-Tool/master/meta/banner.png
 image_length: 36320
 layout: app
-license: mit
-license_name: MIT License
+license: MIT
 llm_generation: 'no'
 qr:
   SmashAmiiboCheatTool.cia: https://db.universal-team.net/assets/images/qr/smashamiibocheattool-cia.png
