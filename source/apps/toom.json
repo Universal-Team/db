@@ -1,0 +1,13 @@
+{
+	"github": "NiklasSchiffers/TOOM-for-3ds",
+	"title": "TOOM",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game",
+		"game-port"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/NiklasSchiffers/TOOM-for-3ds/main/icon.png"
+}
