@@ -1,0 +1,137 @@
+{
+	"github": "gl91306/ctr64",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"emulator"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/gl91306/ctr64/main/ctr64/cia/icon.png",
+	"image": "https://raw.githubusercontent.com/gl91306/ctr64/main/ctr64/cia/banner.png",
+	"unique_ids": [
+		1013312
+	],
+	"scripts": {
+		"ctr64.3dsx": [
+			{
+				"type": "downloadRelease",
+				"repo": "gl91306/ctr64",
+				"file": "ctr64-release\\.zip",
+				"output": "/ctr64-release.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/ctr64-release.zip",
+				"input": "^3ds/ctr64",
+				"output": "/3ds/ctr64"
+			},
+			{
+				"type": "extractFile",
+				"file": "/ctr64-release.zip",
+				"input": "^ctr64.3dsx",
+				"output": "%3DSX%/ctr64.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/ctr64-release.zip"
+			}
+		],
+		"ctr64.cia": [
+			{
+				"type": "downloadRelease",
+				"repo": "gl91306/ctr64",
+				"file": "ctr64-release\\.zip",
+				"output": "/ctr64-release.zip"
+			},
+			{
+				"type": "extractFile",
+				"file": "/ctr64-release.zip",
+				"input": "^3ds/ctr64",
+				"output": "/3ds/ctr64"
+			},
+			{
+				"type": "extractFile",
+				"file": "/ctr64-release.zip",
+				"input": "^ctr64.cia",
+				"output": "/ctr64.cia"
+			},
+			{
+				"type": "installCia",
+				"file": "/ctr64.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/ctr64.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/ctr64-release.zip"
+			}
+		],
+		"[New 3DS] ctr64_bigmem.cia": [
+			{
+				"type": "downloadRelease",
+				"repo": "gl91306/ctr64",
+				"file": "ctr64-release\\.zip",
+				"output": "/ctr64-release.zip"
+			},
+			{
+				"type": "downloadRelease",
+				"repo": "gl91306/ctr64",
+				"file": "ctr64_bigmem\\.cia",
+				"output": "/ctr64_bigmem.cia"
+			},
+			{
+				"type": "extractFile",
+				"file": "/ctr64-release.zip",
+				"input": "^3ds/ctr64",
+				"output": "/3ds/ctr64"
+			},
+			{
+				"type": "installCia",
+				"file": "/ctr64_bigmem.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/ctr64_bigmem.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/ctr64-release.zip"
+			}
+		],
+		"[Old 3DS] ctr64_o3ds_test.cia": [
+			{
+				"type": "downloadRelease",
+				"repo": "gl91306/ctr64",
+				"file": "ctr64-release\\.zip",
+				"output": "/ctr64-release.zip"
+			},
+			{
+				"type": "downloadRelease",
+				"repo": "gl91306/ctr64",
+				"file": "ctr64_bigmem\\.cia",
+				"output": "/ctr64_bigmem.cia"
+			},
+			{
+				"type": "extractFile",
+				"file": "/ctr64-release.zip",
+				"input": "^3ds/ctr64",
+				"output": "/3ds/ctr64"
+			},
+			{
+				"type": "installCia",
+				"file": "/ctr64_o3ds_test.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/ctr64_o3ds_test.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/ctr64-release.zip"
+			}
+		]
+	}
+}
