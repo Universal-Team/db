@@ -1,0 +1,59 @@
+{
+	"github": "skrimby1/controlmole-3ds",
+	"title": "ControlMole",
+	"description": "ControlMole for Nintendo 3DS: a homebrew app and Luma plugin that limits your play time",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"utility",
+		"plugin"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/skrimby1/controlmole-3ds/main/res/icon48.png",
+	"image": "https://raw.githubusercontent.com/skrimby1/controlmole-3ds/main/res/banner.png",
+	"unique_ids": [
+		789989
+	],
+	"long_description": "- A mole will appear in your game, if you go beyond the limits of your daily set limits\n- Customize session--time, total-time and different timing for the day\n- Setup bedtimes, so it will appear if you play over the you wanna sleep",
+	"preinstall_message": "ControlMole will replace your 'default.3gx' plugin!",
+	"installed_files": ["%3DSX%/ControlMole.3dsx", "/luma/plugins/default.3gx"],
+	"scripts": {
+		"ControlMole.cia": [
+			{
+				"type": "downloadRelease",
+				"repo": "ingolemo/drider",
+				"file": "ControlMole.cia",
+				"output": "/ControlMole.cia"
+			},
+			{
+				"type": "downloadRelease",
+				"repo": "ingolemo/drider",
+				"file": "ControlMole.3gx",
+				"output": "/luma/plugins/default.3gx"
+			},
+			{
+				"type": "installCia",
+				"file": "/ControlMole.cia"
+			},
+			{
+				"type": "deleteFile",
+				"file": "/ControlMole.cia"
+			}
+		],
+		"ControlMole.3dsx": [
+			{
+				"type": "downloadRelease",
+				"repo": "ingolemo/drider",
+				"file": "ControlMole.3dsx",
+				"output": "%3DSX%/ControlMole.3dsx"
+			},
+			{
+				"type": "downloadRelease",
+				"repo": "ingolemo/drider",
+				"file": "ControlMole.3gx",
+				"output": "/luma/plugins/default.3gx"
+			}
+		]
+	}
+}
