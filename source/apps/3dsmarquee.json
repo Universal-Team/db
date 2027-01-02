@@ -1,0 +1,16 @@
+{
+	"github": "ForbiddenFish/3DSMarquee",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"fun"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/ForbiddenFish/3DSMarquee/main/icon.png",
+	"image": "https://raw.githubusercontent.com/ForbiddenFish/3DSMarquee/main/banner.png",
+	"unique_ids": [
+		1044737
+	],
+	"long_description": "A Nintendo 3DS homebrew application by **ForbiddenFish** (`CTR-H-MRQE`).\n\n## Overview\n------\n**3DSMarquee** is a Nintendo 3DS homebrew utility designed to act as a status marquee on the console. *Note:* This project was primarily developed with AI/LLM assistance and tested on real Nintendo 3DS hardware."
+}
