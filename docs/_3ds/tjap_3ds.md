@@ -25,7 +25,7 @@ license: All Rights Reserved
 llm_generation: unknown
 qr:
   TJAP_3DS.cia: https://db.universal-team.net/assets/images/qr/tjap_3ds-cia.png
-recent_releases: 2
+recent_releases: 1
 release_is_git: false
 screenshots:
 - description: Gameplay 1
