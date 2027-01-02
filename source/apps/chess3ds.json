@@ -1,0 +1,14 @@
+{
+	"github": "danixbs/Chess3DS",
+	"description": "Independent chess app and lichess client for the 3ds including online play, offline play against bots, 100000+ chess puzzles, game analysis and more.",
+	"avatar": "https://avatars.githubusercontent.com/u/372872643?s=400&u=b84138ef5bb3cd43a787ecea23b395c397c89273&v=4",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"download_filter": "3dsx",
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/danixbs/Chess3DS/main/assets/Chess3DS-48.png"
+}
