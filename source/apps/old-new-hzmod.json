@@ -1,0 +1,21 @@
+{
+	"github": "VinceGuyMan/old-new-hzmod",
+	"title": "Old \"New\" HzMod",
+	"author": "VinceGuyMan",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"utility"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/VinceGuyMan/old-new-hzmod/main/universal-updater/icon_48x48.png",
+	"image": "https://raw.githubusercontent.com/VinceGuyMan/old-new-hzmod/main/universal-updater/banner_std.png",
+	"unique_ids": [
+		847910,
+		916006,
+		916007
+	],
+	"download_filter": "cia|Horizon",
+	"preinstall_message": "users need both HzMod2026.cia + HzLoad2026.cia (and optionally HzLoad2026_HIMEM.cia for 80 MB games) plus the desktop viewer (HorizonPC / HorizonMac Live) from GitHub Releases."
+}
