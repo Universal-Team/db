@@ -12,7 +12,6 @@
 	"image": "https://darksec.uk/3ds/chat-banner.png",
 	"icon": "https://darksec.uk/3ds/chat-icon.png",
 	"license": "MIT",
-	"license_name": "MIT License",
 	"color": "#6c5ce7",
 	"downloads": {
 		"darksec-chat.zip": {

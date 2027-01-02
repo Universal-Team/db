@@ -9,6 +9,7 @@
 	"categories": [
 		"emulator"
 	],
+	"license": "MIT",
 	"author": "h.tomioka",
 	"description": "fMSX(MSX emulator) port to 3DS. Add many new feature such as MSXTurboR emulation and MSX0 emulation.",
 	"long_description": "fMSX(MSX emulator) port to 3DS. Add new feature such as MSXTurboR emulation and MSX0 emulation.\nAlso, it add various improvements based on recently analize of MSX hardware\ninclude analize in Japan that is unknown in world wide.",

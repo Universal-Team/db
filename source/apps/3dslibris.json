@@ -11,6 +11,7 @@
 		251163,
 		251164
 	],
+	"license": "GPL 2.0 or later, AGPL 3.0 or later",
 	"installed_files": ["%3DSX%/3dslibris.3dsx", "%3DSX%/3dslibris-debug.3dsx"],
 	"icon": "https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/icon-32x32.png",
 	"image": "https://raw.githubusercontent.com/RigleGit/3dslibris/refs/heads/main/assets/release/banner.png",

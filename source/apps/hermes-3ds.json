@@ -12,7 +12,5 @@
 	"image": "https://raw.githubusercontent.com/rndaom/Hermes3DS/main/app/meta/banner.png",
 	"unique_ids": [
 		1003069
-	],
-	"license": "mit",
-	"license_name": "MIT License"
+	]
 }

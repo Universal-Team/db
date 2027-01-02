@@ -10,6 +10,7 @@
 	"unique_ids": [
 		1026852
 	],
+	"license": "MIT, CC BY-SA",
 	"icon": "https://raw.githubusercontent.com/RSDuck/craftus_reloaded/master/icon/craftusreloaded.png",
 	"autogen_scripts": true
 }

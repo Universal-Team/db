@@ -12,7 +12,6 @@
 	"image": "https://darksec.uk/3ds/banner.png",
 	"icon": "https://darksec.uk/3ds/icon.png",
 	"license": "MIT",
-	"license_name": "MIT License",
 	"color": "#2e86de",
 	"downloads": {
 		"n3ds-weather.zip": {

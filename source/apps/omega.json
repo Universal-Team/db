@@ -9,6 +9,7 @@
 	"unique_ids": [
 		431136
 	],
+	"license": "CC BY-NC-SA 4.0",
 	"image": "https://raw.githubusercontent.com/Omega-Numworks/Omega/omega-master/ion/src/simulator/3ds/assets/banner.png",
 	"icon": "https://raw.githubusercontent.com/Omega-Numworks/Omega/omega-master/ion/src/simulator/3ds/assets/logo.png",
 	"download_filter": "(\\.3dsx|\\.cia)",

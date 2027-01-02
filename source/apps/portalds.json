@@ -8,6 +8,7 @@
 	"systems": [
 		"DS"
 	],
+	"license": "Custom noncommercial",
 	"installed_files": ["%NDS%/portalDS.nds"],
 	"scripts": {
 		"portalDS.nds": [

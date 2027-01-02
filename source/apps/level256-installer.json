@@ -5,6 +5,7 @@
 	"systems": ["3DS"],
 	"categories": ["utility"],
 	"unique_ids": [153090],
+	"license": "MIT, CC0 1.0/BSD 2 Clause, MPL 2.0",
 	"image": "https://raw.githubusercontent.com/Tekito-256/level256-installer/refs/heads/main/assets/meta/banner.png",
 	"icon": "https://raw.githubusercontent.com/Tekito-256/level256-installer/refs/heads/main/assets/meta/icon.png"
 }

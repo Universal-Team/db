@@ -7,6 +7,7 @@
 		"game",
 		"game-port"
 	],
+	"license": "PolyForm Noncommercial 1.0.0",
 	"llm_generation": "minor",
 	"icon": "https://raw.githubusercontent.com/KaliLugu/Minicraft3DS/refs/heads/master/icon.png",
 	"website": "https://minicraft3ds.dev/"

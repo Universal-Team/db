@@ -61,9 +61,9 @@ layout: compress
 												<br>
 												<span class="i18n innerHTML-created">Created: </span><time datetime="{{ page.created }}" title="{{ page.created | date: '%Y-%m-%d at %H:%M' }}">{{ page.created | date: "%Y-%m-%d" }}</time>
 											{% endif %}
-											{% if page.license_name %}
+											{% if page.license %}
 												<br>
-												<span class="i18n innerHTML-license">License: </span>{{ page.license_name }}
+												<span class="i18n innerHTML-license">License: </span>{{ page.license }}
 											{% endif %}
 											{% if page.stars > 0 %}
 												<br>

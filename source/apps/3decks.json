@@ -11,6 +11,7 @@
 	"unique_ids": [
 		998716
 	],
+	"license": "GPL 3.0 or later",
 	"download_filter": "^deck3ds\\.(cia|3dsx)$",
 	"image": "https://raw.githubusercontent.com/RomualdYT/3Decks/main/apps/console/packaging/banner.png",
 	"icon": "https://raw.githubusercontent.com/RomualdYT/3Decks/main/apps/console/packaging/icon.png",

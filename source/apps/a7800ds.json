@@ -7,6 +7,7 @@
 	"categories": [
 		"emulator"
 	],
+	"license": "GPL 2.0 or later",
 	"icon": "https://raw.githubusercontent.com/wavemotion-dave/A7800DS/main/logo.bmp",
 	"image": "https://raw.githubusercontent.com/wavemotion-dave/A7800DS/main/arm9/gfx/bgTop.png"
 }

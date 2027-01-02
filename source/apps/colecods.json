@@ -8,6 +8,7 @@
 	"categories": [
 		"emulator"
 	],
+	"license": "Custom noncommercial",
 	"icon": "https://raw.githubusercontent.com/wavemotion-dave/ColecoDS/master/logo.bmp",
 	"image": "https://raw.githubusercontent.com/wavemotion-dave/ColecoDS/main/arm9/gfx_data/pdev_tbg0.png"
 }

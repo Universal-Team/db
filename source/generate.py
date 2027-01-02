@@ -49,6 +49,37 @@ def tid_check(unique_id: int) -> str | None:
 
 	return None
 
+def get_license(license_code: str) -> str:
+	"""Converts a license's short code to a prettier short name"""
+	licenses = {
+		"agpl-2.0": "AGPL 2.0",
+		"agpl-3.0": "AGPL 3.0",
+		"apache-2.0": "Apache 2.0",
+		"gpl-3.0": "GPL 3.0",
+		"gpl-3.0+": "GPL 3.0 or later",
+		"gpl-2.0": "GPL 2.0",
+		"gpl-2.0+": "GPL 2.0 or later",
+		"lgpl-2.0": "LGPL 2.0",
+		"lgpl-2.1": "LGPL 2.1",
+		"lgpl-3.0": "LGPL 3.0",
+		"mit": "MIT",
+		"mpl-2.0": "MPL 2.0",
+		"bsd-2-clause": "BSD 2 Clause",
+		"bsd-3-clause": "BSD 3 Clase",
+		"cc0-1.0": "CC0 1.0",
+		"zlib": "Zlib",
+		"unlicense": "Unlicense",
+		"wtfpl": "WTFPL",
+		"other": "© Unknown License",
+		"": "All Rights Reserved"
+	}
+
+	if license_code in licenses:
+		return licenses[license_code]
+
+	# If we don't have a conversion, just return the input
+	return license_code
+
 
 def saveIcon(
 		img: Image.Image, index: int, ds: bool,
@@ -232,12 +263,8 @@ def handle_github_app(api_session: GitAPI, app: Dict[str, Any]):
 		if _req.status_code != 404:
 			app["wiki"] = f"{api['html_url']}/wiki"
 
-	if api["license"]:
-		if "license" not in app:
-			app["license"] = api["license"]["key"]
-
-		if "license_name" not in app:
-			app["license_name"] = api["license"]["name"]
+	if "license" not in app:
+		app["license"] = get_license(api["license"]["key"] if api["license"] else "")
 
 	if api["stargazers_count"]:
 		# accumulate incase other apis
@@ -357,11 +384,8 @@ def handle_gitlab_app(api_session: GitAPI, app: Dict[str, Any]):
 		app["source"] = repo["web_url"]
 	if "created" not in app:
 		app["created"] = repo["created_at"]
-	if repo["license"]:
-		if "license" not in app:
-			app["license"] = repo["license"]["key"]
-		if "license_name" not in app:
-			app["license_name"] = repo["license"]["name"]
+	if "license" not in app:
+		app["license"] = get_license(repo["license"]["key"] if repo["license"] else "")
 	app["stars"] += repo["star_count"]
 
 	if release:
@@ -1036,7 +1060,7 @@ def process_from_folder(sourceFolder: pathlib.Path, ghToken: str, cbToken: str, 
 				app["systems"].copy() if "systems" in app else [],
 				[x for x in app["screenshots"] if x["url"].endswith(".png") and "horihd" not in x["url"]] if "screenshots" in app else [],
 				notes,
-				app["license"] if "license" in app else "",
+				app["license"] if "license" in app else "All Rights Reserved",
 				app["llm_generation"] if "llm_generation" in app else "",
 				app["wiki"] if "wiki" in app else "",
 				app["icon_index"] if "icon_index" in app else -1,
@@ -1276,6 +1300,9 @@ def app_test(apps: TextIO, github_token: Optional[str], codeberg_token: Optional
 					click.secho(
 						f"Warning: Unique ID 0x{unique_id:05X} conflicts with {conflict}!!",
 						fg="red")
+
+		if "license" not in content or content["license"] == "© Unknown License":
+			click.secho("Warning: License unspecified", fg="red")
 
 
 if __name__ == "__main__":

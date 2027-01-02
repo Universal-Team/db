@@ -15,6 +15,7 @@
 	"unique_ids": [
 		369200
 	],
+	"license": "RSDKv5 decompilation v2.1, noncommercial",
 	"preinstall_message": "Requires Data.rsdk from your own copy of Sonic Mania in sdmc:/3ds/Sonic Mania 3DS/.",
 	"download_filter": "^sonic-mania-3ds-v[0-9.]+\\.cia$"
 }

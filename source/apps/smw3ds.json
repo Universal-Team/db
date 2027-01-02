@@ -11,6 +11,7 @@
 	"unique_ids": [
 		1004496
 	],
+	"license": "MIT",
 	"icon": "https://raw.githubusercontent.com/VibeMonkey999/smw3ds/main/docs/images/icon.png",
 	"image": "https://raw.githubusercontent.com/VibeMonkey999/smw3ds/main/docs/images/banner.png",
 	"download_filter": "^smw3ds\\.(3dsx|cia)$",

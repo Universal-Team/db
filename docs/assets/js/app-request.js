@@ -67,8 +67,7 @@ let appSchema = {
 	long_description: {label: "Long Description (Markdown)", help: "This is displayed on the Unviersal-DB website.", type: "textarea"},
 	website: {label: "App's Website", type: "string"},
 	wiki: {label: "App's Wiki", help: "If left blank this will be autofilled with the GitHub Wiki, I just haven't implemented the check for that into this form.", type: "string"},
-	license: {label: "License", help: "If this autofilled please do not change it, this exists for Forgejo.\n\nThis is the short form of the license ideally matching the GitHub API.\n\nEx: 'gpl-3.0', 'mit', 'cc0-1.0'.", type: "string"},
-	license_name: {label: "License Name", help: "If this autofilled please do not change it, this exists for Forgejo.\n\nThe long form of the license name, ideally matching the GitHub API.\n\nEx: 'GNU General Public License v3.0', 'MIT License', 'Creative Commons Zero v1.0 Universal'.", type: "string"},
+	license: {label: "License", help: "If this autofilled please do not change it unless it says 'Other'. (Yes it may be filled with something different than is recommended, that is not an issue)\n\nThis should be a short but human readable form of the license. If your program is NOT FOSS you can use 'All Rights Reserved' or start the string with '©'.\n\nEx: 'GPL 3.0', 'MIT', 'CC0 1.0'.", type: "string"},
 	download_filter: {label: "Download Filter (regex)", help: "File whitelist in case your app has files not caught by the blacklist. Most common of cross-platform apps.", type: "string"},
 	// Rare
 	autogen_scripts: {label: "Auto-generate Scripts", type: "bool", savedDefault: true},
@@ -85,8 +84,7 @@ let apiMappings = {
 			title: "name",
 			description: "description",
 			website: "html_url",
-			license: "license/key",
-			license_name: "license/name"
+			license: "license/key"
 		},
 		user: {
 			author: "name?login"
@@ -102,8 +100,7 @@ let apiMappings = {
 			description: "description",
 			icon: "avatar_url",
 			website: "web_url",
-			license: "license/key",
-			license_name: "license/name"
+			license: "license/key"
 		}
 	},
 	forgejo: {

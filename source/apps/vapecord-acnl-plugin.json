@@ -6,6 +6,7 @@
 	"categories": [
 		"utility"
 	],
+	"license": "PolyForm Noncommercial 1.0.0",
 	"installed_files": ["/Vapecord"],
 	"scripts": {
 		"Plugin (All Regions)": [
