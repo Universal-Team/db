@@ -1,0 +1,13 @@
+{
+	"github": "dotMizi/3DSRetroArcade",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game",
+		"game-port"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/dotMizi/3DSRetroArcade/main/icon.png",
+	"long_description": "RetroArcade – Three Arcade Classics Reimagined\nRetroArcade brings three games inspired by classic arcade and home computer games to the Nintendo 3DS:\n\t•\tDelta Race: A space shooter with inertial controls, endless waves of enemies, and shots that bounce off the walls. Skillful maneuvering is just as important here as a quick trigger finger.\n\t•\tSky Shield: Defend six cities against missiles and evasive drone bombs. Well-placed explosions trigger chain reactions—but ammunition is limited, and destroyed defense bases make defense more difficult.\n\t•\tRescue Wing: Rescue people from a combat zone using a helicopter and bring them back to home base. Tanks, fighter jets, and drones make every rescue mission more dangerous. Onboard cannons and bombs help, but a safe landing remains crucial.\nAll three games offer progressively more challenging levels and their own top-ten high-score lists. The collection combines the immediate fun of classic arcade games with design and controls optimized for the 3DS's dual screens."
+}
