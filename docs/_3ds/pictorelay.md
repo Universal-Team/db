@@ -21,7 +21,7 @@ layout: app
 llm_generation: 'yes'
 qr:
   PictoRelay.cia: https://db.universal-team.net/assets/images/qr/pictorelay-cia.png
-recent_releases: 5
+recent_releases: 4
 release_is_git: false
 source: https://github.com/ShinMikite/PictoRelay-3DS
 stars: 6
