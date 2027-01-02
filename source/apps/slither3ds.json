@@ -1,0 +1,17 @@
+{
+	"github": "occiedaocelot/Slither3DS",
+	"description": "Unofficial slither.io client",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/occiedaocelot/Slither3DS/main/icon.png",
+	"image": "https://raw.githubusercontent.com/occiedaocelot/Slither3DS/main/banner.png",
+	"unique_ids": [
+		1003891
+	],
+	"long_description": "An unofficial slither.io client for the 3DS. Connects to real slither.io servers."
+}
