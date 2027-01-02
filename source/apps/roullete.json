@@ -1,0 +1,16 @@
+{
+	"github": "byBerdev/Roullete",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"game"
+	],
+	"unique_ids": [
+		1018451
+	],
+	"llm_generation": "yes",
+	"icon": "https://raw.githubusercontent.com/byBerdev/Roullete/refs/heads/main/art/icon.png",
+	"image": "https://raw.githubusercontent.com/byBerdev/Roullete/refs/heads/main/art/banner.png",
+	"long_description": "Roullete is a 3D football homebrew game for Nintendo 3DS. Play as Zidane on the blue team in three-minute 11v11 matches. Use the roulette to get past defenders, play a through ball into space, or attempt a scissor kick when a loose ball is in the air.\n\nThe bottom screen shows a pitch map with player and ball positions, along with touch controls for shooting, passing, sprinting, tackling, and performing skill moves. This edition features English menus, controls, and match announcements.\n\nRoullete was created by ByBerdev. The Nintendo 3DS port includes code and interface text generated with ChatGPT."
+}
