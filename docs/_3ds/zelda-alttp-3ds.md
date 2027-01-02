@@ -127,7 +127,7 @@ qr:
 recent_releases: 0
 release_is_git: false
 source: https://github.com/EstebanPdN/zelda-alttp-3ds
-stars: 859
+stars: 860
 systems:
 - 3DS
 title: zelda-alttp-3ds

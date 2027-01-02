@@ -28,7 +28,7 @@ qr:
 recent_releases: 1
 release_is_git: false
 source: https://github.com/tinaut1986/legend-of-doom-3ds
-stars: 8
+stars: 9
 systems:
 - 3DS
 title: Legend of Doom 3DS

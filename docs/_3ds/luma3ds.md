@@ -63,7 +63,7 @@ update_notes: '<p dir="auto">This release of Luma3DS brings many quality-of-life
   allowing for more precise screen color calibration</li>
 
   <li>By continuity in gamma, we now define <math-renderer class="js-inline-math"
-  style="display: inline-block" data-run-id="19d14274ebc0539db431fa475ea92b57">$0^0
+  style="display: inline-block" data-run-id="e09f4c544f84674cdeda2ee137db1318">$0^0
   = 0$</math-renderer>, as this provides a useful result instead of turning the entire
   screen white</li>
 

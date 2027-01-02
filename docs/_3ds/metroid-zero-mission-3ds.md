@@ -41,7 +41,7 @@ screenshots:
 - description: Top gameplay wide
   url: https://db.universal-team.net/assets/images/screenshots/metroid-zero-mission-3ds/top-gameplay-wide.png
 source: https://github.com/tinaut1986/mzm
-stars: 76
+stars: 80
 systems:
 - 3DS
 title: Metroid Zero Mission 3DS

@@ -30,7 +30,7 @@ qr:
 recent_releases: 0
 release_is_git: false
 source: https://github.com/FlagBrew/PKSM
-stars: 2323
+stars: 2324
 systems:
 - 3DS
 title: PKSM

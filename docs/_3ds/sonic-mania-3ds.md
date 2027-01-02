@@ -170,7 +170,7 @@ qr:
 recent_releases: 6
 release_is_git: false
 source: https://github.com/tinaut1986/RSDKv5-Decompilation
-stars: 59
+stars: 61
 systems:
 - 3DS
 title: Sonic Mania 3DS

@@ -31,7 +31,7 @@ qr:
 recent_releases: 0
 release_is_git: false
 source: https://github.com/ankushKun/3dsDL
-stars: 323
+stars: 322
 systems:
 - 3DS
 title: 3dsDL

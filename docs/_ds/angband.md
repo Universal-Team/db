@@ -222,7 +222,7 @@ prerelease:
 recent_releases: 1
 release_is_git: false
 source: https://github.com/angband/angband
-stars: 1601
+stars: 1602
 systems:
 - 3DS
 - DS

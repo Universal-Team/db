@@ -50,7 +50,7 @@ screenshots:
 - description: Settings
   url: https://db.universal-team.net/assets/images/screenshots/3ds-recorder/settings.png
 source: https://github.com/BolgarMaxym97/3ds-recorder
-stars: 188
+stars: 189
 systems:
 - 3DS
 title: 3DS Recorder
